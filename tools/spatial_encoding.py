@@ -24,6 +24,12 @@ def encoding_features(record, trials):
 
 def early_features(record, trials):
     def mean_voltage(start, stop):
+        times = record["times"]
+        if times[1] - times[0] == 4:
+            samples = np.flatnonzero((times >= start) & (times < stop))
+            if not np.array_equal(times[samples], np.arange(start, stop, 4)):
+                raise ValueError("Expected a complete 250 Hz window")
+            return record["data"][np.ix_(trials, record["channels"], samples)].mean(axis=-1)
         window = paired_window(record["data"], trials, record["channels"], record["times"], start, stop)
         return window.mean(axis=-1)
 

@@ -109,7 +109,7 @@ def measured_features(wave, times):
                 ocular=cue["ocular"])
 
 
-def read_epochs(path):
+def read_day_two(path):
     mat = loadmat(path, simplify_cells=True, variable_names=["eeg", "beh"])
     eeg, beh = mat["eeg"], mat["beh"]
     n = int(eeg["nTrials"])
@@ -133,9 +133,17 @@ def read_epochs(path):
     first = first_presentations(names)
     if len(first) != 120 or len(set(zip(names, angles % 360))) != 120:
         raise ValueError("Expected 120 fixed object/location pairings within each participant")
+    return dict(data=eeg["data"], names=names, angles=angles, clicks=clicks, artifact=artifacts,
+                channels=[labels.index(c) for c in CHANNELS], times=times, first=first)
+
+
+def read_epochs(path):
+    record = read_day_two(path)
+    names, angles, clicks, artifacts, times, first = (
+        record[k] for k in ("names", "angles", "clicks", "artifact", "times", "first"))
+    n = len(names)
     keep = first[(artifacts[first] == 0) & (side(angles[first]) >= 0)]
-    indices = [labels.index(c) for c in CHANNELS]
-    wave = eeg["data"][np.ix_(keep, indices, np.arange(len(times)))]
+    wave = record["data"][np.ix_(keep, record["channels"], np.arange(len(times)))]
     trials = dict(names=names[keep], target=side(angles[keep]), reported=side(clicks[keep]),
                 source_indices=keep, pairings=dict(zip(names[first], angles[first] % 360)),
                 counts=dict(recorded=n, first=len(first), first_artifact=int(artifacts[first].sum()),

@@ -1,0 +1,393 @@
+{
+  "train_people": [
+    5,
+    6,
+    8,
+    11,
+    16,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    30,
+    32,
+    34,
+    39,
+    40
+  ],
+  "same_day_test_people": [
+    7,
+    14,
+    18,
+    22,
+    26,
+    31,
+    37,
+    41
+  ],
+  "pictures": {
+    "train": [
+      "archer.mat",
+      "atom.mat",
+      "banjo.mat",
+      "blacksuit.mat",
+      "bowtiepenguin.mat",
+      "cactus.mat",
+      "canon.mat",
+      "centaur.mat",
+      "climbingstairs.mat",
+      "cloud_andrain.mat",
+      "coffee_cup.mat",
+      "empire.mat",
+      "factory.mat",
+      "floppy_disk.mat",
+      "hard_hat.mat",
+      "heart.mat",
+      "horseshoe.mat",
+      "hotairballoon.mat",
+      "iceskate.mat",
+      "kiwi_bird.mat",
+      "knight.mat",
+      "man_wearing_hat.mat",
+      "mantis.mat",
+      "ninja.mat",
+      "palmtree.mat",
+      "popsicle.mat",
+      "scuba.mat",
+      "seahorse.mat",
+      "shield.mat",
+      "skeleton.mat",
+      "skier.mat",
+      "snowboarder.mat",
+      "soccerjuggler.mat",
+      "south_america.mat",
+      "spider.mat",
+      "stationwagon.mat",
+      "theater_masks.mat",
+      "weightlifter.mat",
+      "windmill.mat"
+    ],
+    "same_day": [
+      "americanflag.mat",
+      "anchor.mat",
+      "angel_wings.mat",
+      "antenna.png.mat",
+      "balloons.mat",
+      "battleship.mat",
+      "beachchair.mat",
+      "bomb.mat",
+      "bowlofsoup.mat",
+      "candy.mat",
+      "castle.mat",
+      "cigarette.mat",
+      "computer.mat",
+      "dollar_sign.mat",
+      "gecko.mat",
+      "goaliemask.mat",
+      "harp.mat",
+      "hourglass.mat",
+      "leaf.mat",
+      "leafins.mat",
+      "mantaray.mat",
+      "moose.mat",
+      "moscue.mat",
+      "mushroom.mat",
+      "narwhal.mat",
+      "oil_pump.mat",
+      "ovenmitts.mat",
+      "phone_ringing.mat",
+      "plane.mat",
+      "printer.mat",
+      "rhino.mat",
+      "rubberduck.mat",
+      "scale.mat",
+      "snowflake.mat",
+      "tank.mat",
+      "teddybear.mat",
+      "towtruck.mat",
+      "turtle.mat",
+      "vulture.mat",
+      "wine_glass.mat",
+      "wrench2.mat"
+    ],
+    "next_day": [
+      "alarmclock.mat",
+      "alien.mat",
+      "astronaughthelmet.mat",
+      "bed.mat",
+      "bigben.mat",
+      "cassette_tape.mat",
+      "dinosaur_brontosaurus.mat",
+      "dinosaur_tyrannosaurus.mat",
+      "dolphin.mat",
+      "domino.mat",
+      "fire.mat",
+      "ghost_w_lantern.mat",
+      "glasses.mat",
+      "hammer_head_shark.mat",
+      "handcuffs.mat",
+      "heron.mat",
+      "hippo.mat",
+      "karatekick.mat",
+      "laurel.mat",
+      "micro_scope.mat",
+      "moon.mat",
+      "mortarpestle.mat",
+      "ostrich1.mat",
+      "piano.mat",
+      "racer_helmet_md.mat",
+      "radio.mat",
+      "robot.mat",
+      "scorpion.mat",
+      "sharpener.mat",
+      "sheep.mat",
+      "singlepuzzlepiece.mat",
+      "smiley_face.mat",
+      "submarine.mat",
+      "sun.mat",
+      "toilet.mat",
+      "tornado.mat",
+      "triceratops.mat",
+      "unicycle.mat",
+      "volcano.mat",
+      "zombie.mat"
+    ]
+  },
+  "training_audit": {
+    "5": {
+      "candidates": 156,
+      "artifact": 48,
+      "unknown_target": 3,
+      "unknown_click": 0,
+      "included": 105
+    },
+    "6": {
+      "candidates": 156,
+      "artifact": 67,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 89
+    },
+    "8": {
+      "candidates": 156,
+      "artifact": 35,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 121
+    },
+    "11": {
+      "candidates": 156,
+      "artifact": 34,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 122
+    },
+    "16": {
+      "candidates": 156,
+      "artifact": 32,
+      "unknown_target": 4,
+      "unknown_click": 0,
+      "included": 120
+    },
+    "17": {
+      "candidates": 156,
+      "artifact": 33,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 123
+    },
+    "19": {
+      "candidates": 156,
+      "artifact": 42,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 114
+    },
+    "21": {
+      "candidates": 156,
+      "artifact": 18,
+      "unknown_target": 3,
+      "unknown_click": 0,
+      "included": 135
+    },
+    "23": {
+      "candidates": 156,
+      "artifact": 20,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 136
+    },
+    "25": {
+      "candidates": 156,
+      "artifact": 23,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 133
+    },
+    "27": {
+      "candidates": 156,
+      "artifact": 38,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 118
+    },
+    "30": {
+      "candidates": 156,
+      "artifact": 43,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 113
+    },
+    "32": {
+      "candidates": 156,
+      "artifact": 30,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 126
+    },
+    "34": {
+      "candidates": 156,
+      "artifact": 41,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 115
+    },
+    "39": {
+      "candidates": 156,
+      "artifact": 53,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 103
+    },
+    "40": {
+      "candidates": 156,
+      "artifact": 53,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 103
+    }
+  },
+  "train_class_counts": [
+    922,
+    954
+  ],
+  "threshold": 0,
+  "models": {
+    "early_scalp": {
+      "median": [
+        0.5359150956571095,
+        0.0045037066936473025,
+        0.4633324752375496,
+        -0.09176722660660785,
+        -0.10920893937349341,
+        -0.6379849722981437,
+        -0.3614876390993591,
+        -0.5120295488834377,
+        -0.004132548570631389,
+        -0.8735892274975781,
+        0.10049436703324277,
+        -0.34807343542575175
+      ],
+      "mean": [
+        0.6729515650392026,
+        -0.0406172237033231,
+        0.5042837149165877,
+        0.08587708227797582,
+        -0.1298910112399393,
+        -0.7027870799122393,
+        -0.8484498282986779,
+        -0.9584699965199399,
+        -0.27553735098743976,
+        -0.8836047366218088,
+        -0.43388702486251013,
+        -0.7415033794899376
+      ],
+      "scale": [
+        4.114410634464954,
+        4.674435821786256,
+        4.397187636895368,
+        5.974947298254618,
+        4.692429340031189,
+        5.554057906324071,
+        5.439696586293094,
+        7.644219398543478,
+        5.01175687398494,
+        5.910554982039986,
+        5.531120210183946,
+        7.839451453144147
+      ],
+      "center": [
+        -0.0003584839679581324,
+        -0.0009273457548388966,
+        -0.0010438370493974446,
+        -0.0003131650081336779,
+        -0.00046025252889890793,
+        -0.0006302145381831462,
+        -0.0010223881175432958,
+        -0.00012176774324114677,
+        -0.0005668437735648794,
+        -0.0006287031328194851,
+        -0.0009059479535432594,
+        -6.107002720163015e-05
+      ],
+      "coef": [
+        -0.21711392426787504,
+        0.2214172522123495,
+        0.10727548496271591,
+        -0.052822354031975056,
+        0.030867202189586548,
+        -0.08056652327519545,
+        0.04650159816050586,
+        0.0072861029530393705,
+        0.11015093566154745,
+        -0.046628929009579156,
+        -0.05407088329750992,
+        -0.008867478604770121
+      ]
+    },
+    "early_ocular": {
+      "median": [
+        -0.2576757812499997,
+        0.6595947265625002,
+        -0.2080615234374994,
+        2.8538623046874996,
+        -0.7182153320312494,
+        2.7403222656249993
+      ],
+      "mean": [
+        -0.3254655659885038,
+        0.9629293532869728,
+        -0.2534583858335449,
+        3.076061172729361,
+        -0.35244264143108034,
+        3.0837122449895182
+      ],
+      "scale": [
+        5.760700780746092,
+        6.312853070504383,
+        6.696150228975982,
+        8.093763345807004,
+        7.60206818605995,
+        9.689350197331791
+      ],
+      "center": [
+        1.4966646910363757e-05,
+        -0.00028496097395878077,
+        0.00029194943894781923,
+        -0.00016843723938347914,
+        0.0005819926303173518,
+        -0.00041280727956903687
+      ],
+      "coef": [
+        0.03466747279872881,
+        0.03233027471208759,
+        -0.0006749025199142131,
+        -0.07717752410978626,
+        -0.05386767173800269,
+        0.06742216666165618
+      ]
+    }
+  }
+}

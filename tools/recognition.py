@@ -21,25 +21,34 @@ def potentials(raw, columns):
                             for start, end in WINDOWS])
 
 
-def predict(x, y, test):
+def fit_ridge(x, y):
     # Only development participants contribute preprocessing values or coefficients.
     med = np.nanmedian(x, axis=0)
     med = np.where(np.isfinite(med), med, 0)
     x = np.where(np.isfinite(x), x, med)
-    test = np.where(np.isfinite(test), test, med)
     mean, scale = x.mean(axis=0), x.std(axis=0)
     scale[scale == 0] = 1
-    x, test = (x - mean) / scale, (test - mean) / scale
+    x = (x - mean) / scale
     weight = len(y) / (2 * np.bincount(y)[y])
     center = np.average(x, axis=0, weights=weight)
     design = x - center
     gram = np.einsum("ij,ik,i->jk", design, design, weight) + np.eye(x.shape[1])
     rhs = np.sum(design * (weight * (2 * y - 1))[:, None], axis=0)
     coef = np.linalg.solve(gram, rhs)
-    score = np.sum((test - center) * coef, axis=1)
+    return dict(median=med, mean=mean, scale=scale, center=center, coef=coef)
+
+
+def apply_ridge(model, test):
+    test = np.where(np.isfinite(test), test, model["median"])
+    test = (test - model["mean"]) / model["scale"]
+    score = np.sum((test - model["center"]) * model["coef"], axis=1)
     if not np.isfinite(score).all():
         raise ValueError("Non-finite classifier score")
     return (score >= 0).astype(int)
+
+
+def predict(x, y, test):
+    return apply_ridge(fit_ridge(x, y), test)
 
 
 def individual(y, preds, ids):
