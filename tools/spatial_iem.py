@@ -9,7 +9,7 @@ import numpy as np
 from scipy.signal import filtfilt, hilbert
 
 from tools.early_recall import permutation_test
-from tools.recognition import predict
+from tools.recognition import fit_ridge, ridge_scores
 from tools.recognition_objects import crossed_interval
 from tools.spatial_recall import LOCK, item_split, measure, read_day_two, side, source_file
 
@@ -100,8 +100,12 @@ def tuning_curve(power, bins, seed):
     return np.mean(curves, axis=0), per_bin
 
 
-def held_trials(record, train_items, test_items):
+def held_trial_groups(record, train_items, test_items, repetitions):
+    """Select fixed occurrences before screening; keep or discard a whole test group."""
     names = record["names"]
+    take = np.asarray(repetitions, dtype=int)
+    if not len(take) or take[0] < 1 or np.any(np.diff(take) <= 0):
+        raise ValueError("Test repetitions must be positive and strictly increasing")
     train, test = [], []
     for item in train_items:
         rows = np.flatnonzero(names == item)
@@ -110,31 +114,35 @@ def held_trials(record, train_items, test_items):
         train.extend(rows[:4])
     for item in test_items:
         rows = np.flatnonzero(names == item)
-        if len(rows) < 6:
-            raise ValueError("Missing sixth test repetition")
-        test.append(rows[5])
-    if set(train_items) & set(test_items) or max(train) >= min(test):
+        if len(rows) < take[-1]:
+            raise ValueError("Missing required test repetition")
+        test.append(rows[take - 1])
+    test = np.stack(test)
+    if set(train_items) & set(test_items) or max(train) >= test.min():
         raise ValueError("Training and evaluation overlap in object or time")
     target, click = side(record["angles"]), side(record["clicks"])
 
-    def clean(rows, require_click):
-        rows = np.sort(rows)
-        good = rows[record["artifact"][rows] == 0]
-        known = good[target[good] >= 0]
-        keep = known[click[known] >= 0] if require_click else known
-        audit = dict(candidates=len(rows), artifact=len(rows) - len(good), unknown_target=len(good) - len(known),
+    def clean(groups, require_click):
+        groups = groups[np.argsort(groups[:, 0])]
+        good = groups[(record["artifact"][groups] == 0).all(axis=1)]
+        known = good[(target[good] >= 0).all(axis=1)]
+        keep = known[(click[known] >= 0).all(axis=1)] if require_click else known
+        audit = dict(candidates=len(groups), artifact=len(groups) - len(good), unknown_target=len(good) - len(known),
                      unknown_click=len(known) - len(keep), included=len(keep))
         return keep, audit
 
-    tr, train_counts = clean(train, False)
+    tr, train_counts = clean(np.asarray(train)[:, None], False)
     te, test_counts = clean(test, True)
-    return tr, te, dict(train=train_counts, test=test_counts)
+    return tr[:, 0], te, dict(train=train_counts, test=test_counts)
 
 
-def single_trial(record, scalp, eyes, train_items, test_items):
-    train, test, audit = held_trials(record, train_items, test_items)
+def held_trials(record, train_items, test_items):
+    train, test, audit = held_trial_groups(record, train_items, test_items, [6])
+    return train, test[:, 0], audit
+
+
+def trial_scores(record, scalp, eyes, train, test):
     rows = np.r_[train, test]
-    target = side(record["angles"])
     power = total_power(record, rows, scalp + eyes, pre_response=True)
     bins = record["position_bins"][train]
     if len(set(bins)) != 8:
@@ -143,16 +151,23 @@ def single_trial(record, scalp, eyes, train_items, test_items):
     decoder = inverse_weights(weights(bin_means))
     channels = np.einsum("te,ec->tc", power[len(train):, :20], decoder)
     right = channels[:, RIGHT].sum(axis=1)
-    pred = (right >= channels[:, 2:6].sum(axis=1)).astype(int)
+    scalp_score = right - channels[:, 2:6].sum(axis=1)
 
     def eye_mean(start, stop):
         times = np.flatnonzero((record["times"] >= start) & (record["times"] < stop))
         return record["data"][np.ix_(rows, eyes, times)].mean(axis=-1)
 
     eye_x = np.column_stack([np.log(power[:, 20:]), eye_mean(588, 1250) - eye_mean(-200, 0)])
-    eye = predict(eye_x[:len(train)], target[train], eye_x[len(train):])
+    eye_model = fit_ridge(eye_x[:len(train)], side(record["angles"][train]))
+    return scalp_score, ridge_scores(eye_model, eye_x[len(train):])
+
+
+def single_trial(record, scalp, eyes, train_items, test_items):
+    train, test, audit = held_trials(record, train_items, test_items)
+    scalp_score, eye_score = trial_scores(record, scalp, eyes, train, test)
+    target = side(record["angles"])
     return dict(indices=test, items=record["names"][test], target=target[test], click=side(record["clicks"][test]),
-                scalp=pred, ocular=eye), audit
+                scalp=(scalp_score >= 0).astype(int), ocular=(eye_score >= 0).astype(int)), audit
 
 
 def person_result(args):

@@ -38,13 +38,17 @@ def fit_ridge(x, y):
     return dict(median=med, mean=mean, scale=scale, center=center, coef=coef)
 
 
-def apply_ridge(model, test):
+def ridge_scores(model, test):
     test = np.where(np.isfinite(test), test, model["median"])
     test = (test - model["mean"]) / model["scale"]
     score = np.sum((test - model["center"]) * model["coef"], axis=1)
     if not np.isfinite(score).all():
         raise ValueError("Non-finite classifier score")
-    return (score >= 0).astype(int)
+    return score
+
+
+def apply_ridge(model, test):
+    return (ridge_scores(model, test) >= 0).astype(int)
 
 
 def predict(x, y, test):

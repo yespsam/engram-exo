@@ -1,0 +1,700 @@
+{
+  "dataset": "Sutterer et al. 2019 experiment 1 day 2",
+  "repetitions": [
+    5,
+    6,
+    7
+  ],
+  "class_order": [
+    "left",
+    "right"
+  ],
+  "counts": {
+    "train": {
+      "candidates": 6480,
+      "artifact": 953,
+      "unknown_target": 0,
+      "unknown_click": 0,
+      "included": 5527
+    },
+    "test": {
+      "candidates": 1620,
+      "artifact": 612,
+      "unknown_target": 0,
+      "unknown_click": 17,
+      "included": 991
+    }
+  },
+  "participant_audits": {
+    "4": {
+      "train": {
+        "candidates": 240,
+        "artifact": 61,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 179
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 32,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 27
+      }
+    },
+    "6": {
+      "train": {
+        "candidates": 240,
+        "artifact": 70,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 170
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 18,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 41
+      }
+    },
+    "9": {
+      "train": {
+        "candidates": 240,
+        "artifact": 2,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 238
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 0,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 59
+      }
+    },
+    "10": {
+      "train": {
+        "candidates": 240,
+        "artifact": 23,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 217
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 11,
+        "unknown_target": 0,
+        "unknown_click": 2,
+        "included": 47
+      }
+    },
+    "11": {
+      "train": {
+        "candidates": 240,
+        "artifact": 15,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 225
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 10,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 50
+      }
+    },
+    "12": {
+      "train": {
+        "candidates": 240,
+        "artifact": 34,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 206
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 17,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 42
+      }
+    },
+    "14": {
+      "train": {
+        "candidates": 240,
+        "artifact": 48,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 192
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 29,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 31
+      }
+    },
+    "15": {
+      "train": {
+        "candidates": 240,
+        "artifact": 13,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 227
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 15,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 45
+      }
+    },
+    "16": {
+      "train": {
+        "candidates": 240,
+        "artifact": 73,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 167
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 43,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 17
+      }
+    },
+    "17": {
+      "train": {
+        "candidates": 240,
+        "artifact": 48,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 192
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 33,
+        "unknown_target": 0,
+        "unknown_click": 2,
+        "included": 25
+      }
+    },
+    "18": {
+      "train": {
+        "candidates": 240,
+        "artifact": 34,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 206
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 33,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 27
+      }
+    },
+    "19": {
+      "train": {
+        "candidates": 240,
+        "artifact": 63,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 177
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 27,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 33
+      }
+    },
+    "20": {
+      "train": {
+        "candidates": 240,
+        "artifact": 14,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 226
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 12,
+        "unknown_target": 0,
+        "unknown_click": 2,
+        "included": 46
+      }
+    },
+    "21": {
+      "train": {
+        "candidates": 240,
+        "artifact": 30,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 210
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 18,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 41
+      }
+    },
+    "22": {
+      "train": {
+        "candidates": 240,
+        "artifact": 21,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 219
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 23,
+        "unknown_target": 0,
+        "unknown_click": 2,
+        "included": 35
+      }
+    },
+    "23": {
+      "train": {
+        "candidates": 240,
+        "artifact": 51,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 189
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 29,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 31
+      }
+    },
+    "24": {
+      "train": {
+        "candidates": 240,
+        "artifact": 36,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 204
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 24,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 36
+      }
+    },
+    "25": {
+      "train": {
+        "candidates": 240,
+        "artifact": 45,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 195
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 26,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 34
+      }
+    },
+    "26": {
+      "train": {
+        "candidates": 240,
+        "artifact": 28,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 212
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 30,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 29
+      }
+    },
+    "27": {
+      "train": {
+        "candidates": 240,
+        "artifact": 12,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 228
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 13,
+        "unknown_target": 0,
+        "unknown_click": 2,
+        "included": 45
+      }
+    },
+    "28": {
+      "train": {
+        "candidates": 240,
+        "artifact": 20,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 220
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 20,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 40
+      }
+    },
+    "29": {
+      "train": {
+        "candidates": 240,
+        "artifact": 24,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 216
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 24,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 35
+      }
+    },
+    "30": {
+      "train": {
+        "candidates": 240,
+        "artifact": 2,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 238
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 3,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 57
+      }
+    },
+    "31": {
+      "train": {
+        "candidates": 240,
+        "artifact": 81,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 159
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 48,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 12
+      }
+    },
+    "32": {
+      "train": {
+        "candidates": 240,
+        "artifact": 34,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 206
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 32,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 28
+      }
+    },
+    "33": {
+      "train": {
+        "candidates": 240,
+        "artifact": 30,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 210
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 21,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 39
+      }
+    },
+    "34": {
+      "train": {
+        "candidates": 240,
+        "artifact": 41,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 199
+      },
+      "test": {
+        "candidates": 60,
+        "artifact": 21,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 39
+      }
+    }
+  },
+  "test_counts": [
+    502,
+    489
+  ],
+  "unique_test_items": 60,
+  "scores": {
+    "scalp_1": {
+      "accuracy": 0.5018303866180183,
+      "confusion": [
+        [
+          254,
+          248
+        ],
+        [
+          244,
+          245
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4429666322929663,
+          0.5585850594296122
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "scalp_2": {
+      "accuracy": 0.4954866001471324,
+      "confusion": [
+        [
+          249,
+          253
+        ],
+        [
+          239,
+          250
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.43590531372390284,
+          0.5531656995875287
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "scalp_3": {
+      "accuracy": 0.4963699423529474,
+      "confusion": [
+        [
+          244,
+          258
+        ],
+        [
+          234,
+          255
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4343058873570539,
+          0.5570452102392719
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "ocular_1": {
+      "accuracy": 0.4880258362529235,
+      "confusion": [
+        [
+          251,
+          251
+        ],
+        [
+          248,
+          241
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4285516726843057,
+          0.5478733637937029
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "ocular_2": {
+      "accuracy": 0.49510427590487033,
+      "confusion": [
+        [
+          245,
+          257
+        ],
+        [
+          245,
+          244
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4353079062633375,
+          0.5562151063654948
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "ocular_3": {
+      "accuracy": 0.49351570386800786,
+      "confusion": [
+        [
+          238,
+          264
+        ],
+        [
+          240,
+          249
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4308768654542649,
+          0.5569266504824304
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "scalp_seventh_only": {
+      "accuracy": 0.5212926628193322,
+      "confusion": [
+        [
+          263,
+          239
+        ],
+        [
+          228,
+          261
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4606952675146729,
+          0.5821079077280479
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "click_majority": {
+      "accuracy": 0.9566719596478522,
+      "confusion": [
+        [
+          486,
+          16
+        ],
+        [
+          26,
+          463
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.9226881252337676,
+          0.9817214723480007
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    }
+  },
+  "paired_contrasts": {
+    "three_minus_one": {
+      "gain": -0.005460444265070863,
+      "corrected": 153,
+      "lost": 153,
+      "interval": {
+        "percentile_95": [
+          -0.07058024479088267,
+          0.06021393012962757
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "three_minus_seventh": {
+      "gain": -0.024922720466384773,
+      "corrected": 138,
+      "lost": 163,
+      "interval": {
+        "percentile_95": [
+          -0.09493991829975276,
+          0.04217699829624098
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "three_minus_eye": {
+      "gain": 0.002854238484939542,
+      "corrected": 253,
+      "lost": 241,
+      "interval": {
+        "percentile_95": [
+          -0.08185397897490997,
+          0.08999574181273041
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    }
+  },
+  "single_click_accuracies": [
+    0.9450225263925275,
+    0.9433116867297849,
+    0.9534137106184501
+  ],
+  "permutation_three": {
+    "draws": 2000,
+    "one_sided_p": 0.5972013993003499
+  },
+  "improvement_supported": false,
+  "at_numeric_target": false
+}
