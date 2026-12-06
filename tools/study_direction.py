@@ -140,8 +140,8 @@ def evaluate(table, catalog):
                 visible_scalp_minus_eye=eye, visible_scalp_advantage=bool(eye["paired_interval_95"][0] > 0))
 
 
-def score(cache, path, expected_sha, fetch):
-    ledger = read_ledger(path, expected_sha, FIELDS)
+def paired_cohort(cache, ledger, expected_sha, fetch):
+    """Join frozen trial scores to the common complete study and recall groups."""
     args = inputs(cache, fetch)
     if set(ledger) - {a[0] for a in args}:
         raise ValueError("Unknown participant in predictions")
@@ -163,12 +163,18 @@ def score(cache, path, expected_sha, fetch):
     first = next(iter(audits.values()))
     counts = {cond: {phase: {k: sum(a[cond][phase][k] for a in audits.values()) for k in first[cond][phase]}
                      for phase in ("train", "test")} for cond in CONDITIONS}
-    return dict(dataset="Sutterer et al. 2019 experiment 2", ledger_sha256=expected_sha,
+    metadata = dict(dataset="Sutterer et al. 2019 experiment 2", ledger_sha256=expected_sha,
                 frozen_trials=sum(map(len, ledger.values())), groups=len(data["side"]), people=len(tables),
                 target_counts=np.bincount(data["side"], minlength=2).tolist(),
                 people_with_both_sides=sum(len(set(t["side"])) == 2 for t in tables),
-                items=len(set(data["item"])), excluded_people=excluded, counts=counts, participant_audits=audits,
-                **evaluate(data, catalog))
+                items=len(set(data["item"])), excluded_people=excluded, counts=counts, participant_audits=audits)
+    return metadata, data, catalog
+
+
+def score(cache, path, expected_sha, fetch):
+    ledger = read_ledger(path, expected_sha, FIELDS)
+    metadata, data, catalog = paired_cohort(cache, ledger, expected_sha, fetch)
+    return dict(metadata, **evaluate(data, catalog))
 
 
 if __name__ == "__main__":
