@@ -34,15 +34,18 @@ def verified(path, spec):
 
 
 def source_file(cache, person, spec, fetch):
-    path = cache / f"{person}_Data_120.mat"
+    return pinned_file(cache / f"{person}_Data_120.mat", spec, fetch, "r5wsf")
+
+
+def pinned_file(path, spec, fetch, node):
     if verified(path, spec):
         return path
     if not fetch:
         raise ValueError(f"{path.name} is missing or does not match SHA-256. Use --fetch.")
-    file_id = spec["url"].rstrip("/").rsplit("/", 1)[-1]
-    mirror = f"https://files.osf.io/v1/resources/r5wsf/providers/osfstorage/{file_id}"
+    file_id = spec.get("id") or spec["url"].rstrip("/").rsplit("/", 1)[-1]
+    mirror = f"https://files.osf.io/v1/resources/{node}/providers/osfstorage/{file_id}"
     for attempt, url in enumerate((spec["url"], mirror, spec["url"] + "?source=engram-exo")):
-        with tempfile.NamedTemporaryFile(dir=cache, delete=False) as tmp:
+        with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
             temp = Path(tmp.name)
         try:
             with urlopen(url, timeout=90) as src, temp.open("wb") as dst:
@@ -85,21 +88,25 @@ def log_alpha(x):
     return np.log(power)
 
 
-def measured_features(wave, times):
-    def window(start, stop):
-        return wave[:, :, (times >= start) & (times < stop)]
-
-    cue = window(400, 1200)
+def cue_features(cue, eye_baseline):
     post = log_alpha(cue)
-    pre = log_alpha(window(-900, -100)[:, :8])
-    eye_mean = cue[:, 8:].mean(axis=-1) - window(-200, 0)[:, 8:].mean(axis=-1)
+    eye_mean = cue[:, 8:].mean(axis=-1) - eye_baseline.mean(axis=-1)
     if not np.isfinite(eye_mean).all():
         raise ValueError("Non-finite ocular voltage")
     return {
         "posterior_alpha": post[:, :8:2] - post[:, 1:8:2],
-        "before_cue": pre[:, ::2] - pre[:, 1::2],
         "ocular": np.column_stack([post[:, 8:], eye_mean]),
     }
+
+
+def measured_features(wave, times):
+    def window(start, stop):
+        return wave[:, :, (times >= start) & (times < stop)]
+
+    cue = cue_features(window(400, 1200), window(-200, 0)[:, 8:])
+    pre = log_alpha(window(-900, -100)[:, :8])
+    return dict(posterior_alpha=cue["posterior_alpha"], before_cue=pre[:, ::2] - pre[:, 1::2],
+                ocular=cue["ocular"])
 
 
 def read_epochs(path):
