@@ -1,0 +1,13 @@
+build/
+data/
+__pycache__/
+*.pyc
+*.exo
+*.nor
+*.set
+*.edf
+*.tsv
+*.csv
+*.vvp
+.venv/
+.DS_Store

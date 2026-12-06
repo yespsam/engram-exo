@@ -1,0 +1,64 @@
+{
+  "dataset": "10.18112/openneuro.ds003061.v1.1.2",
+  "participant": "sub-001",
+  "channel": "Pz-CAR64",
+  "input_sha256": {
+    "1_eeg.set": "e07138cd7f7509fe40655691f61df29324f89d40141dae701407fc6cbca8646c",
+    "1_events.tsv": "1851175f4a5f11c604708510ec2843ed57e9d70cdf2147fda5451878fc9b3131",
+    "2_eeg.set": "4a4fd78720ebf0a00b91eba6465162da7d4cfe74c485cef0e838a7a86c963602",
+    "2_events.tsv": "58afc85d5fe1e85a19ca8f0115dcc825b35a007668cc3a15518526c583b0631a"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "rate_hz": 256,
+      "samples": 194048,
+      "events": 635,
+      "exo_sha256": "0fbb8f6c5a1582c3aed1060833251918ae67cdfcc9bcc2141783a6ae3f71c801",
+      "kept": {
+        "target": 113,
+        "standard": 521
+      },
+      "excluded": {
+        "edge": 1,
+        "peak_to_peak_gt_150uv": 0
+      },
+      "mean_uv": {
+        "target": 6.6368,
+        "standard": 0.6389
+      },
+      "target_minus_standard_uv": 5.9979
+    },
+    {
+      "run": 2,
+      "rate_hz": 256,
+      "samples": 193792,
+      "events": 638,
+      "exo_sha256": "3acfdc8fcab8c7e69c84f70a449db62459d8921f90c8a48229fe1d7a626cdf2b",
+      "kept": {
+        "target": 110,
+        "standard": 526
+      },
+      "excluded": {
+        "edge": 1,
+        "peak_to_peak_gt_150uv": 1
+      },
+      "mean_uv": {
+        "target": 7.9637,
+        "standard": 0.0693
+      },
+      "target_minus_standard_uv": 7.8943
+    }
+  ],
+  "held_out": {
+    "train_run": 1,
+    "test_run": 2,
+    "threshold_uv": 3.6379,
+    "higher_is_target": true,
+    "tp": 72,
+    "fn": 38,
+    "tn": 354,
+    "fp": 172,
+    "balanced_accuracy": 0.6638
+  }
+}
