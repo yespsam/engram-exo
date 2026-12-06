@@ -1,0 +1,972 @@
+{
+  "amplitude_uv": 1.375,
+  "offset_step_ms": 4,
+  "widths_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    300,
+    400
+  ],
+  "training_trials": 1876,
+  "bootstrap_draws": 100000,
+  "bootstrap_seed": 519,
+  "lower_tail": 0.0006578947368421052,
+  "random_experiments": 1000,
+  "random_seed": 611,
+  "cohorts": {
+    "same_day": {
+      "people": 8,
+      "trials": 247,
+      "usable_draws": 100000,
+      "clean": {
+        "estimate": 0.5320959591663923,
+        "interval_95": [
+          0.4406755922456008,
+          0.6282811278418863
+        ]
+      },
+      "levels": [
+        {
+          "max_offset_ms": 0,
+          "possible_offsets": 1,
+          "accuracy": {
+            "estimate": 0.7663449016583683,
+            "interval_95": [
+              0.6693783512333362,
+              0.8537974868801276
+            ],
+            "lower_adjusted": 0.5811434786088363
+          },
+          "gain_over_clean": {
+            "estimate": 0.23424894249197667,
+            "interval_95": [
+              0.14483475748483973,
+              0.3299625290457091
+            ],
+            "lower_adjusted": 0.08944545071102357
+          },
+          "loss_from_aligned": {
+            "estimate": 0.0,
+            "interval_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "random_realizations": {
+            "mean": 0.7663449016583694,
+            "central_95": [
+              0.7663449016583693,
+              0.7663449016583693
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 20,
+          "possible_offsets": 11,
+          "accuracy": {
+            "estimate": 0.7577381575253104,
+            "interval_95": [
+              0.6620410490003417,
+              0.8441019764549175
+            ],
+            "lower_adjusted": 0.5733104380661399
+          },
+          "gain_over_clean": {
+            "estimate": 0.22564219835891677,
+            "interval_95": [
+              0.1397735129239096,
+              0.32045792995451844
+            ],
+            "lower_adjusted": 0.08630879370263772
+          },
+          "loss_from_aligned": {
+            "estimate": 0.008606744133059924,
+            "interval_95": [
+              0.0,
+              0.026593078983205492
+            ],
+            "lower_adjusted": 0.0
+          },
+          "random_realizations": {
+            "mean": 0.7577232851170159,
+            "central_95": [
+              0.7487853778488455,
+              0.7663449016583693
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 40,
+          "possible_offsets": 21,
+          "accuracy": {
+            "estimate": 0.7437428750177537,
+            "interval_95": [
+              0.6488245792319453,
+              0.831053979864587
+            ],
+            "lower_adjusted": 0.5618441777858242
+          },
+          "gain_over_clean": {
+            "estimate": 0.21164691585136083,
+            "interval_95": [
+              0.13058031264240147,
+              0.30337430609953303
+            ],
+            "lower_adjusted": 0.07980237364746
+          },
+          "loss_from_aligned": {
+            "estimate": 0.022602026640615766,
+            "interval_95": [
+              0.0034969942838246415,
+              0.052646720146391865
+            ],
+            "lower_adjusted": 0.0
+          },
+          "random_realizations": {
+            "mean": 0.7436051560840262,
+            "central_95": [
+              0.7315160326107502,
+              0.7544244755932064
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 60,
+          "possible_offsets": 31,
+          "accuracy": {
+            "estimate": 0.725497854010788,
+            "interval_95": [
+              0.6322712931908185,
+              0.8133333634819663
+            ],
+            "lower_adjusted": 0.5492126946092805
+          },
+          "gain_over_clean": {
+            "estimate": 0.19340189484439455,
+            "interval_95": [
+              0.11889817853319988,
+              0.27940253893389627
+            ],
+            "lower_adjusted": 0.07176788806299267
+          },
+          "loss_from_aligned": {
+            "estimate": 0.04084704764758196,
+            "interval_95": [
+              0.012879592050961222,
+              0.07890438749237079
+            ],
+            "lower_adjusted": 0.002536495780434827
+          },
+          "random_realizations": {
+            "mean": 0.7254978821015587,
+            "central_95": [
+              0.7094557188597438,
+              0.7418268740525902
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 80,
+          "possible_offsets": 41,
+          "accuracy": {
+            "estimate": 0.7075629053504162,
+            "interval_95": [
+              0.615779172935804,
+              0.7956904437640588
+            ],
+            "lower_adjusted": 0.5383451008921953
+          },
+          "gain_over_clean": {
+            "estimate": 0.1754669461840231,
+            "interval_95": [
+              0.10752609925008934,
+              0.25516581467089217
+            ],
+            "lower_adjusted": 0.06589286022047856
+          },
+          "loss_from_aligned": {
+            "estimate": 0.058781996307953416,
+            "interval_95": [
+              0.0217980849703859,
+              0.1045007469196849
+            ],
+            "lower_adjusted": 0.006288109756097561
+          },
+          "random_realizations": {
+            "mean": 0.7073712276543547,
+            "central_95": [
+              0.6894608947661387,
+              0.7258522939371431
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 100,
+          "possible_offsets": 51,
+          "accuracy": {
+            "estimate": 0.6923214001273557,
+            "interval_95": [
+              0.6013592377531878,
+              0.7817817880201035
+            ],
+            "lower_adjusted": 0.5253736158664625
+          },
+          "gain_over_clean": {
+            "estimate": 0.1602254409609627,
+            "interval_95": [
+              0.09661393988400063,
+              0.2372430875661392
+            ],
+            "lower_adjusted": 0.059039862313369385
+          },
+          "loss_from_aligned": {
+            "estimate": 0.07402350153101385,
+            "interval_95": [
+              0.030570246935236547,
+              0.12605012054809023
+            ],
+            "lower_adjusted": 0.011036417161597931
+          },
+          "random_realizations": {
+            "mean": 0.6921723442514658,
+            "central_95": [
+              0.6722476942025124,
+              0.7134498954777594
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 120,
+          "possible_offsets": 61,
+          "accuracy": {
+            "estimate": 0.6744525079063279,
+            "interval_95": [
+              0.5852997617680522,
+              0.7621512183487026
+            ],
+            "lower_adjusted": 0.512030800191362
+          },
+          "gain_over_clean": {
+            "estimate": 0.1423565487399358,
+            "interval_95": [
+              0.08482517721556933,
+              0.2129578590861545
+            ],
+            "lower_adjusted": 0.051303091061318556
+          },
+          "loss_from_aligned": {
+            "estimate": 0.09189239375204077,
+            "interval_95": [
+              0.04370014911788088,
+              0.1474293477504917
+            ],
+            "lower_adjusted": 0.020669540965590625
+          },
+          "random_realizations": {
+            "mean": 0.6745712931225123,
+            "central_95": [
+              0.6530565638029843,
+              0.696436368069495
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 140,
+          "possible_offsets": 71,
+          "accuracy": {
+            "estimate": 0.6573575211622725,
+            "interval_95": [
+              0.570020576105774,
+              0.7443792289627329
+            ],
+            "lower_adjusted": 0.4996568829149242
+          },
+          "gain_over_clean": {
+            "estimate": 0.12526156199588043,
+            "interval_95": [
+              0.07404764884240081,
+              0.18880404333317627
+            ],
+            "lower_adjusted": 0.04457421601520673
+          },
+          "loss_from_aligned": {
+            "estimate": 0.10898738049609613,
+            "interval_95": [
+              0.05658944167455714,
+              0.16766575831671604
+            ],
+            "lower_adjusted": 0.030214492089063072
+          },
+          "random_realizations": {
+            "mean": 0.6570243775563533,
+            "central_95": [
+              0.6337046146900056,
+              0.6828787218328628
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 160,
+          "possible_offsets": 81,
+          "accuracy": {
+            "estimate": 0.6416026913339431,
+            "interval_95": [
+              0.5559410747591904,
+              0.7278769273245715
+            ],
+            "lower_adjusted": 0.489052438579611
+          },
+          "gain_over_clean": {
+            "estimate": 0.1095067321675509,
+            "interval_95": [
+              0.06426589730430675,
+              0.16546284720512078
+            ],
+            "lower_adjusted": 0.03800585378488661
+          },
+          "loss_from_aligned": {
+            "estimate": 0.12474221032442571,
+            "interval_95": [
+              0.06914481745427928,
+              0.1859501295547302
+            ],
+            "lower_adjusted": 0.03981769177602939
+          },
+          "random_realizations": {
+            "mean": 0.6413847020454607,
+            "central_95": [
+              0.614255355819791,
+              0.6683549199875634
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 180,
+          "possible_offsets": 91,
+          "accuracy": {
+            "estimate": 0.6258218150231123,
+            "interval_95": [
+              0.5410005241572613,
+              0.711066092099102
+            ],
+            "lower_adjusted": 0.4755153948941276
+          },
+          "gain_over_clean": {
+            "estimate": 0.09372585585672032,
+            "interval_95": [
+              0.0521258016427725,
+              0.14457965545932017
+            ],
+            "lower_adjusted": 0.027064988811629772
+          },
+          "loss_from_aligned": {
+            "estimate": 0.14052308663525617,
+            "interval_95": [
+              0.08333919373555458,
+              0.20278747222535137
+            ],
+            "lower_adjusted": 0.05271596253849476
+          },
+          "random_realizations": {
+            "mean": 0.6261182138155534,
+            "central_95": [
+              0.5982271380633901,
+              0.6550905633002191
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 200,
+          "possible_offsets": 101,
+          "accuracy": {
+            "estimate": 0.610912180157133,
+            "interval_95": [
+              0.5274079124857077,
+              0.6947972604543485
+            ],
+            "lower_adjusted": 0.4631629036269302
+          },
+          "gain_over_clean": {
+            "estimate": 0.07881622099074126,
+            "interval_95": [
+              0.03905327612017247,
+              0.12605896623765414
+            ],
+            "lower_adjusted": 0.013635740499455977
+          },
+          "loss_from_aligned": {
+            "estimate": 0.15543272150123535,
+            "interval_95": [
+              0.09689061848486553,
+              0.21901905792169354
+            ],
+            "lower_adjusted": 0.06525372015345778
+          },
+          "random_realizations": {
+            "mean": 0.6104592377791198,
+            "central_95": [
+              0.5822928624469357,
+              0.6373964263505674
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 300,
+          "possible_offsets": 151,
+          "accuracy": {
+            "estimate": 0.5664451606245093,
+            "interval_95": [
+              0.4852502939224625,
+              0.6484157808192816
+            ],
+            "lower_adjusted": 0.42353015280964446
+          },
+          "gain_over_clean": {
+            "estimate": 0.03434920145811675,
+            "interval_95": [
+              -0.003966171397156682,
+              0.07298581093623946
+            ],
+            "lower_adjusted": -0.0339571061851634
+          },
+          "loss_from_aligned": {
+            "estimate": 0.19989974103385988,
+            "interval_95": [
+              0.13466006225057636,
+              0.2697620182957641
+            ],
+            "lower_adjusted": 0.09477021095024817
+          },
+          "random_realizations": {
+            "mean": 0.5662936596180309,
+            "central_95": [
+              0.5386519894310627,
+              0.596242273942303
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 400,
+          "possible_offsets": 201,
+          "accuracy": {
+            "estimate": 0.5511700874984117,
+            "interval_95": [
+              0.46948714697579697,
+              0.6339907082494877
+            ],
+            "lower_adjusted": 0.4085968954262977
+          },
+          "gain_over_clean": {
+            "estimate": 0.019074128332018447,
+            "interval_95": [
+              -0.015558863526079252,
+              0.051694538415259735
+            ],
+            "lower_adjusted": -0.044050563837549475
+          },
+          "loss_from_aligned": {
+            "estimate": 0.21517481415995815,
+            "interval_95": [
+              0.1457439121156726,
+              0.2896631876073873
+            ],
+            "lower_adjusted": 0.10271465281869163
+          },
+          "random_realizations": {
+            "mean": 0.5508385604849229,
+            "central_95": [
+              0.5233116970641158,
+              0.5797458897526624
+            ]
+          }
+        }
+      ]
+    },
+    "next_day": {
+      "people": 27,
+      "trials": 932,
+      "usable_draws": 100000,
+      "clean": {
+        "estimate": 0.5214479040883269,
+        "interval_95": [
+          0.46133425514653914,
+          0.581457911334103
+        ]
+      },
+      "levels": [
+        {
+          "max_offset_ms": 0,
+          "possible_offsets": 1,
+          "accuracy": {
+            "estimate": 0.7281767169008418,
+            "interval_95": [
+              0.6621302406250377,
+              0.7902590093681263
+            ],
+            "lower_adjusted": 0.617212884552863
+          },
+          "gain_over_clean": {
+            "estimate": 0.2067288128125161,
+            "interval_95": [
+              0.15687760019592567,
+              0.26032399669170764
+            ],
+            "lower_adjusted": 0.12860718441526287
+          },
+          "loss_from_aligned": {
+            "estimate": 0.0,
+            "interval_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "random_realizations": {
+            "mean": 0.7281767169008423,
+            "central_95": [
+              0.7281767169008424,
+              0.7281767169008424
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 20,
+          "possible_offsets": 11,
+          "accuracy": {
+            "estimate": 0.7152666057575203,
+            "interval_95": [
+              0.6512524110167072,
+              0.7748324405918935
+            ],
+            "lower_adjusted": 0.6079471118477288
+          },
+          "gain_over_clean": {
+            "estimate": 0.19381870166918969,
+            "interval_95": [
+              0.14700566141945173,
+              0.24429213001226965
+            ],
+            "lower_adjusted": 0.11850176233070418
+          },
+          "loss_from_aligned": {
+            "estimate": 0.012910111143326658,
+            "interval_95": [
+              0.004222443918722562,
+              0.02559571389872253
+            ],
+            "lower_adjusted": 0.0012041875170530141
+          },
+          "random_realizations": {
+            "mean": 0.7153511239016211,
+            "central_95": [
+              0.7113188336091729,
+              0.719511470304627
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 40,
+          "possible_offsets": 21,
+          "accuracy": {
+            "estimate": 0.7044910295293005,
+            "interval_95": [
+              0.6409398288261192,
+              0.7634638511797708
+            ],
+            "lower_adjusted": 0.5991869444658209
+          },
+          "gain_over_clean": {
+            "estimate": 0.1830431254409722,
+            "interval_95": [
+              0.13810225338056242,
+              0.23151186992788866
+            ],
+            "lower_adjusted": 0.11119928152320976
+          },
+          "loss_from_aligned": {
+            "estimate": 0.02368568737154399,
+            "interval_95": [
+              0.010603042236683926,
+              0.040794431711119544
+            ],
+            "lower_adjusted": 0.00507997580807002
+          },
+          "random_realizations": {
+            "mean": 0.7046087699475921,
+            "central_95": [
+              0.6991641160598143,
+              0.7102923289159884
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 60,
+          "possible_offsets": 31,
+          "accuracy": {
+            "estimate": 0.6926323872948019,
+            "interval_95": [
+              0.6295454389923827,
+              0.7512754633404486
+            ],
+            "lower_adjusted": 0.5870068609129497
+          },
+          "gain_over_clean": {
+            "estimate": 0.1711844832064774,
+            "interval_95": [
+              0.12864374430124514,
+              0.21767848962180622
+            ],
+            "lower_adjusted": 0.10355796299717174
+          },
+          "loss_from_aligned": {
+            "estimate": 0.035544329606039114,
+            "interval_95": [
+              0.019257821146876485,
+              0.05563799331870736
+            ],
+            "lower_adjusted": 0.011570652314717378
+          },
+          "random_realizations": {
+            "mean": 0.6928630213610979,
+            "central_95": [
+              0.6859862835192764,
+              0.6994723366279141
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 80,
+          "possible_offsets": 41,
+          "accuracy": {
+            "estimate": 0.6793830429535922,
+            "interval_95": [
+              0.6169574679765534,
+              0.7376694051244403
+            ],
+            "lower_adjusted": 0.5745186928087544
+          },
+          "gain_over_clean": {
+            "estimate": 0.15793513886526717,
+            "interval_95": [
+              0.11772499273962031,
+              0.20225096245146706
+            ],
+            "lower_adjusted": 0.09415265750790962
+          },
+          "loss_from_aligned": {
+            "estimate": 0.048793673947249275,
+            "interval_95": [
+              0.02951693288138612,
+              0.07185612724101412
+            ],
+            "lower_adjusted": 0.019748544367575113
+          },
+          "random_realizations": {
+            "mean": 0.67954573995245,
+            "central_95": [
+              0.6704163082297939,
+              0.6886543727527251
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 100,
+          "possible_offsets": 51,
+          "accuracy": {
+            "estimate": 0.6652248645833355,
+            "interval_95": [
+              0.6031608932401354,
+              0.723546997155944
+            ],
+            "lower_adjusted": 0.5616366211763414
+          },
+          "gain_over_clean": {
+            "estimate": 0.1437769604950101,
+            "interval_95": [
+              0.10638101623534602,
+              0.18560207453810743
+            ],
+            "lower_adjusted": 0.08453630307145582
+          },
+          "loss_from_aligned": {
+            "estimate": 0.06295185231750626,
+            "interval_95": [
+              0.040932391658350525,
+              0.08849649541348048
+            ],
+            "lower_adjusted": 0.029638366198562787
+          },
+          "random_realizations": {
+            "mean": 0.6653675021699421,
+            "central_95": [
+              0.654976826165596,
+              0.6757785831057137
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 120,
+          "possible_offsets": 61,
+          "accuracy": {
+            "estimate": 0.6507159750178936,
+            "interval_95": [
+              0.5894646864342842,
+              0.7083810830088845
+            ],
+            "lower_adjusted": 0.5486195550852846
+          },
+          "gain_over_clean": {
+            "estimate": 0.12926807092956571,
+            "interval_95": [
+              0.09499674946432475,
+              0.16789380560877562
+            ],
+            "lower_adjusted": 0.07509693053263419
+          },
+          "loss_from_aligned": {
+            "estimate": 0.07746074188295064,
+            "interval_95": [
+              0.053313695072680356,
+              0.10492758127431585
+            ],
+            "lower_adjusted": 0.04045430387243628
+          },
+          "random_realizations": {
+            "mean": 0.6507202859891493,
+            "central_95": [
+              0.639022618524021,
+              0.6619988138211155
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 140,
+          "possible_offsets": 71,
+          "accuracy": {
+            "estimate": 0.6362421715644371,
+            "interval_95": [
+              0.5760544417521711,
+              0.6930569300673571
+            ],
+            "lower_adjusted": 0.5358978210732808
+          },
+          "gain_over_clean": {
+            "estimate": 0.11479426747610941,
+            "interval_95": [
+              0.08406528596364579,
+              0.1496136817989394
+            ],
+            "lower_adjusted": 0.06639661275964216
+          },
+          "loss_from_aligned": {
+            "estimate": 0.09193454533640688,
+            "interval_95": [
+              0.0655043607213471,
+              0.12144100449409508
+            ],
+            "lower_adjusted": 0.05133890023727271
+          },
+          "random_realizations": {
+            "mean": 0.6361042843036299,
+            "central_95": [
+              0.6239782788397844,
+              0.6481880526430381
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 160,
+          "possible_offsets": 81,
+          "accuracy": {
+            "estimate": 0.6218245060714767,
+            "interval_95": [
+              0.5625196276130923,
+              0.6779962996405116
+            ],
+            "lower_adjusted": 0.523299578339002
+          },
+          "gain_over_clean": {
+            "estimate": 0.10037660198315035,
+            "interval_95": [
+              0.0732284131466866,
+              0.13111330294789372
+            ],
+            "lower_adjusted": 0.05763758644621904
+          },
+          "loss_from_aligned": {
+            "estimate": 0.10635221082936597,
+            "interval_95": [
+              0.07784217240934774,
+              0.13775003559431445
+            ],
+            "lower_adjusted": 0.062223617680015865
+          },
+          "random_realizations": {
+            "mean": 0.6215944543790209,
+            "central_95": [
+              0.6096228085362292,
+              0.6354068986224849
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 180,
+          "possible_offsets": 91,
+          "accuracy": {
+            "estimate": 0.6068998688323411,
+            "interval_95": [
+              0.548574100243668,
+              0.6622956545047195
+            ],
+            "lower_adjusted": 0.50961541773872
+          },
+          "gain_over_clean": {
+            "estimate": 0.08545196474401455,
+            "interval_95": [
+              0.061005283942971784,
+              0.11293533662264484
+            ],
+            "lower_adjusted": 0.04684458307853303
+          },
+          "loss_from_aligned": {
+            "estimate": 0.12127684806850177,
+            "interval_95": [
+              0.09099194858446778,
+              0.15410838204335095
+            ],
+            "lower_adjusted": 0.07412144764065726
+          },
+          "random_realizations": {
+            "mean": 0.6069176263621626,
+            "central_95": [
+              0.5941729563844862,
+              0.6204445696037856
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 200,
+          "possible_offsets": 101,
+          "accuracy": {
+            "estimate": 0.5910699815440761,
+            "interval_95": [
+              0.5341491544519215,
+              0.6454603343967468
+            ],
+            "lower_adjusted": 0.49661041547285606
+          },
+          "gain_over_clean": {
+            "estimate": 0.06962207745574682,
+            "interval_95": [
+              0.04697358613394353,
+              0.09474954766656567
+            ],
+            "lower_adjusted": 0.03370312243970279
+          },
+          "loss_from_aligned": {
+            "estimate": 0.1371067353567694,
+            "interval_95": [
+              0.10507291513547637,
+              0.17160959899812
+            ],
+            "lower_adjusted": 0.08726786989738315
+          },
+          "random_realizations": {
+            "mean": 0.5908034241733596,
+            "central_95": [
+              0.57651939732503,
+              0.6050227649908881
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 300,
+          "possible_offsets": 151,
+          "accuracy": {
+            "estimate": 0.54503369630147,
+            "interval_95": [
+              0.4907337430662044,
+              0.5984015061551363
+            ],
+            "lower_adjusted": 0.4549937450432686
+          },
+          "gain_over_clean": {
+            "estimate": 0.023585792213142772,
+            "interval_95": [
+              0.002873269869066551,
+              0.04414689094031021
+            ],
+            "lower_adjusted": -0.011750297166498953
+          },
+          "loss_from_aligned": {
+            "estimate": 0.18314302059937348,
+            "interval_95": [
+              0.14452115322244563,
+              0.22448041283071477
+            ],
+            "lower_adjusted": 0.12210991461449057
+          },
+          "random_realizations": {
+            "mean": 0.5451163166594042,
+            "central_95": [
+              0.5287513129610171,
+              0.5602688578977311
+            ]
+          }
+        },
+        {
+          "max_offset_ms": 400,
+          "possible_offsets": 201,
+          "accuracy": {
+            "estimate": 0.5306410735177729,
+            "interval_95": [
+              0.47603458324589765,
+              0.5846060606400065
+            ],
+            "lower_adjusted": 0.4405974081361455
+          },
+          "gain_over_clean": {
+            "estimate": 0.00919316942944682,
+            "interval_95": [
+              -0.009658202147798332,
+              0.026940756234352898
+            ],
+            "lower_adjusted": -0.024299006631882263
+          },
+          "loss_from_aligned": {
+            "estimate": 0.19753564338306948,
+            "interval_95": [
+              0.1559786305262743,
+              0.24206645791404222
+            ],
+            "lower_adjusted": 0.13157331717371815
+          },
+          "random_realizations": {
+            "mean": 0.5306240618495671,
+            "central_95": [
+              0.5164898029423164,
+              0.5445296511466022
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "replicated_detection": {
+    "last_passing_ms": 120,
+    "first_failing_ms": 140
+  },
+  "replicated_70": {
+    "last_passing_ms": 40,
+    "first_failing_ms": 60
+  },
+  "first_replicated_loss_ms": 60
+}

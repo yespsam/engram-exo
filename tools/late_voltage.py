@@ -95,14 +95,19 @@ def predict(cache, model_path, model_sha, ledger, jobs, fetch):
 
 def balanced_draws(y, pred, ids, items, catalog, draws):
     """Share each crossed resample across all model/window decisions."""
+    hits = (pred == y[:, None]).astype(int)
+    return crossed_hit_draws(y, hits, ids, items, catalog, draws)
+
+
+def crossed_hit_draws(y, hits, ids, items, catalog, draws):
+    """Resample per-trial hit totals, balancing sides within person and then people."""
     people = np.unique(ids)
     column = {item: i for i, item in enumerate(catalog)}
     cols = np.array([column[i] for i in items])
     if len(set(zip(ids, cols))) != len(y):
         raise ValueError("Expected one group per person and item")
     pw, iw = crossed_weights(len(people), column, dict.fromkeys(catalog, "ring"), draws)
-    hits = (pred == y[:, None]).astype(int)
-    total = np.zeros((draws, pred.shape[1]))
+    total = np.zeros((draws, hits.shape[1]))
     denominator = np.zeros(draws)
     for j, person in enumerate(people):
         valid = np.ones(draws, dtype=bool)
