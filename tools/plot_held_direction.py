@@ -8,14 +8,19 @@ import numpy as np
 from matplotlib import font_manager
 
 
-def draw(report):
-    tuning = report["tuning"]
+def configure_fonts():
     fonts = ["Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "SimHei"]
     installed = {f.name for f in font_manager.fontManager.ttflist}
     chinese = next((f for f in fonts if f in installed), None)
     plt.rcParams.update({"svg.fonttype": "none", "svg.hashsalt": "held-direction", "font.size": 11,
                          "font.family": [chinese or "DejaVu Sans", "sans-serif"],
                          "axes.spines.right": False, "axes.spines.top": False})
+    return chinese
+
+
+def draw(report):
+    tuning = report["tuning"]
+    chinese = configure_fonts()
     fig, ax = plt.subplots(figsize=(6.8, 3.3), layout="constrained")
     x = np.r_[tuning["offset_degrees"], 180]
     ax.axvline(0, color="#cbd5db", linewidth=1, zorder=0)
@@ -35,11 +40,32 @@ def draw(report):
     return fig
 
 
+def draw_replication(report):
+    chinese = configure_fonts()
+    fig, ax = plt.subplots(figsize=(6.8, 3.3), layout="constrained")
+    ax.axhline(0, color="#6e7982", linewidth=1, linestyle=":")
+    ax.axvline(0, color="#cbd5db", linewidth=1, zorder=0)
+    for mode, label, marker, color in (("scalp", "头皮脑电", "o", "#086d62"), ("ocular", "眼电", "s", "#8c4862")):
+        t = report["tuning"][mode]
+        x = np.r_[t["offset_degrees"], 180]
+        y = np.r_[t["excess_rank"], t["excess_rank"][0]]
+        ax.plot(x, y, label=label if chinese else mode.capitalize(), color=color,
+                marker=marker, markersize=4, linestyle="-" if mode == "scalp" else "--")
+    ax.set(xlabel="相对真实方向的角度（度）" if chinese else "Offset from studied direction (degrees)",
+           ylabel="高于随机配对的平均排名" if chinese else "Mean rank minus pairing baseline",
+           title="同次回忆的头皮脑电与眼电" if chinese else "Scalp and eye signals on the same recalls",
+           xticks=np.arange(-180, 181, 45), ylim=(-.26, .26))
+    ax.legend(loc="upper left", frameon=False, ncols=2, fontsize=10)
+    ax.grid(axis="y", alpha=.15)
+    return fig
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("svg", type=Path)
     args = parser.parse_args()
-    fig = draw(json.loads(args.report.read_text()))
+    report = json.loads(args.report.read_text())
+    fig = draw_replication(report) if "ocular" in report["tuning"] else draw(report)
     fig.savefig(args.svg, format="svg", metadata={"Date": None})
     args.svg.write_text("\n".join(line.rstrip() for line in args.svg.read_text().splitlines()) + "\n")

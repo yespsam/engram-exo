@@ -5,11 +5,13 @@ from pathlib import Path
 
 import numpy as np
 
-from tools.held_direction import HEADER, REPETITIONS, write_predictions
+from tools.direction_metrics import tuning_with_draws
+from tools.held_direction import HEADER, REPETITIONS, check_frozen_trials, read_ledger, side_metrics, write_predictions
+from tools.recognition_objects import crossed_interval
 from tools.recognition import fit_ridge, ridge_scores
-from tools.spatial_iem import direction_channels, fixed_occurrences, total_power
-from tools.spatial_recall import side
-from tools.spatial_transfer import SOURCE_RESULT, TARGET_LOCK, target_files, target_grid
+from tools.spatial_iem import direction_channels, fixed_occurrences, held_trial_groups, total_power
+from tools.spatial_recall import measure, side
+from tools.spatial_transfer import SOURCE_RESULT, TARGET_LOCK, read_target, target_files, target_grid
 
 MODES = ("scalp", "ocular")
 FIELDS = HEADER[:4] + [f"{mode}_{i}" for mode in MODES for i in range(8)]
@@ -86,13 +88,91 @@ def predict_person(args):
             zip(groups.ravel(), np.tile(REPETITIONS, len(groups)), vectors)]
 
 
+def scored_person(args, ledger):
+    person, cache, spec, fetch, source = args
+    r = read_target(cache, person, spec, fetch, source)
+    _, candidates, catalog = occurrences(r["names"], r["condition"], source)
+    recall = np.flatnonzero(r["condition"] == 2)
+    retr = {k: r[k][recall] for k in ("names", "angles", "clicks", "artifact")}
+    train_items = sorted(set(retr["names"]).intersection(source["train_items"]))
+    train, selected, audit = held_trial_groups(retr, train_items, catalog, REPETITIONS)
+    bins = np.floor(retr["angles"][train] % 360 / 45).astype(int)
+    if np.unique(bins).size != 8:
+        if ledger:
+            raise ValueError("Predictions exist for an ineligible participant")
+        return audit, catalog, None
+    check_frozen_trials(person, ledger, r["names"], candidates)
+    groups = recall[selected]
+    if not len(groups):
+        return audit, catalog, None
+    angles = r["angles"][groups]
+    if not ((angles % 360) == (angles[:, :1] % 360)).all():
+        raise ValueError("Angles disagree across the three repetitions")
+    avg = np.stack([np.mean([ledger[idx][2] for idx in rows], axis=0) for rows in groups])
+    return audit, catalog, dict(subject=np.full(len(groups), person), item=r["names"][groups[:, 0]],
+                                bin=np.floor(angles[:, 0] % 360 / 45).astype(int), side=side(angles[:, 0]),
+                                click=(side(r["clicks"][groups]).sum(axis=1) >= 2).astype(int),
+                                scalp=avg[:, :8], ocular=avg[:, 8:])
+
+
+def score(cache, path, expected_sha, fetch):
+    ledger = read_ledger(path, expected_sha, FIELDS)
+    args = inputs(cache, fetch)
+    if set(ledger) - {a[0] for a in args}:
+        raise ValueError("Unknown participant in the ledger")
+    audits, tables, excluded = {}, [], []
+    catalog = None
+    for a in args:
+        audit, items, table = scored_person(a, ledger.get(a[0], {}))
+        if catalog is not None and items != catalog:
+            raise ValueError("Different held-out catalogs")
+        catalog = items
+        audits[a[0]] = audit
+        if table is None:
+            excluded.append(a[0])
+        else:
+            tables.append(table)
+    if not tables:
+        raise ValueError("No eligible complete groups")
+    data = {k: np.concatenate([table[k] for table in tables]) for k in tables[0]}
+    subjects, items, y = data["subject"], data["item"], data["side"]
+    indices = np.array([catalog.index(item) for item in items])
+    tuning, sides, draws = {}, {}, {}
+    for mode in MODES:
+        tuning[mode], draws[mode] = tuning_with_draws(data[mode], data["bin"], subjects, indices, len(catalog))
+        sides[mode] = side_metrics(data[mode], y, subjects, items, catalog)
+    sides["click_majority"] = dict(balanced_accuracy=measure(y, data["click"], subjects)["macro_balanced_accuracy"],
+                                   interval=crossed_interval(y, data["click"], subjects, items,
+                                                             dict.fromkeys(catalog, "ring"), catalog))
+    difference = tuning["scalp"]["adjusted_slope"] - tuning["ocular"]["adjusted_slope"]
+    interval = np.quantile(draws["scalp"] - draws["ocular"], [.025, .975]).tolist()
+    counts = {phase: {k: sum(a[phase][k] for a in audits.values()) for k in next(iter(audits.values()))[phase]}
+              for phase in ("train", "test")}
+    return dict(dataset="Sutterer et al. 2019 experiment 2, same-day retrieval", ledger_sha256=expected_sha,
+                frozen_trials=sum(map(len, ledger.values())), people=len(tables), excluded_people=excluded,
+                items=len(set(items)), groups=len(y), counts=counts, participant_audits=audits,
+                repetitions=list(REPETITIONS), tuning=tuning, sides=sides,
+                scalp_minus_ocular=dict(adjusted_slope_difference=difference, paired_interval_95=interval,
+                                        scalp_advantage=bool(interval[0] > 0)))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     predict = commands.add_parser("predict")
-    predict.add_argument("cache", type=Path)
-    predict.add_argument("ledger", type=Path)
-    predict.add_argument("--fetch", action="store_true")
+    evaluate = commands.add_parser("score")
+    for command in (predict, evaluate):
+        command.add_argument("cache", type=Path)
+        command.add_argument("ledger", type=Path)
+        command.add_argument("--fetch", action="store_true")
     predict.add_argument("--jobs", type=int, default=1)
+    evaluate.add_argument("output", type=Path)
+    evaluate.add_argument("--sha256", required=True)
     args = parser.parse_args()
-    print(write_predictions(inputs(args.cache, args.fetch), predict_person, FIELDS, args.ledger, args.jobs))
+    if args.command == "predict":
+        print(write_predictions(inputs(args.cache, args.fetch), predict_person, FIELDS, args.ledger, args.jobs))
+    else:
+        if args.output.resolve() == args.ledger.resolve():
+            parser.error("Choose separate prediction and result files")
+        report = score(args.cache, args.ledger, args.sha256, args.fetch)
+        args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
