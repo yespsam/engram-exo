@@ -83,14 +83,14 @@ def permutation_test(y, pred, subjects, draws=2000):
             if not len(idx):
                 raise ValueError("A participant lacks one target class")
             weights[idx] = 0.5 / (len(groups) * len(idx))
-    observed = weights @ (pred == y)
+    observed = np.sum(weights * (pred == y))
     rng = np.random.default_rng(519)
     exceed = 0
     shuffled = np.empty_like(pred)
     for _ in range(draws):
         for group in groups:
             shuffled[group] = rng.permutation(pred[group])
-        exceed += int((weights @ (shuffled == y)) >= observed - 1e-12)
+        exceed += int(np.sum(weights * (shuffled == y)) >= observed - 1e-12)
     return dict(draws=draws, one_sided_p=(exceed + 1) / (draws + 1))
 
 

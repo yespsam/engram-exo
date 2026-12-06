@@ -1,0 +1,441 @@
+{
+  "test_repetition": 5,
+  "cohorts": {
+    "same_day": {
+      "scores": {
+        "early_scalp": {
+          "accuracy": 0.4814282359367499,
+          "confusion": [
+            [
+              55,
+              62
+            ],
+            [
+              66,
+              64
+            ]
+          ],
+          "interval": {
+            "percentile_95": [
+              0.3631353947829132,
+              0.5931351389838231
+            ],
+            "draws": 10000,
+            "usable_draws": 10000,
+            "skipped_person_occurrences": 0
+          }
+        },
+        "early_ocular": {
+          "accuracy": 0.47734488701013467,
+          "confusion": [
+            [
+              57,
+              60
+            ],
+            [
+              70,
+              60
+            ]
+          ],
+          "interval": {
+            "percentile_95": [
+              0.37628103016774894,
+              0.5823148346509657
+            ],
+            "draws": 10000,
+            "usable_draws": 10000,
+            "skipped_person_occurrences": 0
+          }
+        },
+        "click": {
+          "accuracy": 0.9126027975292681,
+          "confusion": [
+            [
+              104,
+              13
+            ],
+            [
+              7,
+              123
+            ]
+          ],
+          "interval": {
+            "percentile_95": [
+              0.8330016261312216,
+              0.9724115938442685
+            ],
+            "draws": 10000,
+            "usable_draws": 10000,
+            "skipped_person_occurrences": 0
+          }
+        }
+      },
+      "scalp_minus_ocular": 0.004083348926615216,
+      "paired_interval": {
+        "percentile_95": [
+          -0.12213791085344394,
+          0.1345074259735185
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      },
+      "permutation": {
+        "draws": 2000,
+        "one_sided_p": 0.7361319340329835
+      },
+      "test_per_side": [
+        117,
+        130
+      ],
+      "wrong_clicks": 20,
+      "follows_true_on_error": 9,
+      "follows_click_on_error": 11,
+      "meets_accuracy_and_interval": false,
+      "beats_eye": false,
+      "participants": {
+        "7": {
+          "candidates": 41,
+          "artifact": 13,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 28
+        },
+        "14": {
+          "candidates": 41,
+          "artifact": 9,
+          "unknown_target": 1,
+          "unknown_click": 0,
+          "included": 31
+        },
+        "18": {
+          "candidates": 41,
+          "artifact": 6,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 34
+        },
+        "22": {
+          "candidates": 41,
+          "artifact": 16,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 25
+        },
+        "26": {
+          "candidates": 41,
+          "artifact": 5,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 35
+        },
+        "31": {
+          "candidates": 41,
+          "artifact": 11,
+          "unknown_target": 1,
+          "unknown_click": 0,
+          "included": 29
+        },
+        "37": {
+          "candidates": 41,
+          "artifact": 14,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 27
+        },
+        "41": {
+          "candidates": 41,
+          "artifact": 3,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 38
+        }
+      }
+    },
+    "next_day": {
+      "scores": {
+        "early_scalp": {
+          "accuracy": 0.4996456815430694,
+          "confusion": [
+            [
+              187,
+              254
+            ],
+            [
+              206,
+              285
+            ]
+          ],
+          "interval": {
+            "percentile_95": [
+              0.4480242420581006,
+              0.5553961609686017
+            ],
+            "draws": 10000,
+            "usable_draws": 10000,
+            "skipped_person_occurrences": 5
+          }
+        },
+        "early_ocular": {
+          "accuracy": 0.4950670910512971,
+          "confusion": [
+            [
+              237,
+              204
+            ],
+            [
+              268,
+              223
+            ]
+          ],
+          "interval": {
+            "percentile_95": [
+              0.44585125025491396,
+              0.5465231866179023
+            ],
+            "draws": 10000,
+            "usable_draws": 10000,
+            "skipped_person_occurrences": 5
+          }
+        },
+        "click": {
+          "accuracy": 0.9364346220104061,
+          "confusion": [
+            [
+              413,
+              28
+            ],
+            [
+              30,
+              461
+            ]
+          ],
+          "interval": {
+            "percentile_95": [
+              0.8966950107469867,
+              0.9668802576790375
+            ],
+            "draws": 10000,
+            "usable_draws": 10000,
+            "skipped_person_occurrences": 5
+          }
+        }
+      },
+      "scalp_minus_ocular": 0.004578590491772283,
+      "paired_interval": {
+        "percentile_95": [
+          -0.06889305971990665,
+          0.08029789815183815
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 5
+      },
+      "permutation": {
+        "draws": 2000,
+        "one_sided_p": 0.5132433783108445
+      },
+      "test_per_side": [
+        441,
+        491
+      ],
+      "wrong_clicks": 58,
+      "follows_true_on_error": 29,
+      "follows_click_on_error": 29,
+      "meets_accuracy_and_interval": false,
+      "beats_eye": false,
+      "participants": {
+        "4": {
+          "candidates": 40,
+          "artifact": 9,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 31
+        },
+        "6": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 35
+        },
+        "9": {
+          "candidates": 40,
+          "artifact": 0,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 40
+        },
+        "10": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "11": {
+          "candidates": 40,
+          "artifact": 2,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 38
+        },
+        "12": {
+          "candidates": 40,
+          "artifact": 8,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 32
+        },
+        "14": {
+          "candidates": 40,
+          "artifact": 8,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 32
+        },
+        "15": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "16": {
+          "candidates": 40,
+          "artifact": 6,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 34
+        },
+        "17": {
+          "candidates": 40,
+          "artifact": 10,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 29
+        },
+        "18": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "19": {
+          "candidates": 40,
+          "artifact": 3,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 37
+        },
+        "20": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "21": {
+          "candidates": 40,
+          "artifact": 6,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 33
+        },
+        "22": {
+          "candidates": 40,
+          "artifact": 5,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 35
+        },
+        "23": {
+          "candidates": 40,
+          "artifact": 10,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 30
+        },
+        "24": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "25": {
+          "candidates": 40,
+          "artifact": 5,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 34
+        },
+        "26": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "27": {
+          "candidates": 40,
+          "artifact": 2,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 37
+        },
+        "28": {
+          "candidates": 40,
+          "artifact": 1,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 39
+        },
+        "29": {
+          "candidates": 40,
+          "artifact": 9,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 31
+        },
+        "30": {
+          "candidates": 40,
+          "artifact": 1,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 39
+        },
+        "31": {
+          "candidates": 40,
+          "artifact": 17,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 23
+        },
+        "32": {
+          "candidates": 40,
+          "artifact": 2,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 37
+        },
+        "33": {
+          "candidates": 40,
+          "artifact": 4,
+          "unknown_target": 0,
+          "unknown_click": 0,
+          "included": 36
+        },
+        "34": {
+          "candidates": 40,
+          "artifact": 5,
+          "unknown_target": 0,
+          "unknown_click": 1,
+          "included": 34
+        }
+      }
+    }
+  },
+  "both_meet_accuracy_interval_and_eye": false
+}
