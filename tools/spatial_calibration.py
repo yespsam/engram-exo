@@ -16,16 +16,16 @@ from tools.spatial_transfer import SOURCE_RESULT, TARGET_LOCK, read_target, targ
 MODELS = ("personal_scalp", "matched_other_scalp", "all_other_scalp", "personal_ocular")
 
 
-def split_trials(names, condition, train_items, test_items):
+def split_trials(names, condition, train_items, test_items, *, trial_condition=2):
     if set(train_items) & set(test_items):
         raise ValueError("Calibration and evaluation objects overlap")
     rounds = np.zeros(len(names), dtype=int)
     counts = Counter()
-    for i in np.flatnonzero(condition == 2):
+    for i in np.flatnonzero(condition == trial_condition):
         counts[names[i]] += 1
         rounds[i] = counts[names[i]]
     if any(counts[item] < 6 for item in train_items) or any(counts[item] < 7 for item in test_items):
-        raise ValueError("A required recall is missing")
+        raise ValueError("A required presentation is missing")
     early = np.flatnonzero(np.isin(names, train_items) & (rounds >= 1) & (rounds <= 6))
     late = np.flatnonzero(np.isin(names, test_items) & (rounds == 7))
     if early.max() >= late.min():
@@ -33,11 +33,12 @@ def split_trials(names, condition, train_items, test_items):
     return early, late, rounds
 
 
-def session(cache, person, spec, fetch, source):
+def session(cache, person, spec, fetch, source, *, trial_condition=2, features=target_features):
     record = read_target(cache, person, spec, fetch, source)
     held = record["held"]
     calibration = sorted(set(record["names"]).intersection(source["train_items"]))
-    early, late, rounds = split_trials(record["names"], record["condition"], calibration, held)
+    early, late, rounds = split_trials(record["names"], record["condition"], calibration, held,
+                                      trial_condition=trial_condition)
     target, click = side(record["angles"]), side(record["clicks"])
     audit = {}
 
@@ -52,7 +53,7 @@ def session(cache, person, spec, fetch, source):
             raise ValueError(f"Missing left or right {phase} trials for participant {person}")
         return dict(target=target[keep], click=click[keep], subject=np.full(len(keep), person),
                     item=record["names"][keep], indices=keep, repetition=rounds[keep],
-                    **target_features(record, keep))
+                    **features(record, keep))
 
     train = extract(early, "train")
     test = extract(late, "test")

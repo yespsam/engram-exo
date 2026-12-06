@@ -1,0 +1,607 @@
+{
+  "dataset": "Sutterer et al. 2019 experiment 2, encoding (condition 1)",
+  "calibration_repetitions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "test_repetition": 7,
+  "class_order": [
+    "left",
+    "right"
+  ],
+  "test_items": [
+    "americanflag.mat",
+    "anchor.mat",
+    "angel_wings.mat",
+    "antenna.png.mat",
+    "balloons.mat",
+    "battleship.mat",
+    "beachchair.mat",
+    "bomb.mat",
+    "bowlofsoup.mat",
+    "candy.mat",
+    "castle.mat",
+    "cigarette.mat",
+    "computer.mat",
+    "dollar_sign.mat",
+    "gecko.mat",
+    "goaliemask.mat",
+    "harp.mat",
+    "hourglass.mat",
+    "leaf.mat",
+    "leafins.mat",
+    "mantaray.mat",
+    "moose.mat",
+    "moscue.mat",
+    "mushroom.mat",
+    "narwhal.mat",
+    "oil_pump.mat",
+    "ovenmitts.mat",
+    "phone_ringing.mat",
+    "plane.mat",
+    "printer.mat",
+    "rhino.mat",
+    "rubberduck.mat",
+    "scale.mat",
+    "snowflake.mat",
+    "tank.mat",
+    "teddybear.mat",
+    "towtruck.mat",
+    "turtle.mat",
+    "vulture.mat",
+    "wine_glass.mat",
+    "wrench2.mat"
+  ],
+  "counts": {
+    "train": {
+      "candidates": 5616,
+      "artifact": 1397,
+      "unknown_target": 15,
+      "unknown_click": 0,
+      "included": 4204
+    },
+    "test": {
+      "candidates": 984,
+      "artifact": 244,
+      "unknown_target": 6,
+      "unknown_click": 3,
+      "included": 731
+    }
+  },
+  "participant_counts": {
+    "5": {
+      "train": {
+        "candidates": 234,
+        "artifact": 69,
+        "unknown_target": 6,
+        "unknown_click": 0,
+        "included": 159
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 13,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 28
+      }
+    },
+    "6": {
+      "train": {
+        "candidates": 234,
+        "artifact": 74,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 160
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 14,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 27
+      }
+    },
+    "7": {
+      "train": {
+        "candidates": 234,
+        "artifact": 51,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 183
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 10,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 31
+      }
+    },
+    "8": {
+      "train": {
+        "candidates": 234,
+        "artifact": 64,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 170
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 13,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 27
+      }
+    },
+    "11": {
+      "train": {
+        "candidates": 234,
+        "artifact": 53,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 181
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 6,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 35
+      }
+    },
+    "14": {
+      "train": {
+        "candidates": 234,
+        "artifact": 48,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 186
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 7,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 33
+      }
+    },
+    "16": {
+      "train": {
+        "candidates": 234,
+        "artifact": 49,
+        "unknown_target": 4,
+        "unknown_click": 0,
+        "included": 181
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 4,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 37
+      }
+    },
+    "17": {
+      "train": {
+        "candidates": 234,
+        "artifact": 86,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 148
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 7,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 33
+      }
+    },
+    "18": {
+      "train": {
+        "candidates": 234,
+        "artifact": 54,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 180
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 3,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 37
+      }
+    },
+    "19": {
+      "train": {
+        "candidates": 234,
+        "artifact": 59,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 175
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 2,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 38
+      }
+    },
+    "21": {
+      "train": {
+        "candidates": 234,
+        "artifact": 34,
+        "unknown_target": 5,
+        "unknown_click": 0,
+        "included": 195
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 10,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 31
+      }
+    },
+    "22": {
+      "train": {
+        "candidates": 234,
+        "artifact": 92,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 142
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 16,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 25
+      }
+    },
+    "23": {
+      "train": {
+        "candidates": 234,
+        "artifact": 62,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 172
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 15,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 25
+      }
+    },
+    "25": {
+      "train": {
+        "candidates": 234,
+        "artifact": 52,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 182
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 4,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 37
+      }
+    },
+    "26": {
+      "train": {
+        "candidates": 234,
+        "artifact": 40,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 194
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 15,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 26
+      }
+    },
+    "27": {
+      "train": {
+        "candidates": 234,
+        "artifact": 59,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 175
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 12,
+        "unknown_target": 1,
+        "unknown_click": 1,
+        "included": 27
+      }
+    },
+    "30": {
+      "train": {
+        "candidates": 234,
+        "artifact": 58,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 176
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 3,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 38
+      }
+    },
+    "31": {
+      "train": {
+        "candidates": 234,
+        "artifact": 55,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 179
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 4,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 36
+      }
+    },
+    "32": {
+      "train": {
+        "candidates": 234,
+        "artifact": 38,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 196
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 10,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 31
+      }
+    },
+    "34": {
+      "train": {
+        "candidates": 234,
+        "artifact": 58,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 176
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 18,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 23
+      }
+    },
+    "37": {
+      "train": {
+        "candidates": 234,
+        "artifact": 72,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 162
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 13,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 28
+      }
+    },
+    "39": {
+      "train": {
+        "candidates": 234,
+        "artifact": 69,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 165
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 18,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 23
+      }
+    },
+    "40": {
+      "train": {
+        "candidates": 234,
+        "artifact": 54,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 180
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 17,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 24
+      }
+    },
+    "41": {
+      "train": {
+        "candidates": 234,
+        "artifact": 47,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 187
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 10,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 31
+      }
+    }
+  },
+  "test_per_side": [
+    365,
+    366
+  ],
+  "scores": {
+    "posterior_alpha": {
+      "accuracy": 0.5897089862585093,
+      "confusion": [
+        [
+          212,
+          153
+        ],
+        [
+          147,
+          219
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.5210309426591744,
+          0.6526413346735047
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      }
+    },
+    "ocular": {
+      "accuracy": 0.5017857888257042,
+      "confusion": [
+        [
+          191,
+          174
+        ],
+        [
+          190,
+          176
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.43293318662609254,
+          0.5704920560550681
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      }
+    },
+    "early_scalp": {
+      "accuracy": 0.6149133578565534,
+      "confusion": [
+        [
+          217,
+          148
+        ],
+        [
+          133,
+          233
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.554971294373626,
+          0.6757966633546771
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      }
+    },
+    "early_ocular": {
+      "accuracy": 0.4868273203610227,
+      "confusion": [
+        [
+          172,
+          193
+        ],
+        [
+          186,
+          180
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4171277514409476,
+          0.5559314959350373
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      }
+    },
+    "click": {
+      "accuracy": 0.9848054927099046,
+      "confusion": [
+        [
+          359,
+          6
+        ],
+        [
+          5,
+          361
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.9674631623482726,
+          0.9965569561157798
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      }
+    }
+  },
+  "contrasts": {
+    "posterior_alpha": {
+      "ocular_model": "ocular",
+      "gain": 0.08792319743280508,
+      "paired_interval": {
+        "percentile_95": [
+          -0.007415671438483751,
+          0.18487042774808887
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      },
+      "passes_visible_target": false
+    },
+    "early_scalp": {
+      "ocular_model": "early_ocular",
+      "gain": 0.1280860374955307,
+      "paired_interval": {
+        "percentile_95": [
+          0.046873865142174946,
+          0.20903785190503937
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 3
+      },
+      "passes_visible_target": true
+    }
+  }
+}
