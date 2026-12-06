@@ -25,17 +25,17 @@ def inputs(cache, fetch):
     return [(p, cache, specs[str(p)], fetch, source) for p in sorted(map(int, specs))]
 
 
-def occurrences(names, condition, source):
-    recall = np.flatnonzero(condition == 2)
+def occurrences(names, condition, source, trial_condition=2):
+    trials = np.flatnonzero(condition == trial_condition)
     if not np.isin(condition, [1, 2]).all():
         raise ValueError("Invalid recall condition")
-    catalog = set(names[recall])
+    catalog = set(names[trials])
     train = sorted(catalog.intersection(source["train_items"]))
     test = sorted(catalog.intersection(source["test_items"]))
     if (len(train), len(test), len(catalog)) != (39, 41, 80):
         raise ValueError("Unexpected object partition")
-    early, groups = fixed_occurrences(names[recall], train, test, REPETITIONS)
-    return recall[early], recall[groups], test
+    early, groups = fixed_occurrences(names[trials], train, test, REPETITIONS)
+    return trials[early], trials[groups], test
 
 
 def pre_response_input(data, rows, channels, times):
@@ -53,10 +53,7 @@ def ocular_directions(features, ntrain, bins):
                             for k in range(8)])
 
 
-def predict_person(args):
-    person, cache, spec, fetch, source = args
-    beh, eeg = target_files(cache, person, spec, fetch)
-    names = np.array([s.strip().casefold() for s in beh["OrderName"]])
+def montage(eeg, names, person):
     labels, times = target_grid(eeg, len(names), person)
     nscalp = int(eeg["nScalpChans"])
     scalp = labels[:nscalp]
@@ -64,26 +61,47 @@ def predict_person(args):
     if set(scalp) != SCALP - dropped or not dropped <= SCALP or set(scalp) & dropped:
         raise ValueError("Unexpected active scalp montage")
     eyes = [labels.index(k) for k in ("HEOG", "VEOG")]
-    early, groups, _ = occurrences(names, beh["cond"], source)
-    angles = np.asarray(beh["presented"][early], dtype=float)
-    keep = (eeg["artifactIndCleaned"][early] == 0) & (side(angles) >= 0)
-    bins = np.floor(angles[keep] % 360 / 45).astype(int)
-    if len(np.unique(bins)) != 8:
-        return []
-    rows = np.r_[early[keep], groups.ravel()]
-    r = pre_response_input(eeg["data"], rows, [*range(nscalp), *eyes], times)
-    power = total_power(r, np.arange(len(rows)), list(range(nscalp + 2)), pre_response=True)
+    return times, [*range(nscalp), *eyes], nscalp
+
+
+def calibration(early, angles, artifacts):
+    angles = np.asarray(angles[early], dtype=float)
+    keep = (artifacts[early] == 0) & (side(angles) >= 0)
+    return early[keep], np.floor(angles[keep] % 360 / 45).astype(int)
+
+
+def model_vectors(power, volts, nscalp, bins):
     n = len(bins)
     head = direction_channels(power[:n, :nscalp], bins, power[n:, :nscalp])
-    eog = r["data"][:, nscalp:]
-    baseline = (r["times"] >= -200) & (r["times"] < 0)
-    volts = eog[:, :, r["times"] >= 588].mean(axis=-1) - eog[:, :, baseline].mean(axis=-1)
     if not (power[:, nscalp:] > 0).all():
         raise ValueError("Invalid EOG power")
     eye = ocular_directions(np.column_stack([np.log(power[:, nscalp:]), volts]), n, bins)
     vectors = np.column_stack([head, eye])
     if not np.isfinite(vectors).all():
         raise ValueError("Non-finite direction scores")
+    return vectors
+
+
+def original_vectors(data, rows, channels, times, nscalp, bins):
+    r = pre_response_input(data, rows, channels, times)
+    power = total_power(r, np.arange(len(rows)), list(range(nscalp + 2)), pre_response=True)
+    eog = r["data"][:, nscalp:]
+    baseline = (r["times"] >= -200) & (r["times"] < 0)
+    volts = eog[:, :, r["times"] >= 588].mean(axis=-1) - eog[:, :, baseline].mean(axis=-1)
+    return model_vectors(power, volts, nscalp, bins)
+
+
+def predict_person(args):
+    person, cache, spec, fetch, source = args
+    beh, eeg = target_files(cache, person, spec, fetch)
+    names = np.array([s.strip().casefold() for s in beh["OrderName"]])
+    times, channels, nscalp = montage(eeg, names, person)
+    early, groups, _ = occurrences(names, beh["cond"], source)
+    train, bins = calibration(early, beh["presented"], eeg["artifactIndCleaned"])
+    if len(np.unique(bins)) != 8:
+        return []
+    rows = np.r_[train, groups.ravel()]
+    vectors = original_vectors(eeg["data"], rows, channels, times, nscalp, bins)
     return [(person, names[idx], rep, idx, *v) for idx, rep, v in
             zip(groups.ravel(), np.tile(REPETITIONS, len(groups)), vectors)]
 
