@@ -58,7 +58,7 @@ def paired_window(data, trials, channels, times, start, stop):
     return wave.reshape(len(trials), len(channels), len(samples) // 2, 2).mean(axis=-1)
 
 
-def target_session(cache, person, specs, fetch, source):
+def read_target(cache, person, specs, fetch, source):
     def load(kind, variable):
         path = pinned_file(cache / f"{person}_{kind}.mat", specs[kind], fetch, "5v8e6")
         return loadmat(path, simplify_cells=True, variable_names=[variable])[variable]
@@ -89,16 +89,37 @@ def target_session(cache, person, specs, fetch, source):
     if (len(catalog) != 80 or len(held) != 41 or len(catalog.intersection(source["train_items"])) != 39
             or set(held).intersection(source["train_items"]) or len(set(zip(names, angles % 360))) != 80):
         raise ValueError("Stimulus identities or object-location pairings differ from the protocol")
-    keep, counts = trial_selection(names, condition, angles, artifact, held)
-    # The published analysis selects trials using the EEG file, including when the two masks differ.
-    counts["artifact_flag_disagreements_all_trials"] = int(np.count_nonzero(artifact != behavior_mask))
-    alternate, _ = trial_selection(names, condition, angles, behavior_mask, held)
+    if not np.isin(condition, [1, 2]).all() or not np.isin(artifact, [0, 1]).all():
+        raise ValueError(f"Unexpected condition or EEG artifact flag for subject {person}")
+    return dict(names=names, condition=condition, angles=angles, clicks=clicks, artifact=artifact,
+                behavior_mask=behavior_mask, held=held, data=eeg["data"], times=times,
+                channels=[labels.index(c) for c in TARGET_CHANNELS])
+
+
+def target_features(record, trials):
+    channels = record["channels"]
+    cue = paired_window(record["data"], trials, channels, record["times"], 400, 1200)
+    baseline = paired_window(record["data"], trials, channels[8:], record["times"], -200, 0)
+    return cue_features(cue, baseline)
+
+
+def target_session(cache, person, specs, fetch, source):
+    r = read_target(cache, person, specs, fetch, source)
+    inputs = (r["names"], r["condition"], r["angles"])
+    keep, counts = trial_selection(*inputs, r["artifact"], r["held"])
+    # The published analysis uses the EEG flag when the two files disagree.
+    counts["artifact_flag_disagreements_all_trials"] = int(np.count_nonzero(r["artifact"] != r["behavior_mask"]))
+    alternate, _ = trial_selection(*inputs, r["behavior_mask"], r["held"])
     counts["different_inclusions_using_behavior_mask"] = len(np.setxor1d(keep, alternate))
-    indices = [labels.index(c) for c in TARGET_CHANNELS]
-    cue = paired_window(eeg["data"], keep, indices, times, 400, 1200)
-    baseline = paired_window(eeg["data"], keep, indices[8:], times, -200, 0)
-    return dict(names=names[keep], target=side(angles[keep]), reported=side(clicks[keep]),
-                indices=keep, counts=counts, features=cue_features(cue, baseline), held=held)
+    return dict(names=r["names"][keep], target=side(r["angles"][keep]), reported=side(r["clicks"][keep]),
+                indices=keep, counts=counts, features=target_features(r, keep), held=r["held"])
+
+
+def frozen_predictions(train_x, train_y, test_x):
+    def model_features(x):
+        return dict(x, ocular_plus_posterior=np.column_stack([x["ocular"], x["posterior_alpha"]]))
+    train, test = model_features(train_x), model_features(test_x)
+    return {k: predict(train[k], train_y, test[k]) for k in MODELS}
 
 
 def run(source_cache, target_cache, fetch=False):
@@ -117,9 +138,7 @@ def run(source_cache, target_cache, fetch=False):
     names, y, clicks, indices = (np.concatenate([s[k] for s in sessions])
                                   for k in ("names", "target", "reported", "indices"))
     test_x = {k: np.vstack([s["features"][k] for s in sessions]) for k in MODELS[:2]}
-    for x in (train_x, test_x):
-        x["ocular_plus_posterior"] = np.column_stack([x["ocular"], x["posterior_alpha"]])
-    preds = {k: predict(train_x[k], train_y, test_x[k]) for k in MODELS}
+    preds = frozen_predictions(train_x, train_y, test_x)
     strata = dict.fromkeys(held, "ring")
     scores = {}
     for k, pred in preds.items():

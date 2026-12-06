@@ -1,0 +1,428 @@
+{
+  "training": "Sutterer et al. 2019 experiment 1",
+  "evaluation": "Experiment 2, retrievals 1 and 8",
+  "train_trials": 887,
+  "held_items": [
+    "americanflag.mat",
+    "anchor.mat",
+    "angel_wings.mat",
+    "antenna.png.mat",
+    "balloons.mat",
+    "battleship.mat",
+    "beachchair.mat",
+    "bomb.mat",
+    "bowlofsoup.mat",
+    "candy.mat",
+    "castle.mat",
+    "cigarette.mat",
+    "computer.mat",
+    "dollar_sign.mat",
+    "gecko.mat",
+    "goaliemask.mat",
+    "harp.mat",
+    "hourglass.mat",
+    "leaf.mat",
+    "leafins.mat",
+    "mantaray.mat",
+    "moose.mat",
+    "moscue.mat",
+    "mushroom.mat",
+    "narwhal.mat",
+    "oil_pump.mat",
+    "ovenmitts.mat",
+    "phone_ringing.mat",
+    "plane.mat",
+    "printer.mat",
+    "rhino.mat",
+    "rubberduck.mat",
+    "scale.mat",
+    "snowflake.mat",
+    "tank.mat",
+    "teddybear.mat",
+    "towtruck.mat",
+    "turtle.mat",
+    "vulture.mat",
+    "wine_glass.mat",
+    "wrench2.mat"
+  ],
+  "pair_counts": {
+    "candidates": 984,
+    "missing_repetitions": 0,
+    "artifact_either": 452,
+    "true_side_unknown": 1,
+    "click_side_unknown": 8,
+    "included": 523
+  },
+  "participants": {
+    "5": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 25,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 16
+    },
+    "6": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 24,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 17
+    },
+    "7": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 16,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 25
+    },
+    "8": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 26,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 15
+    },
+    "11": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 22,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 19
+    },
+    "14": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 15,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 25
+    },
+    "16": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 19,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 22
+    },
+    "17": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 15,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 25
+    },
+    "18": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 12,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 28
+    },
+    "19": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 13,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 27
+    },
+    "21": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 10,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 31
+    },
+    "22": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 17,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 23
+    },
+    "23": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 25,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 16
+    },
+    "25": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 16,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 25
+    },
+    "26": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 20,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 21
+    },
+    "27": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 25,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 16
+    },
+    "30": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 21,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 20
+    },
+    "31": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 13,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 28
+    },
+    "32": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 11,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 30
+    },
+    "34": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 22,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 19
+    },
+    "37": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 23,
+      "true_side_unknown": 0,
+      "click_side_unknown": 0,
+      "included": 18
+    },
+    "39": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 23,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 17
+    },
+    "40": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 23,
+      "true_side_unknown": 1,
+      "click_side_unknown": 1,
+      "included": 16
+    },
+    "41": {
+      "candidates": 41,
+      "missing_repetitions": 0,
+      "artifact_either": 16,
+      "true_side_unknown": 0,
+      "click_side_unknown": 1,
+      "included": 24
+    }
+  },
+  "class_order": [
+    "left",
+    "right"
+  ],
+  "included_per_side": [
+    263,
+    260
+  ],
+  "scores": {
+    "click": {
+      "first": 0.6096252416564917,
+      "eighth": 0.9646064005439005,
+      "paired_change": 0.3549811588874088,
+      "paired_interval": {
+        "percentile_95": [
+          0.2775097143734069,
+          0.4355755255008472
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 84
+      },
+      "first_confusion": [
+        [
+          157,
+          106
+        ],
+        [
+          100,
+          160
+        ]
+      ],
+      "eighth_confusion": [
+        [
+          254,
+          9
+        ],
+        [
+          10,
+          250
+        ]
+      ]
+    },
+    "posterior_alpha": {
+      "first": 0.485141489093695,
+      "eighth": 0.503694093216152,
+      "paired_change": 0.018552604122457017,
+      "paired_interval": {
+        "percentile_95": [
+          -0.09436307929892247,
+          0.126954578263172
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 84
+      },
+      "first_confusion": [
+        [
+          96,
+          167
+        ],
+        [
+          109,
+          151
+        ]
+      ],
+      "eighth_confusion": [
+        [
+          97,
+          166
+        ],
+        [
+          90,
+          170
+        ]
+      ],
+      "eighth_interval": {
+        "percentile_95": [
+          0.4217135507521448,
+          0.5829581680556429
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 84
+      }
+    },
+    "ocular": {
+      "first": 0.5224217452618188,
+      "eighth": 0.4830139427565898,
+      "paired_change": -0.03940780250522902,
+      "paired_interval": {
+        "percentile_95": [
+          -0.13888288588831066,
+          0.06298645509806734
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 84
+      },
+      "first_confusion": [
+        [
+          144,
+          119
+        ],
+        [
+          120,
+          140
+        ]
+      ],
+      "eighth_confusion": [
+        [
+          93,
+          170
+        ],
+        [
+          96,
+          164
+        ]
+      ]
+    },
+    "ocular_plus_posterior": {
+      "first": 0.4869971650762092,
+      "eighth": 0.49876366484822365,
+      "paired_change": 0.011766499772014438,
+      "paired_interval": {
+        "percentile_95": [
+          -0.0882237120563117,
+          0.1118268668618175
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 84
+      },
+      "first_confusion": [
+        [
+          97,
+          166
+        ],
+        [
+          101,
+          159
+        ]
+      ],
+      "eighth_confusion": [
+        [
+          83,
+          180
+        ],
+        [
+          79,
+          181
+        ]
+      ]
+    }
+  },
+  "behavior_transitions": {
+    "both_wrong": {
+      "pairs": 11,
+      "first_scalp_correct": 5,
+      "eighth_scalp_correct": 5
+    },
+    "wrong_to_correct": {
+      "pairs": 195,
+      "first_scalp_correct": 98,
+      "eighth_scalp_correct": 101
+    },
+    "correct_to_wrong": {
+      "pairs": 8,
+      "first_scalp_correct": 3,
+      "eighth_scalp_correct": 4
+    },
+    "both_correct": {
+      "pairs": 309,
+      "first_scalp_correct": 141,
+      "eighth_scalp_correct": 157
+    }
+  },
+  "both_improved": false
+}
