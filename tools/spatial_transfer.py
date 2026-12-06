@@ -58,22 +58,31 @@ def paired_window(data, trials, channels, times, start, stop):
     return wave.reshape(len(trials), len(channels), len(samples) // 2, 2).mean(axis=-1)
 
 
-def read_target(cache, person, specs, fetch, source):
+def target_files(cache, person, specs, fetch):
     def load(kind, variable):
         path = pinned_file(cache / f"{person}_{kind}.mat", specs[kind], fetch, "5v8e6")
         return loadmat(path, simplify_cells=True, variable_names=[variable])[variable]
 
-    beh, eeg = load("Behavior", "beh"), load("EEG_Data", "eeg")
-    names = np.array([s.strip().casefold() for s in beh["OrderName"]])
-    angles, clicks, errors = (np.asarray(beh[k], dtype=float) for k in ("presented", "reported", "err"))
-    condition, artifact = beh["cond"], eeg["artifactIndCleaned"]
+    return load("Behavior", "beh"), load("EEG_Data", "eeg")
+
+
+def target_grid(eeg, n, person):
     labels = list(eeg["chanLabels"])
     times = np.arange(eeg["preTime"], eeg["postTime"] + 1, eeg["rateAcq"])
-    n = len(names)
     if (not np.array_equal(times, np.arange(-800, 2252, 2))
             or eeg["data"].shape != (n, len(labels), len(times))
             or len(set(labels)) != len(labels) or not set(TARGET_CHANNELS) <= set(labels)):
         raise ValueError(f"Unexpected EEG dimensions, clock or electrodes for subject {person}")
+    return labels, times
+
+
+def read_target(cache, person, specs, fetch, source):
+    beh, eeg = target_files(cache, person, specs, fetch)
+    names = np.array([s.strip().casefold() for s in beh["OrderName"]])
+    angles, clicks, errors = (np.asarray(beh[k], dtype=float) for k in ("presented", "reported", "err"))
+    condition, artifact = beh["cond"], eeg["artifactIndCleaned"]
+    n = len(names)
+    labels, times = target_grid(eeg, n, person)
     if any(v.shape != (n,) for v in (angles, clicks, errors, condition, artifact)):
         raise ValueError(f"Unaligned behavior and EEG for subject {person}")
     behavior_mask = beh["artInd"]

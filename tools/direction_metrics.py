@@ -11,6 +11,12 @@ def aligned(vectors, bins):
 
 
 def tuning_metrics(vectors, bins, subjects, item_indices, n_items, *, draws=10000, shuffles=2000):
+    result, _ = tuning_with_draws(vectors, bins, subjects, item_indices, n_items, draws=draws, shuffles=shuffles)
+    return result
+
+
+def tuning_with_draws(vectors, bins, subjects, item_indices, n_items, *, draws=10000, shuffles=2000):
+    """Return the tuning report and ordered crossed draws for matched contrasts."""
     ranks = rankdata(vectors, method="average", axis=1)
     peak = vectors.argmax(axis=1)
     people = np.unique(subjects)
@@ -66,4 +72,4 @@ def tuning_metrics(vectors, bins, subjects, item_indices, n_items, *, draws=1000
                 bootstrap_draws=len(boot), permutation_draws=shuffles, one_sided_p=prob,
                 center_unique_peak=at_center, direction_peak_supported=bool(at_center and interval[0] > 0 and prob < .05),
                 peak_hit=dict(exact_and_within_one=np.mean(hits, axis=0).tolist(),
-                              random_pairing=np.mean(chance, axis=0).tolist()), participants=details)
+                              random_pairing=np.mean(chance, axis=0).tolist()), participants=details), boot
