@@ -1,0 +1,223 @@
+{
+  "dataset": "Sutterer et al. 2019 experiment 1 day 2",
+  "ledger_sha256": "c7a2f0ab7be40962f0554d8920d1c6f3868fa5b46789335d938986014113ca7c",
+  "frozen_trials": 4860,
+  "groups": 991,
+  "people": 27,
+  "items": 60,
+  "repetitions": [
+    5,
+    6,
+    7
+  ],
+  "tuning": {
+    "offset_degrees": [
+      -180,
+      -135,
+      -90,
+      -45,
+      0,
+      45,
+      90,
+      135
+    ],
+    "observed_rank": [
+      4.419671472741854,
+      4.418021833826642,
+      4.506193281940158,
+      4.6659290188158415,
+      4.7340691128855195,
+      4.577591007977743,
+      4.363577721685304,
+      4.314946550126937
+    ],
+    "baseline_rank": [
+      4.507187172815097,
+      4.493403851971433,
+      4.505027537784746,
+      4.508564850033004,
+      4.492862876508996,
+      4.4785750151341075,
+      4.495704510408152,
+      4.518674185344465
+    ],
+    "excess_rank": [
+      -0.08751570007324361,
+      -0.07538201814479084,
+      0.0011657441554122627,
+      0.15736416878283777,
+      0.24120623637652372,
+      0.09901599284363538,
+      -0.13212678872284833,
+      -0.20372763521752812
+    ],
+    "adjusted_slope": 0.09251887803939307,
+    "slope_interval_95": [
+      -0.02615449630267237,
+      0.20515239685370737
+    ],
+    "bootstrap_draws": 10000,
+    "permutation_draws": 2000,
+    "one_sided_p": 0.001999000499750125,
+    "center_unique_peak": true,
+    "direction_peak_supported": false,
+    "peak_hit": {
+      "exact_and_within_one": [
+        0.14292330497538414,
+        0.40276137950970176
+      ],
+      "random_pairing": [
+        0.11730327687930249,
+        0.37153926466266424
+      ]
+    },
+    "participants": {
+      "4": {
+        "groups": 27,
+        "adjusted_slope": 0.11824417009602203
+      },
+      "6": {
+        "groups": 41,
+        "adjusted_slope": 0.20350981558596057
+      },
+      "9": {
+        "groups": 59,
+        "adjusted_slope": 0.3902901465096235
+      },
+      "10": {
+        "groups": 47,
+        "adjusted_slope": 0.11339972838388453
+      },
+      "11": {
+        "groups": 50,
+        "adjusted_slope": 0.31928000000000034
+      },
+      "12": {
+        "groups": 42,
+        "adjusted_slope": -0.08503401360544163
+      },
+      "14": {
+        "groups": 31,
+        "adjusted_slope": -0.1823100936524452
+      },
+      "15": {
+        "groups": 45,
+        "adjusted_slope": 0.2547160493827154
+      },
+      "16": {
+        "groups": 17,
+        "adjusted_slope": -0.023529411764706288
+      },
+      "17": {
+        "groups": 25,
+        "adjusted_slope": -0.02640000000000007
+      },
+      "18": {
+        "groups": 27,
+        "adjusted_slope": -0.03127572016460924
+      },
+      "19": {
+        "groups": 33,
+        "adjusted_slope": 0.2658402203856754
+      },
+      "20": {
+        "groups": 46,
+        "adjusted_slope": 0.44815689981096385
+      },
+      "21": {
+        "groups": 41,
+        "adjusted_slope": 0.006662700773349383
+      },
+      "22": {
+        "groups": 35,
+        "adjusted_slope": 0.3345306122448982
+      },
+      "23": {
+        "groups": 31,
+        "adjusted_slope": 0.2156087408949013
+      },
+      "24": {
+        "groups": 36,
+        "adjusted_slope": 0.2620370370370372
+      },
+      "25": {
+        "groups": 34,
+        "adjusted_slope": 0.09524221453287232
+      },
+      "26": {
+        "groups": 29,
+        "adjusted_slope": -0.24732461355529142
+      },
+      "27": {
+        "groups": 45,
+        "adjusted_slope": 0.06212345679012361
+      },
+      "28": {
+        "groups": 40,
+        "adjusted_slope": 0.027812499999999886
+      },
+      "29": {
+        "groups": 35,
+        "adjusted_slope": 0.18514285714285722
+      },
+      "30": {
+        "groups": 57,
+        "adjusted_slope": 0.08713450292397548
+      },
+      "31": {
+        "groups": 12,
+        "adjusted_slope": -0.1819444444444444
+      },
+      "32": {
+        "groups": 28,
+        "adjusted_slope": 0.11377551020408191
+      },
+      "33": {
+        "groups": 39,
+        "adjusted_slope": -0.3130177514792901
+      },
+      "34": {
+        "groups": 39,
+        "adjusted_slope": 0.08533859303090038
+      }
+    }
+  },
+  "sides": {
+    "channel_sum": {
+      "balanced_accuracy": 0.4963699423529474,
+      "interval": {
+        "percentile_95": [
+          0.4343058873570539,
+          0.5570452102392719
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "peak_channel": {
+      "balanced_accuracy": 0.5114051499838429,
+      "interval": {
+        "percentile_95": [
+          0.4509397615111566,
+          0.5682024553069666
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    },
+    "peak_minus_sum": {
+      "gain": 0.015035207630895497,
+      "interval": {
+        "percentile_95": [
+          -0.029850215856812207,
+          0.059735681438589996
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 74
+      }
+    }
+  }
+}
