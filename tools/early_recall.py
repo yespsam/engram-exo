@@ -47,7 +47,7 @@ def recall_trials(record, catalog, repetitions, *, require_click, features=early
     return result, audit
 
 
-def fit(cache, fetch=False, *, features=early_features, signals=SIGNALS):
+def training_trials(cache, fetch, features):
     specs = json.loads(TARGET_LOCK.read_text())
     source = json.loads(SOURCE_RESULT.read_text())
     train_people, test_people = split_people(specs)
@@ -66,12 +66,18 @@ def fit(cache, fetch=False, *, features=early_features, signals=SIGNALS):
         rows, audit[person] = recall_trials(record, splits["train"], range(1, 5), require_click=False, features=features)
         sessions.append(rows)
     train = combine(sessions)
+    info = dict(train_people=train_people, same_day_test_people=test_people, pictures=splits, training_audit=audit,
+                train_class_counts=np.bincount(train["target"], minlength=2).tolist(), threshold=0)
+    return info, train
+
+
+def fit(cache, fetch=False, *, features=early_features, signals=SIGNALS):
+    info, train = training_trials(cache, fetch, features)
     models = {}
     for k in signals:
         model = fit_ridge(train[k], train["target"])
         models[k] = {name: arr.tolist() for name, arr in model.items()}
-    return dict(train_people=train_people, same_day_test_people=test_people, pictures=splits, training_audit=audit,
-                train_class_counts=np.bincount(train["target"], minlength=2).tolist(), threshold=0, models=models)
+    return dict(info, models=models)
 
 
 def permutation_test(y, pred, subjects, draws=2000):
