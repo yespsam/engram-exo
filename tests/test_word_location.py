@@ -33,6 +33,22 @@ class WordLocationTests(unittest.TestCase):
         for i, pair in kept.items():
             np.testing.assert_array_equal(pair, pairs[i])
 
+    def test_only_a_missing_final_outcome_can_be_excluded(self):
+        try:
+            from tools.word_location.pilot import verified_outcomes
+        except ModuleNotFoundError as exc:
+            if exc.name not in ('olefile', 'scipy'):
+                raise
+            self.skipTest('requires word-location research dependencies')
+        outcomes = [6, 8, 17]
+        truncated = np.array([0, 6, 0, 8, 0])
+        self.assertEqual(verified_outcomes(truncated, outcomes, True), 2)
+        with self.assertRaises(ValueError):
+            verified_outcomes(truncated, outcomes)
+        for damaged in ([0, 6, 0, 17, 0], [0, 6, 8, 0, 0]):
+            with self.assertRaises(ValueError):
+                verified_outcomes(np.array(damaged), outcomes, True)
+
     def test_signed_native_voltage_through_record_boundary(self):
         rate = 2048
         recording = Recording.__new__(Recording)
@@ -46,9 +62,14 @@ class WordLocationTests(unittest.TestCase):
         onset = rate-10
         for j in range(5):
             signal[2*j, ticks >= onset] += 5*(j+1)
+        signal[0, onset+rate//2] += 200
         rows = signal.reshape(10, 4, rate).transpose(1, 0, 2)
         recording.raw = np.stack([(rows >> bits) & 255 for bits in (0, 8, 16)], axis=-1).astype('u1')
         scalp, eye, good = recording.epoch(onset)
+        self.assertFalse(good)
+        short_scalp, short_eye, good = recording.epoch(onset, 400)
         self.assertTrue(good)
-        np.testing.assert_allclose(scalp, np.tile([5,10,15], (275,1)))
+        np.testing.assert_allclose(short_scalp, np.tile([5,10,15], (75,1)))
+        np.testing.assert_allclose(short_eye, np.tile([20,25], 3))
+        np.testing.assert_allclose(scalp[:75], short_scalp)
         np.testing.assert_allclose(eye, np.tile([20,25], 11))

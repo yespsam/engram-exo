@@ -1,0 +1,104 @@
+{
+  "4": {
+    "behavior": {
+      "name": "mem106_04-1-1.edat2",
+      "original": "mem106_04-1-1.edat2",
+      "url": "https://osf.io/download/5b6ae330fed49e0019775188/",
+      "id": "5b6ae330fed49e0019775188",
+      "bytes": 241363,
+      "sha256": "6411837310c118392fbfbeed18a0485560b435d18b6dc71bddcd49858b545c29"
+    },
+    "program": {
+      "name": "mem106_04.es2",
+      "original": "mem106_04.es2",
+      "url": "https://osf.io/download/cd6tr/",
+      "id": "5e9edf195e9942005eb933a2",
+      "bytes": 2370430,
+      "sha256": "f865493288590e86de573f84109d59bf7ce40f6be7e1c078fbfab2da4d5218db"
+    },
+    "outcomes": {
+      "name": "mem106_04item.out",
+      "original": "mem106_04item.out",
+      "url": "https://osf.io/download/5b6ae6d7fed49e001977566c/",
+      "id": "5b6ae6d7fed49e001977566c",
+      "bytes": 3122,
+      "sha256": "26057515eda5365f3139c17de2674bd7ff1c82ef3a4dde472217ce5b0628143f"
+    },
+    "recording": {
+      "name": "mem106_04.bdf",
+      "original": "mem106_04.bdf",
+      "url": "https://osf.io/download/5b6aea2c0f2e80001a5fc60e/",
+      "id": "5b6aea2c0f2e80001a5fc60e",
+      "bytes": 765583360,
+      "sha256": "44dacfed4b25404ef2cfdf0c2d5aba2d3106fda7edf56662918b12fac0579959"
+    }
+  },
+  "5": {
+    "behavior": {
+      "name": "mem106_05-1-1.edat2",
+      "original": "mem106_05-1-1.edat2",
+      "url": "https://osf.io/download/5b6ae333fed49e001a7725e2/",
+      "id": "5b6ae333fed49e001a7725e2",
+      "bytes": 241875,
+      "sha256": "31c253f4f69979abf60ee1ef5c0980f267fb2d3694a57ea54b48d4d862390856"
+    },
+    "program": {
+      "name": "mem106_05.es2",
+      "original": "mem106_05.es2",
+      "url": "https://osf.io/download/x27zd/",
+      "id": "5e9edf19510dfb0064d1f7c7",
+      "bytes": 2370370,
+      "sha256": "e83e791a4318af55a932adc8592fd64bf8acf7acff630262e4e57e454691d04f"
+    },
+    "outcomes": {
+      "name": "mem106_05item.out",
+      "original": "mem106_05item.out",
+      "url": "https://osf.io/download/5b6ae6d50f2e8000195f7cd1/",
+      "id": "5b6ae6d50f2e8000195f7cd1",
+      "bytes": 3121,
+      "sha256": "84724e3f6111d74315d96faf50831daa61ba791b76d79fe4925f1e8a91836c55"
+    },
+    "recording": {
+      "name": "mem106_05.bdf",
+      "original": "mem106_05.bdf",
+      "url": "https://osf.io/download/5b7143f13e03fb0017d50abf/",
+      "id": "5b7143f13e03fb0017d50abf",
+      "bytes": 1136508928,
+      "sha256": "58aab4dabb1fb502a9251e2b0750af4a00f618047db58fc7b570fb3466ec62fd"
+    }
+  },
+  "6": {
+    "behavior": {
+      "name": "mem106_06-1-1.edat2",
+      "original": "mem106_06-1-1.edat2",
+      "url": "https://osf.io/download/5b6ae3340f2e80001b5f7023/",
+      "id": "5b6ae3340f2e80001b5f7023",
+      "bytes": 241363,
+      "sha256": "fb7812e51191d35db33afc552c7c21c53cbd7021c8022d8197850cf67b344b35"
+    },
+    "program": {
+      "name": "mem106_06.es2",
+      "original": "mem106_06.es2",
+      "url": "https://osf.io/download/bkurv/",
+      "id": "5e9edf1d5e9942005eb933ac",
+      "bytes": 2370462,
+      "sha256": "bc84208c93cd20d81b71535dd0af07f64a56c0c8cc91ff9f11c92bc258aa3010"
+    },
+    "outcomes": {
+      "name": "mem106_06item.out",
+      "original": "mem106_06item.out",
+      "url": "https://osf.io/download/5b6ae6d90f2e80001a5fc0b0/",
+      "id": "5b6ae6d90f2e80001a5fc0b0",
+      "bytes": 3119,
+      "sha256": "9b5f76bf35aba27979a8050996263f9e2578c07ce2eebe011b151102073aa758"
+    },
+    "recording": {
+      "name": "mem106_06.bdf",
+      "original": "mem106_06.bdf",
+      "url": "https://osf.io/download/5b71464590a7e00018882061/",
+      "id": "5b71464590a7e00018882061",
+      "bytes": 970455040,
+      "sha256": "5a12fdd0cf45ee93208b1490c5aaab9de59a325e710fa3fc9319d2b4a5f28fff"
+    }
+  }
+}

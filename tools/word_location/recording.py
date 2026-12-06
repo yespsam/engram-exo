@@ -38,9 +38,11 @@ class Recording:
         good = np.abs(separation-2.3) < .015
         return np.column_stack((edges[i[good]], edges[i[good]+1]))
 
-    def epoch(self, onset):
+    def epoch(self, onset, end_ms=1200):
+        if end_ms not in (400, 1200):
+            raise ValueError("Unsupported observation window")
         # Boundaries use the first native sample at or after each physical time.
-        edges = onset + np.ceil(np.arange(-200, 1201, 4)*self.rate/1000).astype(int)
+        edges = onset + np.ceil(np.arange(-200, end_ms + 1, 4)*self.rate/1000).astype(int)
         ticks = np.arange(edges[0], edges[-1])
         if ticks[0] < 0 or ticks[-1] >= self.raw.shape[0]*self.rate:
             raise ValueError('Epoch crosses recording boundary')
@@ -54,8 +56,8 @@ class Recording:
         native -= native[:onset-edges[0]].mean(axis=0)
         ok = np.isfinite(native).all() and np.max(np.abs(native[:, :3])) <= 150
         sums = np.add.reduceat(native, edges[:-1]-edges[0], axis=0)
-        wave = (sums/np.diff(edges)[:, None])[75:]  # 100 through 1,200 ms
-        return wave[:, :3], wave[:, 3:].reshape(11, 25, 2).mean(axis=1).ravel(), bool(ok)
+        wave = (sums/np.diff(edges)[:, None])[75:]  # Begin at 100 ms after this anchor.
+        return wave[:, :3], wave[:, 3:].reshape(-1, 25, 2).mean(axis=1).ravel(), bool(ok)
 
 
 def match_blocks(pairs, rate, trials):

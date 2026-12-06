@@ -49,24 +49,35 @@ def balance(target, pred):
     return float(np.mean([(pred[target == side] == side).mean() for side in (0, 1)]))
 
 
-def subject(files, predict):
+def verified_outcomes(published, outcomes, allow_trailing_marker=False):
+    observed = published[published != 0]
+    if np.array_equal(observed, outcomes):
+        return len(outcomes)
+    # A final unpaired zero is the last cue. Its word has no independent outcome.
+    if (allow_trailing_marker and len(published) == 2*len(outcomes)-1
+            and np.all(published[::2] == 0) and np.array_equal(published[1::2], outcomes[:-1])):
+        return len(outcomes)-1
+    raise ValueError('Trial order or response codes differ from the authors’ item ledger')
+
+
+def subject(files, predict, *, end_ms=1200, readers=('soft', 'fixed', 'eye'),
+            allow_trailing_marker=False):
     trials = read_trials(files['program'], files['behavior'])
     published = np.loadtxt(files['outcomes'], dtype=int)
-    if not np.array_equal(published[published != 0], [r['outcome'] for r in trials]):
-        raise ValueError('Trial order or response codes differ from the authors’ item ledger')
+    ledger_count = verified_outcomes(published, [r['outcome'] for r in trials], allow_trailing_marker)
     record = Recording(files['recording'])
     pairs = record.trigger_pairs()
     matched, errors = match_blocks(pairs, record.rate, trials)
     location = [i for i, row in enumerate(trials) if row['target'] is not None]
-    verified = [i for i in location if trials[i]['consistent']]
+    verified = [i for i in location if i < ledger_count and trials[i]['consistent']]
     matched_location = [i for i in verified if i in matched]
-    slow = [i for i in matched_location if trials[i]['rt'] >= 1200]
+    slow = [i for i in matched_location if trials[i]['rt'] >= end_ms]
     full_behavior = balance(np.array([trials[i]['target'] for i in matched_location]),
                             np.array([trials[i]['answer'] for i in matched_location]))
     windows = [[], []]
     target, answer = [], []
     for i in slow:
-        epochs = [record.epoch(sample) for sample in matched[i]]
+        epochs = [record.epoch(sample, end_ms) for sample in matched[i]]
         if not all(epoch[2] for epoch in epochs):
             continue
         for group, epoch in zip(windows, epochs):
@@ -78,14 +89,14 @@ def subject(files, predict):
     hits = {}
     for name, group in zip(('cue', 'word'), windows):
         if not group:
-            scores[name] = dict.fromkeys(('soft', 'fixed', 'eye'))
+            scores[name] = dict.fromkeys(readers)
             continue
         w, e = zip(*group)
         predictions = predict(np.stack(w), np.stack(e))
         scores[name] = {k: balance(target, v) for k, v in predictions.items()}
         hits[name] = {k: [int(np.sum((v == target) & (target == side))) for side in (0, 1)]
                       for k, v in predictions.items()}
-    return dict(test_trials=len(trials), trigger_pairs=len(pairs), matched=len(matched),
+    return dict(test_trials=len(trials), ledger_verified=ledger_count, trigger_pairs=len(pairs), matched=len(matched),
                 cue_to_word_ms=np.quantile((pairs[:, 1]-pairs[:, 0])*1000/record.rate, [0,.5,1]).tolist(),
                 max_interval_residual_ms=float(max(abs(v) for v in errors)),
                 old_location=len(location), consistent=len(verified),

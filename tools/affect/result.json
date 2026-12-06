@@ -1,0 +1,498 @@
+{
+  "dataset": "ds003751",
+  "audit": {
+    "sub-mit003": {
+      "films": 11,
+      "timing_and_ratings": 11,
+      "paired_clean": 3
+    },
+    "sub-mit004": {
+      "films": 11,
+      "timing_and_ratings": 11,
+      "paired_clean": 5
+    },
+    "sub-mit061": {
+      "films": 11,
+      "timing_and_ratings": 10,
+      "paired_clean": 0
+    },
+    "sub-mit076": {
+      "films": 10,
+      "timing_and_ratings": 9,
+      "paired_clean": 0
+    },
+    "sub-mit108": {
+      "films": 11,
+      "timing_and_ratings": 10,
+      "paired_clean": 3
+    },
+    "sub-mit117": {
+      "films": 11,
+      "timing_and_ratings": 11,
+      "paired_clean": 0
+    },
+    "sub-mit121": {
+      "films": 11,
+      "timing_and_ratings": 11,
+      "paired_clean": 0
+    },
+    "sub-mit123": {
+      "films": 11,
+      "timing_and_ratings": 11,
+      "paired_clean": 0
+    },
+    "sub-mitb2017007": {
+      "films": 11,
+      "timing_and_ratings": 10,
+      "paired_clean": 9
+    }
+  },
+  "by_person": {
+    "sub-mit003": {
+      "valence": {
+        "clips": 3,
+        "adjacent_pairs": 1,
+        "changes": 1,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 1.5481754565086234,
+          "pre": 2.250505735860424,
+          "training_mean": 2.115458333333333
+        },
+        "direction": {
+          "eeg": 1.0,
+          "pre": 0.0
+        },
+        "credited_hits": {
+          "eeg": 1.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 3,
+        "adjacent_pairs": 1,
+        "changes": 1,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 1.4512955970600345,
+          "pre": 1.713368044337349,
+          "training_mean": 2.0234027777777777
+        },
+        "direction": {
+          "eeg": 0.0,
+          "pre": 1.0
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 1.0
+        }
+      }
+    },
+    "sub-mit004": {
+      "valence": {
+        "clips": 5,
+        "adjacent_pairs": 2,
+        "changes": 2,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 2.0581837072733675,
+          "pre": 2.4818773500418034,
+          "training_mean": 2.4545619047619054
+        },
+        "direction": {
+          "eeg": 1.0,
+          "pre": 1.0
+        },
+        "credited_hits": {
+          "eeg": 2.0,
+          "pre": 2.0
+        }
+      },
+      "arousal": {
+        "clips": 5,
+        "adjacent_pairs": 2,
+        "changes": 2,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 1.0187859021249246,
+          "pre": 1.9460810755971487,
+          "training_mean": 0.9293333333333329
+        },
+        "direction": {
+          "eeg": 0.5,
+          "pre": 0.5
+        },
+        "credited_hits": {
+          "eeg": 1.0,
+          "pre": 1.0
+        }
+      }
+    },
+    "sub-mit061": {
+      "valence": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      }
+    },
+    "sub-mit076": {
+      "valence": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      }
+    },
+    "sub-mit108": {
+      "valence": {
+        "clips": 3,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 0.5643402069338966,
+          "pre": 0.5543690438139554,
+          "training_mean": 2.1957794117647063
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 3,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 1.7633273939463419,
+          "pre": 2.4343986084908327,
+          "training_mean": 1.5355506535947712
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      }
+    },
+    "sub-mit117": {
+      "valence": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      }
+    },
+    "sub-mit121": {
+      "valence": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      }
+    },
+    "sub-mit123": {
+      "valence": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      },
+      "arousal": {
+        "clips": 0,
+        "adjacent_pairs": 0,
+        "changes": 0,
+        "unchanged": 0,
+        "mae": {
+          "eeg": null,
+          "pre": null,
+          "training_mean": null
+        },
+        "direction": {
+          "eeg": null,
+          "pre": null
+        },
+        "credited_hits": {
+          "eeg": 0.0,
+          "pre": 0.0
+        }
+      }
+    },
+    "sub-mitb2017007": {
+      "valence": {
+        "clips": 9,
+        "adjacent_pairs": 8,
+        "changes": 8,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 1.2200513162253377,
+          "pre": 1.7287928094312268,
+          "training_mean": 1.3351234567901236
+        },
+        "direction": {
+          "eeg": 0.625,
+          "pre": 0.125
+        },
+        "credited_hits": {
+          "eeg": 5.0,
+          "pre": 1.0
+        }
+      },
+      "arousal": {
+        "clips": 9,
+        "adjacent_pairs": 8,
+        "changes": 8,
+        "unchanged": 0,
+        "mae": {
+          "eeg": 1.4137855733194777,
+          "pre": 1.7116072841024372,
+          "training_mean": 1.4470886644219974
+        },
+        "direction": {
+          "eeg": 0.625,
+          "pre": 0.5
+        },
+        "credited_hits": {
+          "eeg": 5.0,
+          "pre": 4.0
+        }
+      }
+    }
+  },
+  "summary": {
+    "valence": {
+      "mae": {
+        "eeg": 1.3476876717353061,
+        "pre": 1.7538862347868527,
+        "training_mean": 2.025230776662517
+      },
+      "direction": {
+        "eeg": 0.875,
+        "pre": 0.375
+      },
+      "changes": 11,
+      "unchanged": 0,
+      "people_direction": 3
+    },
+    "arousal": {
+      "mae": {
+        "eeg": 1.4117986166126948,
+        "pre": 1.9513637531319419,
+        "training_mean": 1.4838438572819697
+      },
+      "direction": {
+        "eeg": 0.375,
+        "pre": 0.6666666666666666
+      },
+      "changes": 11,
+      "unchanged": 0,
+      "people_direction": 3
+    }
+  },
+  "archives": {
+    "sub-mit003": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 3,
+      "verified": true
+    },
+    "sub-mit004": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 5,
+      "verified": true
+    },
+    "sub-mit061": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 0,
+      "verified": true
+    },
+    "sub-mit076": {
+      "events": 10,
+      "complete_self_reports": 10,
+      "estimated": 0,
+      "verified": true
+    },
+    "sub-mit108": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 3,
+      "verified": true
+    },
+    "sub-mit117": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 0,
+      "verified": true
+    },
+    "sub-mit121": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 0,
+      "verified": true
+    },
+    "sub-mit123": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 0,
+      "verified": true
+    },
+    "sub-mitb2017007": {
+      "events": 11,
+      "complete_self_reports": 11,
+      "estimated": 9,
+      "verified": true
+    }
+  }
+}

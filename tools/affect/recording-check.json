@@ -1,0 +1,362 @@
+[
+  {
+    "person": "sub-mit003",
+    "rate": 250,
+    "channels": 132,
+    "samples": 674090,
+    "expected_bytes": 355919520,
+    "object_bytes": 355919520,
+    "etag": "1229e807e33f0d3f42dc2781f8623fd0"
+  },
+  {
+    "person": "sub-mit004",
+    "rate": 250,
+    "channels": 132,
+    "samples": 430527,
+    "expected_bytes": 227318256,
+    "object_bytes": 227318256,
+    "etag": "62941046388d475714dbfbd0d726a6a7"
+  },
+  {
+    "person": "sub-mit007",
+    "rate": 250,
+    "channels": 132,
+    "samples": 433804,
+    "expected_bytes": 229048512,
+    "object_bytes": 74643816,
+    "etag": "6c9ec2902258795adb1c0b6960602fbc"
+  },
+  {
+    "person": "sub-mit014",
+    "rate": 250,
+    "channels": 132,
+    "samples": 414751,
+    "expected_bytes": 218988528,
+    "object_bytes": 74429688,
+    "etag": "b1853d1fd61ce8330f9b3e66e3f94f79"
+  },
+  {
+    "person": "sub-mit017",
+    "rate": 250,
+    "channels": 132,
+    "samples": 405588,
+    "expected_bytes": 214150464,
+    "object_bytes": 74591272,
+    "etag": "84f54e28fa27946de3087d3559a94c88"
+  },
+  {
+    "person": "sub-mit022",
+    "rate": 250,
+    "channels": 132,
+    "samples": 412771,
+    "expected_bytes": 217943088,
+    "object_bytes": 74397672,
+    "etag": "f75f63598228289bb53f6adb77e87782"
+  },
+  {
+    "person": "sub-mit023",
+    "rate": 250,
+    "channels": 132,
+    "samples": 404861,
+    "expected_bytes": 213766608,
+    "object_bytes": 96318712,
+    "etag": "a1fe36b44ab0ea6a85f70e912cb830e3"
+  },
+  {
+    "person": "sub-mit024",
+    "rate": 250,
+    "channels": 132,
+    "samples": 435399,
+    "expected_bytes": 229890672,
+    "object_bytes": 96647144,
+    "etag": "b9627afcfe36494c9c0004d66e59e34d"
+  },
+  {
+    "person": "sub-mit032",
+    "rate": 250,
+    "channels": 132,
+    "samples": 384685,
+    "expected_bytes": 203113680,
+    "object_bytes": 96188392,
+    "etag": "8e6c6f39209fd2b46d1d8dee670b26c8"
+  },
+  {
+    "person": "sub-mit035",
+    "rate": 250,
+    "channels": 132,
+    "samples": 458047,
+    "expected_bytes": 241848816,
+    "object_bytes": 96141312,
+    "etag": "d9c6a2578dbb0e395dd83e9a23c08686"
+  },
+  {
+    "person": "sub-mit039",
+    "rate": 250,
+    "channels": 132,
+    "samples": 358919,
+    "expected_bytes": 189509232,
+    "object_bytes": 132643928,
+    "etag": "f1e91f04d77f9b830c7da12e1d152b91"
+  },
+  {
+    "person": "sub-mit040",
+    "rate": 250,
+    "channels": 132,
+    "samples": 400517,
+    "expected_bytes": 211472976,
+    "object_bytes": 133003624,
+    "etag": "46711444d15228161a8a4b5835cb0989"
+  },
+  {
+    "person": "sub-mit051",
+    "rate": 250,
+    "channels": 132,
+    "samples": 529432,
+    "expected_bytes": 279540096,
+    "object_bytes": 132675944,
+    "etag": "9d65d8c2ccd1acf73648fe238153b8a6"
+  },
+  {
+    "person": "sub-mit052",
+    "rate": 250,
+    "channels": 132,
+    "samples": 762063,
+    "expected_bytes": 402369264,
+    "object_bytes": 132840536,
+    "etag": "77912fc65178b032109de94eac29dab3"
+  },
+  {
+    "person": "sub-mit054",
+    "rate": 250,
+    "channels": 132,
+    "samples": 451806,
+    "expected_bytes": 238553568,
+    "object_bytes": 1245184,
+    "etag": "c9a6ef445566af0b618e5e95162af42d"
+  },
+  {
+    "person": "sub-mit061",
+    "rate": 250,
+    "channels": 132,
+    "samples": 341854,
+    "expected_bytes": 180498912,
+    "object_bytes": 180498912,
+    "etag": "a7884ec98b3f1c7b07b56f47ace672d4"
+  },
+  {
+    "person": "sub-mit067",
+    "rate": 250,
+    "channels": 132,
+    "samples": 466679,
+    "expected_bytes": 246406512,
+    "object_bytes": 1309032,
+    "etag": "58b4d476280bdd2d4d12999ad1e46d1d"
+  },
+  {
+    "person": "sub-mit072",
+    "rate": 250,
+    "channels": 132,
+    "samples": 810310,
+    "expected_bytes": 427843680,
+    "object_bytes": 1261184,
+    "etag": "5fee1e4e08eba528102588adf9674e30"
+  },
+  {
+    "person": "sub-mit074",
+    "rate": 250,
+    "channels": 132,
+    "samples": 402211,
+    "expected_bytes": 212367408,
+    "object_bytes": 185990214,
+    "etag": "d313358d013f2431a6935ae07f48bce6"
+  },
+  {
+    "person": "sub-mit076",
+    "rate": 250,
+    "channels": 132,
+    "samples": 485508,
+    "expected_bytes": 256348224,
+    "object_bytes": 256348224,
+    "etag": "627937c738cf11aa6a7160b4ca271cb5"
+  },
+  {
+    "person": "sub-mit079",
+    "rate": 250,
+    "channels": 132,
+    "samples": 483719,
+    "expected_bytes": 255403632,
+    "object_bytes": 174240246,
+    "etag": "00e845db081d39c0eddabf9392ec1874"
+  },
+  {
+    "person": "sub-mit080",
+    "rate": 250,
+    "channels": 132,
+    "samples": 483163,
+    "expected_bytes": 255110064,
+    "object_bytes": 170635014,
+    "etag": "4cbfd89fcbbd08c71be57ef61cf717e9"
+  },
+  {
+    "person": "sub-mit081",
+    "rate": 250,
+    "channels": 132,
+    "samples": 489944,
+    "expected_bytes": 258690432,
+    "object_bytes": 69204747,
+    "etag": "fbe27a7b7d2937c887d6e361c539c854"
+  },
+  {
+    "person": "sub-mit082",
+    "rate": 250,
+    "channels": 132,
+    "samples": 454545,
+    "expected_bytes": 239999760,
+    "object_bytes": 47657480,
+    "etag": "97f15b06a4c85ebdde75671c09dd4191"
+  },
+  {
+    "person": "sub-mit096",
+    "rate": 250,
+    "channels": 132,
+    "samples": 376267,
+    "expected_bytes": 198668976,
+    "object_bytes": 48020184,
+    "etag": "d3b0ccf8e1f6bc654a86378b723e55e1"
+  },
+  {
+    "person": "sub-mit097",
+    "rate": 250,
+    "channels": 132,
+    "samples": 461475,
+    "expected_bytes": 243658800,
+    "object_bytes": 47952392,
+    "etag": "28b646c0d05af482d5e80a0658be1074"
+  },
+  {
+    "person": "sub-mit099",
+    "rate": 250,
+    "channels": 132,
+    "samples": 634218,
+    "expected_bytes": 334867104,
+    "object_bytes": 47954648,
+    "etag": "ef08efde5dc82f7bb92fa7404dd3a51a"
+  },
+  {
+    "person": "sub-mit104",
+    "rate": 250,
+    "channels": 132,
+    "samples": 386684,
+    "expected_bytes": 204169152,
+    "object_bytes": 167017542,
+    "etag": "7cd6ce7b052f98dbe82bed29d07498f3"
+  },
+  {
+    "person": "sub-mit106",
+    "rate": 250,
+    "channels": 132,
+    "samples": 381440,
+    "expected_bytes": 201400320,
+    "object_bytes": 164985926,
+    "etag": "d9fdc5272e150ac714c74f26fb566d8c"
+  },
+  {
+    "person": "sub-mit107",
+    "rate": 250,
+    "channels": 132,
+    "samples": 339512,
+    "expected_bytes": 179262336,
+    "object_bytes": 165555974,
+    "etag": "3590eca30b13cf00221d62ba77727a88"
+  },
+  {
+    "person": "sub-mit108",
+    "rate": 250,
+    "channels": 132,
+    "samples": 367325,
+    "expected_bytes": 193947600,
+    "object_bytes": 193947600,
+    "etag": "d0d6f455547673f1383630d54fb5112a"
+  },
+  {
+    "person": "sub-mit111",
+    "rate": 250,
+    "channels": 132,
+    "samples": 364914,
+    "expected_bytes": 192674592,
+    "object_bytes": 4700888,
+    "etag": "ddba602af5c2ffcacf0541c4a8a26c5f"
+  },
+  {
+    "person": "sub-mit113",
+    "rate": 250,
+    "channels": 132,
+    "samples": 537103,
+    "expected_bytes": 283590384,
+    "object_bytes": 4846472,
+    "etag": "f739288a1c64385eba5fdc1302acdb51"
+  },
+  {
+    "person": "sub-mit114",
+    "rate": 250,
+    "channels": 132,
+    "samples": 610375,
+    "expected_bytes": 322278000,
+    "object_bytes": 4470008,
+    "etag": "6574c31e328211834243d3396edc65eb"
+  },
+  {
+    "person": "sub-mit116",
+    "rate": 250,
+    "channels": 132,
+    "samples": 636474,
+    "expected_bytes": 336058272,
+    "object_bytes": 4848728,
+    "etag": "4f3cdcf90c2778c92e01eb13ffe3ef5f"
+  },
+  {
+    "person": "sub-mit117",
+    "rate": 250,
+    "channels": 132,
+    "samples": 622386,
+    "expected_bytes": 328619808,
+    "object_bytes": 328619808,
+    "etag": "f10828ab480826c4ca9efd4ee03626a9"
+  },
+  {
+    "person": "sub-mit121",
+    "rate": 250,
+    "channels": 132,
+    "samples": 499807,
+    "expected_bytes": 263898096,
+    "object_bytes": 263898096,
+    "etag": "6905fcf1304624ef8e2699b6592950d0"
+  },
+  {
+    "person": "sub-mit122",
+    "rate": 250,
+    "channels": 132,
+    "samples": 496671,
+    "expected_bytes": 262242288,
+    "object_bytes": 247987270,
+    "etag": "08884bbe987d8d55ba0ff34463bbe087"
+  },
+  {
+    "person": "sub-mit123",
+    "rate": 250,
+    "channels": 132,
+    "samples": 331280,
+    "expected_bytes": 174915840,
+    "object_bytes": 174915840,
+    "etag": "cc1a0e767f386bb92c76ccf11df9cca4"
+  },
+  {
+    "person": "sub-mitb2017007",
+    "rate": 250,
+    "channels": 132,
+    "samples": 391083,
+    "expected_bytes": 206491824,
+    "object_bytes": 206491824,
+    "etag": "702b5c7360d8942890e195bd7207a802"
+  }
+]

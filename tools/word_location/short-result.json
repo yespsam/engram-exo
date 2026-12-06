@@ -1,0 +1,195 @@
+{
+  "model_sha256": "eaada8db792e5384b3405189d2920b6cc33f95dd9383dca48ea0b2ae34fcdd4d",
+  "end_ms": 400,
+  "subjects": {
+    "4": {
+      "test_trials": 480,
+      "ledger_verified": 479,
+      "trigger_pairs": 478,
+      "matched": 478,
+      "cue_to_word_ms": [
+        2300.78125,
+        2301.7578125,
+        2301.7578125
+      ],
+      "max_interval_residual_ms": 46.9296875,
+      "old_location": 180,
+      "consistent": 179,
+      "matched_location": 179,
+      "matched_behavior": 0.7538077403245942,
+      "rt_at_least_400": 176,
+      "slow_before_artifacts": 176,
+      "kept_by_side": [
+        86,
+        88
+      ],
+      "behavior_hits": [
+        58,
+        73
+      ],
+      "hits": {
+        "cue": {
+          "scalp": [
+            51,
+            38
+          ],
+          "eye": [
+            52,
+            44
+          ]
+        },
+        "word": {
+          "scalp": [
+            49,
+            36
+          ],
+          "eye": [
+            36,
+            44
+          ]
+        }
+      },
+      "scores": {
+        "behavior": 0.7519820295983086,
+        "cue": {
+          "scalp": 0.5124207188160677,
+          "eye": 0.5523255813953488
+        },
+        "word": {
+          "scalp": 0.4894291754756871,
+          "eye": 0.4593023255813954
+        }
+      }
+    },
+    "5": {
+      "test_trials": 480,
+      "ledger_verified": 480,
+      "trigger_pairs": 479,
+      "matched": 479,
+      "cue_to_word_ms": [
+        2301.26953125,
+        2301.7578125,
+        2305.6640625
+      ],
+      "max_interval_residual_ms": 47.0625,
+      "old_location": 180,
+      "consistent": 180,
+      "matched_location": 179,
+      "matched_behavior": 0.7043071161048688,
+      "rt_at_least_400": 179,
+      "slow_before_artifacts": 179,
+      "kept_by_side": [
+        89,
+        88
+      ],
+      "behavior_hits": [
+        56,
+        68
+      ],
+      "hits": {
+        "cue": {
+          "scalp": [
+            60,
+            27
+          ],
+          "eye": [
+            54,
+            38
+          ]
+        },
+        "word": {
+          "scalp": [
+            39,
+            55
+          ],
+          "eye": [
+            41,
+            49
+          ]
+        }
+      },
+      "scores": {
+        "behavior": 0.70097037793667,
+        "cue": {
+          "scalp": 0.49048774259448413,
+          "eye": 0.5192798774259448
+        },
+        "word": {
+          "scalp": 0.5316011235955056,
+          "eye": 0.5087461695607762
+        }
+      }
+    },
+    "6": {
+      "test_trials": 480,
+      "ledger_verified": 480,
+      "trigger_pairs": 478,
+      "matched": 464,
+      "cue_to_word_ms": [
+        2301.26953125,
+        2301.7578125,
+        2304.19921875
+      ],
+      "max_interval_residual_ms": 51.44140625,
+      "old_location": 180,
+      "consistent": 180,
+      "matched_location": 173,
+      "matched_behavior": 0.6829056402031543,
+      "rt_at_least_400": 173,
+      "slow_before_artifacts": 173,
+      "kept_by_side": [
+        85,
+        83
+      ],
+      "behavior_hits": [
+        46,
+        68
+      ],
+      "hits": {
+        "cue": {
+          "scalp": [
+            31,
+            43
+          ],
+          "eye": [
+            40,
+            49
+          ]
+        },
+        "word": {
+          "scalp": [
+            47,
+            45
+          ],
+          "eye": [
+            55,
+            35
+          ]
+        }
+      },
+      "scores": {
+        "behavior": 0.680226789510985,
+        "cue": {
+          "scalp": 0.44138908575478386,
+          "eye": 0.530474840538625
+        },
+        "word": {
+          "scalp": 0.5475549255846917,
+          "eye": 0.5343727852586818
+        }
+      }
+    }
+  },
+  "eligible_people": 3,
+  "mean": {
+    "cue": {
+      "scalp": 0.4814325157217785,
+      "eye": 0.5340267664533063
+    },
+    "word": {
+      "scalp": 0.5228617415519615,
+      "eye": 0.5008070934669512
+    },
+    "behavior": 0.7110597323486546
+  }
+}

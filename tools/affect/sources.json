@@ -1,0 +1,281 @@
+{
+  "sub-mit003": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit003/beh/sub-mit003_task-Emotion_beh.tsv",
+      "size": 1412,
+      "etag": "6956e0fcc5be839295ee62709ac83f05",
+      "sha256": "197b714c4d14c46af228176b7813c1b740cabeb2189359b7f4a000c5d9189e53"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit003/eeg/sub-mit003_task-Emotion_eeg.fdt",
+      "size": 355919520,
+      "etag": "1229e807e33f0d3f42dc2781f8623fd0"
+    },
+    "set": {
+      "path": "ds003751/sub-mit003/eeg/sub-mit003_task-Emotion_eeg.set",
+      "size": 3184976,
+      "etag": "0c79151aa24d13de7bc42cb08a2a1223",
+      "sha256": "2332b51bcbc732dd552db63d7f9137651ef33cf94301c1660f52c90328c719a8"
+    },
+    "json": {
+      "path": "ds003751/sub-mit003/eeg/sub-mit003_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "e35875cff28fe9fa54c7be0ecb2bdaa9",
+      "sha256": "6eeda4d29022e8431276b2681282cac433bea98c0a618ec1256151c04ddedde6"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit003/eeg/sub-mit003_task-emotion_events.tsv",
+      "size": 7380,
+      "etag": "71647457ca903d4a185395be5b44a629",
+      "sha256": "60a90772fe74610f6ebe3fd6b7e44d760783df32b8219240f582fc3a4393b6ed"
+    }
+  },
+  "sub-mit004": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit004/beh/sub-mit004_task-Emotion_beh.tsv",
+      "size": 1822,
+      "etag": "6f27eb1411a49d43d6f3688278241d39",
+      "sha256": "cf27856fb321c25cbb7790eab262a654878865e1072d2ec7f50668705064e3a1"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit004/eeg/sub-mit004_task-Emotion_eeg.fdt",
+      "size": 227318256,
+      "etag": "62941046388d475714dbfbd0d726a6a7"
+    },
+    "set": {
+      "path": "ds003751/sub-mit004/eeg/sub-mit004_task-Emotion_eeg.set",
+      "size": 2212000,
+      "etag": "971d32ac41809fb4e7b141e49893d730",
+      "sha256": "37606c08cea08a7f24b1a6419959c45fe9449b95c33169da05d733eb4570897a"
+    },
+    "json": {
+      "path": "ds003751/sub-mit004/eeg/sub-mit004_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "b9322cfca30107d44a2f12dd25b83fae",
+      "sha256": "741134debda873be70a21a7d55fd40458913bd658497b33a77d84c546cbc98df"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit004/eeg/sub-mit004_task-emotion_events.tsv",
+      "size": 7469,
+      "etag": "3c3fd936050ac07aed1e89c9f47cb7b8",
+      "sha256": "c8bc24a84d7180cb8c1987a6a8edb6501ee2603369a95347a58c3691a7e8e5b9"
+    }
+  },
+  "sub-mit061": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit061/beh/sub-mit061_task-Emotion_beh.tsv",
+      "size": 1679,
+      "etag": "b90098f8d7de495d668a7a8852582737",
+      "sha256": "e871df2e1c18b8d47a96f83f36701bf3acfc8de04c76514e34bff10a89613ebb"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit061/eeg/sub-mit061_task-Emotion_eeg.fdt",
+      "size": 180498912,
+      "etag": "a7884ec98b3f1c7b07b56f47ace672d4"
+    },
+    "set": {
+      "path": "ds003751/sub-mit061/eeg/sub-mit061_task-Emotion_eeg.set",
+      "size": 1849856,
+      "etag": "523d1ab40e7b1bd715fb202215f3b267",
+      "sha256": "d0d43d21be0b83006ab8a8263f8a9a8b2cef19214c4282f2a86aaf537f45a832"
+    },
+    "json": {
+      "path": "ds003751/sub-mit061/eeg/sub-mit061_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "fa687223e3e6a15a45b886b68d82a0b4",
+      "sha256": "13ccff187f5ae901cdca8d389d4d7a685ea90c7dc0a31b200e45c3c34d8e74f0"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit061/eeg/sub-mit061_task-emotion_events.tsv",
+      "size": 7053,
+      "etag": "c3223d5428858725a8a3c9d00a21954a",
+      "sha256": "2aa398315d30d5f30c0909b9bb5e68ea6bb1decb5b3eab8f5600407a0473fb94"
+    }
+  },
+  "sub-mit076": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit076/beh/sub-mit076_task-Emotion_beh.tsv",
+      "size": 1605,
+      "etag": "fde8b49891674811c8d363e0bea1fbdd",
+      "sha256": "c682faa7e048c3573cbcb61d4f09c183ffa7c085bd9ae2ff90dc090d95928a3e"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit076/eeg/sub-mit076_task-Emotion_eeg.fdt",
+      "size": 256348224,
+      "etag": "627937c738cf11aa6a7160b4ca271cb5"
+    },
+    "set": {
+      "path": "ds003751/sub-mit076/eeg/sub-mit076_task-Emotion_eeg.set",
+      "size": 2418592,
+      "etag": "5f95063c514ad8497171d4146da92ae0",
+      "sha256": "a69d9d5a44a2b9e349764a2d8af75b183180a51eac2c0bf554fe5f06d6929313"
+    },
+    "json": {
+      "path": "ds003751/sub-mit076/eeg/sub-mit076_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "b9ae71393a6f3715ad705e40aa86255e",
+      "sha256": "a040f3d62aa442ad191b41f47d83a44ccca93c9d228ab92c71af4e7f4a02b4af"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit076/eeg/sub-mit076_task-emotion_events.tsv",
+      "size": 6709,
+      "etag": "5df46b8658edaf1e292e5769a978a737",
+      "sha256": "078b4529de75a0dbf54ac39456baaf4ce2f70ba20d25dfbf087fcbb3c5f0f6e4"
+    }
+  },
+  "sub-mit108": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit108/beh/sub-mit108_task-Emotion_beh.tsv",
+      "size": 1707,
+      "etag": "d2d257ece7c8e19831c744a7e1318b1d",
+      "sha256": "e6fbd8e6ac283c21939f5f20834e38753ebf3c1a0e7c119b82ba91b9a6c8c382"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit108/eeg/sub-mit108_task-Emotion_eeg.fdt",
+      "size": 193947600,
+      "etag": "d0d6f455547673f1383630d54fb5112a"
+    },
+    "set": {
+      "path": "ds003751/sub-mit108/eeg/sub-mit108_task-Emotion_eeg.set",
+      "size": 1941504,
+      "etag": "c420e9631cebacca67f3fcbbcbf8125b",
+      "sha256": "e6443c9cf19d10f095ac219261dd0479abe562694c122640863624d4edf79032"
+    },
+    "json": {
+      "path": "ds003751/sub-mit108/eeg/sub-mit108_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "1f2dca60285a50e5e3b1a57dcf765b53",
+      "sha256": "e8146b5514445c3df4db55f4a3d39612f21c4b42fe3f649bdbf5ee5d50f31ad4"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit108/eeg/sub-mit108_task-emotion_events.tsv",
+      "size": 6511,
+      "etag": "d11229285f45f6aa9a265996855c7df3",
+      "sha256": "f1d89c5bd15d0aefc83c2c4ea23a995dfa4208f284a66e1918b3044f608122f8"
+    }
+  },
+  "sub-mit117": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit117/beh/sub-mit117_task-Emotion_beh.tsv",
+      "size": 2202,
+      "etag": "81423cdfdb7785b03851bb9936ccbc34",
+      "sha256": "de1ee88c7388be5e3fc5fbfb8da8573fa18c844b3100b179997923c8983da6c3"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit117/eeg/sub-mit117_task-Emotion_eeg.fdt",
+      "size": 328619808,
+      "etag": "f10828ab480826c4ca9efd4ee03626a9"
+    },
+    "set": {
+      "path": "ds003751/sub-mit117/eeg/sub-mit117_task-Emotion_eeg.set",
+      "size": 2990264,
+      "etag": "fde4b213c10f1c448eecf23c16546948",
+      "sha256": "9fd026f16223389a7ca2f8f946ac6c0df13c3f31758ce7f947ef4009e24f1349"
+    },
+    "json": {
+      "path": "ds003751/sub-mit117/eeg/sub-mit117_task-emotion_eeg.json",
+      "size": 648,
+      "etag": "eed58b05a1e41ea558411e1563311361",
+      "sha256": "975127f6afcf29d5c719f16869e40fd6232ad25b3d4a7f7bd136e0e85f364882"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit117/eeg/sub-mit117_task-emotion_events.tsv",
+      "size": 8029,
+      "etag": "e3fc0f97050b9f2bba31d5a50771db8a",
+      "sha256": "0ecea6e3bab024a1c03c2e35f54b86befb0338cc19957d726a69933c9605502a"
+    }
+  },
+  "sub-mit121": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit121/beh/sub-mit121_task-Emotion_beh.tsv",
+      "size": 2404,
+      "etag": "0430b3f6b84c6703c7ef8ee9040e6246",
+      "sha256": "379412141ba121644ef5302665d76583ca0aa3977f35ce37b49c276d62b626c7"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit121/eeg/sub-mit121_task-Emotion_eeg.fdt",
+      "size": 263898096,
+      "etag": "6905fcf1304624ef8e2699b6592950d0"
+    },
+    "set": {
+      "path": "ds003751/sub-mit121/eeg/sub-mit121_task-Emotion_eeg.set",
+      "size": 2496456,
+      "etag": "18f6b7b13c514d136891a961480b748e",
+      "sha256": "d5b5d8a7c01722cecb52787a476663cd90e826bfdf3a458fd49341e6d187578c"
+    },
+    "json": {
+      "path": "ds003751/sub-mit121/eeg/sub-mit121_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "ea44befcf442e8d32f653cc991e65455",
+      "sha256": "136f300fd5fbd926d03a037df2debc8c48d619845e5804f881a6becca52c9f3f"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit121/eeg/sub-mit121_task-emotion_events.tsv",
+      "size": 7917,
+      "etag": "266ef33150fb594e5f8d359950c8b559",
+      "sha256": "9e62dcfca1ea4a4b491b2f7f74f749ecd91d199a27bc225e137f8f201e91ceb9"
+    }
+  },
+  "sub-mit123": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mit123/beh/sub-mit123_task-Emotion_beh.tsv",
+      "size": 1925,
+      "etag": "e6560898def2bcfcfc8b71d2521e5fb9",
+      "sha256": "4505dca398445e9490ba29db9be25411eb2476363e142dc91c3ca4686907bf3f"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mit123/eeg/sub-mit123_task-Emotion_eeg.fdt",
+      "size": 174915840,
+      "etag": "cc1a0e767f386bb92c76ccf11df9cca4"
+    },
+    "set": {
+      "path": "ds003751/sub-mit123/eeg/sub-mit123_task-Emotion_eeg.set",
+      "size": 1812120,
+      "etag": "51a554cf4373422780483ba36a6a9cc9",
+      "sha256": "d1312ee1980c4789adf4a02fb3615aa98db594158300328eb04d2ad9a4c4cf61"
+    },
+    "json": {
+      "path": "ds003751/sub-mit123/eeg/sub-mit123_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "73b5671719b0855ca3086a1c98fd27ba",
+      "sha256": "e4f699293bd0768004a12de89c0b92a0aaa84a7dcf25e19a9040e24eda38ea85"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mit123/eeg/sub-mit123_task-emotion_events.tsv",
+      "size": 7276,
+      "etag": "90b606af1cfb85ab9875d746c99c9ee3",
+      "sha256": "ed492a60bb9f1f7485a2d4c6475d44334aac63599336c5fa65e4bfda4a0df7a7"
+    }
+  },
+  "sub-mitb2017007": {
+    "tsv_beh": {
+      "path": "ds003751/sub-mitb2017007/beh/sub-mitb2017007_task-Emotion_beh.tsv",
+      "size": 1585,
+      "etag": "af88ee90ed8abf86bb471440fdb5ae49",
+      "sha256": "89e5bc0b7508a0d29ab69d4db38f32962ee0af38faadfd6c5b346967a8628bb9"
+    },
+    "fdt": {
+      "path": "ds003751/sub-mitb2017007/eeg/sub-mitb2017007_task-Emotion_eeg.fdt",
+      "size": 206491824,
+      "etag": "702b5c7360d8942890e195bd7207a802"
+    },
+    "set": {
+      "path": "ds003751/sub-mitb2017007/eeg/sub-mitb2017007_task-Emotion_eeg.set",
+      "size": 2050208,
+      "etag": "34be14aeb95cae8048c4cd9c3c0cebb4",
+      "sha256": "9b909aa163b0984e7e634055a9fec407aabbc12cad561ce80266bd772db8db63"
+    },
+    "json": {
+      "path": "ds003751/sub-mitb2017007/eeg/sub-mitb2017007_task-emotion_eeg.json",
+      "size": 650,
+      "etag": "fc84df945f2657badc5f1b98d18c6619",
+      "sha256": "e7a9e432c3521e74a3160649c97ca0ddbadf29298c4d171476dae3c8c2e12e01"
+    },
+    "tsv": {
+      "path": "ds003751/sub-mitb2017007/eeg/sub-mitb2017007_task-emotion_events.tsv",
+      "size": 7175,
+      "etag": "ee3e75c0a1c44795ed5930ef61eb36f9",
+      "sha256": "f743a8745798d3bcab0c9bc1d25fef096917142347420cec800a5b3ffec7dbfa"
+    }
+  }
+}
