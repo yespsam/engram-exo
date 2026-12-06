@@ -85,23 +85,11 @@ def evaluate(y, pred, ids, tasks):
                 permutation_p=(1 + sum(v >= observed - 1e-12 for v in null)) / 1001)
 
 
-def run(snapshot, cache, gaze_dir, *, hold_out_objects=False):
+def participant_signals(snapshot, cache):
+    """Yield verified, stimulus-aligned windows in the original target order."""
     check_snapshot(snapshot)
-    sensors = {"scalp": [], "ocular_fp2": []}
-    if gaze_dir:
-        sensors["gaze"] = []
-    subjects, tasks, labels, objects = [], [], [], []
-    catalog = None
-    gaze_matched, prompt_delays = [], []
-    matched_rows = 0
-    total_raw = total_zip = aligned = count_targets = 0
     for sub, source in json.loads(LOCK.read_text()).items():
         names, trials, _ = inputs(snapshot, cache, sub)
-        if hold_out_objects:
-            current_catalog = target_catalog(trials)
-            if catalog is not None and catalog != current_catalog:
-                raise ValueError("Participants have different object catalogs")
-            catalog = current_catalog
         archive = cache / f"{sub}.zip"
         data = read_archive(archive, trials)
         if digest(data) != source["epoch_sha256"]:
@@ -111,6 +99,24 @@ def run(snapshot, cache, gaze_dir, *, hold_out_objects=False):
         ocular = potentials(raw, [names.index("Fp2")])
         if not np.isfinite(scalp).all() or not np.isfinite(ocular).all():
             raise ValueError("Unexpected non-finite EEG")
+        yield sub, trials, scalp, ocular, len(data), archive.stat().st_size
+
+
+def run(snapshot, cache, gaze_dir, *, hold_out_objects=False):
+    sensors = {"scalp": [], "ocular_fp2": []}
+    if gaze_dir:
+        sensors["gaze"] = []
+    subjects, tasks, labels, objects = [], [], [], []
+    catalog = None
+    gaze_matched, prompt_delays = [], []
+    matched_rows = 0
+    total_raw = total_zip = aligned = count_targets = 0
+    for sub, trials, scalp, ocular, raw_size, archive_size in participant_signals(snapshot, cache):
+        if hold_out_objects:
+            current_catalog = target_catalog(trials)
+            if catalog is not None and catalog != current_catalog:
+                raise ValueError("Participants have different object catalogs")
+            catalog = current_catalog
         mask = np.array([r["rk_judg"] in ("Know", "Remember") for _, r in trials])
         sensors["scalp"].extend(scalp[mask])
         sensors["ocular_fp2"].extend(ocular[mask])
@@ -131,8 +137,8 @@ def run(snapshot, cache, gaze_dir, *, hold_out_objects=False):
                     objects.append(row["obj"])
         aligned += 300
         count_targets += len(trials)
-        total_raw += len(data)
-        total_zip += archive.stat().st_size
+        total_raw += raw_size
+        total_zip += archive_size
     y, ids, task = np.array(labels), np.array(subjects), np.array(tasks)
     dev = ids <= 20
     fit, held = dev, ~dev

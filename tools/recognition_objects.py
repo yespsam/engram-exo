@@ -53,7 +53,14 @@ def split(ids, objects, catalog):
     return train, test, info
 
 
-def crossed_interval(y, predictions, ids, objects, catalog, test_objects, draws=10000):
+def crossed_interval(y, predictions, ids, objects, catalog, test_objects, draws=10000,
+                     *, baseline_predictions=None):
+    """Bootstrap macro balanced accuracy, or its paired change versus a baseline."""
+    trial_scores = (predictions == y).astype(int)
+    if baseline_predictions is not None:
+        if np.shape(baseline_predictions) != y.shape:
+            raise ValueError("One baseline prediction is required per test trial")
+        trial_scores -= (baseline_predictions == y).astype(int)
     people, rows = np.unique(ids, return_inverse=True)
     column = {item: i for i, item in enumerate(test_objects)}
     cols = np.array([column[item] for item in objects])
@@ -74,7 +81,7 @@ def crossed_interval(y, predictions, ids, objects, catalog, test_objects, draws=
         hits = np.zeros_like(present)
         mask = y == cls
         present[rows[mask], cols[mask]] = 1
-        hits[rows[mask], cols[mask]] = predictions[mask] == cls
+        hits[rows[mask], cols[mask]] = trial_scores[mask]
         denominators = item_weights @ present.T
         numerators = item_weights @ hits.T
         have_class = denominators > 0

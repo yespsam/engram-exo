@@ -1,0 +1,609 @@
+{
+  "dataset": "ds005189 1.0.2",
+  "class_order": [
+    "Know",
+    "Remember"
+  ],
+  "split": {
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "test_subjects": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "train_objects": [
+      "Aquarium",
+      "Basketball",
+      "Bread",
+      "Buns",
+      "CD",
+      "Cactus",
+      "Calculator",
+      "Calendar",
+      "Camera",
+      "Candy bar",
+      "Cereal",
+      "Cheese grater",
+      "Cigarettes",
+      "Clothes hanger",
+      "Comb",
+      "Computer screen",
+      "Corkscrew",
+      "Drinking bottle",
+      "Flowers",
+      "Globe",
+      "Hole puncher",
+      "Horseshoe",
+      "Kitchen herbs",
+      "Lamp",
+      "Laptop",
+      "Laundry basket",
+      "Loudspeaker",
+      "Manicure set",
+      "Mug",
+      "Pan",
+      "Paper racks",
+      "Pepper mill",
+      "Pills",
+      "Pizza leftovers",
+      "Poster",
+      "Pot plant",
+      "Razor",
+      "Sandwich",
+      "Scissors",
+      "Shampoo",
+      "Soup",
+      "Spatula",
+      "Sunglasses",
+      "Tablet computer",
+      "Television",
+      "Toilet brush",
+      "Toilet paper",
+      "Toothpaste",
+      "Towel stack",
+      "Trophy"
+    ],
+    "test_objects": [
+      "Alarm clock",
+      "Baby bottles",
+      "Baseball bat",
+      "Books",
+      "Broom",
+      "Candle",
+      "Coffee maker",
+      "Curling iron",
+      "Dartboard",
+      "Deodorant spray",
+      "Dish rack",
+      "Donuts",
+      "Dustpan",
+      "Encyclopedia",
+      "Fan",
+      "Football",
+      "Hair dryer",
+      "Hairbrush",
+      "Hand fan",
+      "Handbag",
+      "Headphones",
+      "Keyboard",
+      "Lipstick",
+      "Microwave",
+      "Multi socket",
+      "Nachos",
+      "Newspaper",
+      "Painting",
+      "Paper towels",
+      "Parcel",
+      "Pillow",
+      "Plunger",
+      "Pots",
+      "Printer",
+      "Radio",
+      "Record player",
+      "Remote control",
+      "Rubber duck",
+      "Ruler",
+      "Slippers",
+      "Soap bar",
+      "Soap dispenser",
+      "Sponge",
+      "Tape dispenser",
+      "Telephone",
+      "Toothbrushes",
+      "Travel mug",
+      "Turkey",
+      "Vases",
+      "Wall clock"
+    ],
+    "unused_trials": {
+      "dev_people_held_objects": 874,
+      "test_people_training_objects": 417
+    },
+    "catalog": {
+      "Bathroom A": {
+        "train": [
+          "Shampoo",
+          "Comb",
+          "Toothpaste",
+          "Toilet paper",
+          "Toilet brush"
+        ],
+        "test": [
+          "Soap bar",
+          "Slippers",
+          "Hair dryer",
+          "Rubber duck",
+          "Toothbrushes"
+        ]
+      },
+      "Bathroom B": {
+        "train": [
+          "Pills",
+          "Laundry basket",
+          "Manicure set",
+          "Razor",
+          "Towel stack"
+        ],
+        "test": [
+          "Soap dispenser",
+          "Hairbrush",
+          "Plunger",
+          "Curling iron",
+          "Deodorant spray"
+        ]
+      },
+      "Bedroom A": {
+        "train": [
+          "Poster",
+          "Clothes hanger",
+          "Lamp",
+          "Basketball",
+          "Sunglasses"
+        ],
+        "test": [
+          "Pillow",
+          "Lipstick",
+          "Handbag",
+          "Hand fan",
+          "Alarm clock"
+        ]
+      },
+      "Bedroom B": {
+        "train": [
+          "Horseshoe",
+          "Drinking bottle",
+          "Cereal",
+          "Trophy",
+          "Camera"
+        ],
+        "test": [
+          "Headphones",
+          "Dustpan",
+          "Baseball bat",
+          "Dartboard",
+          "Football"
+        ]
+      },
+      "Kitchen A": {
+        "train": [
+          "Spatula",
+          "Bread",
+          "Cheese grater",
+          "Pizza leftovers",
+          "Pan"
+        ],
+        "test": [
+          "Paper towels",
+          "Dish rack",
+          "Travel mug",
+          "Baby bottles",
+          "Sponge"
+        ]
+      },
+      "Kitchen B": {
+        "train": [
+          "Soup",
+          "Corkscrew",
+          "Pepper mill",
+          "Buns",
+          "Kitchen herbs"
+        ],
+        "test": [
+          "Coffee maker",
+          "Microwave",
+          "Turkey",
+          "Pots",
+          "Broom"
+        ]
+      },
+      "Living room A": {
+        "train": [
+          "Pot plant",
+          "Television",
+          "Aquarium",
+          "Loudspeaker",
+          "Tablet computer"
+        ],
+        "test": [
+          "Fan",
+          "Nachos",
+          "Books",
+          "Remote control",
+          "Vases"
+        ]
+      },
+      "Living room B": {
+        "train": [
+          "Flowers",
+          "Laptop",
+          "Cactus",
+          "Cigarettes",
+          "Mug"
+        ],
+        "test": [
+          "Radio",
+          "Record player",
+          "Candle",
+          "Wall clock",
+          "Painting"
+        ]
+      },
+      "Office A": {
+        "train": [
+          "Calculator",
+          "Hole puncher",
+          "Calendar",
+          "Scissors",
+          "Candy bar"
+        ],
+        "test": [
+          "Newspaper",
+          "Telephone",
+          "Donuts",
+          "Tape dispenser",
+          "Encyclopedia"
+        ]
+      },
+      "Office B": {
+        "train": [
+          "Paper racks",
+          "Sandwich",
+          "Computer screen",
+          "Globe",
+          "CD"
+        ],
+        "test": [
+          "Ruler",
+          "Printer",
+          "Parcel",
+          "Multi socket",
+          "Keyboard"
+        ]
+      }
+    }
+  },
+  "train_counts": [
+    202,
+    690
+  ],
+  "test_counts": [
+    107,
+    319
+  ],
+  "comparison": {
+    "baseline_balanced_accuracy": 0.5761884562999096,
+    "combined_balanced_accuracy": 0.5655435839850007,
+    "baseline_macro_recall": [
+      0.8531746031746031,
+      0.29920230942521575
+    ],
+    "combined_macro_recall": [
+      0.6265476190476191,
+      0.5045395489223825
+    ],
+    "delta": -0.01064487231490871,
+    "participant_paired_95": [
+      -0.08123955155183885,
+      0.06646511664858439
+    ],
+    "crossed_paired": {
+      "percentile_95": [
+        -0.15121899968595304,
+        0.12699177245752538
+      ],
+      "draws": 10000,
+      "usable_draws": 10000,
+      "skipped_person_occurrences": 2128
+    },
+    "transitions": {
+      "both_correct": 117,
+      "both_wrong": 116,
+      "corrected": 113,
+      "lost": 80
+    },
+    "transitions_by_class": {
+      "Know": {
+        "both_correct": 49,
+        "both_wrong": 6,
+        "corrected": 17,
+        "lost": 35
+      },
+      "Remember": {
+        "both_correct": 68,
+        "both_wrong": 110,
+        "corrected": 96,
+        "lost": 45
+      }
+    },
+    "subjects": [
+      {
+        "subject": 21,
+        "baseline_matrix": [
+          [
+            7,
+            0
+          ],
+          [
+            26,
+            15
+          ]
+        ],
+        "combined_matrix": [
+          [
+            4,
+            3
+          ],
+          [
+            13,
+            28
+          ]
+        ],
+        "delta": -0.05574912891986061
+      },
+      {
+        "subject": 22,
+        "baseline_matrix": [
+          [
+            3,
+            3
+          ],
+          [
+            12,
+            24
+          ]
+        ],
+        "combined_matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            25,
+            11
+          ]
+        ],
+        "delta": -0.09722222222222215
+      },
+      {
+        "subject": 23,
+        "baseline_matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            26,
+            5
+          ]
+        ],
+        "combined_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            11,
+            20
+          ]
+        ],
+        "delta": 0.14193548387096777
+      },
+      {
+        "subject": 24,
+        "baseline_matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            22,
+            17
+          ]
+        ],
+        "combined_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            17,
+            22
+          ]
+        ],
+        "delta": -0.03589743589743588
+      },
+      {
+        "subject": 25,
+        "baseline_matrix": [
+          [
+            5,
+            3
+          ],
+          [
+            22,
+            11
+          ]
+        ],
+        "combined_matrix": [
+          [
+            5,
+            3
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "delta": 0.015151515151515194
+      },
+      {
+        "subject": 26,
+        "baseline_matrix": [
+          [
+            8,
+            1
+          ],
+          [
+            26,
+            7
+          ]
+        ],
+        "combined_matrix": [
+          [
+            3,
+            6
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "delta": -0.202020202020202
+      },
+      {
+        "subject": 27,
+        "baseline_matrix": [
+          [
+            15,
+            0
+          ],
+          [
+            21,
+            0
+          ]
+        ],
+        "combined_matrix": [
+          [
+            9,
+            6
+          ],
+          [
+            11,
+            10
+          ]
+        ],
+        "delta": 0.03809523809523807
+      },
+      {
+        "subject": 28,
+        "baseline_matrix": [
+          [
+            27,
+            15
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "combined_matrix": [
+          [
+            26,
+            16
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "delta": 0.23809523809523808
+      },
+      {
+        "subject": 29,
+        "baseline_matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            24,
+            19
+          ]
+        ],
+        "combined_matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            11,
+            32
+          ]
+        ],
+        "delta": -0.09883720930232553
+      },
+      {
+        "subject": 30,
+        "baseline_matrix": [
+          [
+            7,
+            1
+          ],
+          [
+            25,
+            15
+          ]
+        ],
+        "combined_matrix": [
+          [
+            6,
+            2
+          ],
+          [
+            24,
+            16
+          ]
+        ],
+        "delta": -0.050000000000000044
+      }
+    ]
+  }
+}

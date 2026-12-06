@@ -88,3 +88,38 @@ class ObjectHoldoutTests(unittest.TestCase):
         self.assertGreater(result["skipped_person_occurrences"], 0)
         with self.assertRaisesRegex(ValueError, "Repeated"):
             crossed_interval(y, y, ids, np.array(["a", "a", "a", "b"]), catalog, list(catalog))
+
+
+@unittest.skipIf(np is None, "install research requirements for the paired comparison")
+class OcularIncrementTests(unittest.TestCase):
+    def test_balanced_gain_and_raw_transition_counts_have_different_weights(self):
+        from tools.ocular_increment import paired_scores
+
+        y = np.array([0, 0, 0, 1, 0, 1, 1, 1])
+        base = np.array([1, 1, 0, 1, 0, 1, 1, 1])
+        combined = np.array([0, 0, 0, 0, 0, 1, 1, 1])
+        ids = np.repeat([21, 22], 4)
+        items = np.tile(list("abcd"), 2)
+        catalog = dict.fromkeys("abcd", "room")
+        result = paired_scores(y, base, combined, ids, items, catalog, list(catalog))
+        self.assertEqual(result["transitions"], dict(corrected=2, lost=1, both_correct=5, both_wrong=0))
+        self.assertEqual(result["transitions_by_class"]["Know"]["corrected"], 2)
+        self.assertEqual(result["transitions_by_class"]["Remember"]["lost"], 1)
+        self.assertAlmostEqual(result["delta"], -1 / 12)
+
+    def test_paired_interval_shares_draws_and_changes_sign_on_swap(self):
+        from tools.recognition_objects import crossed_interval
+
+        y = np.tile([0, 1, 0, 1], 2)
+        ids = np.repeat([21, 22], 4)
+        items = np.tile(list("abcd"), 2)
+        catalog = dict.fromkeys("abcd", "room")
+        base = np.array([1, 1, 0, 1, 1, 0, 0, 1])
+        combined = np.array([0, 1, 0, 0, 0, 0, 0, 1])
+
+        def interval(first, second):
+            return crossed_interval(y, first, ids, items, catalog, list(catalog), draws=2000,
+                                    baseline_predictions=second)["percentile_95"]
+
+        self.assertEqual(interval(base, base), [0, 0])
+        np.testing.assert_allclose(interval(combined, base), -np.array(interval(base, combined))[::-1])
