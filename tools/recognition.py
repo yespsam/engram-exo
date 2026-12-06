@@ -21,7 +21,7 @@ def potentials(raw, columns):
                             for start, end in WINDOWS])
 
 
-def fit_ridge(x, y):
+def fit_ridge(x, y, *, penalty=1.0):
     # Only development participants contribute preprocessing values or coefficients.
     med = np.nanmedian(x, axis=0)
     med = np.where(np.isfinite(med), med, 0)
@@ -32,7 +32,7 @@ def fit_ridge(x, y):
     weight = len(y) / (2 * np.bincount(y)[y])
     center = np.average(x, axis=0, weights=weight)
     design = x - center
-    gram = np.einsum("ij,ik,i->jk", design, design, weight) + np.eye(x.shape[1])
+    gram = np.einsum("ij,ik,i->jk", design, design, weight) + penalty * np.eye(x.shape[1])
     rhs = np.sum(design * (weight * (2 * y - 1))[:, None], axis=0)
     coef = np.linalg.solve(gram, rhs)
     return dict(median=med, mean=mean, scale=scale, center=center, coef=coef)
