@@ -31,3 +31,7 @@ source-task:
 source-demo: build/exo-robot
 	$(PYTHON) -m source_memory demo build/source-demo
 	build/exo-robot build/source-demo/evaluation.nor
+
+.PHONY: optical-demo
+optical-demo:
+	$(PYTHON) -m source_memory.optical demo build/optical-demo

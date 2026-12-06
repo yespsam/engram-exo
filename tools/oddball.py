@@ -73,14 +73,21 @@ def convert(eeg, annotations, run):
     return Recording(1, f"ds003061:s001:r{run}:Pz-CAR64", rate, samples, events)
 
 
-def transfer(calibration, held_out):
+def fixed_threshold(calibration):
     train, _ = epoch_features(calibration)
-    test, _ = epoch_features(held_out)
-    if not all(train.values()) or not all(test.values()):
-        raise ValueError("both stimulus classes must have accepted trials in both runs")
+    if not all(train.values()):
+        raise ValueError("both stimulus classes must have accepted calibration trials")
     center1, center2 = mean(train[1]), mean(train[2])
     threshold = (center1 + center2) / 2
     direction = 1 if center1 >= center2 else -1
+    return threshold, direction
+
+
+def transfer(calibration, held_out):
+    threshold, direction = fixed_threshold(calibration)
+    test, _ = epoch_features(held_out)
+    if not all(test.values()):
+        raise ValueError("both stimulus classes must have accepted test trials")
     def is_target(x):
         return direction * (x-threshold) >= 0
     tp = sum(is_target(x) for x in test[1])

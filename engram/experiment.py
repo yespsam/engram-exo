@@ -41,23 +41,32 @@ def from_csv(stream, rate, label, source):
     return Recording(source, label, rate, samples, events)
 
 
-def epoch_features(record):
+def trial_features(record, shift_samples=0):
     # Discrete offsets in half-open time windows at the declared sample rate.
     fs = record.rate
     baseline_start = math.ceil(-.2 * fs)
     start, end = math.ceil(.3 * fs), math.ceil(.6 * fs)
-    bins = {cue: [] for cue in CUES}
-    excluded = {"edge": 0, "peak_to_peak_gt_150uv": 0}
     for index, cue in record.events:
+        index += shift_samples
         if index + baseline_start < 0 or index + end > len(record.samples):
-            excluded["edge"] += 1
+            yield cue, None, "edge"
             continue
         epoch = record.samples[index+baseline_start:index+end]
         if max(epoch) - min(epoch) > 150:
-            excluded["peak_to_peak_gt_150uv"] += 1
+            yield cue, None, "peak_to_peak_gt_150uv"
             continue
         baseline = mean(record.samples[index+baseline_start:index])
-        bins[cue].append(mean(record.samples[index+start:index+end]) - baseline)
+        yield cue, mean(record.samples[index+start:index+end]) - baseline, None
+
+
+def epoch_features(record):
+    bins = {cue: [] for cue in CUES}
+    excluded = {"edge": 0, "peak_to_peak_gt_150uv": 0}
+    for cue, value, reason in trial_features(record):
+        if reason:
+            excluded[reason] += 1
+        else:
+            bins[cue].append(value)
     return bins, excluded
 
 

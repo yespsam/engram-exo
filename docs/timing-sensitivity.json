@@ -1,0 +1,58 @@
+{
+  "dataset": "10.18112/openneuro.ds003061.v1.1.2",
+  "participant": "sub-001",
+  "calibration_run": 1,
+  "test_run": 2,
+  "perturbation": "artificial event-index shift on recorded auditory EEG",
+  "rate_hz": 256,
+  "threshold_uv": 3.637894,
+  "targets": 110,
+  "ordinary": 526,
+  "excluded_from_common_set": 2,
+  "scenarios": [
+    {
+      "shift_samples": -4,
+      "shift_ms": -15.625,
+      "changed_vs_zero": 21,
+      "tp": 72,
+      "tn": 359,
+      "balanced_accuracy": 0.668527
+    },
+    {
+      "shift_samples": -1,
+      "shift_ms": -3.90625,
+      "changed_vs_zero": 8,
+      "tp": 72,
+      "tn": 358,
+      "balanced_accuracy": 0.667577
+    },
+    {
+      "shift_samples": 0,
+      "shift_ms": 0.0,
+      "changed_vs_zero": 0,
+      "tp": 72,
+      "tn": 354,
+      "balanced_accuracy": 0.663775
+    },
+    {
+      "shift_samples": 1,
+      "shift_ms": 3.90625,
+      "changed_vs_zero": 2,
+      "tp": 73,
+      "tn": 353,
+      "balanced_accuracy": 0.66737
+    },
+    {
+      "shift_samples": 4,
+      "shift_ms": 15.625,
+      "changed_vs_zero": 24,
+      "tp": 75,
+      "tn": 351,
+      "balanced_accuracy": 0.674559
+    }
+  ],
+  "input_sha256": [
+    "0fbb8f6c5a1582c3aed1060833251918ae67cdfcc9bcc2141783a6ae3f71c801",
+    "3acfdc8fcab8c7e69c84f70a449db62459d8921f90c8a48229fe1d7a626cdf2b"
+  ]
+}

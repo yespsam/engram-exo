@@ -5,7 +5,7 @@
 <meta name="color-scheme" content="dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>ENGRAM//EXO · 来源记忆实验</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="task.js"></script>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="task.js"></script><script defer src="optical.js"></script>
 </head><body>
 <header><strong>ENGRAM<span>//</span>EXO</strong><span class="lab">来源记忆实验</span></header>
 <main>
@@ -20,7 +20,19 @@
     <p class="note">同一参与者的两场沿用相同配对码和配对组。页面只负责呈现和记录作答；采集脑电需要独立设备。</p>
     <button class="primary" type="submit">准备本场实验 →</button>
   </form>
+  <p><a href="?bench=optical">打开光敏同步校准台 →</a></p>
 </section>
+<section id="syncSetup" hidden>
+  <div class="rule"></div><h1>光敏同步校准</h1>
+  <p>将参考探头放在右下角，另一只探头放在要测的位置。两路信号须由同一设备同时采样。本页可独立预演。</p>
+  <label>探头位置<select id="probeSite"><option value="cue">回想词位置</option><option value="choices">作答按钮位置</option></select></label>
+  <label>台架代号<input id="rig" value="bench-01" maxlength="48" autocomplete="off"></label>
+  <p id="benchId" class="mono"></p>
+  <button id="prepareSync" class="primary">定位探头 →</button>
+  <p><a href="./">返回来源记忆实验</a></p>
+</section>
+<section id="syncDone" hidden><div class="rule"></div><h1>呈现已结束</h1>
+<p id="syncSummary"></p><button id="syncDownload" class="primary">下载呈现日志</button> <button id="syncAgain">准备下一轮</button></section>
 <section id="ready" hidden><div class="rule"></div><h1>开始前</h1>
 <p>保持页面在前台。记忆阶段无需按键，回想阶段可选择房间或「不记得」。切换标签页会中止本场。</p>
 <p id="identifier" class="mono"></p>

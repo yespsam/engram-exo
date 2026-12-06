@@ -6,7 +6,6 @@ const words = {
 };
 const roomName = {A:"阅览室", B:"温室"};
 const $ = id => document.getElementById(id);
-const sections = ["setup","ready","stage","complete","stopped"];
 let run;
 let running = false;
 let timer, frame;
@@ -30,7 +29,7 @@ function shuffle(items) {
 }
 
 function screen(id) {
-  for (const name of sections) $(name).hidden = name !== id;
+  for (const section of document.querySelectorAll("main > section")) section.hidden = section.id !== id;
 }
 
 function download(name, value) {

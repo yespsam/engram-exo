@@ -39,3 +39,19 @@ button.primary { background: #a6edd6; color: #0b2721; border-color: transparent;
   #box { padding: 12px 4px; }
   #choices button { padding: 8px; }
 }
+a { color: #a6edd6; text-underline-offset: 4px; }
+#stage[data-probe="cue"] #cue, #stage[data-probe="choices"] #choices { position: relative; }
+#stage[data-probe="cue"] #cue::after, #stage[data-probe="choices"] #choices::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 46px;
+  height: 46px;
+  transform: translate(-50%, -50%);
+  background: black;
+}
+#stage[data-probe].pulse #cue::after, #stage[data-probe].pulse #choices::after { background: white; }
+#stage[data-probe].locate #cue::after, #stage[data-probe].locate #choices::after,
+#optical.locate { outline: 2px solid #a6edd6; }
+.sync-controls { position: fixed; bottom: 8px; left: 8px; z-index: 2; margin: 0; }
