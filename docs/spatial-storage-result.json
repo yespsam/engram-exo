@@ -1,0 +1,249 @@
+{
+  "dataset": "Sutterer et al. 2019, experiment 1, day 2",
+  "test_people": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "train_trials": 887,
+  "test_trials": 459,
+  "reference_samples": 734400,
+  "reference_sample_bytes": 5875200,
+  "reference": {
+    "macro_balanced_accuracy": 0.5525084008282827,
+    "macro_recall": [
+      0.47979277387489944,
+      0.625224027781666
+    ],
+    "pooled_confusion": [
+      [
+        107,
+        116
+      ],
+      [
+        91,
+        145
+      ]
+    ],
+    "subjects": [
+      {
+        "subject": 26,
+        "matrix": [
+          [
+            12,
+            14
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        "recall": [
+          0.46153846153846156,
+          0.6666666666666666
+        ],
+        "balanced_accuracy": 0.5641025641025641
+      },
+      {
+        "subject": 27,
+        "matrix": [
+          [
+            17,
+            6
+          ],
+          [
+            19,
+            15
+          ]
+        ],
+        "recall": [
+          0.7391304347826086,
+          0.4411764705882353
+        ],
+        "balanced_accuracy": 0.590153452685422
+      },
+      {
+        "subject": 28,
+        "matrix": [
+          [
+            13,
+            15
+          ],
+          [
+            12,
+            11
+          ]
+        ],
+        "recall": [
+          0.4642857142857143,
+          0.4782608695652174
+        ],
+        "balanced_accuracy": 0.47127329192546585
+      },
+      {
+        "subject": 29,
+        "matrix": [
+          [
+            13,
+            10
+          ],
+          [
+            18,
+            9
+          ]
+        ],
+        "recall": [
+          0.5652173913043478,
+          0.3333333333333333
+        ],
+        "balanced_accuracy": 0.4492753623188406
+      },
+      {
+        "subject": 30,
+        "matrix": [
+          [
+            13,
+            14
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        "recall": [
+          0.48148148148148145,
+          0.71875
+        ],
+        "balanced_accuracy": 0.6001157407407407
+      },
+      {
+        "subject": 31,
+        "matrix": [
+          [
+            7,
+            8
+          ],
+          [
+            3,
+            16
+          ]
+        ],
+        "recall": [
+          0.4666666666666667,
+          0.8421052631578947
+        ],
+        "balanced_accuracy": 0.6543859649122807
+      },
+      {
+        "subject": 32,
+        "matrix": [
+          [
+            16,
+            14
+          ],
+          [
+            8,
+            19
+          ]
+        ],
+        "recall": [
+          0.5333333333333333,
+          0.7037037037037037
+        ],
+        "balanced_accuracy": 0.6185185185185185
+      },
+      {
+        "subject": 33,
+        "matrix": [
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "recall": [
+          0.48148148148148145,
+          0.48148148148148145
+        ],
+        "balanced_accuracy": 0.48148148148148145
+      },
+      {
+        "subject": 34,
+        "matrix": [
+          [
+            3,
+            21
+          ],
+          [
+            1,
+            25
+          ]
+        ],
+        "recall": [
+          0.125,
+          0.9615384615384616
+        ],
+        "balanced_accuracy": 0.5432692307692308
+      }
+    ]
+  },
+  "methods": {
+    "raw": {
+      "archive_bytes": 5882641,
+      "programmed_bytes": 5882677,
+      "changed_values": 0,
+      "max_abs_error_uv": 0.0,
+      "identical_archives_after_readback": 9,
+      "identical_waveforms": 9,
+      "rmse_uv": 0.0,
+      "savings_from_raw_archive": 0.0,
+      "changed_predictions": 0,
+      "balanced_accuracy": 0.5525084008282827
+    },
+    "deflate": {
+      "archive_bytes": 4743803,
+      "programmed_bytes": 4743839,
+      "changed_values": 0,
+      "max_abs_error_uv": 0.0,
+      "identical_archives_after_readback": 9,
+      "identical_waveforms": 9,
+      "rmse_uv": 0.0,
+      "savings_from_raw_archive": 0.19359297975178158,
+      "changed_predictions": 0,
+      "balanced_accuracy": 0.5525084008282827
+    },
+    "shuffle-deflate": {
+      "archive_bytes": 5131901,
+      "programmed_bytes": 5131937,
+      "changed_values": 0,
+      "max_abs_error_uv": 0.0,
+      "identical_archives_after_readback": 9,
+      "identical_waveforms": 9,
+      "rmse_uv": 0.0,
+      "savings_from_raw_archive": 0.12761955047061346,
+      "changed_predictions": 0,
+      "balanced_accuracy": 0.5525084008282827
+    },
+    "float16-deflate": {
+      "archive_bytes": 1343081,
+      "programmed_bytes": 1343117,
+      "changed_values": 734307,
+      "max_abs_error_uv": 0.06090904639424366,
+      "identical_archives_after_readback": 9,
+      "identical_waveforms": 0,
+      "rmse_uv": 0.004507541256425525,
+      "savings_from_raw_archive": 0.7716874104675094,
+      "changed_predictions": 0,
+      "balanced_accuracy": 0.5525084008282827
+    }
+  }
+}

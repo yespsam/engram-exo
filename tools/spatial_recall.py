@@ -102,7 +102,7 @@ def measured_features(wave, times):
     }
 
 
-def read_person(path):
+def read_epochs(path):
     mat = loadmat(path, simplify_cells=True, variable_names=["eeg", "beh"])
     eeg, beh = mat["eeg"], mat["beh"]
     n = int(eeg["nTrials"])
@@ -129,11 +129,18 @@ def read_person(path):
     keep = first[(artifacts[first] == 0) & (side(angles[first]) >= 0)]
     indices = [labels.index(c) for c in CHANNELS]
     wave = eeg["data"][np.ix_(keep, indices, np.arange(len(times)))]
-    return dict(names=names[keep], target=side(angles[keep]), reported=side(clicks[keep]),
-                features=measured_features(wave, times), pairings=dict(zip(names[first], angles[first] % 360)),
+    trials = dict(names=names[keep], target=side(angles[keep]), reported=side(clicks[keep]),
+                source_indices=keep, pairings=dict(zip(names[first], angles[first] % 360)),
                 counts=dict(recorded=n, first=len(first), first_artifact=int(artifacts[first].sum()),
                             clean_on_boundary=int(((artifacts[first] == 0) & (side(angles[first]) < 0)).sum()),
                             included=len(keep)))
+    return trials, wave, times
+
+
+def read_person(path):
+    trials, wave, times = read_epochs(path)
+    trials["features"] = measured_features(wave, times)
+    return trials
 
 
 def item_split(names):
