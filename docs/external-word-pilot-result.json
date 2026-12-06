@@ -1,0 +1,222 @@
+{
+  "subjects": {
+    "1": {
+      "test_trials": 480,
+      "trigger_pairs": 478,
+      "matched": 478,
+      "cue_to_word_ms": [
+        2301.26953125,
+        2301.7578125,
+        2301.7578125
+      ],
+      "max_interval_residual_ms": 45.84765625,
+      "old_location": 180,
+      "consistent": 180,
+      "matched_location": 179,
+      "matched_behavior": 0.47546816479400744,
+      "rt_at_least_400": 144,
+      "slow_before_artifacts": 6,
+      "kept_by_side": [
+        1,
+        5
+      ],
+      "behavior_hits": [
+        0,
+        1
+      ],
+      "hits": {
+        "cue": {
+          "soft": [
+            0,
+            5
+          ],
+          "fixed": [
+            0,
+            5
+          ],
+          "eye": [
+            0,
+            1
+          ]
+        },
+        "word": {
+          "soft": [
+            0,
+            2
+          ],
+          "fixed": [
+            1,
+            4
+          ],
+          "eye": [
+            0,
+            4
+          ]
+        }
+      },
+      "scores": {
+        "behavior": 0.1,
+        "cue": {
+          "soft": 0.5,
+          "fixed": 0.5,
+          "eye": 0.1
+        },
+        "word": {
+          "soft": 0.2,
+          "fixed": 0.9,
+          "eye": 0.4
+        }
+      }
+    },
+    "2": {
+      "test_trials": 480,
+      "trigger_pairs": 480,
+      "matched": 480,
+      "cue_to_word_ms": [
+        2300.29296875,
+        2301.7578125,
+        2304.6875
+      ],
+      "max_interval_residual_ms": 46.1015625,
+      "old_location": 180,
+      "consistent": 177,
+      "matched_location": 177,
+      "matched_behavior": 0.5804597701149425,
+      "rt_at_least_400": 172,
+      "slow_before_artifacts": 57,
+      "kept_by_side": [
+        35,
+        21
+      ],
+      "behavior_hits": [
+        11,
+        13
+      ],
+      "hits": {
+        "cue": {
+          "soft": [
+            12,
+            14
+          ],
+          "fixed": [
+            15,
+            10
+          ],
+          "eye": [
+            24,
+            7
+          ]
+        },
+        "word": {
+          "soft": [
+            15,
+            15
+          ],
+          "fixed": [
+            15,
+            15
+          ],
+          "eye": [
+            19,
+            9
+          ]
+        }
+      },
+      "scores": {
+        "behavior": 0.4666666666666667,
+        "cue": {
+          "soft": 0.5047619047619047,
+          "fixed": 0.45238095238095233,
+          "eye": 0.5095238095238095
+        },
+        "word": {
+          "soft": 0.5714285714285714,
+          "fixed": 0.5714285714285714,
+          "eye": 0.48571428571428565
+        }
+      }
+    },
+    "3": {
+      "test_trials": 480,
+      "trigger_pairs": 480,
+      "matched": 480,
+      "cue_to_word_ms": [
+        2297.8515625,
+        2301.7578125,
+        2305.17578125
+      ],
+      "max_interval_residual_ms": 51.3203125,
+      "old_location": 180,
+      "consistent": 180,
+      "matched_location": 180,
+      "matched_behavior": 0.5722222222222222,
+      "rt_at_least_400": 178,
+      "slow_before_artifacts": 70,
+      "kept_by_side": [
+        31,
+        38
+      ],
+      "behavior_hits": [
+        22,
+        17
+      ],
+      "hits": {
+        "cue": {
+          "soft": [
+            15,
+            19
+          ],
+          "fixed": [
+            15,
+            17
+          ],
+          "eye": [
+            23,
+            22
+          ]
+        },
+        "word": {
+          "soft": [
+            21,
+            18
+          ],
+          "fixed": [
+            17,
+            21
+          ],
+          "eye": [
+            8,
+            31
+          ]
+        }
+      },
+      "scores": {
+        "behavior": 0.5785229202037352,
+        "cue": {
+          "soft": 0.49193548387096775,
+          "fixed": 0.46561969439728357,
+          "eye": 0.6604414261460102
+        },
+        "word": {
+          "soft": 0.5755517826825127,
+          "fixed": 0.550509337860781,
+          "eye": 0.5369269949066213
+        }
+      }
+    }
+  },
+  "eligible_people": 3,
+  "mean": {
+    "word": {
+      "soft": 0.44899345137036134,
+      "fixed": 0.6739793030964508,
+      "eye": 0.474213760206969
+    },
+    "cue": {
+      "soft": 0.49889912954429083,
+      "fixed": 0.472666882259412,
+      "eye": 0.4233217452232732
+    },
+    "behavior": 0.38172986229013395
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "1": {
+    "recording": {
+      "name": "sub01.bdf",
+      "original": "mem106_01.bdf",
+      "url": "https://osf.io/download/xrwf4/",
+      "id": "5b6af9c70f2e80001a5fe203",
+      "bytes": 710471680,
+      "sha256": "245b4627691fc29a683b89b239997e8d775147b8ef6b205c8b0d9ae21b6129d3"
+    },
+    "program": {
+      "name": "study1.es2",
+      "original": "mem106_01.es2",
+      "url": "https://osf.io/download/azq3t/",
+      "id": "5e9edf155e99420066b93c46",
+      "bytes": 2370370,
+      "sha256": "1cda2cc029afd0d6bb795473e2e8179b2c078bd678d2e82ad84e6ffb46134416"
+    },
+    "behavior": {
+      "name": "beh1.edat2",
+      "original": "mem106_01-1-1.edat2",
+      "url": "https://osf.io/download/5b6ae32f0f2e80001a5fbb80/",
+      "id": "5b6ae32f0f2e80001a5fbb80",
+      "bytes": 240851,
+      "sha256": "65596abd03b97024286bf1bb3ab13c5520c2120bb3ddd096087a5239187ffbff"
+    },
+    "outcomes": {
+      "name": "item1.out",
+      "original": "mem106_01item.out",
+      "url": "https://osf.io/download/6gtsk/",
+      "id": "5b6ae6ccfed49e001b773726",
+      "bytes": 3123,
+      "sha256": "4a98fce956cffa3a4916dc570e2e206a4514348cfba0bef5e8e2b9bbf9809756"
+    }
+  },
+  "2": {
+    "recording": {
+      "name": "sub02.bdf",
+      "original": "mem106_02.bdf",
+      "url": "https://osf.io/download/snqcv/",
+      "id": "5b6afafefed49e001977753e",
+      "bytes": 768937984,
+      "sha256": "50858af8b83923fc159430e9588f9e0dea65216de9e8edf17c50d10dc4621db7"
+    },
+    "program": {
+      "name": "study2.es2",
+      "original": "mem106_02.es2",
+      "url": "https://osf.io/download/5e9edf155e9942005eb9339b/",
+      "id": "5e9edf155e9942005eb9339b",
+      "bytes": 2370462,
+      "sha256": "c2096887a1c2542a282a41ec6fd0aa158c9169d6dd8d041b1c3047c6ad40d353"
+    },
+    "behavior": {
+      "name": "beh2.edat2",
+      "original": "mem106_02-1-1.edat2",
+      "url": "https://osf.io/download/5b6ae32f0f2e80001a5fbb86/",
+      "id": "5b6ae32f0f2e80001a5fbb86",
+      "bytes": 241363,
+      "sha256": "34c397f87dc95420d9590f2f02b2f09c8bda37d75a9c45175df378f0b7984181"
+    },
+    "outcomes": {
+      "name": "item2.out",
+      "original": "mem106_02item.out",
+      "url": "https://osf.io/download/5b6ae6cf0f2e8000195f7cbf/",
+      "id": "5b6ae6cf0f2e8000195f7cbf",
+      "bytes": 3121,
+      "sha256": "f1218a5694db1cd10a6ce9378812562dbba60a1a6faf0c8d63109647309b7fbc"
+    }
+  },
+  "3": {
+    "recording": {
+      "name": "sub03.bdf",
+      "original": "mem106_03.bdf",
+      "url": "https://osf.io/download/5b7140033e03fb0016d4e984/",
+      "id": "5b7140033e03fb0016d4e984",
+      "bytes": 798171136,
+      "sha256": "b17c68e9dc80773fec3b4657ce203f4c74dc292667f88bdb3af05713c6a8bd62"
+    },
+    "program": {
+      "name": "study3.es2",
+      "original": "mem106_03.es2",
+      "url": "https://osf.io/download/5e9edf17a0ea43006b547522/",
+      "id": "5e9edf17a0ea43006b547522",
+      "bytes": 2370370,
+      "sha256": "45b62baf4ddddf35cb1d768698b1543fcf910788c365335e4301aa1c071a70b4"
+    },
+    "behavior": {
+      "name": "beh3.edat2",
+      "original": "mem106_03-2-1.edat2",
+      "url": "https://osf.io/download/5b6ae32f0f2e80001a5fbb83/",
+      "id": "5b6ae32f0f2e80001a5fbb83",
+      "bytes": 241363,
+      "sha256": "334cc4d9b87818f4b8755b31760c821a684000becf22f1ee7574d2dcb004fcff"
+    },
+    "outcomes": {
+      "name": "item3.out",
+      "original": "mem106_03item.out",
+      "url": "https://osf.io/download/5b6ae6d10f2e80001a5fc0a2/",
+      "id": "5b6ae6d10f2e80001a5fc0a2",
+      "bytes": 3123,
+      "sha256": "91f529c019a8a7e6114d4e2ac82256a97f3cbcc3e523d9dc10a9ed616b62a2ca"
+    }
+  }
+}
