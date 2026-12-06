@@ -60,12 +60,38 @@ def draw_replication(report):
     return fig
 
 
+def draw_study(report):
+    chinese = configure_fonts()
+    fig, ax = plt.subplots(figsize=(7.6, 3.4), layout="constrained")
+    cases = ("study_early", "recall_early", "study_late", "recall_late")
+    ax.axvline(0, color="#6f777e", linewidth=1, linestyle=":")
+    for mode, color, mark, offset in (("scalp", "#086d62", "o", -.14), ("ocular", "#8c4862", "s", .14)):
+        profiles = [report["profiles"][f"{k}_{mode}"] for k in cases]
+        val = np.array([p["adjusted_slope"] for p in profiles])
+        low, high = np.array([p["slope_interval_95"] for p in profiles]).T
+        label = {"scalp": "头皮脑电", "ocular": "眼电"}[mode] if chinese else mode.capitalize()
+        ax.errorbar(val, np.arange(4) + offset, xerr=[val - low, high - val], fmt=mark, color=color,
+                    markersize=5, capsize=3, label=label)
+    labels = (["学习 · 圆点可见", "回忆 · 同一早窗", "学习 · 圆点已消失", "回忆 · 同一晚窗"] if chinese else
+              ["Study · dot visible", "Recall · early", "Study · dot absent", "Recall · late"])
+    ax.set(yticks=np.arange(4), yticklabels=labels, ylim=(3.5, -.5),
+           xlabel="每靠近真实方向 45° 的平均排名变化（95% 区间）" if chinese else
+                  "Adjusted rank slope per 45° toward the target (95% interval)",
+           title="学习与回忆的配对八方向测试" if chinese else "Direction tuning in paired study and recall")
+    ax.legend(loc="upper center", bbox_to_anchor=(.5, -.18), ncols=2, frameon=False)
+    ax.grid(axis="x", alpha=.15)
+    return fig
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("svg", type=Path)
     args = parser.parse_args()
     report = json.loads(args.report.read_text())
-    fig = draw_replication(report) if "ocular" in report["tuning"] else draw(report)
+    if "profiles" in report:
+        fig = draw_study(report)
+    else:
+        fig = draw_replication(report) if "ocular" in report["tuning"] else draw(report)
     fig.savefig(args.svg, format="svg", metadata={"Date": None})
     args.svg.write_text("\n".join(line.rstrip() for line in args.svg.read_text().splitlines()) + "\n")
