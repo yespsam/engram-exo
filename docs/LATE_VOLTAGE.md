@@ -9,3 +9,34 @@
 - 比较使用同一人的同一图片在学习和回忆第 5、6、7 次都合格的 234 组，三次连续分数先平均再按零阈值判左右。平衡准确率给每个人的左右两类等权，再给人等权，21 人有两侧可评分记录。四个较晚的回忆窗与**这个视觉模型在回忆早窗的表现**配对比较。上轮的 46.01% 来自回忆记录单独训练的模型，其分数不作本轮早窗参照。
 - 对四个较晚回忆窗，各计算头皮准确率、头皮减同窗眼电的准确率差、头皮减回忆早窗头皮的准确率差。对这 12 项同时判定，沿用按人和图片一起有放回抽样，100,000 次、种子 519。每项同时报告普通 95% 百分位区间，以及用 Bonferroni 校正的区间，后者取两侧各 0.05/(2×12) 的分位数。只有同一窗校正后下限分别超过 50%、零和零，才判定出现与视觉模型一致且比早窗更强的延迟位置证据。各窗的眼电、学习条件及早窗准确率作为描述性参照。
 - 结论只涉及这一视觉电位模式、固定基线、所选时窗及已有队列。工程阶段门槛沿用两批独立隐藏位置测试的要求。[推进标准](RESEARCH.md)
+
+## 同一模型在回忆时的表现
+
+固定模型在圆点可见的早窗达到 **64.92%**，在无圆点回忆的早窗为 **41.44%**（逐窗 95% 区间为 30.80%–54.63%）。下表用相同的 234 组记录检验四个晚窗。括号内为同时考虑 12 项比较后得到的区间。两项差值均按同一组人和图片配对计算，单位为百分点。
+
+| 提示后时窗（ms） | 头皮左右平衡准确率 | 头皮减回忆早窗 | 头皮减同窗眼电 |
+| --- | ---: | ---: | ---: |
+| 400–700 | 46.08%（30.45% 至 63.79%） | +4.64（−19.98 至 +26.48） | −4.33（−26.70 至 +17.42） |
+| 700–1,000 | 48.10%（31.70% 至 64.23%） | +6.65（−14.10 至 +24.73） | −0.58（−27.67 至 +24.09） |
+| 1,000–1,300 | 44.52%（29.53% 至 60.64%） | +3.08（−19.69 至 +23.16） | −6.47（−31.58 至 +14.18） |
+| 1,300–1,600 | **54.86%**（35.34% 至 70.88%） | +13.42（−13.27 至 +35.75） | +6.71（−24.07 至 +32.78） |
+
+最高值落在最后一个窗。其准确率区间包含随机判断的 50%，相对早窗和眼电的差值区间也都包含零。四个晚窗均未通过预定判据。这批记录无法确认同一视觉电位模式在回忆稍晚阶段重现。其他电位模式和因人而异的回忆时点仍是开放问题。[完整评分](late-voltage-result.json)
+
+![圆点隐藏时，同一模型在五个时窗的左右平衡准确率，所有时窗的区间都覆盖 50%。](late-voltage.svg)
+
+## 数据核对与复现
+
+24 人、41 张留出图片中有 234 组学习与回忆配对，113 组位置在左、121 组在右。21 人同时有左右两类记录，纳入按人平均的平衡准确率。先用 2,710 段学习记录拟合 48 个模型，再对学习和回忆共 5,904 段候选记录生成 59,040 个连续分数。学习早窗的 5,904 个头皮与眼电分数逐项复现了上轮输出。独立实现从原始波形复算了全部连续分数和 234 组记录的身份，并复核了 20 项准确率及其逐窗区间、12 项校正区间和最终判定。[评分前公布的方案](https://github.com/yespsam/engram-exo/blob/9f9c639e1eee02f4ed5e44e897c91418ad4b403c/docs/LATE_VOLTAGE.md) · [评分前公布的模型与预测校验值](https://github.com/yespsam/engram-exo/blob/16d397314fc5005224e2be3ec313bec04902a68f/docs/late-voltage-checksums.sha256)
+
+在仓库的研究环境中从空输出目录运行以下命令。已经缓存实验 2 数据时可离线复算，首次下载可在 fit 命令末尾加上 `--fetch`。最后一行核对模型与预测文件是否与评分前公开的文件一致。[输入文件清单](../tools/spatial-transfer-sources.json) · [拟合、预测与评分代码](../tools/late_voltage.py)
+
+```sh
+mkdir -p data/late-voltage
+model_digest=$(.venv/bin/python -m tools.late_voltage fit data/spatial-transfer data/late-voltage/models.json --jobs 2) &&
+prediction_digest=$(.venv/bin/python -m tools.late_voltage predict data/spatial-transfer data/late-voltage/models.json data/late-voltage/blind.csv --model-sha256 "$model_digest" --jobs 2) &&
+.venv/bin/python -m tools.late_voltage score data/spatial-transfer data/late-voltage/blind.csv data/late-voltage/result.json --sha256 "$prediction_digest" &&
+(cd data/late-voltage && shasum -a 256 -c ../../docs/late-voltage-checksums.sha256)
+```
+
+安装 Matplotlib 后可用 `python -m tools.plot_late_voltage data/late-voltage/result.json data/late-voltage/figure.svg` 重画时窗图。
