@@ -1,0 +1,137 @@
+{
+  "4": {
+    "url": "https://osf.io/download/5e6167420f987d018849776a/",
+    "sha256": "17283e05da918bd603c75c83bacc81eef88ad84d1612b7d4eb37394a72499ab2",
+    "bytes": 207321603
+  },
+  "6": {
+    "url": "https://osf.io/download/5e6167430f987d01974949d4/",
+    "sha256": "5f1e38194f5a67161ebe93b297fb6b4001e2bf873cdd06b9254bc8e0c2a5bb53",
+    "bytes": 204140164
+  },
+  "9": {
+    "url": "https://osf.io/download/5e61675c0f987d0195494f57/",
+    "sha256": "de8d9ac26526ce440870e2030eacf4dec6a3f306f5ce20a0b121fd501bb3d60d",
+    "bytes": 206473452
+  },
+  "10": {
+    "url": "https://osf.io/download/w8pxf/",
+    "sha256": "cfaaa5b44cd37c491879323830615067db07bd823003e2a1c30ec020507ca4fe",
+    "bytes": 235001493
+  },
+  "11": {
+    "url": "https://osf.io/download/7s25b/",
+    "sha256": "01ba2621e3265933fb1ca2659c9a2521bfb70f1bb510d2b1ae4f92d9c8d5450f",
+    "bytes": 231807957
+  },
+  "12": {
+    "url": "https://osf.io/download/5e616789a09645016d0567f4/",
+    "sha256": "d05803bb437e5f60b591427682bea5add221b2adc073edb4e730d7834cd9174b",
+    "bytes": 239959340
+  },
+  "14": {
+    "url": "https://osf.io/download/5e6167aca09645016d056850/",
+    "sha256": "d3216c7da411c57d5803b8bfe3d143f1d9bf55d4e12ca3002c90582e7f4af62e",
+    "bytes": 236396997
+  },
+  "15": {
+    "url": "https://osf.io/download/5e6167aca09645016d056855/",
+    "sha256": "ca6959548a64ad413aefcec9877c5ecb9bacb7b806d16c1458ca359150ce72a4",
+    "bytes": 230785583
+  },
+  "16": {
+    "url": "https://osf.io/download/5e6167aca096450162052a0b/",
+    "sha256": "18567ff10aab10bcd0d7eecef2cf47d3f82cdb40a3a902772b5d2c20bcc058d6",
+    "bytes": 239022324
+  },
+  "17": {
+    "url": "https://osf.io/download/5e6167c90f987d0195495005/",
+    "sha256": "e17c89eb7936e503f1876d3b07c274a471881e34e9616cae9f8caeeb0cacb4a1",
+    "bytes": 233207108
+  },
+  "18": {
+    "url": "https://osf.io/download/5e6167c9a0964501670534cc/",
+    "sha256": "11965be541bbed82674058b375f01052af802d4178242d5747e2caf46dcc0940",
+    "bytes": 232764233
+  },
+  "19": {
+    "url": "https://osf.io/download/5e6167eea0964501670534f1/",
+    "sha256": "b8b3b26ff1ea8168b825f8d20a76b5e40fb278421832ee48b1f7f4dc4123be57",
+    "bytes": 233218668
+  },
+  "20": {
+    "url": "https://osf.io/download/5e6167f2a096450165052e7d/",
+    "sha256": "1c0f6cd43be7bb8a7e0b8908960fabbf507bdfc547f208dadff8f63e0207f349",
+    "bytes": 235295020
+  },
+  "21": {
+    "url": "https://osf.io/download/5e6167f2a096450169053d86/",
+    "sha256": "0f36df030cf515b47c6482a522d75cda66cd4c7fc82195a07c691d0a7cff7ca1",
+    "bytes": 236440894
+  },
+  "22": {
+    "url": "https://osf.io/download/5e616811a09645016b054bcb/",
+    "sha256": "fcaf458fa4501d40160288cb03c4f6149a31650622b1b2d4f971b7f7c3c23131",
+    "bytes": 232379114
+  },
+  "23": {
+    "url": "https://osf.io/download/5e6168130f987d019549509f/",
+    "sha256": "df8ba60ac72091e903afe0759767636e3dfcc35baf29d05905c4de2a314f1da4",
+    "bytes": 236847027
+  },
+  "24": {
+    "url": "https://osf.io/download/5e6168360f987d0197494c24/",
+    "sha256": "34d7daf530c7ab14dd1dbcf3a3ec8015e4f2fae536bd492477acf0da6f4221c9",
+    "bytes": 235015891
+  },
+  "25": {
+    "url": "https://osf.io/download/5e61683d0f987d0197494c3b/",
+    "sha256": "2e1f2fd4ba6bb4bc8a7c5e6270a668149a9c728b3d629e9b2ce6d9a69a125310",
+    "bytes": 235913575
+  },
+  "26": {
+    "url": "https://osf.io/download/5e61683da09645016d0569c4/",
+    "sha256": "01649c164a602bbf6167fed870b9cb9178483344cd1c80d063af498f42032f0a",
+    "bytes": 233177992
+  },
+  "27": {
+    "url": "https://osf.io/download/5e6168650f987d0195495123/",
+    "sha256": "d7be3680f9f3cd8dfd4c75055ae98711a9bfb9d1c2f57c3db6cf12e99db20b53",
+    "bytes": 234116023
+  },
+  "28": {
+    "url": "https://osf.io/download/5e6168670f987d0197494c93/",
+    "sha256": "5885df25d13861f25fc13e5dd523af8ce1f7e7f5faee71a1230c3a1c251241fa",
+    "bytes": 241423908
+  },
+  "29": {
+    "url": "https://osf.io/download/5e616880a09645016b054c4d/",
+    "sha256": "03238be6b8981cd084d9bbc0e79508a25b56f00872028d24a40ebac7d7518d84",
+    "bytes": 236105884
+  },
+  "30": {
+    "url": "https://osf.io/download/5e616887a09645016b054c5e/",
+    "sha256": "04c923c13c11b4f2458c572a7381b31f949533c79f1bd672c9502ef53c2e4f1a",
+    "bytes": 234560195
+  },
+  "31": {
+    "url": "https://osf.io/download/ncg2w/",
+    "sha256": "5828f7ab076fc0f1e8bebcf9c50e517b176d0f463efbd2f24ac194c40b3a6876",
+    "bytes": 238154233
+  },
+  "32": {
+    "url": "https://osf.io/download/5e6168a70f987d018849786d/",
+    "sha256": "14d5a0c1a1ac8d304ada55750b3d5e4102d0f7ed99f3dd0ebce2bd2f0c7fba9a",
+    "bytes": 239439865
+  },
+  "33": {
+    "url": "https://osf.io/download/5e6168a80f987d0193495350/",
+    "sha256": "84b5fd028ddc85ac1c2c649ba935a7e65248f040fed29fd68dac7c6e8234dc37",
+    "bytes": 241068939
+  },
+  "34": {
+    "url": "https://osf.io/download/5e6168bba096450169053e3e/",
+    "sha256": "aed6ca058c54b10893d062d75a7c8ce11fb4e8a030973e1a9dcfa427a0db9864",
+    "bytes": 237761826
+  }
+}
