@@ -22,7 +22,8 @@ def encoding_features(record, trials):
     return result
 
 
-def early_features(record, trials):
+def early_features(record, trials, *, window_start=100):
+    """Three ordered 100 ms voltage bins, always relative to the pre-cue baseline."""
     def mean_voltage(start, stop):
         times = record["times"]
         if times[1] - times[0] == 4:
@@ -35,7 +36,7 @@ def early_features(record, trials):
 
     baseline = mean_voltage(-200, 0)
     scalp, ocular = [], []
-    for start in (100, 200, 300):
+    for start in range(window_start, window_start + 300, 100):
         voltage = mean_voltage(start, start + 100) - baseline
         scalp.append(voltage[:, :8:2] - voltage[:, 1:8:2])
         ocular.append(voltage[:, 8:])
