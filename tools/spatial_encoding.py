@@ -24,6 +24,12 @@ def encoding_features(record, trials):
 
 def early_features(record, trials, *, window_start=100):
     """Three ordered 100 ms voltage bins, always relative to the pre-cue baseline."""
+    scalp, ocular = voltage_bins(record, trials, range(window_start, window_start + 300, 100))
+    return dict(early_scalp=scalp, early_ocular=ocular)
+
+
+def voltage_bins(record, trials, starts):
+    """Ordered baseline-corrected 100 ms bins, flattened with channels varying fastest."""
     def mean_voltage(start, stop):
         times = record["times"]
         if times[1] - times[0] == 4:
@@ -36,12 +42,12 @@ def early_features(record, trials, *, window_start=100):
 
     baseline = mean_voltage(-200, 0)
     scalp, ocular = [], []
-    for start in range(window_start, window_start + 300, 100):
+    for start in starts:
         voltage = mean_voltage(start, start + 100) - baseline
         scalp.append(voltage[:, :8:2] - voltage[:, 1:8:2])
         ocular.append(voltage[:, 8:])
-    result = dict(early_scalp=np.column_stack(scalp), early_ocular=np.column_stack(ocular))
-    if not all(np.isfinite(v).all() for v in result.values()):
+    result = np.column_stack(scalp), np.column_stack(ocular)
+    if not all(np.isfinite(v).all() for v in result):
         raise ValueError("Non-finite features in an included trial")
     return result
 

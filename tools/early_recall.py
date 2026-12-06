@@ -25,7 +25,7 @@ def split_people(specs):
     return [p for p in people if p not in held], held
 
 
-def recall_trials(record, catalog, repetitions, *, require_click):
+def recall_trials(record, catalog, repetitions, *, require_click, features=early_features):
     rows = np.arange(len(record["names"]))
     if "condition" in record:
         rows = rows[record["condition"] == 2]
@@ -43,11 +43,11 @@ def recall_trials(record, catalog, repetitions, *, require_click):
     audit = dict(candidates=len(selected), artifact=len(selected) - len(clean), unknown_target=len(clean) - len(known),
                  unknown_click=len(known) - len(keep), included=len(keep))
     result = dict(source_index=keep, item=record["names"][keep], target=target[keep], click=clicks[keep],
-                  **early_features(record, keep))
+                  **features(record, keep))
     return result, audit
 
 
-def fit(cache, fetch=False):
+def fit(cache, fetch=False, *, features=early_features, signals=SIGNALS):
     specs = json.loads(TARGET_LOCK.read_text())
     source = json.loads(SOURCE_RESULT.read_text())
     train_people, test_people = split_people(specs)
@@ -63,11 +63,11 @@ def fit(cache, fetch=False):
         if [len(v) for v in parts.values()] != [39, 41, 40] or (splits is not None and parts != splits):
             raise ValueError("Unexpected stimulus catalog")
         splits = parts
-        rows, audit[person] = recall_trials(record, splits["train"], range(1, 5), require_click=False)
+        rows, audit[person] = recall_trials(record, splits["train"], range(1, 5), require_click=False, features=features)
         sessions.append(rows)
     train = combine(sessions)
     models = {}
-    for k in SIGNALS:
+    for k in signals:
         model = fit_ridge(train[k], train["target"])
         models[k] = {name: arr.tolist() for name, arr in model.items()}
     return dict(train_people=train_people, same_day_test_people=test_people, pictures=splits, training_audit=audit,
@@ -118,7 +118,7 @@ def score_cohort(table, catalog, models):
     return report, rows
 
 
-def score(same_cache, next_cache, frozen, fetch=False):
+def evaluation_cohorts(same_cache, next_cache, frozen, fetch, features):
     same_specs = json.loads(TARGET_LOCK.read_text())
     next_specs = json.loads(LOCK.read_text())
     source = json.loads(SOURCE_RESULT.read_text())
@@ -130,10 +130,8 @@ def score(same_cache, next_cache, frozen, fetch=False):
             or [len(pictures["train"]), len(same_items), len(next_items)] != [39, 41, 40]
             or len(next_specs) != 27 or frozen["threshold"] != 0):
         raise ValueError("Frozen split or threshold differs from the protocol")
-    models = {k: {n: np.asarray(v, dtype=float) for n, v in frozen["models"][k].items()} for k in SIGNALS}
     same_cache.mkdir(parents=True, exist_ok=True)
     next_cache.mkdir(parents=True, exist_ok=True)
-    reports, rows = {}, []
     for batch, people, items in (("same_day", same_people, same_items),
                                   ("next_day", sorted(map(int, next_specs)), next_items)):
         sessions, audit = [], {}
@@ -144,10 +142,17 @@ def score(same_cache, next_cache, frozen, fetch=False):
                     raise ValueError("Same-day evaluation catalog changed")
             else:
                 record = read_day_two(source_file(next_cache, person, next_specs[str(person)], fetch))
-            one, audit[person] = recall_trials(record, items, [5], require_click=True)
+            one, audit[person] = recall_trials(record, items, [5], require_click=True, features=features)
             one["subject"] = np.full(len(one["target"]), person)
             sessions.append(one)
-        summary, trials = score_cohort(combine(sessions), items, models)
+        yield batch, items, combine(sessions), audit
+
+
+def score(same_cache, next_cache, frozen, fetch=False):
+    models = {k: {n: np.asarray(v, dtype=float) for n, v in frozen["models"][k].items()} for k in SIGNALS}
+    reports, rows = {}, []
+    for batch, items, table, audit in evaluation_cohorts(same_cache, next_cache, frozen, fetch, early_features):
+        summary, trials = score_cohort(table, items, models)
         summary["participants"] = audit
         reports[batch] = summary
         rows.extend((batch, *row) for row in trials)
