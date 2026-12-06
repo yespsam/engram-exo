@@ -33,11 +33,20 @@
 
 主要报告头皮预测的平衡准确率、相对于同窗视觉训练眼电模型的配对差值及相应双向重采样区间，另报告点击表现。若头皮区间下限高于 50%，且相对眼电的差值区间下限高于零，则值得把此迁移方法带入独立场次验证。否则下一轮直接在无圆点回忆的开发数据中学习特征与侧别的对应关系，先锁定模型，再盲测。本次使用同一批人的同一场记录，仅检验迁移可行性，不能充当进入存储原型所需的两次独立复验。
 
-## 复现视觉对照
+## 去掉圆点后发生了什么
+
+21 人的 645 次无圆点回忆中，冻结的早期视觉模型为 **49.16%**，95% 区间为 **42.44%–55.57%**。同窗眼电模型为 50.43%（43.75%–57.27%）。头皮减眼电的配对差值为 **−1.27 个百分点**（−10.93 至 +8.29）。人的点击仍达到 **96.29%**（92.91%–98.82%）。本轮未观察到这个早期视觉模型能把有圆点时学到的对应关系迁移到凭记忆报告位置的任务。两种任务的测试轮次、可用被试和试次数不同，两个分数相减不构成配对的因果比较。[迁移评分前的方案](https://github.com/yespsam/engram-exo/blob/db75393ef872d6c42998eab0d5dc1bfd2e1d5877/docs/SPATIAL_ENCODING.md) · [迁移结果](spatial-encoding-transfer-result.json)
+
+保留人员的视觉校准记录共 3,659 条，与各自在可见位置实验中的训练选择相同。861 个无圆点测试候选中，201 次带伪迹、8 次真实位置在上下分界、7 次点击无法判别左右，筛选后为左 319 次、右 326 次。独立复算核对了全部 1,290 个预测、4 个区间及迁移判定。两轮分析均只用了公开数据。
+
+**下一项实验**直接用无圆点回忆时的早期电位训练模型，保持训练图和测试图分开，同时比较眼电。上轮个人校准使用的是较晚的功率特征，这一轮将检验更早的电位在回忆任务内部能否提供信息。先锁定训练和评分方法，再在独立记录上盲测。已有视觉结果不能代替记忆复验。只有隐藏位置任务达到前述独立盲测门槛，才开始把推断出的左右标签、置信度和来源作为一条实验记录交给模拟芯片与机器人读取器。
+
+## 复现两项实验
 
 使用现有实验 2 研究环境及缓存。缺少数据时加 `--fetch` 下载并校验 48 份公开 MAT 文件（约 7.74 GB）。可选 CSV 中左右分别用 0 和 1 表示，行号从零开始。[输入清单](../tools/spatial-transfer-sources.json)
 
 ```sh
 mkdir -p data/spatial-encoding
 .venv/bin/python -m tools.spatial_encoding data/spatial-transfer data/spatial-encoding/result.json --predictions data/spatial-encoding/predictions.csv
+.venv/bin/python -m tools.spatial_encoding data/spatial-transfer data/spatial-encoding/hidden.json --recall-transfer --predictions data/spatial-encoding/hidden.csv
 ```

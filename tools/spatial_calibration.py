@@ -16,29 +16,36 @@ from tools.spatial_transfer import SOURCE_RESULT, TARGET_LOCK, read_target, targ
 MODELS = ("personal_scalp", "matched_other_scalp", "all_other_scalp", "personal_ocular")
 
 
-def split_trials(names, condition, train_items, test_items, *, trial_condition=2):
+def split_trials(names, condition, train_items, test_items, *, trial_condition=2,
+                 test_condition=None, test_repetition=7):
     if set(train_items) & set(test_items):
         raise ValueError("Calibration and evaluation objects overlap")
+    if test_condition is None:
+        test_condition = trial_condition
     rounds = np.zeros(len(names), dtype=int)
     counts = Counter()
-    for i in np.flatnonzero(condition == trial_condition):
-        counts[names[i]] += 1
-        rounds[i] = counts[names[i]]
-    if any(counts[item] < 6 for item in train_items) or any(counts[item] < 7 for item in test_items):
+    for i in np.flatnonzero(np.isin(condition, [trial_condition, test_condition])):
+        key = (condition[i], names[i])
+        counts[key] += 1
+        rounds[i] = counts[key]
+    if (any(counts[trial_condition, item] < 6 for item in train_items)
+            or any(counts[test_condition, item] < test_repetition for item in test_items)):
         raise ValueError("A required presentation is missing")
-    early = np.flatnonzero(np.isin(names, train_items) & (rounds >= 1) & (rounds <= 6))
-    late = np.flatnonzero(np.isin(names, test_items) & (rounds == 7))
+    early = np.flatnonzero((condition == trial_condition) & np.isin(names, train_items) & (rounds <= 6))
+    late = np.flatnonzero((condition == test_condition) & np.isin(names, test_items) & (rounds == test_repetition))
     if early.max() >= late.min():
         raise ValueError("Calibration extends beyond the start of evaluation")
     return early, late, rounds
 
 
-def session(cache, person, spec, fetch, source, *, trial_condition=2, features=target_features):
+def session(cache, person, spec, fetch, source, *, trial_condition=2, test_condition=None,
+            test_repetition=7, features=target_features):
     record = read_target(cache, person, spec, fetch, source)
     held = record["held"]
     calibration = sorted(set(record["names"]).intersection(source["train_items"]))
     early, late, rounds = split_trials(record["names"], record["condition"], calibration, held,
-                                      trial_condition=trial_condition)
+                                      trial_condition=trial_condition, test_condition=test_condition,
+                                      test_repetition=test_repetition)
     target, click = side(record["angles"]), side(record["clicks"])
     audit = {}
 

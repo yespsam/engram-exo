@@ -19,6 +19,18 @@ class SpatialEncodingTests(unittest.TestCase):
         self.assertEqual(early.tolist(), list(range(0, 24, 4)))
         self.assertEqual(late.tolist(), [25])
 
+    def test_visual_to_recall_numbers_each_condition_independently(self):
+        names = np.array(list("abab") * 9)
+        condition = np.tile([1, 1, 2, 2], 9)
+        early, late, rounds = split_trials(names, condition, ["a"], ["b"], trial_condition=1,
+                                           test_condition=2, test_repetition=9)
+        self.assertEqual(early.tolist(), list(range(0, 24, 4)))
+        self.assertEqual(late.tolist(), [35])
+        self.assertEqual(rounds[late].tolist(), [9])
+        with self.assertRaises(ValueError):
+            split_trials(names[:-4], condition[:-4], ["a"], ["b"], trial_condition=1,
+                         test_condition=2, test_repetition=9)
+
     def test_visual_voltage_is_baselined_and_ends_before_cue_offset(self):
         times = np.arange(-800, 2252, 2)
         wave = np.broadcast_to(np.arange(10)[None, :, None], (1, 10, len(times))).astype(float).copy()
