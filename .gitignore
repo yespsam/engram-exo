@@ -11,3 +11,6 @@ __pycache__/
 *.vvp
 .venv/
 .DS_Store
+*-key.json
+*-manifest.json
+*-epochs.json

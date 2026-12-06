@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ENGRAM//EXO · 来源记忆实验</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="task.js"></script>
+</head><body>
+<header><strong>ENGRAM<span>//</span>EXO</strong><span class="lab">来源记忆实验</span></header>
+<main>
+<section id="setup">
+  <div class="rule"></div><h1>物品在哪个房间？</h1>
+  <p>先记住 16 个物品各自出现的房间，稍后只看物品，回想它出现在哪里。看到选项后再作答。</p>
+  <form id="setupForm">
+    <label>场次<select id="phase"><option value="calibration">标定场 · 第一组物品</option><option value="evaluation">盲测场 · 全新物品</option></select></label>
+    <label>记录模式<select id="origin"><option value="behavior_only">行为演练 · 无脑电</option><option value="recorded">外接脑电与光敏同步设备</option></select></label>
+    <label>匿名配对码<input id="pair" required minlength="8" maxlength="8" pattern="[0-9a-f]{8}" spellcheck="false" autocomplete="off"></label>
+    <label>配对组<select id="group"><option value="0">组 1</option><option value="1">组 2 · 交换房间</option></select></label>
+    <p class="note">同一参与者的两场沿用相同配对码和配对组。页面只负责呈现和记录作答；采集脑电需要独立设备。</p>
+    <button class="primary" type="submit">准备本场实验 →</button>
+  </form>
+</section>
+<section id="ready" hidden><div class="rule"></div><h1>开始前</h1>
+<p>保持页面在前台。记忆阶段无需按键，回想阶段可选择房间或「不记得」。切换标签页会中止本场。</p>
+<p id="identifier" class="mono"></p>
+<button id="manifest">下载同步清单</button> <button id="begin" class="primary">开始记忆</button></section>
+<section id="stage" hidden aria-label="刺激呈现"><div id="box"><span id="progress"></span><span id="context"></span><h2 id="cue"></h2><div id="choices"></div></div></section>
+<section id="complete" hidden><div class="rule"></div><h1>本场已完成</h1><p>下载评分键，保存本场的物品配对、作答和浏览器时序。同步清单可交给采集端。评分键由评分端保管。</p><button id="key" class="primary">下载评分键</button> <button id="manifestAgain">下载同步清单</button></section>
+<section id="stopped" hidden><h1>本场已中止</h1><p id="why"></p><button id="restart">重新准备</button></section>
+</main>
+<div id="optical" aria-hidden="true"></div>
+</body></html>

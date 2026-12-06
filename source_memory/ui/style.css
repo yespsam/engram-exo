@@ -1,0 +1,41 @@
+:root {
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: #0b1012;
+  color: #e9eff0;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; }
+header { padding: 22px 6vw; border-bottom: 1px solid #2f3b40; display: flex; align-items: center; gap: 18px; }
+header strong, .mono, #progress { font-family: ui-monospace, Menlo, monospace; }
+header strong { letter-spacing: .09em; font-size: 20px; }
+header strong span { color: #99e1ca; }
+.lab, .note, #progress { color: #aababe; }
+main { max-width: 880px; margin: 7vh auto; padding: 0 6vw; }
+.rule { width: 62px; margin-bottom: 24px; border-top: 4px solid #99e1ca; }
+h1 { font-size: clamp(30px, 5vw, 50px); margin: 0 0 22px; line-height: 1.2; }
+p { line-height: 1.8; max-width: 42em; }
+form { margin-top: 36px; border-top: 1px solid #34434b; padding-top: 20px; }
+label { display: block; margin: 12px 0; }
+input, select, button { font: inherit; border: 1px solid #50636a; border-radius: 3px; padding: 10px 16px; background: #151e22; color: inherit; }
+input, select { margin-left: 18px; }
+button { cursor: pointer; margin: 5px 4px 0 0; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #99e1ca; outline-offset: 3px; }
+button:hover { border-color: #99e1ca; }
+button.primary { background: #a6edd6; color: #0b2721; border-color: transparent; font-weight: 600; }
+.note { font-size: 14px; }
+#stage { min-height: 56vh; display: grid; place-items: center; text-align: center; }
+#box { width: 100%; min-height: 300px; padding: 22px; display: grid; grid-template-rows: 24px 36px 1fr 64px; place-items: center; border: 1px solid #33454a; }
+#box.roomA { border: 4px double #d5ad79; background: #211b18; }
+#box.roomB { border: 4px double #7ac5ab; background: #12201f; }
+#cue { font-size: clamp(36px, 7vw, 72px); font-weight: 550; margin: 4px; }
+#progress { font-size: 13px; }
+#optical { position: fixed; width: 46px; height: 46px; right: 0; bottom: 0; background: black; }
+#optical.on { background: white; }
+@media(max-width: 550px) {
+  main { margin: 5vh auto; }
+  input, select { margin: 6px 0 0; width: 100%; }
+  #box { padding: 12px 4px; }
+  #choices button { padding: 8px; }
+}
