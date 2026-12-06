@@ -83,13 +83,37 @@ def draw_study(report):
     return fig
 
 
+def draw_voltage_comparisons(report):
+    chinese = configure_fonts()
+    keys = ("early_scalp_minus_direction_alpha", "early_scalp_minus_binary_alpha", "early_scalp_minus_early_ocular")
+    labels = (["电位 − 八方向 α 波", "电位 − 二分类 α 波", "电位 − 同窗眼电"] if chinese else
+              ["Voltage − direction alpha", "Voltage − binary alpha", "Voltage − eye signals"])
+    fig, ax = plt.subplots(figsize=(7.2, 3.1), layout="constrained")
+    ax.axvline(0, color="#6f777e", linewidth=1, linestyle=":")
+    for cond, color, mark, shift in (("study", "#086d62", "o", -.13), ("recall", "#8c4862", "s", .13)):
+        stats = [report["conditions"][cond]["comparisons"][k] for k in keys]
+        point = 100 * np.array([v["gain"] for v in stats])
+        lo, hi = 100 * np.array([v["paired_interval_95"] for v in stats]).T
+        label = {"study": "圆点可见", "recall": "无圆点回忆"}[cond] if chinese else cond.capitalize()
+        ax.errorbar(point, np.arange(len(keys)) + shift, xerr=[point - lo, hi - point], fmt=mark, color=color,
+                    markersize=5, capsize=3, label=label)
+    ax.set(yticks=np.arange(len(keys)), yticklabels=labels, ylim=(2.5, -.5),
+           xlabel="平衡准确率差（百分点，配对 95% 区间）" if chinese else "Balanced accuracy difference (pp, paired 95% intervals)",
+           title="同一组记录上的早期电位准确率差" if chinese else "Early-voltage accuracy differences on matched recalls")
+    ax.legend(loc="upper center", bbox_to_anchor=(.5, -.22), ncols=2, frameon=False)
+    ax.grid(axis="x", alpha=.15)
+    return fig
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("svg", type=Path)
     args = parser.parse_args()
     report = json.loads(args.report.read_text())
-    if "profiles" in report:
+    if "visible_voltage_passes_target" in report:
+        fig = draw_voltage_comparisons(report)
+    elif "profiles" in report:
         fig = draw_study(report)
     else:
         fig = draw_replication(report) if "ocular" in report["tuning"] else draw(report)
