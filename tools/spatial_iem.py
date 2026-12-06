@@ -100,9 +100,8 @@ def tuning_curve(power, bins, seed):
     return np.mean(curves, axis=0), per_bin
 
 
-def held_trial_groups(record, train_items, test_items, repetitions):
-    """Select fixed occurrences before screening; keep or discard a whole test group."""
-    names = record["names"]
+def fixed_occurrences(names, train_items, test_items, repetitions):
+    """Select chronological repetitions before consulting trial quality or labels."""
     take = np.asarray(repetitions, dtype=int)
     if not len(take) or take[0] < 1 or np.any(np.diff(take) <= 0):
         raise ValueError("Test repetitions must be positive and strictly increasing")
@@ -120,10 +119,15 @@ def held_trial_groups(record, train_items, test_items, repetitions):
     test = np.stack(test)
     if set(train_items) & set(test_items) or max(train) >= test.min():
         raise ValueError("Training and evaluation overlap in object or time")
+    return np.sort(train), test[np.argsort(test[:, 0])]
+
+
+def held_trial_groups(record, train_items, test_items, repetitions):
+    """Keep or discard a whole test group."""
+    train, test = fixed_occurrences(record["names"], train_items, test_items, repetitions)
     target, click = side(record["angles"]), side(record["clicks"])
 
     def clean(groups, require_click):
-        groups = groups[np.argsort(groups[:, 0])]
         good = groups[(record["artifact"][groups] == 0).all(axis=1)]
         known = good[(target[good] >= 0).all(axis=1)]
         keep = known[(click[known] >= 0).all(axis=1)] if require_click else known
@@ -141,15 +145,19 @@ def held_trials(record, train_items, test_items):
     return train, test[:, 0], audit
 
 
+def direction_channels(train_power, bins, test_power):
+    if set(bins) != set(range(N_BINS)):
+        raise ValueError("Training lacks a direction bin")
+    bin_means = np.stack([train_power[bins == b].mean(axis=0) for b in range(N_BINS)])
+    decoder = inverse_weights(weights(bin_means))
+    return np.einsum("te,ec->tc", test_power, decoder)
+
+
 def trial_scores(record, scalp, eyes, train, test):
     rows = np.r_[train, test]
     power = total_power(record, rows, scalp + eyes, pre_response=True)
     bins = record["position_bins"][train]
-    if len(set(bins)) != 8:
-        raise ValueError("Training lacks a direction bin")
-    bin_means = np.stack([power[:len(train), :20][bins == b].mean(axis=0) for b in range(8)])
-    decoder = inverse_weights(weights(bin_means))
-    channels = np.einsum("te,ec->tc", power[len(train):, :20], decoder)
+    channels = direction_channels(power[:len(train), :20], bins, power[len(train):, :20])
     right = channels[:, RIGHT].sum(axis=1)
     scalp_score = right - channels[:, 2:6].sum(axis=1)
 

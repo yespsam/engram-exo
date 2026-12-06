@@ -109,9 +109,7 @@ def measured_features(wave, times):
                 ocular=cue["ocular"])
 
 
-def read_day_two(path):
-    mat = loadmat(path, simplify_cells=True, variable_names=["eeg", "beh"])
-    eeg, beh = mat["eeg"], mat["beh"]
+def eeg_grid(eeg):
     n = int(eeg["nTrials"])
     arf = eeg["arf"]
     labels = list(arf["chanLabels"])
@@ -120,6 +118,15 @@ def read_day_two(path):
         raise ValueError("Unexpected sampling grid or EEG array dimensions")
     if len(labels) != len(set(labels)) or not set(CHANNELS) <= set(labels):
         raise ValueError("Unexpected electrode labels")
+    return labels, times
+
+
+def read_day_two(path):
+    mat = loadmat(path, simplify_cells=True, variable_names=["eeg", "beh"])
+    eeg, beh = mat["eeg"], mat["beh"]
+    labels, times = eeg_grid(eeg)
+    n = len(eeg["data"])
+    arf = eeg["arf"]
     names = np.array([s.strip().casefold() for s in beh["OrderName"]])
     angles, clicks, errors = (np.asarray(beh[k], dtype=float) for k in ("pChan", "rChan", "ltmErr"))
     artifacts = np.asarray(arf["artIndCleaned"])
