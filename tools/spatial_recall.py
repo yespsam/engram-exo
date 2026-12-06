@@ -134,7 +134,8 @@ def read_day_two(path):
     if len(first) != 120 or len(set(zip(names, angles % 360))) != 120:
         raise ValueError("Expected 120 fixed object/location pairings within each participant")
     return dict(data=eeg["data"], names=names, angles=angles, clicks=clicks, artifact=artifacts,
-                channels=[labels.index(c) for c in CHANNELS], times=times, first=first)
+                channels=[labels.index(c) for c in CHANNELS], times=times, first=first,
+                labels=labels, position_bins=np.asarray(beh["cChan"], dtype=int) - 1)
 
 
 def read_epochs(path):
