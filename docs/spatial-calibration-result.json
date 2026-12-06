@@ -1,0 +1,693 @@
+{
+  "dataset": "Sutterer et al. 2019 experiment 2",
+  "calibration_repetitions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "test_repetition": 7,
+  "class_order": [
+    "left",
+    "right"
+  ],
+  "train_items": [
+    "archer.mat",
+    "atom.mat",
+    "banjo.mat",
+    "blacksuit.mat",
+    "bowtiepenguin.mat",
+    "cactus.mat",
+    "canon.mat",
+    "centaur.mat",
+    "climbingstairs.mat",
+    "cloud_andrain.mat",
+    "coffee_cup.mat",
+    "empire.mat",
+    "factory.mat",
+    "floppy_disk.mat",
+    "hard_hat.mat",
+    "heart.mat",
+    "horseshoe.mat",
+    "hotairballoon.mat",
+    "iceskate.mat",
+    "kiwi_bird.mat",
+    "knight.mat",
+    "man_wearing_hat.mat",
+    "mantis.mat",
+    "ninja.mat",
+    "palmtree.mat",
+    "popsicle.mat",
+    "scuba.mat",
+    "seahorse.mat",
+    "shield.mat",
+    "skeleton.mat",
+    "skier.mat",
+    "snowboarder.mat",
+    "soccerjuggler.mat",
+    "south_america.mat",
+    "spider.mat",
+    "stationwagon.mat",
+    "theater_masks.mat",
+    "weightlifter.mat",
+    "windmill.mat"
+  ],
+  "test_items": [
+    "americanflag.mat",
+    "anchor.mat",
+    "angel_wings.mat",
+    "antenna.png.mat",
+    "balloons.mat",
+    "battleship.mat",
+    "beachchair.mat",
+    "bomb.mat",
+    "bowlofsoup.mat",
+    "candy.mat",
+    "castle.mat",
+    "cigarette.mat",
+    "computer.mat",
+    "dollar_sign.mat",
+    "gecko.mat",
+    "goaliemask.mat",
+    "harp.mat",
+    "hourglass.mat",
+    "leaf.mat",
+    "leafins.mat",
+    "mantaray.mat",
+    "moose.mat",
+    "moscue.mat",
+    "mushroom.mat",
+    "narwhal.mat",
+    "oil_pump.mat",
+    "ovenmitts.mat",
+    "phone_ringing.mat",
+    "plane.mat",
+    "printer.mat",
+    "rhino.mat",
+    "rubberduck.mat",
+    "scale.mat",
+    "snowflake.mat",
+    "tank.mat",
+    "teddybear.mat",
+    "towtruck.mat",
+    "turtle.mat",
+    "vulture.mat",
+    "wine_glass.mat",
+    "wrench2.mat"
+  ],
+  "counts": {
+    "train": {
+      "candidates": 5616,
+      "artifact": 1327,
+      "unknown_target": 16,
+      "unknown_click": 0,
+      "included": 4273
+    },
+    "test": {
+      "candidates": 984,
+      "artifact": 193,
+      "unknown_target": 8,
+      "unknown_click": 5,
+      "included": 778
+    }
+  },
+  "participant_counts": {
+    "5": {
+      "train": {
+        "candidates": 234,
+        "artifact": 54,
+        "unknown_target": 5,
+        "unknown_click": 0,
+        "included": 175
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 6,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 35
+      },
+      "matched_donors": 23,
+      "matched_trials": 175
+    },
+    "6": {
+      "train": {
+        "candidates": 234,
+        "artifact": 89,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 145
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 8,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 33
+      },
+      "matched_donors": 23,
+      "matched_trials": 145
+    },
+    "7": {
+      "train": {
+        "candidates": 234,
+        "artifact": 57,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 177
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 2,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 39
+      },
+      "matched_donors": 23,
+      "matched_trials": 177
+    },
+    "8": {
+      "train": {
+        "candidates": 234,
+        "artifact": 55,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 179
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 11,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 29
+      },
+      "matched_donors": 23,
+      "matched_trials": 179
+    },
+    "11": {
+      "train": {
+        "candidates": 234,
+        "artifact": 51,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 183
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 11,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 30
+      },
+      "matched_donors": 23,
+      "matched_trials": 183
+    },
+    "14": {
+      "train": {
+        "candidates": 234,
+        "artifact": 80,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 154
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 8,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 32
+      },
+      "matched_donors": 23,
+      "matched_trials": 154
+    },
+    "16": {
+      "train": {
+        "candidates": 234,
+        "artifact": 46,
+        "unknown_target": 6,
+        "unknown_click": 0,
+        "included": 182
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 7,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 34
+      },
+      "matched_donors": 22,
+      "matched_trials": 182
+    },
+    "17": {
+      "train": {
+        "candidates": 234,
+        "artifact": 55,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 179
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 14,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 26
+      },
+      "matched_donors": 23,
+      "matched_trials": 179
+    },
+    "18": {
+      "train": {
+        "candidates": 234,
+        "artifact": 59,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 175
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 2,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 38
+      },
+      "matched_donors": 23,
+      "matched_trials": 175
+    },
+    "19": {
+      "train": {
+        "candidates": 234,
+        "artifact": 58,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 176
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 5,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 35
+      },
+      "matched_donors": 23,
+      "matched_trials": 176
+    },
+    "21": {
+      "train": {
+        "candidates": 234,
+        "artifact": 28,
+        "unknown_target": 5,
+        "unknown_click": 0,
+        "included": 201
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 6,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 35
+      },
+      "matched_donors": 23,
+      "matched_trials": 201
+    },
+    "22": {
+      "train": {
+        "candidates": 234,
+        "artifact": 80,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 154
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 11,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 30
+      },
+      "matched_donors": 23,
+      "matched_trials": 154
+    },
+    "23": {
+      "train": {
+        "candidates": 234,
+        "artifact": 35,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 199
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 15,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 26
+      },
+      "matched_donors": 23,
+      "matched_trials": 199
+    },
+    "25": {
+      "train": {
+        "candidates": 234,
+        "artifact": 28,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 206
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 9,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 31
+      },
+      "matched_donors": 23,
+      "matched_trials": 206
+    },
+    "26": {
+      "train": {
+        "candidates": 234,
+        "artifact": 41,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 193
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 9,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 31
+      },
+      "matched_donors": 23,
+      "matched_trials": 193
+    },
+    "27": {
+      "train": {
+        "candidates": 234,
+        "artifact": 53,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 181
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 9,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 31
+      },
+      "matched_donors": 23,
+      "matched_trials": 181
+    },
+    "30": {
+      "train": {
+        "candidates": 234,
+        "artifact": 53,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 181
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 5,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 36
+      },
+      "matched_donors": 23,
+      "matched_trials": 181
+    },
+    "31": {
+      "train": {
+        "candidates": 234,
+        "artifact": 43,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 191
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 6,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 34
+      },
+      "matched_donors": 23,
+      "matched_trials": 191
+    },
+    "32": {
+      "train": {
+        "candidates": 234,
+        "artifact": 43,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 191
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 6,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 35
+      },
+      "matched_donors": 23,
+      "matched_trials": 191
+    },
+    "34": {
+      "train": {
+        "candidates": 234,
+        "artifact": 59,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 175
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 12,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 28
+      },
+      "matched_donors": 23,
+      "matched_trials": 175
+    },
+    "37": {
+      "train": {
+        "candidates": 234,
+        "artifact": 72,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 162
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 12,
+        "unknown_target": 0,
+        "unknown_click": 1,
+        "included": 28
+      },
+      "matched_donors": 23,
+      "matched_trials": 162
+    },
+    "39": {
+      "train": {
+        "candidates": 234,
+        "artifact": 70,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 164
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 4,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 36
+      },
+      "matched_donors": 23,
+      "matched_trials": 164
+    },
+    "40": {
+      "train": {
+        "candidates": 234,
+        "artifact": 74,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 160
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 9,
+        "unknown_target": 1,
+        "unknown_click": 0,
+        "included": 31
+      },
+      "matched_donors": 23,
+      "matched_trials": 160
+    },
+    "41": {
+      "train": {
+        "candidates": 234,
+        "artifact": 44,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 190
+      },
+      "test": {
+        "candidates": 41,
+        "artifact": 6,
+        "unknown_target": 0,
+        "unknown_click": 0,
+        "included": 35
+      },
+      "matched_donors": 23,
+      "matched_trials": 190
+    }
+  },
+  "test_per_side": [
+    389,
+    389
+  ],
+  "scores": {
+    "personal_scalp": {
+      "accuracy": 0.5128624043726598,
+      "confusion": [
+        [
+          200,
+          189
+        ],
+        [
+          187,
+          202
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4508934666254834,
+          0.5756502148978687
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    },
+    "matched_other_scalp": {
+      "accuracy": 0.470860427555474,
+      "confusion": [
+        [
+          167,
+          222
+        ],
+        [
+          187,
+          202
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4160396994625468,
+          0.5256709066824966
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    },
+    "all_other_scalp": {
+      "accuracy": 0.511129931872966,
+      "confusion": [
+        [
+          182,
+          207
+        ],
+        [
+          175,
+          214
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4536135516144655,
+          0.5691535552591328
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    },
+    "personal_ocular": {
+      "accuracy": 0.521673281873069,
+      "confusion": [
+        [
+          223,
+          166
+        ],
+        [
+          196,
+          193
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.4643820670125144,
+          0.5802441092061529
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    },
+    "click": {
+      "accuracy": 0.9333216034696298,
+      "confusion": [
+        [
+          362,
+          27
+        ],
+        [
+          23,
+          366
+        ]
+      ],
+      "interval": {
+        "percentile_95": [
+          0.8907015500903815,
+          0.967394283234127
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    }
+  },
+  "paired_contrasts": {
+    "matched_other_scalp": {
+      "personal_minus_baseline": 0.042001976817185815,
+      "interval": {
+        "percentile_95": [
+          -0.043340504681152914,
+          0.13095130361898472
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    },
+    "personal_ocular": {
+      "personal_minus_baseline": -0.008810877500409209,
+      "interval": {
+        "percentile_95": [
+          -0.09592388494874231,
+          0.07691038689484916
+        ],
+        "draws": 10000,
+        "usable_draws": 10000,
+        "skipped_person_occurrences": 0
+      }
+    }
+  },
+  "supports_personal_calibration": false
+}
