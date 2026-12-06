@@ -58,3 +58,33 @@ class RecognitionSignalTests(unittest.TestCase):
         self.assertEqual(len(result), 1)
         self.assertEqual(result[0]["features"], [12, 15, 5, 0, 20, 40, 6, .5])
         self.assertEqual(result[0]["prompt_ms"], 1506)
+
+
+@unittest.skipIf(np is None, "install research requirements for the holdout tests")
+class ObjectHoldoutTests(unittest.TestCase):
+    def test_partition_is_order_independent_and_excludes_crossed_cells(self):
+        from tools.recognition_objects import partition, split
+        catalog = {f"{scene}-{i}": scene for scene in "ABCDEFGHIJ" for i in range(10)}
+        train_items, test_items = partition(catalog)
+        self.assertEqual(partition(dict(reversed(list(catalog.items())))), (train_items, test_items))
+        self.assertEqual(len(set(train_items) & set(test_items)), 0)
+        self.assertCountEqual(train_items + test_items, catalog)
+        for scene in set(catalog.values()):
+            self.assertEqual(sum(catalog[name] == scene for name in test_items), 5)
+        a, b = train_items[0], test_items[0]
+        train, test, log = split(np.array([20, 20, 21, 21]), np.array([a, b, a, b]), catalog)
+        self.assertEqual(train.tolist(), [True, False, False, False])
+        self.assertEqual(test.tolist(), [False, False, False, True])
+        self.assertEqual(sum(log["unused_trials"].values()), 2)
+
+    def test_crossed_bootstrap_counts_sparse_draws_and_duplicate_cells(self):
+        from tools.recognition_objects import crossed_interval
+        y = np.array([0, 1, 0, 1])
+        ids, objects = np.array([21, 21, 22, 22]), np.array(["a", "b", "a", "b"])
+        catalog = {"a": "room", "b": "room"}
+        result = crossed_interval(y, y, ids, objects, catalog, list(catalog), draws=1000)
+        self.assertEqual(result["percentile_95"], [1, 1])
+        self.assertLess(result["usable_draws"], 1000)
+        self.assertGreater(result["skipped_person_occurrences"], 0)
+        with self.assertRaisesRegex(ValueError, "Repeated"):
+            crossed_interval(y, y, ids, np.array(["a", "a", "a", "b"]), catalog, list(catalog))

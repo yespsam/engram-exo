@@ -8,6 +8,8 @@ import numpy as np
 from tools.recognition_data import (AFTER, BEFORE, LOCK, N_CHANNELS, check_snapshot,
                                     digest, inputs, read_archive)
 
+from tools.recognition_objects import crossed_interval, split, target_catalog
+
 WINDOWS = [(300, 500), (500, 800)]
 SCALP = ["Fz", "Cz", "CPz", "Pz"]
 
@@ -83,17 +85,23 @@ def evaluate(y, pred, ids, tasks):
                 permutation_p=(1 + sum(v >= observed - 1e-12 for v in null)) / 1001)
 
 
-def run(snapshot, cache, gaze_dir):
+def run(snapshot, cache, gaze_dir, *, hold_out_objects=False):
     check_snapshot(snapshot)
     sensors = {"scalp": [], "ocular_fp2": []}
     if gaze_dir:
         sensors["gaze"] = []
-    subjects, tasks, labels = [], [], []
+    subjects, tasks, labels, objects = [], [], [], []
+    catalog = None
     gaze_matched, prompt_delays = [], []
     matched_rows = 0
     total_raw = total_zip = aligned = count_targets = 0
     for sub, source in json.loads(LOCK.read_text()).items():
         names, trials, _ = inputs(snapshot, cache, sub)
+        if hold_out_objects:
+            current_catalog = target_catalog(trials)
+            if catalog is not None and catalog != current_catalog:
+                raise ValueError("Participants have different object catalogs")
+            catalog = current_catalog
         archive = cache / f"{sub}.zip"
         data = read_archive(archive, trials)
         if digest(data) != source["epoch_sha256"]:
@@ -119,12 +127,18 @@ def run(snapshot, cache, gaze_dir):
                 labels.append(int(row["rk_judg"] == "Remember"))
                 tasks.append(row["task"])
                 subjects.append(int(sub[4:]))
+                if hold_out_objects:
+                    objects.append(row["obj"])
         aligned += 300
         count_targets += len(trials)
         total_raw += len(data)
         total_zip += archive.stat().st_size
     y, ids, task = np.array(labels), np.array(subjects), np.array(tasks)
-    fit = ids <= 20
+    dev = ids <= 20
+    fit, held = dev, ~dev
+    if hold_out_objects:
+        objects = np.asarray(objects)
+        fit, held, split_report = split(ids, objects, catalog)
     result = {}
     if gaze_dir:
         sensors["scalp_gaze_matched"] = sensors["scalp"]
@@ -132,15 +146,23 @@ def run(snapshot, cache, gaze_dir):
     for name, rows in sensors.items():
         x = np.asarray(rows)
         selected = np.array(gaze_matched) if "gaze" in name else np.ones(len(y), dtype=bool)
-        train, test = selected & fit, selected & ~fit
+        train, test = selected & fit, selected & held
         preds = predict(x[train], y[train], x[test])
         result[name] = evaluate(y[test], preds, ids[test], task[test])
+        if hold_out_objects and name == "scalp":
+            test_objects = [item for scene in split_report["catalog"].values() for item in scene["test"]]
+            split_report["crossed_bootstrap"] = crossed_interval(
+                y[test], preds, ids[test], objects[test], catalog, test_objects)
+            reference = predict(x[dev], y[dev], x[test])
+            split_report["all_object_reference_on_same_test"] = evaluate(
+                y[test], reference, ids[test], task[test])
+            split_report["all_object_reference_training_counts"] = np.bincount(y[dev]).tolist()
     gaze_summary = None
     if gaze_dir:
         g = np.array(gaze_matched)
         gaze_summary = dict(all_rows_matched=matched_rows, prompt_ms_range=[min(prompt_delays), max(prompt_delays)],
                             train_counts=np.bincount(y[fit & g]).tolist(),
-                            test_counts=np.bincount(y[~fit & g]).tolist())
+                            test_counts=np.bincount(y[held & g]).tolist())
         pair = [model["balanced_accuracy"] - control["balanced_accuracy"]
                 for model, control in zip(result["scalp_plus_gaze"]["subjects"], result["gaze"]["subjects"])
                 if model["balanced_accuracy"] is not None and control["balanced_accuracy"] is not None]
@@ -148,10 +170,13 @@ def run(snapshot, cache, gaze_dir):
         delta = rng.choice(pair, size=(10000, len(pair))).mean(axis=1)
         gaze_summary["paired_combined_minus_gaze"] = float(np.mean(pair))
         gaze_summary["paired_bootstrap_95"] = np.quantile(delta, [.025, .975]).tolist()
-    return dict(dataset="ds005189 1.0.2", class_order=["Know", "Remember"], aligned=aligned,
+    report = dict(dataset="ds005189 1.0.2", class_order=["Know", "Remember"], aligned=aligned,
                 archived_target_epochs=count_targets, uncompressed_bytes=total_raw, zip_bytes=total_zip,
-                training_counts=np.bincount(y[fit]).tolist(), test_counts=np.bincount(y[~fit]).tolist(),
+                training_counts=np.bincount(y[fit]).tolist(), test_counts=np.bincount(y[held]).tolist(),
                 gaze_control=gaze_summary, models=result)
+    if hold_out_objects:
+        report["object_holdout"] = split_report
+    return report
 
 
 if __name__ == "__main__":
@@ -160,6 +185,8 @@ if __name__ == "__main__":
     parser.add_argument("cache", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--gaze-dir", type=Path)
+    parser.add_argument("--hold-out-objects", action="store_true",
+                        help="reserve five targets per scene as well as ten participants")
     args = parser.parse_args()
-    result = run(args.snapshot, args.cache, args.gaze_dir)
+    result = run(args.snapshot, args.cache, args.gaze_dir, hold_out_objects=args.hold_out_objects)
     args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
