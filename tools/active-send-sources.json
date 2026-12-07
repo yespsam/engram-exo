@@ -2,91 +2,109 @@
   "P01.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/8baf3955-f0ff-411b-8c1a-4a414ad8d1a0/content",
     "bytes": 33430340,
-    "md5": "3fa1e1b856b533487370885b56e8c136"
+    "md5": "3fa1e1b856b533487370885b56e8c136",
+    "sha256": "5d2952dfa1b140166ee1b657ae40c9f55bc82dd751296a9a6247d22deb7fe5a2"
   },
   "P02.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/93ef03cc-0f2b-4e09-9ef2-7cf1475965a9/content",
     "bytes": 49009550,
-    "md5": "28e9462bd67bca90ba79cfb621481806"
+    "md5": "28e9462bd67bca90ba79cfb621481806",
+    "sha256": "8ee1fd2b9ea3e101e299951af4b69893136b4ad395b5bf16e3189694076989d2"
   },
   "P03.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/803109a8-b08f-4c49-86b0-04dd15f0ab5a/content",
     "bytes": 46855006,
-    "md5": "d519b6d2bceb40c5f13b2b6c14ad57a5"
+    "md5": "d519b6d2bceb40c5f13b2b6c14ad57a5",
+    "sha256": "9550b5ca875dedcc3d124bc94a62d78e2d6424acf3ef41df1c1cf3ccb699ea25"
   },
   "P04.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/256ae111-c4a0-4e4d-8bdd-031c6b04717b/content",
     "bytes": 51139373,
-    "md5": "5cc36cf9c71d7734d774acc9a177a182"
+    "md5": "5cc36cf9c71d7734d774acc9a177a182",
+    "sha256": "8da9764326404a66832af70371d48723bf3edd7c9262a18b7d8e1e5d383146ac"
   },
   "P05.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/c14ac7b2-ec45-4ca6-81d9-82a4e1fa6ef9/content",
     "bytes": 52308129,
-    "md5": "ff9a4d997521304358ead26ce71d91e1"
+    "md5": "ff9a4d997521304358ead26ce71d91e1",
+    "sha256": "08fbf516eb75f8fa731bfe94d0bfb37deb06ef138d8a3a8f2f6e4c31aef1f6ec"
   },
   "P06.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/2126cb32-308f-4776-be54-408bafb33270/content",
     "bytes": 46183411,
-    "md5": "62ddd61c6534dfe6ea9d018f3a14bd19"
+    "md5": "62ddd61c6534dfe6ea9d018f3a14bd19",
+    "sha256": "1aa0f062009fa0c1e1e9e4c2ed964680ed1f0ac5d23276337da8faaa03488c89"
   },
   "P07.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/1ce9e2a1-e11c-4a00-8a31-4d7a077c533f/content",
     "bytes": 49227783,
-    "md5": "854eac9987685b3bc65ce11817379c52"
+    "md5": "854eac9987685b3bc65ce11817379c52",
+    "sha256": "d327db75658fa1dc32f1ec131d32eaa99d9b774a4727b832fa9d567748dcdd18"
   },
   "P08.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/a1b3eef1-6d7f-4a14-a032-573f88e8f8d2/content",
     "bytes": 50532341,
-    "md5": "fc38201a6f9ea7c702f5e62734c5b9df"
+    "md5": "fc38201a6f9ea7c702f5e62734c5b9df",
+    "sha256": "11c9fda94df63108e4ab079d12cb25256da656efeed127d7c8c17956db3a7d9b"
   },
   "P09.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/ce98a949-25a5-4189-a883-9161d410795f/content",
     "bytes": 49199949,
-    "md5": "cc0eb4633847cbf2bcd3237bd4d71b46"
+    "md5": "cc0eb4633847cbf2bcd3237bd4d71b46",
+    "sha256": "4c253ef4f1030ce092ce8a78a55f910b463115e637b26b166c8a8705016331f9"
   },
   "P10.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/12d23a41-54c4-4a73-b3dd-4fa752d0d197/content",
     "bytes": 49307949,
-    "md5": "4715550609a1d1f1a637ab5e20fdeb61"
+    "md5": "4715550609a1d1f1a637ab5e20fdeb61",
+    "sha256": "4799f36b86fd87d798f98da1ac770873e73f4e70b4c39bbe699f0a399406e9fc"
   },
   "P11.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/3675a836-cb8d-45e0-ac11-e8d02bd9dda1/content",
     "bytes": 48155958,
-    "md5": "f832145ea59c0eeee593a76e3ee62aab"
+    "md5": "f832145ea59c0eeee593a76e3ee62aab",
+    "sha256": "c4658212f08f9e70ca42e10b1f683f58a1c0faa28aba2623de6b5da6807d5fcf"
   },
   "P12.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/bae23717-303e-4502-8daa-1d7a3509dbfb/content",
     "bytes": 50896617,
-    "md5": "2abfc91ce5af71929ec30eae23fc0bb7"
+    "md5": "2abfc91ce5af71929ec30eae23fc0bb7",
+    "sha256": "7ee61781f5afc26f4888b8bedc5c4e3d6e4cd5da6f59ae156e72d6b1eb2adcaf"
   },
   "P13.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/f6698af8-0cfa-405d-8f2a-030ef5a534ee/content",
     "bytes": 49246960,
-    "md5": "e34e92c38feaa6945fffc7281287b5dd"
+    "md5": "e34e92c38feaa6945fffc7281287b5dd",
+    "sha256": "f1ab27e4ebf747c3b065dfe1e0536349729a733282b694d64d3e17405ff8109d"
   },
   "P14.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/42949ad4-7947-4963-bf91-8d7319856295/content",
     "bytes": 50148001,
-    "md5": "466023e5e5e1854a38dee34c05410646"
+    "md5": "466023e5e5e1854a38dee34c05410646",
+    "sha256": "7a7a06f436b8bb53972153e1ca29462393b3ed536a01210f1d50209c003a3a14"
   },
   "P15.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/61644776-1a75-4dda-b7fc-69b1b2023d35/content",
     "bytes": 49776591,
-    "md5": "a3802eda65d2ea6b6518291d36892c38"
+    "md5": "a3802eda65d2ea6b6518291d36892c38",
+    "sha256": "369c5bf9561a0c105a95ce02c93707f567d3c33e7d6192a72cfa6f08a2314127"
   },
   "P16.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/44734ea5-fe55-4a43-8a5d-c3678da41194/content",
     "bytes": 54802630,
-    "md5": "507f1be808ce52504fa6864caf1e6564"
+    "md5": "507f1be808ce52504fa6864caf1e6564",
+    "sha256": "b214540649a589a2b913ac13381ef6fbc473f7365bd9582c1b36f5984aa85598"
   },
   "P17.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/12a6ca7b-0718-4571-9719-5c21a2647b4d/content",
     "bytes": 51890034,
-    "md5": "8f21a062d3b4f595ec37de0f368771a1"
+    "md5": "8f21a062d3b4f595ec37de0f368771a1",
+    "sha256": "027ba398fbcffa5d46a49a45c222eafb42b7217d2f1533494a589e3029bc2c7b"
   },
   "P18.mat": {
     "url": "https://open-science.ub.ovgu.de/tomcat/server/api/core/bitstreams/cec8f327-1b11-4337-bec2-d9a75e51bdf9/content",
     "bytes": 48822319,
-    "md5": "23f876df4994e4f676b2fbe097d98bd5"
+    "md5": "23f876df4994e4f676b2fbe097d98bd5",
+    "sha256": "5d8ddf9b156df201a5f1dc7a8e701455928a07af037bff6c18d4bd8ad5865e67"
   }
 }
