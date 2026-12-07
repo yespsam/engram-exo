@@ -11,7 +11,7 @@ import re
 import numpy as np
 from openpyxl import load_workbook
 
-from tools.film_recall import PEOPLE, TR, WIDTH, source
+from tools.film_recall import PEOPLE, SOURCES, TR, WIDTH, source
 
 LEDGER = Path(__file__).resolve().parents[1] / "docs" / "film-recall-ledger.json"
 METHODS = ("brain", "time", "speech", "time_and_speech")
@@ -21,8 +21,8 @@ def integers(value):
     return {int(s) for s in re.findall(r"-?\d+", str(value))}
 
 
-def labels(cache, person):
-    book = load_workbook(source(cache, f"sub-{person}_recall.xlsx"), read_only=True, data_only=True)
+def labels(cache, person, sources=SOURCES):
+    book = load_workbook(source(cache, f"sub-{person}_recall.xlsx", sources), read_only=True, data_only=True)
     sheet = iter(book.worksheets[0].values)
     fields = next(sheet)
     rows = []
@@ -77,6 +77,29 @@ def speech_features(utterances, start):
     return covered / (stop - start), words / (stop - start)
 
 
+def recall_rows(cache, person, n_windows, ids, groups, sources=SOURCES):
+    annotation = labels(cache, person, sources)
+    with source(cache, f"sub-{person}_task-recall_run-01_events.tsv", sources).open() as f:
+        utterances = []
+        for row in csv.DictReader(f, delimiter="\t"):
+            a, dur = float(row["onset"]), float(row["duration"])
+            if dur > 0:
+                words = len(re.findall(r"\b[\w]+(?:['’][\w]+)*\b", row["recall_transcript"]))
+                utterances.append((a, a + dur, words))
+    rows, exclusions = [], Counter()
+    for i in range(n_windows):
+        start = i * TR * WIDTH
+        film, scene = window_labels(annotation, start)
+        if film not in range(1, 6):
+            exclusions["other_film" if film else "ambiguous_or_insufficient"] += 1
+            continue
+        row = dict(window=i, film=film, nuisance=[(i + .5) / n_windows, *speech_features(utterances, start)])
+        if scene in ids[groups == film]:
+            row["scene"] = scene
+        rows.append(row)
+    return rows, dict(exclusions)
+
+
 def trials(cache, directory, person, expected):
     path = directory / f"{person}-scores.npz"
     if hashlib.sha256(path.read_bytes()).hexdigest() != expected["scores_sha256"]:
@@ -86,30 +109,15 @@ def trials(cache, directory, person, expected):
         ids, groups = payload["scene_id"], payload["scene_film"]
     if scores.shape != (expected["windows"], 5) or scenes.shape != (len(scores), len(ids)):
         raise ValueError("Incomplete set of window scores")
-    annotation = labels(cache, person)
-    with source(cache, f"sub-{person}_task-recall_run-01_events.tsv").open() as f:
-        utterances = []
-        for row in csv.DictReader(f, delimiter="\t"):
-            a, dur = float(row["onset"]), float(row["duration"])
-            if dur > 0:
-                words = len(re.findall(r"\b[\w]+(?:['’][\w]+)*\b", row["recall_transcript"]))
-                utterances.append((a, a + dur, words))
-    rows, exclusions = [], Counter()
-    film_pred = scores.argmax(axis=1) + 1
-    for i, pred in enumerate(film_pred):
-        start = i * TR * WIDTH
-        film, scene = window_labels(annotation, start)
-        if film not in range(1, 6):
-            exclusions["other_film" if film else "ambiguous_or_insufficient"] += 1
-            continue
-        other = np.flatnonzero(groups == film)
-        row = dict(window=i, film=film, brain=int(pred),
-                   nuisance=[(i + .5) / len(scores), *speech_features(utterances, start)])
-        if scene in ids[other]:
-            row.update(scene=scene, within=int(ids[other[scenes[i, other].argmax()]]),
+    rows, exclusions = recall_rows(cache, person, len(scores), ids, groups)
+    for row in rows:
+        i = row["window"]
+        row["brain"] = int(scores[i].argmax() + 1)
+        if "scene" in row:
+            other = np.flatnonzero(groups == row["film"])
+            row.update(within=int(ids[other[scenes[i, other].argmax()]]),
                        global_scene=int(ids[scenes[i].argmax()]), candidates=len(other))
-        rows.append(row)
-    return rows, dict(exclusions)
+    return rows, exclusions
 
 
 def neighbors(train_x, train_y, test_x):

@@ -33,16 +33,16 @@ def fingerprint(path):
     return check.hexdigest()
 
 
-def source(cache, name):
+def source(cache, name, sources=SOURCES):
     path = cache / name
-    if fingerprint(path) != json.loads(SOURCES.read_text())[name]["sha256"]:
+    if fingerprint(path) != json.loads(sources.read_text())[name]["sha256"]:
         raise ValueError(f"Source fingerprint differs: {name}")
     return path
 
 
-def fetch(cache):
+def fetch(cache, sources=SOURCES):
     cache.mkdir(parents=True, exist_ok=True)
-    for name, spec in json.loads(SOURCES.read_text()).items():
+    for name, spec in json.loads(sources.read_text()).items():
         path = cache / name
         if path.exists() and fingerprint(path) == spec["sha256"]:
             continue
@@ -110,7 +110,7 @@ def finite_product(left, right):
     return result
 
 
-def aligned_patterns(data, reference, fit, points):
+def aligned_patterns(data, reference, fit, points, header_shift=None):
     """Align each coarse volume to one viewing reference; regress nuisance per run."""
     center = fit.mean(axis=0)
     relative = fit - center
@@ -124,6 +124,8 @@ def aligned_patterns(data, reference, fit, points):
             rotation = Rotation.from_rotvec(params[3:]).as_matrix()
             offset = finite_product(relative, rotation.T)
             coords = offset + center + params[:3]
+            if header_shift is not None:
+                coords += header_shift
             residual = target - sample(volume, coords)
             gradient = np.column_stack([sample(g, coords) for g in gradients])
             jacobian = np.column_stack([gradient, np.cross(offset, gradient)])
@@ -134,7 +136,10 @@ def aligned_patterns(data, reference, fit, points):
                 break
         motion[t] = params
         rotated = Rotation.from_rotvec(params[3:]).apply(points - center)
-        observations[t] = sample(volume, rotated + center + params[:3])
+        coords = rotated + center + params[:3]
+        if header_shift is not None:
+            coords += header_shift
+        observations[t] = sample(volume, coords)
     time = np.linspace(-1, 1, len(data))
     design = np.column_stack([np.ones(len(time)), time, time**2, motion, observations.mean(axis=1)])
     residual = observations - finite_product(design, np.linalg.lstsq(design, observations, rcond=None)[0])
@@ -175,19 +180,18 @@ def pack(**values):
     return f.getvalue()
 
 
-def seal(cache, output, person):
+def seal(cache, output, person, sources=SOURCES):
     films, scenes = movie_segments(cache)
     def scan(task):
-        return volumes(source(cache, f"sub-{person}_task-{task}_run-01_bold.nii.gz"))
+        return volumes(source(cache, f"sub-{person}_task-{task}_run-01_bold.nii.gz", sources))
     viewing, affine = scan("movie")
     reference = np.median(viewing[4:40], axis=0)
     fit, points = mask_and_points(reference)
     movie, movie_motion = aligned_patterns(viewing, reference, fit, points)
     del viewing
     recalling, other = scan("recall")
-    if not np.allclose(affine, other, atol=1e-4):
-        raise ValueError("Viewing and recall geometry differ")
-    recall, recall_motion = aligned_patterns(recalling, reference, fit, points)
+    shift = grid_shift(affine, other)
+    recall, recall_motion = aligned_patterns(recalling, reference, fit, points, shift)
     times = (np.arange(len(movie)) - LAG + .5) * TR
     def pattern(start, stop):
         rows = movie[(times >= start) & (times < stop)]
@@ -204,9 +208,28 @@ def seal(cache, output, person):
     if read_nor(image) != payload:
         raise ValueError("NOR contents changed on programming")
     atomic_write(output, image)
-    return dict(person=person, windows=n, locations=len(points), scene_candidates=len(scenes),
+    audit = dict(person=person, windows=n, locations=len(points), scene_candidates=len(scenes),
                 stored_bytes=len(payload), max_translation_grid_units=[
                     float(np.linalg.norm(m[:, :3], axis=1).max()) for m in (movie_motion, recall_motion)])
+    if shift is not None:
+        audit["header_shift_grid"] = shift.tolist()
+        center = fit.mean(axis=0)
+        upper = np.array(reference.shape) - 1
+        valid = []
+        for pose in recall_motion:
+            locations = Rotation.from_rotvec(pose[3:]).apply(points - center) + center + pose[:3] + shift
+            valid.append(int(np.all((locations >= 0) & (locations <= upper), axis=1).sum()))
+        audit["minimum_in_field_locations"] = min(valid)
+    return audit
+
+
+def grid_shift(viewing_affine, recall_affine):
+    if np.allclose(viewing_affine, recall_affine, atol=1e-4, rtol=0):
+        return None
+    if not np.allclose(viewing_affine[:3, :3], recall_affine[:3, :3], atol=1e-4, rtol=0):
+        raise ValueError("Run axes or voxel spacing differ")
+    displacement = viewing_affine[:3, 3] - recall_affine[:3, 3]
+    return np.linalg.solve(recall_affine[:3, :3], displacement) / 4
 
 
 def correlations(windows, patterns):
