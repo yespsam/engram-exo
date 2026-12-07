@@ -35,3 +35,13 @@ class ConfirmPALTests(unittest.TestCase):
         for name in ("TEST_PROBE", "PROBE_START"):
             n, studies, probes, speech = group(name)
             self.assertEqual((n, studies, [r["sample"] for r in probes], speech), (1, [], ["123"], []))
+
+    def test_unity_previous_recording_end_can_follow_the_next_onset(self):
+        rows = []
+        for j in range(6):
+            rows.append(dict(list="1", sample=str(100*j), trial_type="STUDY_PAIR"))
+            rows.append(dict(list="1", sample=str(10000+5000*j), trial_type="PROBE_START"))
+        for tick, pos in [(15020, 1), (16700, 2), (16800, 2)]:
+            rows.append(dict(list="1", trial_type="REC_EVENT", sample=str(tick), probepos=str(pos)))
+        voice = confirm.expanded.clocks(rows, 1000.)[3]
+        self.assertEqual(voice.tolist(), [-1, 16700, -1, -1, -1, -1])

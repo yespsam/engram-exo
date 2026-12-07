@@ -52,9 +52,12 @@ def clocks(rows, fs):
         study_samples.extend(int(v["sample"]) for v in study)
         onsets = [int(v["sample"]) for v in queries]
         probes.extend(onsets)
-        speech_samples = sorted(int(v["sample"]) for v in speech)
-        for start, stop in zip(onsets, onsets[1:]+[float("inf")]):
-            first = next((s for s in speech_samples if start <= s < stop), None)
+        for j, (query, start, stop) in enumerate(zip(queries, onsets, onsets[1:]+[float("inf")])):
+            # Unity can mark the previous probe's recording end just after the new onset.
+            current = (r for r in speech if query["trial_type"] != "PROBE_START"
+                       or int(r["probepos"]) == j+1)
+            first = next((tick for tick in (int(r["sample"]) for r in current)
+                          if start <= tick < stop), None)
             vocal.append(first if first is not None and 1 <= (first-start)/fs <= 5.05 else -1)
     return numbers, np.array(study_samples), np.array(probes), np.array(vocal)
 
@@ -62,7 +65,7 @@ def clocks(rows, fs):
 def seal_one(cache, directory, p, sources=SOURCES):
     from pyedflib import EdfReader
     directory.mkdir(exist_ok=True, parents=True)
-    rows = [{k:r[k] for k in ("list", "sample", "trial_type")} for r in pal.tsv(source(cache, p, "events.tsv", sources))]
+    rows = [{k:r[k] for k in ("list", "sample", "trial_type", "probepos")} for r in pal.tsv(source(cache, p, "events.tsv", sources))]
     channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv", sources))
     fs = float(json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())["SamplingFrequency"])
     numbers, study, cue, voice = clocks(rows, fs)
