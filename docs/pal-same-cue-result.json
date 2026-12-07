@@ -1,0 +1,349 @@
+{
+  "all": {
+    "balanced": {
+      "chance": 0.5,
+      "context": 0.9228835978835979,
+      "eeg": 0.4843815135481802,
+      "latency": 0.45005411255411254
+    },
+    "context_strata": {
+      "correct": {
+        "eeg": 47.0,
+        "pairs": 99
+      },
+      "tie": {
+        "eeg": 2.0,
+        "pairs": 8
+      },
+      "wrong": {
+        "eeg": 0.0,
+        "pairs": 1
+      }
+    },
+    "hits": {
+      "chance": 54.0,
+      "context": 103.0,
+      "eeg": 49.0,
+      "latency": 44.5
+    },
+    "pairs": 108,
+    "participants": {
+      "R1002P": {
+        "hits": [
+          1.0,
+          2.5,
+          5.0,
+          1.5
+        ],
+        "pairs": 5
+      },
+      "R1028M": {
+        "hits": [
+          2.0,
+          1.0,
+          2.0,
+          1.0
+        ],
+        "pairs": 2
+      },
+      "R1065J": {
+        "hits": [
+          6.0,
+          8.0,
+          16.0,
+          6.0
+        ],
+        "pairs": 16
+      },
+      "R1087N": {
+        "hits": [
+          0.0,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "pairs": 1
+      },
+      "R1095N": {
+        "hits": [
+          0.0,
+          0.5,
+          1.0,
+          0.5
+        ],
+        "pairs": 1
+      },
+      "R1109N": {
+        "hits": [
+          2.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "pairs": 2
+      },
+      "R1118N": {
+        "hits": [
+          5.0,
+          7.5,
+          14.0,
+          6.0
+        ],
+        "pairs": 15
+      },
+      "R1162N": {
+        "hits": [
+          6.0,
+          4.5,
+          9.0,
+          2.0
+        ],
+        "pairs": 9
+      },
+      "R1185N": {
+        "hits": [
+          2.0,
+          1.5,
+          3.0,
+          1.5
+        ],
+        "pairs": 3
+      },
+      "R1196N": {
+        "hits": [
+          9.0,
+          7.0,
+          13.0,
+          4.5
+        ],
+        "pairs": 14
+      },
+      "R1212P": {
+        "hits": [
+          1.0,
+          0.5,
+          1.0,
+          0.0
+        ],
+        "pairs": 1
+      },
+      "R1232N": {
+        "hits": [
+          3.0,
+          1.5,
+          3.0,
+          1.0
+        ],
+        "pairs": 3
+      },
+      "R1250N": {
+        "hits": [
+          2.0,
+          4.5,
+          9.0,
+          4.0
+        ],
+        "pairs": 9
+      },
+      "R1278E": {
+        "hits": [
+          2.0,
+          2.5,
+          5.0,
+          2.5
+        ],
+        "pairs": 5
+      },
+      "R1283T": {
+        "hits": [
+          0.0,
+          1.5,
+          3.0,
+          2.0
+        ],
+        "pairs": 3
+      },
+      "R1284N": {
+        "hits": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pairs": 2
+      },
+      "R1297T": {
+        "hits": [
+          6.0,
+          5.5,
+          11.0,
+          5.0
+        ],
+        "pairs": 11
+      },
+      "R1318N": {
+        "hits": [
+          1.0,
+          3.0,
+          4.5,
+          3.5
+        ],
+        "pairs": 6
+      }
+    },
+    "people": 18,
+    "sign": {
+      "chance": {
+        "at_least": 150854,
+        "p": 0.5754623413085938,
+        "permutations": 262144
+      },
+      "context": {
+        "at_least": 262144,
+        "p": 1.0,
+        "permutations": 262144
+      },
+      "latency": {
+        "at_least": 97400,
+        "p": 0.371551513671875,
+        "permutations": 262144
+      }
+    }
+  },
+  "context_tied": {
+    "balanced": {
+      "chance": 0.5,
+      "context": 0.5,
+      "eeg": 0.3333333333333333,
+      "latency": 0.3541666666666667
+    },
+    "context_strata": {
+      "tie": {
+        "eeg": 3.0,
+        "pairs": 9
+      }
+    },
+    "hits": {
+      "chance": 4.5,
+      "context": 4.5,
+      "eeg": 3.0,
+      "latency": 3.0
+    },
+    "pairs": 9,
+    "participants": {
+      "R1087N": {
+        "hits": [
+          0.0,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "pairs": 1
+      },
+      "R1118N": {
+        "hits": [
+          1.0,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "pairs": 3
+      },
+      "R1196N": {
+        "hits": [
+          2.0,
+          1.0,
+          1.0,
+          0.5
+        ],
+        "pairs": 2
+      },
+      "R1318N": {
+        "hits": [
+          0.0,
+          1.5,
+          1.5,
+          0.5
+        ],
+        "pairs": 3
+      }
+    },
+    "people": 4,
+    "sign": {
+      "chance": {
+        "at_least": 14,
+        "p": 0.875,
+        "permutations": 16
+      },
+      "context": {
+        "at_least": 14,
+        "p": 0.875,
+        "permutations": 16
+      },
+      "latency": {
+        "at_least": 9,
+        "p": 0.5625,
+        "permutations": 16
+      }
+    }
+  },
+  "same_partner_tied": {
+    "balanced": {
+      "chance": 0.5,
+      "context": 0.5,
+      "eeg": 0.5,
+      "latency": 0.20833333333333331
+    },
+    "context_strata": {
+      "tie": {
+        "eeg": 2.0,
+        "pairs": 5
+      }
+    },
+    "hits": {
+      "chance": 2.5,
+      "context": 2.5,
+      "eeg": 2.0,
+      "latency": 1.0
+    },
+    "pairs": 5,
+    "participants": {
+      "R1196N": {
+        "hits": [
+          2.0,
+          1.0,
+          1.0,
+          0.5
+        ],
+        "pairs": 2
+      },
+      "R1318N": {
+        "hits": [
+          0.0,
+          1.5,
+          1.5,
+          0.5
+        ],
+        "pairs": 3
+      }
+    },
+    "people": 2,
+    "sign": {
+      "chance": {
+        "at_least": 3,
+        "p": 0.75,
+        "permutations": 4
+      },
+      "context": {
+        "at_least": 3,
+        "p": 0.75,
+        "permutations": 4
+      },
+      "latency": {
+        "at_least": 2,
+        "p": 0.5,
+        "permutations": 4
+      }
+    }
+  }
+}
