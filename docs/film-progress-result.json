@@ -1,0 +1,459 @@
+{
+  "test_subjects": {
+    "11": {
+      "windows": 230,
+      "film_windows": 82,
+      "scene_windows": 24,
+      "exclusions": {
+        "ambiguous_or_insufficient": 44,
+        "other_film": 104
+      }
+    },
+    "12": {
+      "windows": 232,
+      "film_windows": 61,
+      "scene_windows": 24,
+      "exclusions": {
+        "ambiguous_or_insufficient": 114,
+        "other_film": 57
+      }
+    },
+    "13": {
+      "windows": 163,
+      "film_windows": 116,
+      "scene_windows": 38,
+      "exclusions": {
+        "ambiguous_or_insufficient": 13,
+        "other_film": 34
+      }
+    },
+    "14": {
+      "windows": 134,
+      "film_windows": 77,
+      "scene_windows": 16,
+      "exclusions": {
+        "ambiguous_or_insufficient": 9,
+        "other_film": 48
+      }
+    },
+    "17": {
+      "windows": 170,
+      "film_windows": 90,
+      "scene_windows": 36,
+      "exclusions": {
+        "ambiguous_or_insufficient": 15,
+        "other_film": 65
+      }
+    },
+    "19": {
+      "windows": 150,
+      "film_windows": 60,
+      "scene_windows": 14,
+      "exclusions": {
+        "ambiguous_or_insufficient": 21,
+        "other_film": 69
+      }
+    },
+    "20": {
+      "windows": 166,
+      "film_windows": 91,
+      "scene_windows": 28,
+      "exclusions": {
+        "ambiguous_or_insufficient": 12,
+        "other_film": 63
+      }
+    }
+  },
+  "calibration_people": [
+    "01",
+    "02",
+    "07",
+    "09"
+  ],
+  "scene": {
+    "selection": {
+      "eligible_windows": 180,
+      "before_deduplication": 206,
+      "unused_eligible_windows": 94
+    },
+    "pairs": 43,
+    "people": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "17",
+      "19",
+      "20"
+    ],
+    "dyads": 16,
+    "distinct_targets": 44,
+    "median_gap_pp": 0.3141877856252597,
+    "max_gap_pp": 1.7811860940695299,
+    "methods": {
+      "brain": {
+        "hits": 31,
+        "ties": 0,
+        "dyad_balanced": 0.7354166666666666,
+        "both_individually_correct": 17
+      },
+      "time": {
+        "hits": 24,
+        "ties": 1,
+        "dyad_balanced": 0.5604166666666666,
+        "both_individually_correct": 0
+      },
+      "speech": {
+        "hits": 23,
+        "ties": 1,
+        "dyad_balanced": 0.6041666666666666,
+        "both_individually_correct": 6
+      },
+      "time_and_speech": {
+        "hits": 22,
+        "ties": 1,
+        "dyad_balanced": 0.5916666666666666,
+        "both_individually_correct": 7
+      }
+    },
+    "by_dyad": {
+      "11/12": {
+        "n": 3,
+        "brain": 0.3333333333333333,
+        "time": 0.3333333333333333,
+        "speech": 0.6666666666666666,
+        "time_and_speech": 0.6666666666666666
+      },
+      "11/13": {
+        "n": 2,
+        "brain": 0.5,
+        "time": 1.0,
+        "speech": 0.5,
+        "time_and_speech": 0.5
+      },
+      "11/14": {
+        "n": 2,
+        "brain": 0.5,
+        "time": 1.0,
+        "speech": 0.5,
+        "time_and_speech": 0.5
+      },
+      "11/17": {
+        "n": 4,
+        "brain": 0.75,
+        "time": 0.75,
+        "speech": 0.0,
+        "time_and_speech": 0.0
+      },
+      "11/20": {
+        "n": 2,
+        "brain": 1.0,
+        "time": 0.0,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "12/13": {
+        "n": 1,
+        "brain": 1.0,
+        "time": 0.0,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "12/14": {
+        "n": 1,
+        "brain": 1.0,
+        "time": 1.0,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "12/20": {
+        "n": 8,
+        "brain": 0.75,
+        "time": 0.75,
+        "speech": 0.5,
+        "time_and_speech": 0.5
+      },
+      "13/14": {
+        "n": 1,
+        "brain": 1.0,
+        "time": 1.0,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "13/17": {
+        "n": 1,
+        "brain": 0.0,
+        "time": 0.5,
+        "speech": 0.5,
+        "time_and_speech": 0.5
+      },
+      "13/19": {
+        "n": 5,
+        "brain": 1.0,
+        "time": 0.4,
+        "speech": 0.6,
+        "time_and_speech": 0.4
+      },
+      "13/20": {
+        "n": 3,
+        "brain": 0.3333333333333333,
+        "time": 0.3333333333333333,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "14/17": {
+        "n": 5,
+        "brain": 0.6,
+        "time": 0.4,
+        "speech": 0.4,
+        "time_and_speech": 0.4
+      },
+      "14/19": {
+        "n": 1,
+        "brain": 1.0,
+        "time": 0.0,
+        "speech": 0.0,
+        "time_and_speech": 0.0
+      },
+      "17/19": {
+        "n": 2,
+        "brain": 1.0,
+        "time": 0.5,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "19/20": {
+        "n": 2,
+        "brain": 1.0,
+        "time": 1.0,
+        "speech": 0.0,
+        "time_and_speech": 0.0
+      }
+    },
+    "mapping_reference": {
+      "mappings": 9999,
+      "at_least_observed": 64,
+      "p": 0.0065
+    },
+    "omit_one_person": {
+      "11": 0.7893939393939394,
+      "12": 0.7236111111111111,
+      "13": 0.7933333333333333,
+      "14": 0.6969696969696969,
+      "17": 0.7847222222222222,
+      "19": 0.6472222222222221,
+      "20": 0.7236111111111111
+    },
+    "meets_primary_criterion": true
+  },
+  "film": {
+    "selection": {
+      "eligible_windows": 577,
+      "before_deduplication": 4629,
+      "unused_eligible_windows": 413
+    },
+    "pairs": 82,
+    "people": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "17",
+      "19",
+      "20"
+    ],
+    "dyads": 21,
+    "distinct_targets": 5,
+    "median_gap_pp": 0.038779622278359197,
+    "max_gap_pp": 1.278735632183908,
+    "methods": {
+      "brain": {
+        "hits": 43,
+        "ties": 0,
+        "dyad_balanced": 0.530952380952381,
+        "both_individually_correct": 26
+      },
+      "time": {
+        "hits": 40,
+        "ties": 3,
+        "dyad_balanced": 0.5246031746031746,
+        "both_individually_correct": 0
+      },
+      "speech": {
+        "hits": 43,
+        "ties": 0,
+        "dyad_balanced": 0.5261904761904762,
+        "both_individually_correct": 21
+      },
+      "time_and_speech": {
+        "hits": 43,
+        "ties": 0,
+        "dyad_balanced": 0.5261904761904762,
+        "both_individually_correct": 11
+      }
+    },
+    "by_dyad": {
+      "11/12": {
+        "n": 5,
+        "brain": 0.6,
+        "time": 0.8,
+        "speech": 0.4,
+        "time_and_speech": 0.4
+      },
+      "11/13": {
+        "n": 5,
+        "brain": 0.4,
+        "time": 0.4,
+        "speech": 0.8,
+        "time_and_speech": 0.8
+      },
+      "11/14": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.75,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "11/17": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.625,
+        "speech": 0.25,
+        "time_and_speech": 0.25
+      },
+      "11/19": {
+        "n": 5,
+        "brain": 0.6,
+        "time": 0.4,
+        "speech": 0.6,
+        "time_and_speech": 0.6
+      },
+      "11/20": {
+        "n": 5,
+        "brain": 0.4,
+        "time": 0.5,
+        "speech": 0.2,
+        "time_and_speech": 0.2
+      },
+      "12/13": {
+        "n": 5,
+        "brain": 0.0,
+        "time": 0.4,
+        "speech": 0.6,
+        "time_and_speech": 0.6
+      },
+      "12/14": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.75,
+        "speech": 0.25,
+        "time_and_speech": 0.25
+      },
+      "12/17": {
+        "n": 3,
+        "brain": 1.0,
+        "time": 1.0,
+        "speech": 0.3333333333333333,
+        "time_and_speech": 0.3333333333333333
+      },
+      "12/19": {
+        "n": 2,
+        "brain": 0.0,
+        "time": 0.5,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "12/20": {
+        "n": 2,
+        "brain": 1.0,
+        "time": 0.5,
+        "speech": 0.0,
+        "time_and_speech": 0.0
+      },
+      "13/14": {
+        "n": 4,
+        "brain": 0.75,
+        "time": 0.75,
+        "speech": 0.25,
+        "time_and_speech": 0.25
+      },
+      "13/17": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.0,
+        "speech": 0.5,
+        "time_and_speech": 0.5
+      },
+      "13/19": {
+        "n": 2,
+        "brain": 0.5,
+        "time": 1.0,
+        "speech": 1.0,
+        "time_and_speech": 1.0
+      },
+      "13/20": {
+        "n": 5,
+        "brain": 0.4,
+        "time": 0.4,
+        "speech": 0.6,
+        "time_and_speech": 0.6
+      },
+      "14/17": {
+        "n": 3,
+        "brain": 0.3333333333333333,
+        "time": 0.3333333333333333,
+        "speech": 0.3333333333333333,
+        "time_and_speech": 0.3333333333333333
+      },
+      "14/19": {
+        "n": 3,
+        "brain": 0.6666666666666666,
+        "time": 0.3333333333333333,
+        "speech": 0.3333333333333333,
+        "time_and_speech": 0.3333333333333333
+      },
+      "14/20": {
+        "n": 5,
+        "brain": 1.0,
+        "time": 0.2,
+        "speech": 0.6,
+        "time_and_speech": 0.6
+      },
+      "17/19": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.875,
+        "speech": 0.75,
+        "time_and_speech": 0.75
+      },
+      "17/20": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.25,
+        "speech": 0.75,
+        "time_and_speech": 0.75
+      },
+      "19/20": {
+        "n": 4,
+        "brain": 0.5,
+        "time": 0.25,
+        "speech": 0.5,
+        "time_and_speech": 0.5
+      }
+    },
+    "mapping_reference": {
+      "mappings": 120,
+      "at_least_observed": 43,
+      "p": 0.35833333333333334
+    },
+    "omit_one_person": {
+      "11": 0.5433333333333333,
+      "12": 0.5366666666666667,
+      "13": 0.5733333333333334,
+      "14": 0.49333333333333335,
+      "17": 0.5211111111111112,
+      "19": 0.5588888888888889,
+      "20": 0.49
+    }
+  }
+}
