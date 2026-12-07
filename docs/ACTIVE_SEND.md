@@ -37,7 +37,7 @@
 
 学习时随机分配物品的位置，评分方单独保管原位置。次日只呈现中央物品，不显示位置，固定询问「你记得它在右边吗」。以与本轮相同的符号编码传递「是＝右」或「否＝左」，接收端用此前校准并冻结的模型独立写下猜测。结束 EEG 窗后，在任何解码反馈出现前，再让参与者用另一个输入装置提交左、右或无法确认。记录三个时刻，使用同一时钟或经过核验的同步标记。这样才能在同一个人的同一段回忆上区分回忆误差、发送误差和两错抵消。单独记录不确定及丢失的尝试。
 
-已提供这项同试次核验的[计分程序](../tools/paired_memory_score.py)。两份 JSON 使用相同的 session 字符串和唯一 trial 字符串。盲预测文件的 trials 行含 trial、decoded；私下保管的参照文件的行含 trial、studied、report、send_end_ms、report_ms 和 feedback_ms。方向字段用 left 或 right；无法确认的 report、缺失的 decoded 和未展示的反馈时间用 null。计分时核对 ID、完整性及反馈时序。这些时间戳只能辅助核验，正式采集仍需单独保管预测和参照。当前没有使用该协议的物品位置真人 EEG 结果。
+已提供这项同试次核验的[计分程序](../tools/paired_memory_score.py)。两份 JSON 使用相同的 session 字符串和唯一 trial 字符串。盲预测文件的 trials 行含 trial、decoded；私下保管的参照文件的行含 trial、studied、report、send_end_ms、report_ms 和 feedback_ms。方向字段用 left 或 right；无法确认的 report、缺失的 decoded 和未展示的反馈时间用 null。计分时核对 ID、完整性及反馈时序。这些时间戳只能辅助核验，正式采集仍需单独保管预测和参照。当前没有使用该协议的物品位置真人 EEG 结果。[已实现的同试次任务与台架校验](PAIRED_MEMORY.md)
 
 ```sh
 python3 -m tools.paired_memory_score path/to/predictions.json path/to/key.json

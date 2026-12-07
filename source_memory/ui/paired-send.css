@@ -1,0 +1,11 @@
+#symbols, #shelf { display: grid; align-items: center; text-align: center; margin: 24px 0; min-height: 90px; }
+#symbols { grid-template-columns: 1fr auto 1fr; font-size: clamp(32px, 6vw, 54px); }
+#shelf { grid-template-columns: 1fr 1fr; border: 1px solid #50636a; font-size: clamp(28px, 5vw, 44px); }
+#shelf span { padding: 20px 6px; }
+.yes { color: #95e2b8; }.no { color: #f09598; }
+#markers { position: fixed; right: 0; bottom: 0; display: flex; gap: 8px; background: black; }
+#markers i { display: block; width: 30px; height: 30px; background: black; }
+#markers i.lit { background: white; }
+#home label { display: block; margin: 18px 0; }
+#home input[type=file] { max-width: 90%; }
+#actions button { margin: 4px; }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>位置记忆传输 · ENGRAM//EXO</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="paired-send.css"><script defer src="paired-send.js"></script>
+</head><body>
+<header><strong>ENGRAM<span>//</span>EXO</strong><span class="lab">位置记忆传输</span></header>
+<main>
+<section id="home"><div class="rule"></div><h1>记住位置，再发送回忆</h1>
+<p>第一天学习 12 个物品的位置，保存学习记录。次日载入同一份记录，先完成 48 次注意力校准，再用相同方式发送每件物品的位置。</p>
+<button class="primary" id="learn">开始学习</button>
+<label>载入已保存的学习记录 <input type="file" id="restore" accept=".json,application/json"></label>
+<label>回忆场次 <select id="origin"><option value="behavior_only">流程演练 · 无脑电</option><option value="recorded">配合同步脑电采集</option></select></label>
+<button id="recall" disabled>准备回忆场次</button><p id="message" role="status"></p>
+</section>
+<section id="study" hidden><span id="study-progress"></span><h1>记住这个物品出现的位置</h1>
+<div id="shelf"><span id="left-item"></span><span id="right-item"></span></div>
+<button id="study-next" class="primary">记住了，继续</button></section>
+<section id="learned" hidden><h1>已完成学习</h1><p>保存记录，次日载入它即可继续。记录含原位置，由评分方保管。</p>
+<button id="save-study" class="primary">保存学习记录</button> <button id="back">回到入口</button></section>
+<section id="trial" hidden><span id="progress"></span><p id="session-label" hidden></p><h1 id="prompt"></h1><p id="guide"></p>
+<div id="symbols"><b id="sym-left"></b><span>·</span><b id="sym-right"></b></div>
+<div id="actions"></div></section>
+<section id="end" hidden><h1 id="outcome"></h1><p id="reason"></p>
+<button id="manifest" class="primary">导出盲测清单</button> <button id="key">单独导出评分键</button></section>
+</main><div id="markers" aria-hidden="true"><i></i><i></i></div></body></html>

@@ -1,0 +1,9 @@
+{
+  "check": "receiver_agreement_with_prior_blind_predictions",
+  "source": "Reichert 2020",
+  "optical_lines": "reconstructed",
+  "people": 17,
+  "matched": 204,
+  "tested": 204,
+  "memory_recall_trials": 0
+}
