@@ -25,10 +25,10 @@ MODES = ("cue", "voice")
 METHODS = ("baseline", "voice", "blend")
 
 
-def source(cache, p, suffix, sources=SOURCES):
-    if p in pal.PEOPLE:
+def source(cache, p, suffix, sources=SOURCES, *, session=0):
+    if session == 0 and p in pal.PEOPLE:
         return pal.source(cache, p, suffix)
-    return pal.common.source(cache, f"sub-{p}_ses-0_task-PAL1_{suffix}", sources)
+    return pal.common.source(cache, f"sub-{p}_ses-{session}_task-PAL1_{suffix}", sources)
 
 
 def enrollment(cache, people, sources=SOURCES, *, require_recording=False):
@@ -84,12 +84,12 @@ def outside_recording(rows, fs, duration):
     return {n for n, bad in zip(numbers, invalid) if bad}
 
 
-def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False):
+def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False, session=0):
     from pyedflib import EdfReader
     directory.mkdir(exist_ok=True, parents=True)
-    rows = [{k:r[k] for k in ("list", "sample", "trial_type", "probepos")} for r in pal.tsv(source(cache, p, "events.tsv", sources))]
-    channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv", sources))
-    meta = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())
+    rows = [{k:r[k] for k in ("list", "sample", "trial_type", "probepos")} for r in pal.tsv(source(cache, p, "events.tsv", sources, session=session))]
+    channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv", sources, session=session))
+    meta = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources, session=session).read_text())
     fs = float(meta["SamplingFrequency"])
     if require_recording:
         omitted = outside_recording(rows, fs, meta["RecordingDuration"])
@@ -107,7 +107,7 @@ def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False):
     q_epoch, v_epoch = indices(cue, .25), indices(v_anchor, -.75)
     segments = [base_study, base_cue, *s_epochs, q_epoch, v_epoch]
     features = {m: [] for m in MODES}
-    with EdfReader(str(source(cache, p, "acq-bipolar_ieeg.edf", sources))) as edf:
+    with EdfReader(str(source(cache, p, "acq-bipolar_ieeg.edf", sources, session=session))) as edf:
         if (not np.allclose(edf.getSampleFrequencies(), fs, atol=.001, rtol=0) or
                 edf.getSignalLabels() != [row["name"] for row in channels]):
             raise ValueError(f"Channel or sampling clock mismatch: {p}")
@@ -128,7 +128,8 @@ def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False):
         values = np.stack(features[mode], axis=-2).astype("<f4")
         if not np.isfinite(values).all():
             raise ValueError("Nonfinite EEG features")
-        raw = pal.common.pack(version=np.array(2), person=np.array(p), mode=np.array(mode),
+        session_field = {"session": np.array(session)} if session else {}
+        raw = pal.common.pack(**session_field, version=np.array(2), person=np.array(p), mode=np.array(mode),
                               lists=np.array(numbers,"<i2"), voice_valid=(voice>=0).reshape(-1,6), values=values)
         path = directory / f"{p}-{mode}.nor"
         image = program_nor(raw)
@@ -139,14 +140,15 @@ def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False):
     return files
 
 
-def read_archive(directory, p, expected=None):
+def read_archive(directory, p, expected=None, *, session=0):
     weights, scores = [], {}
     for m in MODES:
         path = directory / f"{p}-{m}.nor"
         if expected and pal.common.fingerprint(path) != expected[m]:
             raise ValueError("Bank fingerprint differs")
         with np.load(io.BytesIO(read_nor(path.read_bytes())),allow_pickle=False) as z:
-            if int(z["version"])!=2 or str(z["person"])!=p or str(z["mode"])!=m:
+            if (int(z["version"])!=2 or str(z["person"])!=p or str(z["mode"])!=m
+                    or int(z.get("session", 0)) != session):
                 raise ValueError("Unexpected archive")
             values = z["values"]
             numbers, valid = z["lists"].tolist(),z["voice_valid"]

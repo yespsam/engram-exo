@@ -1,0 +1,612 @@
+{
+  "dyads": [
+    {
+      "pairs": [
+        [
+          1,
+          44
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          41
+        ],
+        [
+          7,
+          22
+        ]
+      ],
+      "people": [
+        "R1001P",
+        "R1002P"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          5,
+          22
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          10,
+          40
+        ],
+        [
+          13,
+          67
+        ],
+        [
+          17,
+          56
+        ],
+        [
+          20,
+          70
+        ]
+      ],
+      "people": [
+        "R1003P",
+        "R1250N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          27,
+          8
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          77,
+          10
+        ]
+      ],
+      "people": [
+        "R1065J",
+        "R1212P"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          8,
+          23
+        ],
+        [
+          11,
+          42
+        ],
+        [
+          14,
+          31
+        ],
+        [
+          20,
+          26
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "people": [
+        "R1087N",
+        "R1109N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          8,
+          1
+        ],
+        [
+          18,
+          35
+        ],
+        [
+          53,
+          11
+        ]
+      ],
+      "people": [
+        "R1095N",
+        "R1097N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          8,
+          12
+        ]
+      ],
+      "people": [
+        "R1111M",
+        "R1136N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          0,
+          13
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          3,
+          35
+        ]
+      ],
+      "people": [
+        "R1118N",
+        "R1297T"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          3,
+          36
+        ],
+        [
+          6,
+          43
+        ],
+        [
+          10,
+          34
+        ],
+        [
+          17,
+          42
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          26,
+          29
+        ]
+      ],
+      "people": [
+        "R1149N",
+        "R1333N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          22
+        ]
+      ],
+      "people": [
+        "R1175N",
+        "R1276D"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          39,
+          3
+        ],
+        [
+          74,
+          0
+        ],
+        [
+          76,
+          4
+        ]
+      ],
+      "people": [
+        "R1196N",
+        "R1112M"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          41,
+          34
+        ],
+        [
+          46,
+          16
+        ],
+        [
+          54,
+          114
+        ],
+        [
+          69,
+          123
+        ]
+      ],
+      "people": [
+        "R1232N",
+        "R1028M"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          40
+        ],
+        [
+          21,
+          39
+        ],
+        [
+          29,
+          41
+        ],
+        [
+          31,
+          17
+        ],
+        [
+          42,
+          4
+        ],
+        [
+          52,
+          16
+        ],
+        [
+          53,
+          20
+        ]
+      ],
+      "people": [
+        "R1263C",
+        "R1162N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          45,
+          1
+        ]
+      ],
+      "people": [
+        "R1278E",
+        "R1392N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          0,
+          54
+        ],
+        [
+          4,
+          34
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          19,
+          70
+        ],
+        [
+          21,
+          47
+        ],
+        [
+          24,
+          31
+        ],
+        [
+          28,
+          51
+        ]
+      ],
+      "people": [
+        "R1284N",
+        "R1185N"
+      ]
+    },
+    {
+      "pairs": [
+        [
+          23,
+          39
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          60,
+          48
+        ],
+        [
+          67,
+          20
+        ]
+      ],
+      "people": [
+        "R1312N",
+        "R1283T"
+      ]
+    }
+  ],
+  "inventory": {
+    "R1001P": {
+      "clock_mismatches": 0,
+      "intrusions": 6,
+      "outside_lists": [],
+      "reports": 15,
+      "trials_sha256": "b1a3cfcfba50c4cf6ba1f56f36425d7cea8ca4a98d9319626fe7feed7277a8af"
+    },
+    "R1002P": {
+      "clock_mismatches": 0,
+      "intrusions": 4,
+      "outside_lists": [],
+      "reports": 49,
+      "trials_sha256": "316ef021cec035920cd7ebc788c163c35158373d1007729c1707bcb0a2af551b"
+    },
+    "R1003P": {
+      "clock_mismatches": 0,
+      "intrusions": 13,
+      "outside_lists": [],
+      "reports": 21,
+      "trials_sha256": "40cd100de67d959a5e2475857f6b326956aff1073873b62c8a2e4e7638979052"
+    },
+    "R1028M": {
+      "clock_mismatches": 0,
+      "intrusions": 3,
+      "outside_lists": [],
+      "reports": 129,
+      "trials_sha256": "e28b308a343b19923e0d0c2ba2c3e23f4cf9f7a6e8faa8c1db5e424adc9a3180"
+    },
+    "R1065J": {
+      "clock_mismatches": 0,
+      "intrusions": 0,
+      "outside_lists": [],
+      "reports": 89,
+      "trials_sha256": "fbacdadfde0664f0e0c8691ca1cb26a57cfbacc60403d4a766441ed35b378644"
+    },
+    "R1082N": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 27,
+      "trials_sha256": "11bc7dcbbab47b43d5875f4e8f38e07a45938f1a3fd66265e55ea55d8c40cd33"
+    },
+    "R1087N": {
+      "clock_mismatches": 0,
+      "intrusions": 17,
+      "outside_lists": [],
+      "reports": 27,
+      "trials_sha256": "549d272525316af8b8aca666cabb72fa5a9141c5b4888442be7e7a210953eb45"
+    },
+    "R1091N": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 6,
+      "trials_sha256": "6f98442c5d3189f1ed252bc6098f8c6d711185e71eea13454cbece7f9125c040"
+    },
+    "R1095N": {
+      "clock_mismatches": 0,
+      "intrusions": 2,
+      "outside_lists": [],
+      "reports": 54,
+      "trials_sha256": "92dae78d7215fcc24d402ce6642e388e2a42e182885f388e9acb0ed8234e5167"
+    },
+    "R1097N": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 46,
+      "trials_sha256": "25345b267adebf09220f6a89a645dc43450788e006418bd665a5738b089e296d"
+    },
+    "R1100D": {
+      "clock_mismatches": 0,
+      "intrusions": 3,
+      "outside_lists": [],
+      "reports": 28,
+      "trials_sha256": "17dca7da36c7ed5b4c95a54cea9280006de738f5cbd54e3c854da9bdedbcdcb5"
+    },
+    "R1109N": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 92,
+      "trials_sha256": "4b1587bcba6e4b3012a09b2c439c9d6326f2b31889092d1f95daffe856fedfd8"
+    },
+    "R1111M": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 69,
+      "trials_sha256": "8db36580864a696bff905b16a279175d75289f84ceb41eb048d8a7c79c5210ed"
+    },
+    "R1112M": {
+      "clock_mismatches": 0,
+      "intrusions": 2,
+      "outside_lists": [],
+      "reports": 5,
+      "trials_sha256": "33b2e72c97cff43ba51018a0cc856d2b5d40e1a7ac29b46714e5c9a8899292a9"
+    },
+    "R1118N": {
+      "clock_mismatches": 0,
+      "intrusions": 10,
+      "outside_lists": [],
+      "reports": 28,
+      "trials_sha256": "a3e2cadec09742d180d5a54f18f902e93d7d44376118d9c8e2322e3191824618"
+    },
+    "R1136N": {
+      "clock_mismatches": 0,
+      "intrusions": 2,
+      "outside_lists": [],
+      "reports": 36,
+      "trials_sha256": "25cacdc8c391007132b0b4e6986916b7dc07b879a92d4337349f00fac83b49a3"
+    },
+    "R1149N": {
+      "clock_mismatches": 0,
+      "intrusions": 11,
+      "outside_lists": [],
+      "reports": 29,
+      "trials_sha256": "78e1bd935daa68c09427477ca71fdf8a01106dea1428d5d41c0a4f7fb8335e02"
+    },
+    "R1162N": {
+      "clock_mismatches": 0,
+      "intrusions": 10,
+      "outside_lists": [],
+      "reports": 49,
+      "trials_sha256": "b7e0e5387dc2e39fa3086e6f9a02e11881e518c8e778aa4e1694d3474813bd0f"
+    },
+    "R1175N": {
+      "clock_mismatches": 0,
+      "intrusions": 3,
+      "outside_lists": [],
+      "reports": 9,
+      "trials_sha256": "9fa51c9fd98c4bc6337f7f329fe57e02b565ceace27a13204bda5611a0328043"
+    },
+    "R1185N": {
+      "clock_mismatches": 0,
+      "intrusions": 9,
+      "outside_lists": [],
+      "reports": 72,
+      "trials_sha256": "372e62188e74ebb4d90061a7202f2eedf962417661381093b349aaa58ce85a48"
+    },
+    "R1196N": {
+      "clock_mismatches": 0,
+      "intrusions": 2,
+      "outside_lists": [],
+      "reports": 87,
+      "trials_sha256": "df69b7db3003cca495d206d18c6534132660bd31ac9e66373df1c2575ddeaf2e"
+    },
+    "R1212P": {
+      "clock_mismatches": 0,
+      "intrusions": 7,
+      "outside_lists": [],
+      "reports": 48,
+      "trials_sha256": "7d4d4d066381691f999d87d35559c1508d033a8ea869fc49ada126872a06f63c"
+    },
+    "R1232N": {
+      "clock_mismatches": 0,
+      "intrusions": 9,
+      "outside_lists": [],
+      "reports": 90,
+      "trials_sha256": "dc1aca057e63492994a0e74f21aa3fec2108f6de79be7d31cc7e22d692e91d76"
+    },
+    "R1250N": {
+      "clock_mismatches": 0,
+      "intrusions": 6,
+      "outside_lists": [],
+      "reports": 71,
+      "trials_sha256": "713ca6e15d067e51574b39307a177eb0e829e1e843859205561063b6a7a64958"
+    },
+    "R1263C": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 54,
+      "trials_sha256": "810e6b238392c2b5f2d61de06e797508d7b527471f9ae0fff2b728c848693dc3"
+    },
+    "R1276D": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 53,
+      "trials_sha256": "7695cb9b108208df9b5ed1694ac7d5206114c309a6cc89d6fd0387e80d1b2e37"
+    },
+    "R1278E": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 47,
+      "trials_sha256": "5d1a39adcc49c4a10c746fba4be88b6a94a98fbace3316400efc05a28947d12e"
+    },
+    "R1283T": {
+      "clock_mismatches": 0,
+      "intrusions": 6,
+      "outside_lists": [],
+      "reports": 60,
+      "trials_sha256": "48c9de3f1466bbe16aaad357819ff8b1043fbb0e92e3a2d4d1469b2a35540bc0"
+    },
+    "R1284N": {
+      "clock_mismatches": 0,
+      "intrusions": 8,
+      "outside_lists": [],
+      "reports": 30,
+      "trials_sha256": "fad6997eb8722330bf5719df8e13d4c9bf9b113003f14d411c356b98848e0a70"
+    },
+    "R1297T": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 60,
+      "trials_sha256": "745d1ebf292be4ef84d0b83472e32322a721e9f0be6a5b9d06e6566021d71253"
+    },
+    "R1312N": {
+      "clock_mismatches": 0,
+      "intrusions": 1,
+      "outside_lists": [],
+      "reports": 110,
+      "trials_sha256": "a006073c9487020d2877453c5997b50025411999963b79eadcb42cd9cec439eb"
+    },
+    "R1333N": {
+      "clock_mismatches": 0,
+      "intrusions": 5,
+      "outside_lists": [],
+      "reports": 55,
+      "trials_sha256": "808f161e0c258f5a457a4b836d234f487c73e715ed82dae4206f78fd8b87a5ee"
+    },
+    "R1353N": {
+      "clock_mismatches": 0,
+      "intrusions": 3,
+      "outside_lists": [],
+      "reports": 8,
+      "trials_sha256": "fcc8f6bc0f214a1955cfae77f9b934b1d36e952e090b0d48286360db83d38cfb"
+    },
+    "R1392N": {
+      "clock_mismatches": 0,
+      "intrusions": 2,
+      "outside_lists": [],
+      "reports": 8,
+      "trials_sha256": "546c827f3bdbb015944e75eb4da55646648fb70713cf0ef3fd5827c34f569005"
+    }
+  }
+}
