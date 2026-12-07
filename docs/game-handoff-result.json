@@ -1,0 +1,138 @@
+{
+  "source": "game_simulation",
+  "people": 0,
+  "histories": 4,
+  "tick_triples": 20,
+  "field_orders": 6,
+  "pairs": 480,
+  "choices_per_tick": 14,
+  "observed_ticks": 7,
+  "pairs_identical_behavior_and_final_save": 480,
+  "unique_blind_inputs": 33,
+  "verdicts_by_view_and_actual_mode": {
+    "behavior": {
+      "gradual": {
+        "insufficient": 480
+      },
+      "restart": {
+        "insufficient": 480
+      }
+    },
+    "endpoints": {
+      "gradual": {
+        "insufficient": 480
+      },
+      "restart": {
+        "insufficient": 480
+      }
+    },
+    "halfway": {
+      "gradual": {
+        "insufficient": 48,
+        "gradual": 432
+      },
+      "restart": {
+        "insufficient": 480
+      }
+    },
+    "all_ticks": {
+      "gradual": {
+        "gradual": 480
+      },
+      "restart": {
+        "restart": 480
+      }
+    }
+  },
+  "restored_copy": {
+    "presented_gradual_archive": {
+      "gradual": 480
+    },
+    "measured_in_own_run": {
+      "restart": 480
+    }
+  },
+  "example": {
+    "gradual_transfer_ticks": [
+      1,
+      2,
+      3
+    ],
+    "counts_old_then_new": {
+      "gradual": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          4,
+          0,
+          3
+        ],
+        [
+          5,
+          0,
+          3
+        ],
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "restart": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          4,
+          0,
+          3
+        ],
+        [
+          5,
+          0,
+          3
+        ],
+        [
+          6,
+          0,
+          3
+        ]
+      ]
+    }
+  }
+}
