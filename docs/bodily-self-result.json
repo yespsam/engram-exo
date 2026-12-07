@@ -1,0 +1,149 @@
+{
+  "source_doi": "10.6084/m9.figshare.13295768.v1",
+  "sha256": "b696e979b25f826c00360debfa044fef60a7ac1c32caa96927db29141dd144b7",
+  "experiment": 5,
+  "people": 30,
+  "primary_condition": "SS + 1PP-1PP",
+  "conditions": {
+    "SS + 1PP-1PP": {
+      "people": 30,
+      "positive": {
+        "both": 16,
+        "ownership_only": 1,
+        "location_only": 2,
+        "neither": 11
+      },
+      "at_least_two": {
+        "both": 10,
+        "ownership_only": 1,
+        "location_only": 3,
+        "neither": 16
+      },
+      "positive_ownership_with_neutral_location": 1,
+      "positive_ownership_with_negative_location": 0
+    },
+    "AA + 1PP-1PP": {
+      "people": 30,
+      "positive": {
+        "both": 3,
+        "ownership_only": 4,
+        "location_only": 3,
+        "neither": 20
+      },
+      "at_least_two": {
+        "both": 2,
+        "ownership_only": 0,
+        "location_only": 0,
+        "neither": 28
+      },
+      "positive_ownership_with_neutral_location": 1,
+      "positive_ownership_with_negative_location": 3
+    },
+    "SS + 1PP-1PP-3PP": {
+      "people": 30,
+      "positive": {
+        "both": 14,
+        "ownership_only": 1,
+        "location_only": 5,
+        "neither": 10
+      },
+      "at_least_two": {
+        "both": 8,
+        "ownership_only": 3,
+        "location_only": 5,
+        "neither": 14
+      },
+      "positive_ownership_with_neutral_location": 1,
+      "positive_ownership_with_negative_location": 0
+    },
+    "AA + 1PP-1PP-3PP": {
+      "people": 30,
+      "positive": {
+        "both": 5,
+        "ownership_only": 1,
+        "location_only": 5,
+        "neither": 19
+      },
+      "at_least_two": {
+        "both": 2,
+        "ownership_only": 0,
+        "location_only": 1,
+        "neither": 27
+      },
+      "positive_ownership_with_neutral_location": 1,
+      "positive_ownership_with_negative_location": 0
+    },
+    "SS + 3PP only": {
+      "people": 30,
+      "positive": {
+        "both": 14,
+        "ownership_only": 0,
+        "location_only": 6,
+        "neither": 10
+      },
+      "at_least_two": {
+        "both": 7,
+        "ownership_only": 0,
+        "location_only": 5,
+        "neither": 18
+      },
+      "positive_ownership_with_neutral_location": 0,
+      "positive_ownership_with_negative_location": 0
+    },
+    "AA + 3PP only": {
+      "people": 30,
+      "positive": {
+        "both": 3,
+        "ownership_only": 1,
+        "location_only": 6,
+        "neither": 20
+      },
+      "at_least_two": {
+        "both": 1,
+        "ownership_only": 0,
+        "location_only": 4,
+        "neither": 25
+      },
+      "positive_ownership_with_neutral_location": 0,
+      "positive_ownership_with_negative_location": 1
+    }
+  },
+  "synchronous_compared_to_asynchronous": {
+    "1PP-1PP": {
+      "ownership": {
+        "higher": 17,
+        "equal": 9,
+        "lower": 4
+      },
+      "location": {
+        "higher": 18,
+        "equal": 10,
+        "lower": 2
+      }
+    },
+    "1PP-1PP-3PP": {
+      "ownership": {
+        "higher": 18,
+        "equal": 9,
+        "lower": 3
+      },
+      "location": {
+        "higher": 21,
+        "equal": 8,
+        "lower": 1
+      }
+    },
+    "3PP only": {
+      "ownership": {
+        "higher": 20,
+        "equal": 6,
+        "lower": 4
+      },
+      "location": {
+        "higher": 18,
+        "equal": 8,
+        "lower": 4
+      }
+    }
+  }
+}
