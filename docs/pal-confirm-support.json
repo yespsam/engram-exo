@@ -344,16 +344,20 @@
   "R1318N": {
     "errors": 1,
     "excluded": {
-      "first_event_not_an_unprompted_list_word": 7,
-      "outside_time_rule": 9
+      "first_event_not_an_unprompted_list_word": 6,
+      "lists_outside_recording": [
+        25
+      ],
+      "outside_time_rule": 9,
+      "reports_outside_recording": 5
     },
-    "label_sha256": "b3c0590e94101dc6fdcfafea6b9aeee794b287c74b2c9a2bf4ff8f9074146d53",
+    "label_sha256": "5c1cbc9a10cab409b0387cb906f52a245fcc1c0dd354852d1c266123c45ccc30",
     "lists": {
-      "observed": 25,
+      "observed": 24,
       "same_order": 1,
-      "shuffled": 24
+      "shuffled": 23
     },
-    "reported": 128
+    "reported": 123
   },
   "R1333N": {
     "errors": 2,

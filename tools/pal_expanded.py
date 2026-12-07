@@ -31,11 +31,20 @@ def source(cache, p, suffix, sources=SOURCES):
     return pal.common.source(cache, f"sub-{p}_ses-0_task-PAL1_{suffix}", sources)
 
 
-def enrollment(cache, people, sources=SOURCES):
+def enrollment(cache, people, sources=SOURCES, *, require_recording=False):
     truth, counts = {}, {}
     for p in people:
-        fs = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())["SamplingFrequency"]
-        rows, lists, excluded = pal.assess(pal.tsv(source(cache, p, "events.tsv", sources)), fs)
+        meta = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())
+        fs = meta["SamplingFrequency"]
+        events = pal.tsv(source(cache, p, "events.tsv", sources))
+        rows, lists, excluded = pal.assess(events, fs)
+        if require_recording:
+            omitted = outside_recording(events, fs, meta["RecordingDuration"])
+            if omitted:
+                before = len(rows)
+                rows, lists, excluded = pal.assess([r for r in events if int(r["list"]) not in omitted], fs)
+                excluded["reports_outside_recording"] = before - len(rows)
+                excluded["lists_outside_recording"] = sorted(omitted)
         truth[p] = rows
         counts[p] = dict(lists=lists, excluded=excluded, reported=len(rows),
                          errors=sum(y != c for _, _, c, y in rows),
@@ -62,13 +71,32 @@ def clocks(rows, fs):
     return numbers, np.array(study_samples), np.array(probes), np.array(vocal)
 
 
-def seal_one(cache, directory, p, sources=SOURCES):
+def outside_recording(rows, fs, duration):
+    """Exclude whole six-pair lists that need samples outside the recorded interval."""
+    numbers, study, cue, voice = clocks(rows, fs)
+    limit = int(np.floor(fs * duration))
+    width = round(.5 * fs)
+    voice = np.where(voice < 0, cue + round(fs), voice)
+    first = np.minimum.reduce([study, cue, voice]) + round(-.75 * fs)
+    stop = np.maximum.reduce([study + round(2.5 * fs), cue + round(.25 * fs),
+                              voice + round(-.75 * fs)]) + width
+    invalid = ((first < 0) | (stop > limit)).reshape(-1, 6).any(axis=1)
+    return {n for n, bad in zip(numbers, invalid) if bad}
+
+
+def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False):
     from pyedflib import EdfReader
     directory.mkdir(exist_ok=True, parents=True)
     rows = [{k:r[k] for k in ("list", "sample", "trial_type", "probepos")} for r in pal.tsv(source(cache, p, "events.tsv", sources))]
     channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv", sources))
-    fs = float(json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())["SamplingFrequency"])
+    meta = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())
+    fs = float(meta["SamplingFrequency"])
+    if require_recording:
+        omitted = outside_recording(rows, fs, meta["RecordingDuration"])
+        rows = [r for r in rows if int(r["list"]) not in omitted]
     numbers, study, cue, voice = clocks(rows, fs)
+    if not numbers:
+        raise ValueError(f"No complete recorded six-pair lists: {p}")
     # The validity mask prevents scoring a placeholder for an ineligible response.
     v_anchor = np.where(voice < 0, cue + round(fs), voice)
     ticks = np.arange(round(.5*fs))

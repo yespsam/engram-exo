@@ -89,7 +89,7 @@ def run(cache, directory, commit=False):
     rule = json.loads(RULE.read_text())
     ledger = {} if commit else json.loads(LEDGER.read_text())
     if not commit:
-        truth, actual = expanded.enrollment(cache, PEOPLE, SOURCES)
+        truth, actual = expanded.enrollment(cache, PEOPLE, SOURCES, require_recording=True)
         if actual != support:
             raise ValueError("Behavioral commitment differs")
     per_person = {}
@@ -150,11 +150,11 @@ def main():
         pal.common.fetch(args.cache,SOURCES)
         return
     if args.verb=="enroll":
-        result=expanded.enrollment(args.cache,PEOPLE,SOURCES)[1]
+        result=expanded.enrollment(args.cache,PEOPLE,SOURCES, require_recording=True)[1]
     elif args.verb=="calibrate":
         result=calibration(args.cache,args.directory,json.loads(expanded.MODEL.read_text()))
     elif args.verb=="seal":
-        result=expanded.seal_one(args.cache,args.directory,args.person,SOURCES)
+        result=expanded.seal_one(args.cache,args.directory,args.person,SOURCES, require_recording=True)
     elif args.verb=="commit":
         result=run(None,args.directory,commit=True)
     else:

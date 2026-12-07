@@ -45,3 +45,12 @@ class ConfirmPALTests(unittest.TestCase):
             rows.append(dict(list="1", trial_type="REC_EVENT", sample=str(tick), probepos=str(pos)))
         voice = confirm.expanded.clocks(rows, 1000.)[3]
         self.assertEqual(voice.tolist(), [-1, 16700, -1, -1, -1, -1])
+
+    def test_list_requires_recorded_windows_for_all_six_candidates(self):
+        rows = []
+        for n in (1, 2):
+            for j in range(6):
+                for kind, tick in (("STUDY_PAIR", n*10000+100*j), ("TEST_PROBE", n*10000+5000+500*j)):
+                    rows.append(dict(list=str(n), sample=str(tick), trial_type=kind))
+        self.assertEqual(confirm.expanded.outside_recording(rows, 1000., 27.6), {2})
+        self.assertEqual(confirm.expanded.outside_recording(rows, 1000., 29.), set())
