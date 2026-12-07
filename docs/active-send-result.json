@@ -1,0 +1,746 @@
+{
+  "dataset": "Reichert et al., 2020",
+  "excluded": {
+    "P01": {
+      "reason": "Two prescribed no-feedback calibration blocks unavailable",
+      "file_trials": 120
+    },
+    "P13": {
+      "no_feedback_time_trials": [
+        85
+      ]
+    }
+  },
+  "scores": {
+    "eeg": {
+      "people": 17,
+      "mean": 0.7454924430498692,
+      "ci95": [
+        0.6914669238911015,
+        0.7972035472862528
+      ],
+      "hits": 1520,
+      "n": 2039
+    },
+    "eye": {
+      "people": 17,
+      "mean": 0.590320765125894,
+      "ci95": [
+        0.533023874460033,
+        0.6586154415719376
+      ],
+      "hits": 1204,
+      "n": 2039
+    },
+    "pre": {
+      "people": 17,
+      "mean": 0.49350215016846793,
+      "ci95": [
+        0.47049773758785435,
+        0.5125772747320201
+      ],
+      "hits": 1006,
+      "n": 2039
+    },
+    "online": {
+      "people": 17,
+      "mean": 0.8830908741015202,
+      "ci95": [
+        0.8434068851273334,
+        0.9182163849593775
+      ],
+      "hits": 1801,
+      "n": 2039
+    },
+    "objective_intent": {
+      "people": 17,
+      "mean": 0.7482890163342822,
+      "ci95": [
+        0.6893308329108969,
+        0.8047807131976057
+      ],
+      "hits": 1220,
+      "n": 1631
+    },
+    "personal_intent": {
+      "people": 17,
+      "mean": 0.7326110164345458,
+      "ci95": [
+        0.6788321849718908,
+        0.7871306512115336
+      ],
+      "hits": 300,
+      "n": 408
+    },
+    "objective_key": {
+      "people": 17,
+      "mean": 0.7388899167437558,
+      "ci95": [
+        0.6819046226261088,
+        0.7922490754974513
+      ],
+      "hits": 1205,
+      "n": 1631
+    }
+  },
+  "paired_eeg_minus": {
+    "eye": {
+      "people": 17,
+      "mean": 0.15517167792397518,
+      "ci95": [
+        0.08842248035278309,
+        0.22495330384730172
+      ]
+    },
+    "pre": {
+      "people": 17,
+      "mean": 0.25199029288140123,
+      "ci95": [
+        0.18429194394570247,
+        0.318743736788447
+      ]
+    }
+  },
+  "objective_error_table": [
+    [
+      1196,
+      402
+    ],
+    [
+      24,
+      9
+    ]
+  ],
+  "gate_passed": true,
+  "by_person": {
+    "P02": {
+      "eeg": {
+        "n": 120,
+        "hits": 109,
+        "balanced": 0.9097902097902097
+      },
+      "eye": {
+        "n": 120,
+        "hits": 59,
+        "balanced": 0.49020979020979016
+      },
+      "pre": {
+        "n": 120,
+        "hits": 55,
+        "balanced": 0.4552447552447553
+      },
+      "online": {
+        "n": 120,
+        "hits": 118,
+        "balanced": 0.9818181818181818
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 88,
+        "balanced": 0.9210643015521064
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 21,
+        "balanced": 0.8785714285714286
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 81,
+        "balanced": 0.8430434782608696
+      }
+    },
+    "P03": {
+      "eeg": {
+        "n": 120,
+        "hits": 74,
+        "balanced": 0.6151279199110122
+      },
+      "eye": {
+        "n": 120,
+        "hits": 77,
+        "balanced": 0.6354282536151279
+      },
+      "pre": {
+        "n": 120,
+        "hits": 62,
+        "balanced": 0.5161290322580645
+      },
+      "online": {
+        "n": 120,
+        "hits": 112,
+        "balanced": 0.9332591768631813
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 58,
+        "balanced": 0.6041666666666667
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 16,
+        "balanced": 0.6428571428571428
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 56,
+        "balanced": 0.5833333333333333
+      }
+    },
+    "P04": {
+      "eeg": {
+        "n": 120,
+        "hits": 102,
+        "balanced": 0.8498331479421579
+      },
+      "eye": {
+        "n": 120,
+        "hits": 62,
+        "balanced": 0.5205784204671857
+      },
+      "pre": {
+        "n": 120,
+        "hits": 63,
+        "balanced": 0.5269744160177975
+      },
+      "online": {
+        "n": 120,
+        "hits": 110,
+        "balanced": 0.9176863181312569
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 85,
+        "balanced": 0.8847826086956522
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 17,
+        "balanced": 0.7083333333333333
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 83,
+        "balanced": 0.8645833333333334
+      }
+    },
+    "P05": {
+      "eeg": {
+        "n": 120,
+        "hits": 88,
+        "balanced": 0.7335928809788654
+      },
+      "eye": {
+        "n": 120,
+        "hits": 59,
+        "balanced": 0.493047830923248
+      },
+      "pre": {
+        "n": 120,
+        "hits": 59,
+        "balanced": 0.4897107897664071
+      },
+      "online": {
+        "n": 120,
+        "hits": 116,
+        "balanced": 0.9660734149054505
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 70,
+        "balanced": 0.7295652173913043
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 18,
+        "balanced": 0.75
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 68,
+        "balanced": 0.7083333333333334
+      }
+    },
+    "P06": {
+      "eeg": {
+        "n": 120,
+        "hits": 107,
+        "balanced": 0.8914976382328424
+      },
+      "eye": {
+        "n": 120,
+        "hits": 107,
+        "balanced": 0.8906640733537093
+      },
+      "pre": {
+        "n": 120,
+        "hits": 59,
+        "balanced": 0.4936093359266463
+      },
+      "online": {
+        "n": 120,
+        "hits": 115,
+        "balanced": 0.9581828285634899
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 85,
+        "balanced": 0.8860182370820668
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 22,
+        "balanced": 0.9285714285714286
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 86,
+        "balanced": 0.8958333333333333
+      }
+    },
+    "P07": {
+      "eeg": {
+        "n": 120,
+        "hits": 95,
+        "balanced": 0.7916666666666666
+      },
+      "eye": {
+        "n": 120,
+        "hits": 69,
+        "balanced": 0.575
+      },
+      "pre": {
+        "n": 120,
+        "hits": 60,
+        "balanced": 0.5
+      },
+      "online": {
+        "n": 120,
+        "hits": 107,
+        "balanced": 0.8916666666666666
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 77,
+        "balanced": 0.8009118541033434
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 18,
+        "balanced": 0.7552447552447552
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 78,
+        "balanced": 0.8125
+      }
+    },
+    "P08": {
+      "eeg": {
+        "n": 120,
+        "hits": 82,
+        "balanced": 0.681868743047831
+      },
+      "eye": {
+        "n": 120,
+        "hits": 79,
+        "balanced": 0.6571190211345941
+      },
+      "pre": {
+        "n": 120,
+        "hits": 64,
+        "balanced": 0.5311457174638488
+      },
+      "online": {
+        "n": 120,
+        "hits": 102,
+        "balanced": 0.8487208008898777
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 67,
+        "balanced": 0.696699956578376
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 15,
+        "balanced": 0.6258741258741258
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 68,
+        "balanced": 0.7083333333333334
+      }
+    },
+    "P09": {
+      "eeg": {
+        "n": 120,
+        "hits": 64,
+        "balanced": 0.532258064516129
+      },
+      "eye": {
+        "n": 120,
+        "hits": 67,
+        "balanced": 0.5614571746384872
+      },
+      "pre": {
+        "n": 120,
+        "hits": 62,
+        "balanced": 0.5211345939933258
+      },
+      "online": {
+        "n": 120,
+        "hits": 85,
+        "balanced": 0.7105116796440489
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 48,
+        "balanced": 0.5
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 16,
+        "balanced": 0.6571428571428571
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 48,
+        "balanced": 0.5
+      }
+    },
+    "P10": {
+      "eeg": {
+        "n": 120,
+        "hits": 90,
+        "balanced": 0.7502780867630701
+      },
+      "eye": {
+        "n": 120,
+        "hits": 64,
+        "balanced": 0.5339265850945495
+      },
+      "pre": {
+        "n": 120,
+        "hits": 57,
+        "balanced": 0.47525027808676307
+      },
+      "online": {
+        "n": 120,
+        "hits": 112,
+        "balanced": 0.9332591768631813
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 71,
+        "balanced": 0.7395833333333334
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 19,
+        "balanced": 0.7785714285714285
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 71,
+        "balanced": 0.7395833333333334
+      }
+    },
+    "P11": {
+      "eeg": {
+        "n": 120,
+        "hits": 83,
+        "balanced": 0.6916666666666667
+      },
+      "eye": {
+        "n": 120,
+        "hits": 70,
+        "balanced": 0.5833333333333334
+      },
+      "pre": {
+        "n": 120,
+        "hits": 57,
+        "balanced": 0.475
+      },
+      "online": {
+        "n": 120,
+        "hits": 94,
+        "balanced": 0.7833333333333333
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 70,
+        "balanced": 0.7268779852366478
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 13,
+        "balanced": 0.548951048951049
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 69,
+        "balanced": 0.71875
+      }
+    },
+    "P12": {
+      "eeg": {
+        "n": 120,
+        "hits": 89,
+        "balanced": 0.7439431913116124
+      },
+      "eye": {
+        "n": 120,
+        "hits": 53,
+        "balanced": 0.4448621553884712
+      },
+      "pre": {
+        "n": 120,
+        "hits": 58,
+        "balanced": 0.48621553884711777
+      },
+      "online": {
+        "n": 120,
+        "hits": 106,
+        "balanced": 0.8838763575605681
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 70,
+        "balanced": 0.7321739130434783
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 19,
+        "balanced": 0.7867132867132867
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 68,
+        "balanced": 0.7083333333333334
+      }
+    },
+    "P13": {
+      "eeg": {
+        "n": 119,
+        "hits": 99,
+        "balanced": 0.8312146892655368
+      },
+      "eye": {
+        "n": 119,
+        "hits": 58,
+        "balanced": 0.4853107344632768
+      },
+      "pre": {
+        "n": 119,
+        "hits": 54,
+        "balanced": 0.45409604519774016
+      },
+      "online": {
+        "n": 119,
+        "hits": 100,
+        "balanced": 0.8401129943502825
+      },
+      "objective_intent": {
+        "n": 95,
+        "hits": 83,
+        "balanced": 0.8743351063829787
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 16,
+        "balanced": 0.6503496503496503
+      },
+      "objective_key": {
+        "n": 95,
+        "hits": 83,
+        "balanced": 0.8743351063829787
+      }
+    },
+    "P14": {
+      "eeg": {
+        "n": 120,
+        "hits": 106,
+        "balanced": 0.885984427141268
+      },
+      "eye": {
+        "n": 120,
+        "hits": 114,
+        "balanced": 0.9505005561735261
+      },
+      "pre": {
+        "n": 120,
+        "hits": 43,
+        "balanced": 0.35901001112347053
+      },
+      "online": {
+        "n": 120,
+        "hits": 118,
+        "balanced": 0.9833147942157954
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 86,
+        "balanced": 0.897524967433782
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 20,
+        "balanced": 0.8391608391608392
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 85,
+        "balanced": 0.8854166666666667
+      }
+    },
+    "P15": {
+      "eeg": {
+        "n": 120,
+        "hits": 85,
+        "balanced": 0.70755765490414
+      },
+      "eye": {
+        "n": 120,
+        "hits": 74,
+        "balanced": 0.6165601555987774
+      },
+      "pre": {
+        "n": 120,
+        "hits": 67,
+        "balanced": 0.5575159766601834
+      },
+      "online": {
+        "n": 120,
+        "hits": 107,
+        "balanced": 0.8920533481522646
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 65,
+        "balanced": 0.6743478260869565
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 20,
+        "balanced": 0.8321678321678322
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 63,
+        "balanced": 0.65625
+      }
+    },
+    "P16": {
+      "eeg": {
+        "n": 120,
+        "hits": 97,
+        "balanced": 0.8100667408231368
+      },
+      "eye": {
+        "n": 120,
+        "hits": 68,
+        "balanced": 0.57119021134594
+      },
+      "pre": {
+        "n": 120,
+        "hits": 59,
+        "balanced": 0.4924916573971079
+      },
+      "online": {
+        "n": 120,
+        "hits": 104,
+        "balanced": 0.8654060066740823
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 76,
+        "balanced": 0.7924446374294398
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 21,
+        "balanced": 0.8846153846153846
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 77,
+        "balanced": 0.8020833333333334
+      }
+    },
+    "P17": {
+      "eeg": {
+        "n": 120,
+        "hits": 68,
+        "balanced": 0.5662684078910809
+      },
+      "eye": {
+        "n": 120,
+        "hits": 62,
+        "balanced": 0.5173659349819394
+      },
+      "pre": {
+        "n": 120,
+        "hits": 64,
+        "balanced": 0.531258682967491
+      },
+      "online": {
+        "n": 120,
+        "hits": 89,
+        "balanced": 0.7406223951097527
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 54,
+        "balanced": 0.5625
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 14,
+        "balanced": 0.5944055944055944
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 54,
+        "balanced": 0.5625
+      }
+    },
+    "P18": {
+      "eeg": {
+        "n": 120,
+        "hits": 82,
+        "balanced": 0.6807563959955506
+      },
+      "eye": {
+        "n": 120,
+        "hits": 62,
+        "balanced": 0.5088987764182424
+      },
+      "pre": {
+        "n": 120,
+        "hits": 63,
+        "balanced": 0.5247497219132369
+      },
+      "online": {
+        "n": 120,
+        "hits": 106,
+        "balanced": 0.882647385984427
+      },
+      "objective_intent": {
+        "n": 96,
+        "hits": 67,
+        "balanced": 0.6979166666666667
+      },
+      "personal_intent": {
+        "n": 24,
+        "hits": 15,
+        "balanced": 0.5928571428571429
+      },
+      "objective_key": {
+        "n": 96,
+        "hits": 67,
+        "balanced": 0.6979166666666667
+      }
+    }
+  }
+}
