@@ -1,0 +1,114 @@
+{
+  "1": {
+    "blocks": 261,
+    "duplicate_edges": 0,
+    "payload_bytes": 600854,
+    "sha256": "c48bc45007712b2e198445a347bd9627da44648d817d1383422affdb656e2733",
+    "voxels": 481
+  },
+  "10": {
+    "blocks": 423,
+    "duplicate_edges": 3,
+    "payload_bytes": 912548,
+    "sha256": "cc6041f152f656889b6fbaf7bbfc771cb153255f27d8b4e2e24ff85aaf01d353",
+    "voxels": 481
+  },
+  "11": {
+    "blocks": 261,
+    "duplicate_edges": 5,
+    "payload_bytes": 600864,
+    "sha256": "d1eca9d271177b85d080c79a2b328edc84302078ad4690b27fe981f830d5b39c",
+    "voxels": 481
+  },
+  "12": {
+    "blocks": 612,
+    "duplicate_edges": 38,
+    "payload_bytes": 1276254,
+    "sha256": "cfa0a923beef9805f26e79c3f3e3c221b78d07067e152183863091818d626f3e",
+    "voxels": 481
+  },
+  "13": {
+    "blocks": 912,
+    "duplicate_edges": 56,
+    "payload_bytes": 1853490,
+    "sha256": "9d52528eee9e750522064960d656367f8bc1bff806ce6d7b1ca03b1555b982db",
+    "voxels": 481
+  },
+  "14": {
+    "blocks": 638,
+    "duplicate_edges": 34,
+    "payload_bytes": 1326270,
+    "sha256": "cd547f70a234d996faf59c0a173667cf2d97dcd0b230c04f6bed5a7a77bc4b93",
+    "voxels": 481
+  },
+  "15": {
+    "blocks": 414,
+    "duplicate_edges": 20,
+    "payload_bytes": 895266,
+    "sha256": "ccffcd5b9fac99983d438e2664a34cf72d553c72c4dcbe3b1de2d613bc2a5edf",
+    "voxels": 481
+  },
+  "16": {
+    "blocks": 433,
+    "duplicate_edges": 15,
+    "payload_bytes": 931812,
+    "sha256": "59520be9bf878e41f80fc29766a331b360e856300e5fa7d3209690b4a907268f",
+    "voxels": 481
+  },
+  "17": {
+    "blocks": 720,
+    "duplicate_edges": 33,
+    "payload_bytes": 1484036,
+    "sha256": "8ec80bc48b1457f6233c2c971d86de7b50426c67ae9b59ca70366e7354b60565",
+    "voxels": 481
+  },
+  "2": {
+    "blocks": 460,
+    "duplicate_edges": 0,
+    "payload_bytes": 983730,
+    "sha256": "ddcc05fdbf88a4b7494c440ce3f3ed30b84f77bc02a2e5e50af42fc25f9a4406",
+    "voxels": 481
+  },
+  "3": {
+    "blocks": 356,
+    "duplicate_edges": 0,
+    "payload_bytes": 783634,
+    "sha256": "25bcf226f487bb40cf1aa7023541dc4fac362198815323455522da62757bfa71",
+    "voxels": 481
+  },
+  "4": {
+    "blocks": 218,
+    "duplicate_edges": 0,
+    "payload_bytes": 518122,
+    "sha256": "85b7f5b5a0e70adf995ee9ee673d7aee6cbf614c2d8edb33711a049017597848",
+    "voxels": 481
+  },
+  "6": {
+    "blocks": 440,
+    "duplicate_edges": 9,
+    "payload_bytes": 945268,
+    "sha256": "985c7da5f86c5b97784c98d3b83f3477a4861897104fd2a5eeb52b1d17456491",
+    "voxels": 481
+  },
+  "7": {
+    "blocks": 338,
+    "duplicate_edges": 9,
+    "payload_bytes": 749020,
+    "sha256": "df054914eb9d32970b9192318297991fb203650d9c9fbbacb7561c031081815d",
+    "voxels": 481
+  },
+  "8": {
+    "blocks": 504,
+    "duplicate_edges": 19,
+    "payload_bytes": 1068424,
+    "sha256": "61fcad48c5e128ef47b896502ce1612ab43c6fb06a60df777f1c315d0b23937b",
+    "voxels": 481
+  },
+  "9": {
+    "blocks": 347,
+    "duplicate_edges": 12,
+    "payload_bytes": 766342,
+    "sha256": "313529cae6bd112e7adacc26d83b06d78d4e3350d5563c0b15997425da1a15f1",
+    "voxels": 481
+  }
+}
