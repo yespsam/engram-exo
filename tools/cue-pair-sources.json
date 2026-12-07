@@ -1,0 +1,170 @@
+{
+  "sub-002": {
+    "eeg.set": {
+      "path": "ds003061/sub-002/eeg/sub-002_task-P300_run-2_eeg.set",
+      "size": 62982648,
+      "etag": "3a0fd65c15ea17df4ded396f851de3e6",
+      "sha256": "14837ab4f65114bd2cc725b42958659089d1ef364f605c53c18914141ba79447"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-002/eeg/sub-002_task-P300_run-2_events.tsv",
+      "size": 41717,
+      "etag": "84f1640d9ed5b78a95125121f46dc66f",
+      "sha256": "ab2ad846dbeb1c6ef2e99f3e0c2d37e3bddc37fcd7a5cbd6c98b816ae3e096f0"
+    }
+  },
+  "sub-003": {
+    "eeg.set": {
+      "path": "ds003061/sub-003/eeg/sub-003_task-P300_run-2_eeg.set",
+      "size": 63099800,
+      "etag": "642e40d29bb659999bb04cf89ed9e555",
+      "sha256": "298b29e41b6574286557f5fb4207c8467e18d294a84d1fc4036c450d6857635f"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-003/eeg/sub-003_task-P300_run-2_events.tsv",
+      "size": 44968,
+      "etag": "208253d7362727db464e8991ab264447",
+      "sha256": "86732188c5f6339a8ddc4e118848282cbfe95d3f49faae2a9cce71069761b3d9"
+    }
+  },
+  "sub-004": {
+    "eeg.set": {
+      "path": "ds003061/sub-004/eeg/sub-004_task-P300_run-2_eeg.set",
+      "size": 63098336,
+      "etag": "b149abba8742c1bd3658e93fed97a589",
+      "sha256": "efa4d57da3c29264e51427e855f0258e83b86309bdbe22ae51859b60285e8e60"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-004/eeg/sub-004_task-P300_run-2_events.tsv",
+      "size": 44961,
+      "etag": "b988e4a36dbdf10a5073392a4289e270",
+      "sha256": "c96898f28d3ae89ed881df0d0c32c5cc0302803028f5c195cb2bc5efdbf8cedc"
+    }
+  },
+  "sub-005": {
+    "eeg.set": {
+      "path": "ds003061/sub-005/eeg/sub-005_task-P300_run-2_eeg.set",
+      "size": 63101320,
+      "etag": "13bbd5c717d15cdeb233520f80956b22",
+      "sha256": "58e1e691a8839e59de7fd95a0ed95e0b81fffe20556dbee8120705a4f4dc5116"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-005/eeg/sub-005_task-P300_run-2_events.tsv",
+      "size": 45248,
+      "etag": "c5ce875aa78bf6d531518fb72a7ac9c9",
+      "sha256": "aed41ca87c667824c47976e77646cb151c638e3cfe26451fcf319ece4494f91f"
+    }
+  },
+  "sub-006": {
+    "eeg.set": {
+      "path": "ds003061/sub-006/eeg/sub-006_task-P300_run-2_eeg.set",
+      "size": 63332448,
+      "etag": "3cd2aa916f96ac0ab1b3c8138593361b",
+      "sha256": "952d02eddc61db8a88cac2ade4b80727cd9877a43e763551ba21faaa630ba789"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-006/eeg/sub-006_task-P300_run-2_events.tsv",
+      "size": 43563,
+      "etag": "336911a251e70628246498e1bd8c6ebb",
+      "sha256": "ff4899c2c8f57183548dc1749afc2e61780d1d06563890e3ca71032a6888e39e"
+    }
+  },
+  "sub-007": {
+    "eeg.set": {
+      "path": "ds003061/sub-007/eeg/sub-007_task-P300_run-2_eeg.set",
+      "size": 63342152,
+      "etag": "b60cb986e72a7eb861e6bb0a40393d49",
+      "sha256": "eb6c2fc2c5d5adafd48fbb9049da1c66b9de1818f12c9baff7886f60e750e6dd"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-007/eeg/sub-007_task-P300_run-2_events.tsv",
+      "size": 44447,
+      "etag": "80b0e192e585e87bc206e31d6cc4ffad",
+      "sha256": "74b08f980a3ac39033563096ded3888c4b7d736a39d4fc26263a7bb562c87d97"
+    }
+  },
+  "sub-008": {
+    "eeg.set": {
+      "path": "ds003061/sub-008/eeg/sub-008_task-P300_run-2_eeg.set",
+      "size": 63408792,
+      "etag": "86caf4e53549b9266cbdac5fc3104ac4",
+      "sha256": "89f4560a4048b80a4fe2135eff83a8185a1b0f6ad05ad545307f394b0802d3cb"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-008/eeg/sub-008_task-P300_run-2_events.tsv",
+      "size": 42828,
+      "etag": "4dc583386c8988c84ecc8177b73e497a",
+      "sha256": "b787eb0791453ff3831802bbdcdcadaa315a47e90ed8d44f6398ad5fb5dee782"
+    }
+  },
+  "sub-009": {
+    "eeg.set": {
+      "path": "ds003061/sub-009/eeg/sub-009_task-P300_run-2_eeg.set",
+      "size": 63763560,
+      "etag": "912453a169ddf5c2a9e5f37da594b1cf",
+      "sha256": "a96bbd448fea67b040dfcda8b80dd87f60458b178ef7925ff19188bf9745c03b"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-009/eeg/sub-009_task-P300_run-2_events.tsv",
+      "size": 45187,
+      "etag": "b9296b33cabb0aa6517ad70147866342",
+      "sha256": "1732112ecc86652a7d25e9eea625e000b731b44dd2dac6ff19ee1ba912c71df0"
+    }
+  },
+  "sub-010": {
+    "eeg.set": {
+      "path": "ds003061/sub-010/eeg/sub-010_task-P300_run-2_eeg.set",
+      "size": 63267200,
+      "etag": "68304da40d5a1dd6f3df8655347ff7b1",
+      "sha256": "a45bd45f6a6435d36813646c5701facbfc91fdd934d42281eb58aa830b08e316"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-010/eeg/sub-010_task-P300_run-2_events.tsv",
+      "size": 45293,
+      "etag": "cbac33c96a28dde8dc8cb2a82fa44c2e",
+      "sha256": "264fe409cfc1a4eb67441c9074150a951a96c962e2e83faa18567e32228e5087"
+    }
+  },
+  "sub-011": {
+    "eeg.set": {
+      "path": "ds003061/sub-011/eeg/sub-011_task-P300_run-2_eeg.set",
+      "size": 63347904,
+      "etag": "6e99d4a9090a0b95a4c82a06b88fb0f2",
+      "sha256": "8abc885d6ebce6dba3fff9a903d290a3a526fa6e54dd7eaa39feb9d2abbf5c7b"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-011/eeg/sub-011_task-P300_run-2_events.tsv",
+      "size": 44999,
+      "etag": "6849931b9a2f56a0a0f75fd2255c0fc3",
+      "sha256": "46d2ddca56480f5b5ef6593d6ba9d4c94651998e4fc94a76b37aec42de68fa79"
+    }
+  },
+  "sub-012": {
+    "eeg.set": {
+      "path": "ds003061/sub-012/eeg/sub-012_task-P300_run-2_eeg.set",
+      "size": 62802264,
+      "etag": "95c632baa550ce54a6d58dc18015d76e",
+      "sha256": "bec9f83b1935f17bfefdaef2fc5ee6d61edc33f18c62b3e1c79153e8890d549a"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-012/eeg/sub-012_task-P300_run-2_events.tsv",
+      "size": 40338,
+      "etag": "ff1fd9f24ef924cc2228c20bc3678828",
+      "sha256": "a5ecdeede48119935018262382f978f0033cb2774882e4d1fb98d649d096b9f6"
+    }
+  },
+  "sub-013": {
+    "eeg.set": {
+      "path": "ds003061/sub-013/eeg/sub-013_task-P300_run-2_eeg.set",
+      "size": 63516352,
+      "etag": "3704b483e335919aeb7d88619c0edd19",
+      "sha256": "3ccb1a9df663194f3019e301ae68e17246dfc1520c23ec509cd7f1bbf156efdd"
+    },
+    "events.tsv": {
+      "path": "ds003061/sub-013/eeg/sub-013_task-P300_run-2_events.tsv",
+      "size": 45281,
+      "etag": "588193bba941c369a098666ff875bc3f",
+      "sha256": "3fc28da96f3fbba7522a90de2fee387b87391b8f8436df1d8ce32ce3845401f5"
+    }
+  }
+}
