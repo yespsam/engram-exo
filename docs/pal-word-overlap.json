@@ -1,0 +1,216 @@
+{
+  "participants": {
+    "R1001P": {
+      "intrusions": 6,
+      "new_partner_and_position": 6,
+      "seen": 6,
+      "seen_elsewhere": 6
+    },
+    "R1002P": {
+      "intrusions": 4,
+      "new_partner_and_position": 3,
+      "seen": 4,
+      "seen_elsewhere": 3
+    },
+    "R1003P": {
+      "intrusions": 13,
+      "new_partner_and_position": 10,
+      "seen": 12,
+      "seen_elsewhere": 10
+    },
+    "R1028M": {
+      "intrusions": 3,
+      "new_partner_and_position": 3,
+      "seen": 3,
+      "seen_elsewhere": 3
+    },
+    "R1065J": {
+      "intrusions": 0,
+      "new_partner_and_position": 0,
+      "seen": 0,
+      "seen_elsewhere": 0
+    },
+    "R1082N": {
+      "intrusions": 1,
+      "new_partner_and_position": 1,
+      "seen": 1,
+      "seen_elsewhere": 1
+    },
+    "R1087N": {
+      "intrusions": 17,
+      "new_partner_and_position": 16,
+      "seen": 17,
+      "seen_elsewhere": 16
+    },
+    "R1091N": {
+      "intrusions": 1,
+      "new_partner_and_position": 1,
+      "seen": 1,
+      "seen_elsewhere": 1
+    },
+    "R1095N": {
+      "intrusions": 2,
+      "new_partner_and_position": 1,
+      "seen": 2,
+      "seen_elsewhere": 1
+    },
+    "R1097N": {
+      "intrusions": 1,
+      "new_partner_and_position": 0,
+      "seen": 1,
+      "seen_elsewhere": 0
+    },
+    "R1100D": {
+      "intrusions": 3,
+      "new_partner_and_position": 3,
+      "seen": 3,
+      "seen_elsewhere": 3
+    },
+    "R1109N": {
+      "intrusions": 1,
+      "new_partner_and_position": 1,
+      "seen": 1,
+      "seen_elsewhere": 1
+    },
+    "R1111M": {
+      "intrusions": 1,
+      "new_partner_and_position": 0,
+      "seen": 0,
+      "seen_elsewhere": 0
+    },
+    "R1112M": {
+      "intrusions": 2,
+      "new_partner_and_position": 1,
+      "seen": 2,
+      "seen_elsewhere": 1
+    },
+    "R1118N": {
+      "intrusions": 10,
+      "new_partner_and_position": 10,
+      "seen": 10,
+      "seen_elsewhere": 10
+    },
+    "R1136N": {
+      "intrusions": 2,
+      "new_partner_and_position": 1,
+      "seen": 2,
+      "seen_elsewhere": 1
+    },
+    "R1149N": {
+      "intrusions": 11,
+      "new_partner_and_position": 10,
+      "seen": 11,
+      "seen_elsewhere": 10
+    },
+    "R1162N": {
+      "intrusions": 10,
+      "new_partner_and_position": 7,
+      "seen": 10,
+      "seen_elsewhere": 7
+    },
+    "R1175N": {
+      "intrusions": 3,
+      "new_partner_and_position": 1,
+      "seen": 3,
+      "seen_elsewhere": 1
+    },
+    "R1185N": {
+      "intrusions": 9,
+      "new_partner_and_position": 7,
+      "seen": 9,
+      "seen_elsewhere": 7
+    },
+    "R1196N": {
+      "intrusions": 2,
+      "new_partner_and_position": 2,
+      "seen": 2,
+      "seen_elsewhere": 2
+    },
+    "R1212P": {
+      "intrusions": 7,
+      "new_partner_and_position": 4,
+      "seen": 5,
+      "seen_elsewhere": 4
+    },
+    "R1232N": {
+      "intrusions": 9,
+      "new_partner_and_position": 8,
+      "seen": 9,
+      "seen_elsewhere": 8
+    },
+    "R1250N": {
+      "intrusions": 6,
+      "new_partner_and_position": 4,
+      "seen": 6,
+      "seen_elsewhere": 4
+    },
+    "R1263C": {
+      "intrusions": 1,
+      "new_partner_and_position": 1,
+      "seen": 1,
+      "seen_elsewhere": 1
+    },
+    "R1276D": {
+      "intrusions": 1,
+      "new_partner_and_position": 1,
+      "seen": 1,
+      "seen_elsewhere": 1
+    },
+    "R1278E": {
+      "intrusions": 1,
+      "new_partner_and_position": 1,
+      "seen": 1,
+      "seen_elsewhere": 1
+    },
+    "R1283T": {
+      "intrusions": 6,
+      "new_partner_and_position": 3,
+      "seen": 6,
+      "seen_elsewhere": 3
+    },
+    "R1284N": {
+      "intrusions": 8,
+      "new_partner_and_position": 8,
+      "seen": 8,
+      "seen_elsewhere": 8
+    },
+    "R1297T": {
+      "intrusions": 1,
+      "new_partner_and_position": 0,
+      "seen": 0,
+      "seen_elsewhere": 0
+    },
+    "R1312N": {
+      "intrusions": 1,
+      "new_partner_and_position": 0,
+      "seen": 1,
+      "seen_elsewhere": 0
+    },
+    "R1333N": {
+      "intrusions": 5,
+      "new_partner_and_position": 0,
+      "seen": 5,
+      "seen_elsewhere": 0
+    },
+    "R1353N": {
+      "intrusions": 3,
+      "new_partner_and_position": 0,
+      "seen": 3,
+      "seen_elsewhere": 0
+    },
+    "R1392N": {
+      "intrusions": 2,
+      "new_partner_and_position": 2,
+      "seen": 2,
+      "seen_elsewhere": 2
+    }
+  },
+  "people_with_new_context": 27,
+  "people_with_other_position": 27,
+  "totals": {
+    "intrusions": 153,
+    "new_partner_and_position": 116,
+    "seen": 148,
+    "seen_elsewhere": 116
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "equal_person": {
+    "clock": 0.21162631931348508,
+    "combined": 0.2368681526435537,
+    "voice": 0.3080351169923362
+  },
+  "hits": {
+    "clock": 37.66666666666667,
+    "combined": 32.0,
+    "voice": 37.0
+  },
+  "improvement": false,
+  "n": 153,
+  "paired_reference": {
+    "at_least": 3004694528,
+    "p": 0.34979248046875,
+    "permutations": 8589934592
+  },
+  "participants": {
+    "R1001P": {
+      "clock": 1.6666666666666665,
+      "combined": 1.0,
+      "n": 6,
+      "voice": 2.0
+    },
+    "R1002P": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 4,
+      "voice": 0.0
+    },
+    "R1003P": {
+      "clock": 6.333333333333333,
+      "combined": 3.0,
+      "n": 13,
+      "voice": 2.0
+    },
+    "R1028M": {
+      "clock": 1.5,
+      "combined": 1.0,
+      "n": 3,
+      "voice": 2.0
+    },
+    "R1065J": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 0,
+      "voice": 0.0
+    },
+    "R1082N": {
+      "clock": 1.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1087N": {
+      "clock": 4.833333333333334,
+      "combined": 1.0,
+      "n": 17,
+      "voice": 1.0
+    },
+    "R1091N": {
+      "clock": 0.0,
+      "combined": 1.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1095N": {
+      "clock": 0.0,
+      "combined": 1.0,
+      "n": 2,
+      "voice": 1.0
+    },
+    "R1097N": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1100D": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 3,
+      "voice": 1.0
+    },
+    "R1109N": {
+      "clock": 0.0,
+      "combined": 1.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1111M": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1112M": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 2,
+      "voice": 1.0
+    },
+    "R1118N": {
+      "clock": 1.0,
+      "combined": 3.0,
+      "n": 10,
+      "voice": 3.0
+    },
+    "R1136N": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 2,
+      "voice": 0.0
+    },
+    "R1149N": {
+      "clock": 2.0,
+      "combined": 2.0,
+      "n": 11,
+      "voice": 3.0
+    },
+    "R1162N": {
+      "clock": 3.1666666666666665,
+      "combined": 3.0,
+      "n": 10,
+      "voice": 2.0
+    },
+    "R1175N": {
+      "clock": 0.5,
+      "combined": 2.0,
+      "n": 3,
+      "voice": 2.0
+    },
+    "R1185N": {
+      "clock": 2.0,
+      "combined": 2.0,
+      "n": 9,
+      "voice": 2.0
+    },
+    "R1196N": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 2,
+      "voice": 0.0
+    },
+    "R1212P": {
+      "clock": 1.0,
+      "combined": 3.0,
+      "n": 7,
+      "voice": 4.0
+    },
+    "R1232N": {
+      "clock": 2.5,
+      "combined": 1.0,
+      "n": 9,
+      "voice": 1.0
+    },
+    "R1250N": {
+      "clock": 3.0,
+      "combined": 0.0,
+      "n": 6,
+      "voice": 0.0
+    },
+    "R1263C": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1276D": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1278E": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1283T": {
+      "clock": 0.3333333333333333,
+      "combined": 1.0,
+      "n": 6,
+      "voice": 0.0
+    },
+    "R1284N": {
+      "clock": 0.8333333333333333,
+      "combined": 2.0,
+      "n": 8,
+      "voice": 3.0
+    },
+    "R1297T": {
+      "clock": 0.0,
+      "combined": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1312N": {
+      "clock": 1.0,
+      "combined": 1.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1333N": {
+      "clock": 3.5,
+      "combined": 2.0,
+      "n": 5,
+      "voice": 2.0
+    },
+    "R1353N": {
+      "clock": 0.5,
+      "combined": 0.0,
+      "n": 3,
+      "voice": 0.0
+    },
+    "R1392N": {
+      "clock": 1.0,
+      "combined": 1.0,
+      "n": 2,
+      "voice": 1.0
+    }
+  },
+  "transitions": {
+    "improved": 25,
+    "unchanged": 91,
+    "worsened": 37
+  }
+}

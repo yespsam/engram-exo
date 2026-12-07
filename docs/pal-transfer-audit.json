@@ -1,0 +1,250 @@
+{
+  "ledger_sha256": "019b1ced675e96bef783dcdf06ff0fc34d879ebd18e07a2a0faab2c1f06e6823",
+  "participants": {
+    "R1001P": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 6,
+      "payload_bytes": 867988,
+      "reports": 15
+    },
+    "R1002P": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 4,
+      "payload_bytes": 504996,
+      "reports": 49
+    },
+    "R1003P": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 13,
+      "payload_bytes": 1371988,
+      "reports": 21
+    },
+    "R1028M": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 3,
+      "payload_bytes": 867988,
+      "reports": 129
+    },
+    "R1065J": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 0,
+      "payload_bytes": 2079988,
+      "reports": 89
+    },
+    "R1082N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1335988,
+      "reports": 27
+    },
+    "R1087N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 17,
+      "payload_bytes": 1251988,
+      "reports": 27
+    },
+    "R1091N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1323988,
+      "reports": 6
+    },
+    "R1095N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 2,
+      "payload_bytes": 1287988,
+      "reports": 54
+    },
+    "R1097N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1107988,
+      "reports": 46
+    },
+    "R1100D": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 3,
+      "payload_bytes": 1515988,
+      "reports": 28
+    },
+    "R1109N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 963988,
+      "reports": 92
+    },
+    "R1111M": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1222116,
+      "reports": 69
+    },
+    "R1112M": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 2,
+      "payload_bytes": 418500,
+      "reports": 5
+    },
+    "R1118N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 10,
+      "payload_bytes": 1431988,
+      "reports": 28
+    },
+    "R1136N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 2,
+      "payload_bytes": 1023988,
+      "reports": 36
+    },
+    "R1149N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 11,
+      "payload_bytes": 1023988,
+      "reports": 29
+    },
+    "R1162N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 10,
+      "payload_bytes": 1143988,
+      "reports": 49
+    },
+    "R1175N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 3,
+      "payload_bytes": 999988,
+      "reports": 9
+    },
+    "R1185N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 9,
+      "payload_bytes": 1791988,
+      "reports": 72
+    },
+    "R1196N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 2,
+      "payload_bytes": 1023988,
+      "reports": 87
+    },
+    "R1212P": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 7,
+      "payload_bytes": 1671988,
+      "reports": 48
+    },
+    "R1232N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 9,
+      "payload_bytes": 1047988,
+      "reports": 90
+    },
+    "R1250N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 6,
+      "payload_bytes": 1683988,
+      "reports": 71
+    },
+    "R1263C": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 656644,
+      "reports": 54
+    },
+    "R1276D": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 729572,
+      "reports": 53
+    },
+    "R1278E": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1347988,
+      "reports": 47
+    },
+    "R1283T": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 6,
+      "payload_bytes": 663988,
+      "reports": 60
+    },
+    "R1284N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 8,
+      "payload_bytes": 1407988,
+      "reports": 30
+    },
+    "R1297T": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1323988,
+      "reports": 60
+    },
+    "R1312N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 1,
+      "payload_bytes": 1563988,
+      "reports": 110
+    },
+    "R1333N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 5,
+      "payload_bytes": 1167988,
+      "reports": 55
+    },
+    "R1353N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 3,
+      "payload_bytes": 1707988,
+      "reports": 8
+    },
+    "R1392N": {
+      "changed_first_choices": 0,
+      "images": 2,
+      "intrusions": 2,
+      "payload_bytes": 864004,
+      "reports": 8
+    }
+  },
+  "totals": {
+    "changed_first_choices": 0,
+    "images": 68,
+    "intrusions": 153,
+    "payload_bytes": 40399496,
+    "reports": 1661
+  }
+}
