@@ -1,0 +1,159 @@
+{
+  "source": "deterministic_game",
+  "people": 0,
+  "conditions": {
+    "complete": {
+      "trials": 64,
+      "live_correct": 64,
+      "restored_set_contains_own_target": 64,
+      "restored_unique": 64,
+      "restored_unique_correct_own_target": 64,
+      "both_unique_correct_for_own_flags": 64,
+      "identical_final_save": 64
+    },
+    "parity": {
+      "trials": 64,
+      "live_correct": 64,
+      "restored_set_contains_own_target": 64,
+      "restored_unique": 0,
+      "restored_unique_correct_own_target": 0,
+      "both_unique_correct_for_own_flags": 0,
+      "identical_final_save": 0
+    },
+    "missing": {
+      "trials": 64,
+      "live_correct": 64,
+      "restored_set_contains_own_target": 64,
+      "restored_unique": 0,
+      "restored_unique_correct_own_target": 0,
+      "both_unique_correct_for_own_flags": 0,
+      "identical_final_save": 0
+    },
+    "moved_position": {
+      "trials": 64,
+      "live_correct": 64,
+      "restored_set_contains_own_target": 0,
+      "restored_unique": 64,
+      "restored_unique_correct_own_target": 0,
+      "both_unique_correct_for_own_flags": 0,
+      "identical_final_save": 0,
+      "restored_one_camp_beyond_target": 64
+    },
+    "different_flag": {
+      "trials": 64,
+      "live_correct": 64,
+      "restored_set_contains_own_target": 64,
+      "restored_unique": 64,
+      "restored_unique_correct_own_target": 64,
+      "both_unique_correct_for_own_flags": 64,
+      "identical_final_save": 0
+    }
+  },
+  "restored_candidate_counts": {
+    "complete": {
+      "1": 64
+    },
+    "parity": {
+      "2": 64
+    },
+    "missing": {
+      "4": 64
+    },
+    "moved_position": {
+      "1": 64
+    },
+    "different_flag": {
+      "1": 64
+    }
+  },
+  "forced_guess_bounds": {
+    "complete": {
+      "distinct_inputs": 16,
+      "best_single_guess_correct": 64,
+      "trials": 64
+    },
+    "parity": {
+      "distinct_inputs": 8,
+      "best_single_guess_correct": 32,
+      "trials": 64
+    },
+    "missing": {
+      "distinct_inputs": 4,
+      "best_single_guess_correct": 16,
+      "trials": 64
+    }
+  },
+  "single_inbox_winners": {
+    "A_then_B": {
+      "A": 64
+    },
+    "B_then_A": {
+      "B": 64
+    }
+  },
+  "example": {
+    "start": 1,
+    "first_steps": 2,
+    "by_condition": {
+      "complete": {
+        "paused_camp": 3,
+        "flags": [
+          1,
+          1
+        ],
+        "live_destination": 0,
+        "restored_candidates": [
+          0
+        ]
+      },
+      "parity": {
+        "paused_camp": 3,
+        "flags": [
+          1,
+          1
+        ],
+        "live_destination": 0,
+        "restored_candidates": [
+          0,
+          2
+        ]
+      },
+      "missing": {
+        "paused_camp": 3,
+        "flags": [
+          1,
+          1
+        ],
+        "live_destination": 0,
+        "restored_candidates": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "moved_position": {
+        "paused_camp": 3,
+        "flags": [
+          1,
+          1
+        ],
+        "live_destination": 0,
+        "restored_candidates": [
+          1
+        ]
+      },
+      "different_flag": {
+        "paused_camp": 3,
+        "flags": [
+          1,
+          2
+        ],
+        "live_destination": 0,
+        "restored_candidates": [
+          1
+        ]
+      }
+    }
+  }
+}
