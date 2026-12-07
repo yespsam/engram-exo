@@ -1,0 +1,35 @@
+{
+  "all_reports_without_echoes": {
+    "additional_pairs": [],
+    "combinations": 9,
+    "people": 4,
+    "person_cues": 7
+  },
+  "including_prompt_echoes": {
+    "additional_pairs": [
+      [
+        "R1118N",
+        "MUG",
+        [
+          0,
+          24,
+          2
+        ],
+        [
+          1000,
+          24,
+          2
+        ]
+      ]
+    ],
+    "combinations": 10,
+    "people": 5,
+    "person_cues": 8
+  },
+  "registered": {
+    "additional_pairs": [],
+    "combinations": 9,
+    "people": 4,
+    "person_cues": 7
+  }
+}

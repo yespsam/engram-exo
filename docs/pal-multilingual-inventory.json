@@ -1,0 +1,80 @@
+{
+  "access": "controlled access",
+  "article_doi": "10.1038/s41597-025-05222-2",
+  "dataset_doi": "10.25493/4FZH-ZCG",
+  "published_runs": {
+    "pal_runs": 24,
+    "pal_runs_in_repeaters": 15,
+    "participants": 23,
+    "possible_run_pairs": 12,
+    "reference_task_runs": {
+      "fr": 14,
+      "ws": 12
+    },
+    "repeated": [
+      {
+        "fr": 2,
+        "language": "SK",
+        "pal": 2,
+        "site": "BR",
+        "subject": "11",
+        "ws": 2
+      },
+      {
+        "fr": 2,
+        "language": "PL",
+        "pal": 2,
+        "site": "WR",
+        "subject": "1",
+        "ws": 2
+      },
+      {
+        "fr": 3,
+        "language": "PL",
+        "pal": 3,
+        "site": "WR",
+        "subject": "2",
+        "ws": 2
+      },
+      {
+        "fr": 2,
+        "language": "PL",
+        "pal": 2,
+        "site": "WR",
+        "subject": "3",
+        "ws": 2
+      },
+      {
+        "fr": 2,
+        "language": "PL",
+        "pal": 3,
+        "site": "WR",
+        "subject": "4",
+        "ws": 2
+      },
+      {
+        "fr": 3,
+        "language": "PL",
+        "pal": 3,
+        "site": "WR",
+        "subject": "5",
+        "ws": 2
+      }
+    ]
+  },
+  "trial_eligibility": null,
+  "wordpool": {
+    "complete_rows": 179,
+    "distinct_forms": {
+      "Czech": 179,
+      "Polish": 179,
+      "Slovak": 179
+    },
+    "duplicate_forms": {
+      "Czech": [],
+      "Polish": [],
+      "Slovak": []
+    },
+    "source_sha256": "4981347044bb1b80664a2b7ee1b0449d47b7470e8385bf854f33aef8ede2a74d"
+  }
+}
