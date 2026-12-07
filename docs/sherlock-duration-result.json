@@ -1,0 +1,482 @@
+{
+  "assignments": 58,
+  "chronology_credit": 29.0,
+  "decisions": [
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 11,
+      "question": 1
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 13,
+      "question": 1
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 2,
+      "question": 2
+    },
+    {
+      "3s": 0.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 6,
+      "question": 2
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 9,
+      "question": 3
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 10,
+      "question": 3
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 3,
+      "question": 4
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 17,
+      "question": 4
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 1,
+      "question": 5
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 9,
+      "question": 5
+    },
+    {
+      "3s": 0.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 6,
+      "question": 6
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 12,
+      "question": 6
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 7,
+      "question": 7
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 11,
+      "question": 7
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 12,
+      "question": 8
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 14,
+      "question": 8
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 16,
+      "question": 9
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 17,
+      "question": 9
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 10,
+      "question": 10
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 16,
+      "question": 10
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 6,
+      "question": 11
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 7,
+      "question": 11
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 7,
+      "question": 12
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 14,
+      "question": 12
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 9,
+      "question": 13
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 13,
+      "question": 13
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 6,
+      "question": 14
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 8,
+      "question": 14
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 11,
+      "question": 15
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 13,
+      "question": 15
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 7,
+      "question": 16
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 17,
+      "question": 16
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 4,
+      "question": 17
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 7,
+      "question": 17
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 2,
+      "question": 18
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 16,
+      "question": 18
+    },
+    {
+      "3s": 0.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 6,
+      "question": 19
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 8,
+      "question": 19
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 13,
+      "question": 20
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 15,
+      "question": 20
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 8,
+      "question": 21
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 10,
+      "question": 21
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 3,
+      "question": 22
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 14,
+      "question": 22
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 10,
+      "question": 23
+    },
+    {
+      "3s": 0.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 15,
+      "question": 23
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 11,
+      "question": 24
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 12,
+      "question": 24
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 10,
+      "question": 25
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 17,
+      "question": 25
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 4,
+      "question": 26
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 6,
+      "question": 26
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "forward",
+      "person": 12,
+      "question": 27
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 14,
+      "question": 27
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 3,
+      "question": 28
+    },
+    {
+      "3s": 1.0,
+      "9s": 1.0,
+      "direction": "reverse",
+      "person": 4,
+      "question": 28
+    },
+    {
+      "3s": 0.0,
+      "9s": 0.0,
+      "direction": "forward",
+      "person": 8,
+      "question": 29
+    },
+    {
+      "3s": 1.0,
+      "9s": 0.0,
+      "direction": "reverse",
+      "person": 10,
+      "question": 29
+    }
+  ],
+  "difference_credit": -7.0,
+  "difference_fraction": -0.1206896551724138,
+  "duration_gate": false,
+  "durations": {
+    "3s": {
+      "accuracy": 0.6724137931034483,
+      "credit": 39.0,
+      "directions": {
+        "forward": {
+          "hits": 18,
+          "ties": 0,
+          "total": 29
+        },
+        "reverse": {
+          "hits": 21,
+          "ties": 0,
+          "total": 29
+        }
+      },
+      "rotation_p": 0.04,
+      "rotations_at_least": 2,
+      "total": 58
+    },
+    "9s": {
+      "accuracy": 0.5517241379310345,
+      "credit": 32.0,
+      "directions": {
+        "forward": {
+          "hits": 14,
+          "ties": 0,
+          "total": 29
+        },
+        "reverse": {
+          "hits": 18,
+          "ties": 0,
+          "total": 29
+        }
+      },
+      "rotation_p": 0.26,
+      "rotations_at_least": 13,
+      "total": 58
+    }
+  },
+  "groups": 29,
+  "improved": 4,
+  "nine_second_recognition_gate": false,
+  "one_sided_p": 0.9765625,
+  "participant_deltas": {
+    "1": 0.0,
+    "2": -1.0,
+    "3": -1.0,
+    "4": -1.0,
+    "6": 2.0,
+    "7": -2.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": -2.0,
+    "11": -1.0,
+    "12": 0.0,
+    "13": -1.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0
+  },
+  "people": 16,
+  "sign_at_least": 64000,
+  "sign_permutations": 65536,
+  "unchanged": 43,
+  "worsened": 11
+}
