@@ -1,0 +1,224 @@
+{
+  "02-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.10946823572680997,
+      0.11297451957934837
+    ],
+    "person": "02",
+    "scene_candidates": 95,
+    "sha256": "8485dfbaec51dab39f5ea97bf89d4d3158acc29f46c05aa193eff919ee004c4d",
+    "stored_bytes": 1275649,
+    "windows": 522
+  },
+  "07-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.18607299171977656,
+      0.29688113648650316
+    ],
+    "person": "07",
+    "scene_candidates": 95,
+    "sha256": "bb73390cdc4eeb3a9f6de33aeb9179fe4f2289c9681f15da5403c2dbf29c7a51",
+    "stored_bytes": 1636097,
+    "windows": 698
+  },
+  "08-m1-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.30308428121177017,
+      0.3111081773785741
+    ],
+    "person": "08",
+    "scene_candidates": 90,
+    "sha256": "016081578af0d91e5c08aa0b26dc42ae3fdfcc8cc6ee811fd5353ba2ca5765c6",
+    "stored_bytes": 1625842,
+    "windows": 698
+  },
+  "08-m2-r2": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.18773746894211027,
+      0.3221896300281448
+    ],
+    "person": "08",
+    "scene_candidates": 95,
+    "sha256": "ecd0c3d66d20e3aee1c5cc912c1dba6beb025c06ed7f4d628e9434f9f36c9451",
+    "stored_bytes": 1001217,
+    "windows": 388
+  },
+  "09-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.10954172755011668,
+      0.25319186268638794
+    ],
+    "person": "09",
+    "scene_candidates": 95,
+    "sha256": "d694bd717c4020fcc45454698ad873d9b984480d00b039b73c17513f2a957e14",
+    "stored_bytes": 1482497,
+    "windows": 623
+  },
+  "10-m1-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.10673146904840403,
+      0.28625147967129655
+    ],
+    "person": "10",
+    "scene_candidates": 90,
+    "sha256": "484919eee6f0e3617134dbffa28370cec01d107a56bc14bd830205e6a0ce3242",
+    "stored_bytes": 1625842,
+    "windows": 698
+  },
+  "10-m2-r2": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.08382510601185574,
+      0.2905104951150197
+    ],
+    "person": "10",
+    "scene_candidates": 95,
+    "sha256": "98729991fc3f44c6ae74d5d00a2ae183c7d0d333191b14357a835ff83c7c99ae",
+    "stored_bytes": 1050369,
+    "windows": 412
+  },
+  "11-m2-r1": {
+    "header_shift_grid": [
+      0.4188995361328125,
+      -1.2541714232285193,
+      -2.3265690673381214
+    ],
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.1324357777657536,
+      3.0393098364902946
+    ],
+    "minimum_in_field_locations": 512,
+    "person": "11",
+    "scene_candidates": 95,
+    "sha256": "1a60acff326818f47032dd97947a432caf81e90e26bc29213d10fb7f49029410",
+    "stored_bytes": 1619713,
+    "windows": 690
+  },
+  "12-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.16600094917515262,
+      0.2775754785443897
+    ],
+    "person": "12",
+    "scene_candidates": 95,
+    "sha256": "affcf34c29ce600b5922b5028527a5b6ec95e7e11fab77046dff34b3e2238394",
+    "stored_bytes": 1636097,
+    "windows": 698
+  },
+  "16-m1-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.2240153551404217,
+      0.270500683626909
+    ],
+    "person": "16",
+    "scene_candidates": 90,
+    "sha256": "e26df4e412aac75b5ac1a0cd5e27754f7a2c49b0a78b6b725e43e6d280e45bb1",
+    "stored_bytes": 1625842,
+    "windows": 698
+  },
+  "16-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.13404014357875213,
+      0.23089843138195928
+    ],
+    "person": "16",
+    "scene_candidates": 95,
+    "sha256": "e1279c5a72197bb1518098e13a2bf9d00510be78a716738c87db41642db84100",
+    "stored_bytes": 1636097,
+    "windows": 698
+  },
+  "16-m2-r2": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.13404014357875213,
+      0.16442463975331026
+    ],
+    "person": "16",
+    "scene_candidates": 95,
+    "sha256": "5aa0f44639bb89f471fc7859e989ccdc1ab4faf77e49cd8c754b8190f8e2cb67",
+    "stored_bytes": 734977,
+    "windows": 258
+  },
+  "17-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.18127524767092507,
+      0.3701443660492949
+    ],
+    "person": "17",
+    "scene_candidates": 95,
+    "sha256": "55324aedaff23ab1f29a1fc077e3cf06f89507dc6c8dc25655ec9ca0e2c750da",
+    "stored_bytes": 1251073,
+    "windows": 510
+  },
+  "18-m1-r2": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.2421747570113999,
+      0.31631824861748326
+    ],
+    "person": "18",
+    "scene_candidates": 90,
+    "sha256": "552e0c05c71080e3d09614cf2873a543c0abd5fa246dac246ad448c1320180c6",
+    "stored_bytes": 1267442,
+    "windows": 523
+  },
+  "18-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.16588610527212194,
+      0.17350020282985462
+    ],
+    "person": "18",
+    "scene_candidates": 95,
+    "sha256": "95abd5c70a4c7410abf720a56eaf8d14559acc1f5aa5b11799afc0bb61665d62",
+    "stored_bytes": 597761,
+    "windows": 191
+  },
+  "18-m2-r2": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.16588610527212194,
+      0.3067464552380982
+    ],
+    "person": "18",
+    "scene_candidates": 95,
+    "sha256": "a7b42100a6a0e09a5e31dc1b7f2e2527edf9c7053a097d74b1c2773221b4947b",
+    "stored_bytes": 1277697,
+    "windows": 523
+  },
+  "19-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.2554463513572915,
+      0.25961569162335024
+    ],
+    "person": "19",
+    "scene_candidates": 95,
+    "sha256": "1051911afc6dc6f18591288df51cde85d9e5f0089774be84d349b24114ee8f9f",
+    "stored_bytes": 1130241,
+    "windows": 451
+  },
+  "20-m2-r1": {
+    "locations": 512,
+    "max_translation_grid_units": [
+      0.19964112935404582,
+      0.2617639511758
+    ],
+    "person": "20",
+    "scene_candidates": 95,
+    "sha256": "8cf7746f20d8bfc8952f2b0e5c65a931b84c7094ff2c1a192ea124426ee2840f",
+    "stored_bytes": 1228545,
+    "windows": 499
+  }
+}

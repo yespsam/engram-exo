@@ -1,0 +1,194 @@
+{
+  "sub-02_task-movie_run-02_bold.nii.gz": {
+    "bytes": 603306573,
+    "md5": "2d26dc1f9268d5d36623f01709f1320f",
+    "sha256": "630583319226e85b5b914afaf3769d8bab75c3178892ba7bd4fcce7c434f0d23",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-02/func/sub-02_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-02_task-recall_run-01_bold.nii.gz": {
+    "bytes": 686260944,
+    "md5": "3efa919d5221144bb876fd52840ebe05",
+    "sha256": "b6a4d2c2535d8b93e1281fbffb45a51619aee8e4d57fb98edf004e30bec76134",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-02/func/sub-02_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-07_task-movie_run-02_bold.nii.gz": {
+    "bytes": 568276713,
+    "md5": "0a60f43b88d2f1f588d471e8dba92530",
+    "sha256": "9f2aa4a66e5537a04dee33ca6332f7892cf81ce50ecca0d3737fafbd487a5c87",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-07/func/sub-07_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-07_task-recall_run-01_bold.nii.gz": {
+    "bytes": 870826485,
+    "md5": "8252ef4751e8955a7c622b56e36b4117",
+    "sha256": "e61b41f261b6adf83b7ce6679404e6d3ce0800fc3984732271a4da32fd28b936",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-07/func/sub-07_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-08_task-movie_run-01_bold.nii.gz": {
+    "bytes": 666899226,
+    "md5": "d2150ab6c0a8c9b751d78f6bcc635074",
+    "sha256": "6e6aace4ac939b115e54890bdacdcfc9197b6a5a19347ee13f554c49681cec8a",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-08/func/sub-08_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-08_task-movie_run-02_bold.nii.gz": {
+    "bytes": 617930255,
+    "md5": "3b18354851e6277f826bc7bd42d38334",
+    "sha256": "9630c1b0c5fe3f39f8d2fc4c941810194b9e897b3b3e0c95f2adbce8c14a6a52",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-08/func/sub-08_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-08_task-recall_run-01_bold.nii.gz": {
+    "bytes": 937604754,
+    "md5": "f4aaa25065ed6ed85345fe17e02e0515",
+    "sha256": "2bf5fa685515ed86802bc026b817bcab68dfd75dc8128eecdeb67aaa1e6e5a46",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-08/func/sub-08_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-08_task-recall_run-02_bold.nii.gz": {
+    "bytes": 521166481,
+    "md5": "39be78dda74c80321b1c94631196583d",
+    "sha256": "8ae58e0ab93f067d8a4e153266f2e66d3998ac4b257b6da30666654b5a1202c3",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-08/func/sub-08_task-recall_run-02_bold.nii.gz"
+  },
+  "sub-09_task-movie_run-02_bold.nii.gz": {
+    "bytes": 564028816,
+    "md5": "bf37e497c61a5650f074b2b020a3cc1a",
+    "sha256": "b71b39c5fbfbaccc6fc75d52d3582aa20cdd3b2bf4e2cbb6c1c14ef0cb959c01",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-09/func/sub-09_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-09_task-recall_run-01_bold.nii.gz": {
+    "bytes": 763277491,
+    "md5": "89c27c42d256dc4f2c868ff7cc56664d",
+    "sha256": "8a3dc06aae9b4f1f047e1673553c22f2f1807e51f64595980a25be2c955a0b9b",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-09/func/sub-09_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-10_task-movie_run-01_bold.nii.gz": {
+    "bytes": 649109055,
+    "md5": "287e7110bf9df0dbf6ef749fbae430a3",
+    "sha256": "5fbaafaaa726db7eb4f2c76283b22c51f44a3bcdb06af4c7faff833ebd3bc156",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-10/func/sub-10_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-10_task-movie_run-02_bold.nii.gz": {
+    "bytes": 598403291,
+    "md5": "8808c1c4089a5ea208ad6b611ae22620",
+    "sha256": "a41404892a0c6be650c98abcfbc1ee45f5c593ec272e2e2667fd910c49bf68a2",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-10/func/sub-10_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-10_task-recall_run-01_bold.nii.gz": {
+    "bytes": 911347775,
+    "md5": "49555984e1e74a8bb8fac82523eca6ed",
+    "sha256": "a39120de4a4e189e416cfe3617ccd433a2b626bd51ff954adb31adc68ab4b79c",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-10/func/sub-10_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-10_task-recall_run-02_bold.nii.gz": {
+    "bytes": 539510422,
+    "md5": "5dbddb5f4efbea1560337eefd4a74a92",
+    "sha256": "241ce8ce6a2313f663e09b8c82de9bb8750a48ad017b3e4c71364645d98473b5",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-10/func/sub-10_task-recall_run-02_bold.nii.gz"
+  },
+  "sub-11_task-movie_run-02_bold.nii.gz": {
+    "bytes": 548855913,
+    "md5": "0379529b307698c5a9e7fca63ff7a8af",
+    "sha256": "c592e48fa2b4f75540fb3d3bc1d91143d91600e75f3146a7ed9ac4375e4b1539",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-11/func/sub-11_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-11_task-recall_run-01_bold.nii.gz": {
+    "bytes": 811870814,
+    "md5": "20c0b1d5f33a885313ff536adebc4764",
+    "sha256": "5ada642447c964cb00fafacc803e41b2e4bba8c9c81734a236c962b34f7567d0",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-11/func/sub-11_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-12_task-movie_run-02_bold.nii.gz": {
+    "bytes": 613301110,
+    "md5": "071fe4a745b247d955a04dfea6fe74e6",
+    "sha256": "1390a200ae694706506b915eafc0d8d594cbb84033db181675ae06d008f3ee06",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-12/func/sub-12_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-12_task-recall_run-01_bold.nii.gz": {
+    "bytes": 939055996,
+    "md5": "4d18e4324a9e69ea626531611b27997c",
+    "sha256": "136f8e953dda5460075eee6b134e9f35eb12cfbaff9cf5d593c7e69281bfde01",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-12/func/sub-12_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-16_task-movie_run-01_bold.nii.gz": {
+    "bytes": 679677345,
+    "md5": "6fe2d11e72ee82c0425b2c1876949359",
+    "sha256": "808c574c7c72f2bff42529c8bfc25c396150080b0b30f033d401c8c2f4d769c6",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-16/func/sub-16_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-16_task-movie_run-02_bold.nii.gz": {
+    "bytes": 627139799,
+    "md5": "73525cfd55c6acc0a4b7e4b33ac483a3",
+    "sha256": "6b8e525597976cbf4494bcfb3c60cb0056c03dd22c0cd057e9ddc6875dbebcac",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-16/func/sub-16_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-16_task-recall_run-01_bold.nii.gz": {
+    "bytes": 996185893,
+    "md5": "2751caaa4024226b77764906c158a00c",
+    "sha256": "d37fedce880311fa89202bfc3acf0c19b8e20a555644d2b16d00714889a9c42b",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-16/func/sub-16_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-16_task-recall_run-02_bold.nii.gz": {
+    "bytes": 371277125,
+    "md5": "36e150dd66d02497c8e1ea5d19f40328",
+    "sha256": "c49b01da3778e60facfd5ea1545ddfa9f09db6d03a4138e2dafebcb68e9dfff5",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-16/func/sub-16_task-recall_run-02_bold.nii.gz"
+  },
+  "sub-17_task-movie_run-02_bold.nii.gz": {
+    "bytes": 632035294,
+    "md5": "12a1a64601cece95b6c0254c7cd3b8c3",
+    "sha256": "d7e0c9aa6c412a072d2871428e1435711ac284f61fc1c89a25cd55ea59556dff",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-17/func/sub-17_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-17_task-recall_run-01_bold.nii.gz": {
+    "bytes": 709329833,
+    "md5": "8fef22da00bdc654ce569c6331b48b6b",
+    "sha256": "b514d15dcb5eba4c3bca08d8119ef5eaeccab6f8529a4edec1588b5bfa0c3626",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-17/func/sub-17_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-18_task-movie_run-01_bold.nii.gz": {
+    "bytes": 650797536,
+    "md5": "20da1c3ce448a318cf4964b84429c44f",
+    "sha256": "82f3835aaf95a5aeb8c16c6ecadece01bdb5b9d035e56ddd19b6cdf8a6025287",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-18/func/sub-18_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-18_task-movie_run-02_bold.nii.gz": {
+    "bytes": 599267319,
+    "md5": "c6ee3c3ed6a5a3718d328cc885d8fdc2",
+    "sha256": "7bf2463997ae4690fc9abb51dbc2bc4bea942db2e32c05f6d8121df986915b0b",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-18/func/sub-18_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-18_task-recall_run-01_bold.nii.gz": {
+    "bytes": 252514682,
+    "md5": "4e1d9776897ef777b4702a51295d8949",
+    "sha256": "2a8edc0dd94832c5c0fa8437eed3033732e8102c416ecd916af22d455a78a179",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-18/func/sub-18_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-18_task-recall_run-02_bold.nii.gz": {
+    "bytes": 687168030,
+    "md5": "aac8128f6f64a02cef7b859ce10b6e2e",
+    "sha256": "e83c362cd73ee7080c1021838bce00578945a45eeac045050c3bbfdfd628291b",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-18/func/sub-18_task-recall_run-02_bold.nii.gz"
+  },
+  "sub-19_task-movie_run-02_bold.nii.gz": {
+    "bytes": 628021270,
+    "md5": "a7a1a437c2f7d4e72e14ab841591b1d4",
+    "sha256": "d26bb4a142d9c76a47a034fa75015bae9e964c7f31b2d0bafb938fd344d3bcff",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-19/func/sub-19_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-19_task-recall_run-01_bold.nii.gz": {
+    "bytes": 615212948,
+    "md5": "ecf539d596d8542857a86557c8cfc0c3",
+    "sha256": "393ad30e63bff72f3802b0d76d6b73b361827f8eba4f90bb937697463f84fe05",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-19/func/sub-19_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-20_task-movie_run-02_bold.nii.gz": {
+    "bytes": 604733764,
+    "md5": "dc117b8a6d591d08b6d8d30727d88455",
+    "sha256": "2deb99a042d57e1e5680c1bff4010e3c2a1b3e799835ebf8fd117237c25b05e8",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-20/func/sub-20_task-movie_run-02_bold.nii.gz"
+  },
+  "sub-20_task-recall_run-01_bold.nii.gz": {
+    "bytes": 656066822,
+    "md5": "45a915b64e217677d4cd185069a552fd",
+    "sha256": "9c0cb8b1ce72374e5bc40f445dca60ec645db49d420eadfa3a7018fc150a9f15",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-20/func/sub-20_task-recall_run-01_bold.nii.gz"
+  }
+}

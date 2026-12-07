@@ -119,9 +119,9 @@ def credits(margin):
     return (margin > 1e-12).astype(float) + .5 * (np.abs(margin) <= 1e-12)
 
 
-def evaluate(directory):
+def evaluate(directory, ledger_path=LEDGER):
     questions = json.loads(QUESTIONS.read_text())["questions"]
-    ledger = json.loads(LEDGER.read_text())
+    ledger = json.loads(ledger_path.read_text())
     tables, catalogs = {}, {}
     for p, m, r in required_banks(questions):
         name = bank_name(p, m, r)
@@ -203,6 +203,8 @@ def main():
             sub.add_argument("directory", type=Path)
     score = verbs.add_parser("score")
     score.add_argument("directory", type=Path)
+    score.add_argument("--ledger", type=Path, default=LEDGER,
+                       help="Bank fingerprints. Defaults to the published pre-scoring commitment.")
     args = parser.parse_args()
     if args.action in ("fetch-labels", "fetch-scans"):
         film.fetch(args.cache, LABELS if args.action == "fetch-labels" else SCANS)
@@ -220,7 +222,7 @@ def main():
             audits[name]["sha256"] = film.fingerprint(path)
         show(audits)
     else:
-        show(evaluate(args.directory))
+        show(evaluate(args.directory, args.ledger))
 
 
 if __name__ == "__main__":
