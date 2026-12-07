@@ -84,9 +84,9 @@ def outside_recording(rows, fs, duration):
     return {n for n, bad in zip(numbers, invalid) if bad}
 
 
-def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False, session=0):
+def extract_payloads(cache, p, sources=SOURCES, *, require_recording=False, session=0):
+    """Build the exact feature payloads passed to the simulated NOR programmer."""
     from pyedflib import EdfReader
-    directory.mkdir(exist_ok=True, parents=True)
     rows = [{k:r[k] for k in ("list", "sample", "trial_type", "probepos")} for r in pal.tsv(source(cache, p, "events.tsv", sources, session=session))]
     channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv", sources, session=session))
     meta = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources, session=session).read_text())
@@ -123,7 +123,7 @@ def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False, s
             late = pal.power_change(qb, trace[v_epoch], fs)
             for m, enc, rec in (("cue",learned[0],early),("voice",np.mean(learned,axis=0),late)):
                 features[m].append(np.stack([enc.reshape(-1,6,5),rec.reshape(-1,6,5)],axis=1))
-    files = {}
+    payloads = {}
     for mode in MODES:
         values = np.stack(features[mode], axis=-2).astype("<f4")
         if not np.isfinite(values).all():
@@ -131,6 +131,15 @@ def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False, s
         session_field = {"session": np.array(session)} if session else {}
         raw = pal.common.pack(**session_field, version=np.array(2), person=np.array(p), mode=np.array(mode),
                               lists=np.array(numbers,"<i2"), voice_valid=(voice>=0).reshape(-1,6), values=values)
+        payloads[mode] = raw
+    return payloads
+
+
+def seal_one(cache, directory, p, sources=SOURCES, *, require_recording=False, session=0):
+    directory.mkdir(exist_ok=True, parents=True)
+    payloads = extract_payloads(cache, p, sources, require_recording=require_recording, session=session)
+    files = {}
+    for mode, raw in payloads.items():
         path = directory / f"{p}-{mode}.nor"
         image = program_nor(raw)
         if read_nor(image) != raw:
