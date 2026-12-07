@@ -1,0 +1,73 @@
+{
+  "all_pairings": {
+    "both_answers_in_both_lists": {
+      "pairs": 19,
+      "people": 6
+    },
+    "both_context_rules_tie": {
+      "pairs": 124,
+      "people": 13
+    },
+    "different_reports": {
+      "pairs": 1513,
+      "people": 35
+    },
+    "partner_rule_tie": {
+      "pairs": 172,
+      "people": 18
+    },
+    "same_partner": {
+      "pairs": 107,
+      "people": 8
+    },
+    "same_partner_context_tied": {
+      "pairs": 106,
+      "people": 7
+    },
+    "within_session": {
+      "pairs": 0,
+      "people": 0
+    }
+  },
+  "metadata_sha256": "23225459c2694eeef8bfcd425be74bf58a5612327f9ff4d9e1e15c4cd1395b56",
+  "people_with_reports": 66,
+  "reports": 8022,
+  "revision": "1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6",
+  "selected": {
+    "all": {
+      "pairs": 108,
+      "people": 18,
+      "sha256": "eb09fb78deba58f82163cd84776278a0412531a49448209d628bbf80479774c5"
+    },
+    "context_tied": {
+      "pairs": 9,
+      "people": 4,
+      "sha256": "91817aedf9a7e42131f8d63eea4d0ed3c46c82b6031c83aa3c0a3c175917be30"
+    },
+    "same_partner_tied": {
+      "pairs": 5,
+      "people": 2,
+      "sha256": "dac6c01e273047b4ee5e51063c54e193668222fa876352aa69ce90df97fc32a9"
+    }
+  },
+  "status": {
+    "clock_reset": 1,
+    "no_bipolar_metadata": 2,
+    "usable": 139
+  },
+  "tables": 142,
+  "with_independent_templates": {
+    "all": {
+      "pairs": 136,
+      "people": 18
+    },
+    "context_tied": {
+      "pairs": 11,
+      "people": 4
+    },
+    "same_partner_tied": {
+      "pairs": 7,
+      "people": 2
+    }
+  }
+}
