@@ -22,9 +22,9 @@ def required_sessions(plan):
                    for s in [e["reference_session"], *(key[0] for key in e["tests"])]})
 
 
-def seal(raw, path, person, session, trials, leads, fs):
+def seal(raw, path, person, session, trials, leads, fs, *, sources=SOURCES):
     from pyedflib import EdfReader
-    info = json.loads(SOURCES.read_text())[raw.name]
+    info = json.loads(sources.read_text())[raw.name]
     digest = hashlib.new("md5" if len(info["annex"]) == 32 else "sha256")
     with raw.open("rb") as stream:
         for block in iter(lambda:stream.read(4 << 20),b""):

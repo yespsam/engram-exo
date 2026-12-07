@@ -1,0 +1,12 @@
+{
+  "sub-R1162N_ses-0_task-PAL2_acq-bipolar_ieeg.edf": {
+    "annex": "93cfaf17a87eef80174a0c54e53436d786b9046819c0f5b2a8580ffa6c73b979",
+    "bytes": 837667116,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005494/sub-R1162N/ses-0/ieeg/sub-R1162N_ses-0_task-PAL2_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1185N_ses-0_task-PAL2_acq-bipolar_ieeg.edf": {
+    "annex": "4842d918bbbcbbf411b87381dd51a283fb1105ed7b5bf4fb5327aa36ca85814d",
+    "bytes": 1337627894,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005494/sub-R1185N/ses-0/ieeg/sub-R1185N_ses-0_task-PAL2_acq-bipolar_ieeg.edf"
+  }
+}
