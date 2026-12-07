@@ -1,0 +1,44 @@
+{
+  "speech_vs_chance": {
+    "balanced": 0.049103468547913,
+    "hits": 10.0,
+    "people": 27,
+    "person_words": 109,
+    "reference_balanced": 0.14163282511221223,
+    "reference_hits": 15.073809523809508,
+    "sign": {
+      "at_least": 134181718,
+      "p": 0.9997317045927048,
+      "permutations": 134217728
+    },
+    "trials": 111
+  },
+  "visible_vs_chance": {
+    "balanced": 0.15662845385067606,
+    "hits": 14.0,
+    "people": 27,
+    "person_words": 109,
+    "reference_balanced": 0.14163282511221223,
+    "reference_hits": 15.073809523809508,
+    "sign": {
+      "at_least": 50986622,
+      "p": 0.3798799365758896,
+      "permutations": 134217728
+    },
+    "trials": 111
+  },
+  "visible_vs_speech": {
+    "balanced": 0.15662845385067606,
+    "hits": 14.0,
+    "people": 27,
+    "person_words": 109,
+    "reference_balanced": 0.049103468547913,
+    "reference_hits": 10.0,
+    "sign": {
+      "at_least": 2523136,
+      "p": 0.018798828125,
+      "permutations": 134217728
+    },
+    "trials": 111
+  }
+}
