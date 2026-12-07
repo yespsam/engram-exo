@@ -70,7 +70,8 @@ def blind_predict(log, capture=None):
     rows = manifest_rows(log)
     tests = rows[CAL:]
     result = dict(protocol=SCHEMA, session=log["session"], origin=log["origin"], status=log["status"],
-                  trials=[dict(trial=r["trial"], decoded=None) for r in tests])
+                  trials=[dict(trial=r["trial"], decoded=None, controls={"eye": None, "pre": None})
+                          for r in tests])
     if log["origin"] == "behavior_only":
         if capture is not None:
             raise ValueError("Behavioral rehearsal cannot import an EEG recording")
@@ -121,8 +122,12 @@ def blind_predict(log, capture=None):
     if valid_tests:
         packet = dict(trials=valid_tests, features=all_features)
         rows_out = receive(json.loads(nor_roundtrip(packed(packet))))
-        for index, bit in zip(rows_out["trials"], rows_out["predictions"]["eeg"]):
-            result["trials"][index-1-CAL]["decoded"] = "right" if bit else "left"
+        for position, index in enumerate(rows_out["trials"]):
+            row = result["trials"][index-1-CAL]
+            directions = {k: "right" if bits[position] else "left"
+                          for k, bits in rows_out["predictions"].items()}
+            row["decoded"] = directions["eeg"]
+            row["controls"] = {k: directions[k] for k in ("eye", "pre")}
     return result
 
 

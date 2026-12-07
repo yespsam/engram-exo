@@ -5,5 +5,10 @@
   "people": 17,
   "matched": 204,
   "tested": 204,
+  "matched_by_method": {
+    "eeg": 204,
+    "eye": 204,
+    "pre": 204
+  },
   "memory_recall_trials": 0
 }

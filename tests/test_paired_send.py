@@ -10,7 +10,31 @@ except ModuleNotFoundError as exc:
         raise
     fixture = None
 
-from tools.paired_memory_score import grade
+from tools.paired_memory_score import delivery_diagnostics, grade
+
+
+class SingleSessionAgreementTests(unittest.TestCase):
+    def test_constant_output_can_match_eleven_answers(self):
+        reports = ["left"] + ["right"] * 11
+        score = delivery_diagnostics([(r, r, "right") for r in reports])
+        self.assertEqual(score["balanced_accuracy"], .5)
+        self.assertEqual(score["fixed_margins_p_greater"], 1)
+
+    def test_ten_matches_with_balanced_margins(self):
+        outcomes = [("left", "left")] * 5 + [("right", "right")] * 5 + [("left", "right"), ("right", "left")]
+        score = delivery_diagnostics([(None, report, decoded) for report, decoded in outcomes])
+        self.assertAlmostEqual(score["fixed_margins_p_greater"], 37/924)
+        self.assertEqual(score["by_reported_side"]["left"], {"hits": 5, "scored": 6})
+        self.assertAlmostEqual(score["agreement_wilson95"][0], .551969, places=5)
+        self.assertAlmostEqual(score["agreement_wilson95"][1], .953035, places=5)
+
+    def test_absent_pairs_or_missing_side(self):
+        empty = delivery_diagnostics([])
+        self.assertIsNone(empty["agreement_wilson95"])
+        self.assertIsNone(empty["fixed_margins_p_greater"])
+        one_side = delivery_diagnostics([(None, "left", "left")])
+        self.assertIsNone(one_side["balanced_accuracy"])
+        self.assertEqual(one_side["fixed_margins_p_greater"], 1)
 
 
 @unittest.skipIf(fixture is None, "requires research dependencies")
@@ -69,3 +93,21 @@ class PairedSendTests(unittest.TestCase):
         b["status"] = "interrupted"
         with self.assertRaisesRegex(ValueError, "interrupted"):
             blind_predict(b)
+
+    def test_control_pairing_and_legacy_predictions(self):
+        score = grade(self.pred, self.key)
+        for name, metrics in score["paired_controls"].items():
+            self.assertEqual(metrics["scored"], 10)
+            self.assertEqual(metrics["hits"] + metrics["eeg_only_correct"] - metrics["control_only_correct"], 5)
+        damaged = deepcopy(self.pred)
+        damaged["trials"][0]["controls"]["eye"] = None
+        with self.assertRaisesRegex(ValueError, "same trials"):
+            grade(damaged, self.key)
+        del damaged["trials"][0]["controls"]
+        with self.assertRaisesRegex(ValueError, "both controls"):
+            grade(damaged, self.key)
+        for row in damaged["trials"]:
+            row.pop("controls", None)
+        legacy = grade(damaged, self.key)
+        self.assertNotIn("paired_controls", legacy)
+        self.assertEqual(legacy["delivery_diagnostics"], score["delivery_diagnostics"])

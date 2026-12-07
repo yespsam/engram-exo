@@ -5,6 +5,7 @@ from collections import Counter
 import json
 import math
 from pathlib import Path
+from statistics import NormalDist
 
 
 def error_counts(triples):
@@ -19,6 +20,56 @@ def indexed(rows):
     if not ids or any(not isinstance(x, str) or not x for x in ids) or len(ids) != len(set(ids)):
         raise ValueError("Expected distinct, non-empty trial IDs")
     return dict(zip(ids, rows))
+
+
+def delivery_diagnostics(triples):
+    """Summarize agreement on complete pairs, conditional on the person's reported side."""
+    counts = Counter((report, decoded) for _, report, decoded in triples)
+    n = len(triples)
+    hits = counts["right", "right"] + counts["left", "left"]
+    by_side = {side: dict(hits=counts[side, side], scored=sum(counts[side, d] for d in ("left", "right")))
+               for side in ("left", "right")}
+    result = dict(by_reported_side=by_side, balanced_accuracy=None, agreement_wilson95=None,
+                  fixed_margins_p_greater=None)
+    if not n:
+        return result
+    if all(row["scored"] for row in by_side.values()):
+        result["balanced_accuracy"] = sum(row["hits"] / row["scored"] for row in by_side.values()) / 2
+    fraction = hits / n
+    z = NormalDist().inv_cdf(0.975)
+    denominator = 1 + z**2 / n
+    center = (fraction + z**2 / (2*n)) / denominator
+    radius = z * math.sqrt(fraction*(1-fraction)/n + z**2/(4*n*n)) / denominator
+    result["agreement_wilson95"] = [0.0 if not hits else center-radius, 1.0 if hits == n else center+radius]
+    # Under shuffling, the overlap of the two sets of "right" answers is hypergeometric.
+    reported = by_side["right"]["scored"]
+    predicted = counts["left", "right"] + counts["right", "right"]
+    tail = sum(math.comb(reported, both) * math.comb(n-reported, predicted-both)
+               for both in range(counts["right", "right"], min(reported, predicted)+1))
+    result["fixed_margins_p_greater"] = tail / math.comb(n, predicted)
+    return result
+
+
+def paired_controls(sent, trials):
+    totals = {name: dict(scored=0, hits=0, eeg_only_correct=0, control_only_correct=0)
+              for name in ("eye", "pre")}
+    for idx, row in sent.items():
+        outputs = row.get("controls")
+        if not isinstance(outputs, dict) or set(outputs) != set(totals):
+            raise ValueError("Expected both controls for every planned trial")
+        report, decoded = trials[idx]["report"], row["decoded"]
+        for name, direction in outputs.items():
+            if direction not in (None, "left", "right") or (decoded is None) != (direction is None):
+                raise ValueError("Controls and primary EEG must cover the same trials")
+            if report is None or decoded is None:
+                continue
+            eeg_hit, control_hit = decoded == report, direction == report
+            score = totals[name]
+            score["scored"] += 1
+            score["hits"] += int(control_hit)
+            score["eeg_only_correct"] += int(eeg_hit and not control_hit)
+            score["control_only_correct"] += int(control_hit and not eeg_hit)
+    return totals
 
 
 def grade(predictions, key):
@@ -65,6 +116,9 @@ def grade(predictions, key):
         result["study_to_report"] = dict(
             hits=sum(r["studied"] == r["report"] for r in reported), scored=len(reported))
         result["report_to_receiver"] = dict(hits=table[0][0] + table[1][0], scored=len(triples))
+        result["delivery_diagnostics"] = delivery_diagnostics(triples)
+        if any("controls" in row for row in sent.values()):
+            result["paired_controls"] = paired_controls(sent, trials)
         if "studied_at" in key or "started_at" in key or key["origin"] != "synthetic":
             finish, start = key.get("studied_at"), key.get("started_at")
             if type(finish) is not int or type(start) is not int or finish <= 0 or start < finish:

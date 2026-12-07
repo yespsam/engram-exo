@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from source_memory.paired_send import CAL, LEADS, SCHEMA, TEST, blind_predict
-from tools.active_send import LOCK, save, source
+from tools.active_send import LOCK, METHODS, save, source
 
 
 def replay(data, person, expected):
@@ -34,10 +34,14 @@ def replay(data, person, expected):
                    uv=signal, green_left=np.concatenate(left), green_right=np.concatenate(right))
     log = dict(protocol=SCHEMA, session=session, origin="synthetic", status="complete", trials=trials)
     result = blind_predict(log, capture)["trials"]
-    by_id = dict(zip(expected["trials"], expected["predictions"]["eeg"]))
+    by_id = {name: dict(zip(expected["trials"], expected["predictions"][name])) for name in METHODS}
     for i, row in enumerate(result, CAL+1):
-        if row["trial"] != f"{person}/{i}" or row["decoded"] != ("right" if by_id[i] else "left"):
-            raise ValueError(f"Published receiver prediction differs at {person}/{i}")
+        if row["trial"] != f"{person}/{i}":
+            raise ValueError(f"Unexpected trial at {person}/{i}")
+        outputs = dict(eeg=row["decoded"], **row["controls"])
+        for name in METHODS:
+            if outputs[name] != ("right" if by_id[name][i] else "left"):
+                raise ValueError(f"Published {name} prediction differs at {person}/{i}")
     return len(result)
 
 
@@ -57,4 +61,5 @@ if __name__ == "__main__":
         counts[name] = replay(b, name, expected)
     save(a.output, dict(check="receiver_agreement_with_prior_blind_predictions", source="Reichert 2020",
                         optical_lines="reconstructed", people=len(counts), matched=sum(counts.values()),
-                        tested=TEST*len(counts), memory_recall_trials=0))
+                        tested=TEST*len(counts), matched_by_method={k: sum(counts.values()) for k in METHODS},
+                        memory_recall_trials=0))
