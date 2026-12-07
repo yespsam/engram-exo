@@ -25,17 +25,17 @@ MODES = ("cue", "voice")
 METHODS = ("baseline", "voice", "blend")
 
 
-def source(cache, p, suffix):
+def source(cache, p, suffix, sources=SOURCES):
     if p in pal.PEOPLE:
         return pal.source(cache, p, suffix)
-    return pal.common.source(cache, f"sub-{p}_ses-0_task-PAL1_{suffix}", SOURCES)
+    return pal.common.source(cache, f"sub-{p}_ses-0_task-PAL1_{suffix}", sources)
 
 
-def enrollment(cache, people):
+def enrollment(cache, people, sources=SOURCES):
     truth, counts = {}, {}
     for p in people:
-        fs = json.loads(source(cache, p, "acq-bipolar_ieeg.json").read_text())["SamplingFrequency"]
-        rows, lists, excluded = pal.assess(pal.tsv(source(cache, p, "events.tsv")), fs)
+        fs = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())["SamplingFrequency"]
+        rows, lists, excluded = pal.assess(pal.tsv(source(cache, p, "events.tsv", sources)), fs)
         truth[p] = rows
         counts[p] = dict(lists=lists, excluded=excluded, reported=len(rows),
                          errors=sum(y != c for _, _, c, y in rows),
@@ -59,12 +59,12 @@ def clocks(rows, fs):
     return numbers, np.array(study_samples), np.array(probes), np.array(vocal)
 
 
-def seal_one(cache, directory, p):
+def seal_one(cache, directory, p, sources=SOURCES):
     from pyedflib import EdfReader
     directory.mkdir(exist_ok=True, parents=True)
-    rows = [{k:r[k] for k in ("list", "sample", "trial_type")} for r in pal.tsv(source(cache, p, "events.tsv"))]
-    channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv"))
-    fs = float(json.loads(source(cache, p, "acq-bipolar_ieeg.json").read_text())["SamplingFrequency"])
+    rows = [{k:r[k] for k in ("list", "sample", "trial_type")} for r in pal.tsv(source(cache, p, "events.tsv", sources))]
+    channels = pal.tsv(source(cache, p, "acq-bipolar_channels.tsv", sources))
+    fs = float(json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())["SamplingFrequency"])
     numbers, study, cue, voice = clocks(rows, fs)
     # The validity mask prevents scoring a placeholder for an ineligible response.
     v_anchor = np.where(voice < 0, cue + round(fs), voice)
@@ -76,7 +76,7 @@ def seal_one(cache, directory, p):
     q_epoch, v_epoch = indices(cue, .25), indices(v_anchor, -.75)
     segments = [base_study, base_cue, *s_epochs, q_epoch, v_epoch]
     features = {m: [] for m in MODES}
-    with EdfReader(str(source(cache, p, "acq-bipolar_ieeg.edf"))) as edf:
+    with EdfReader(str(source(cache, p, "acq-bipolar_ieeg.edf", sources))) as edf:
         if (not np.allclose(edf.getSampleFrequencies(), fs, atol=.001, rtol=0) or
                 edf.getSignalLabels() != [row["name"] for row in channels]):
             raise ValueError(f"Channel or sampling clock mismatch: {p}")
@@ -191,9 +191,9 @@ def summarize(per_person):
     return total
 
 
-def response_bins(cache, p):
-    rows = pal.tsv(source(cache, p, "events.tsv"))
-    fs = json.loads(source(cache, p, "acq-bipolar_ieeg.json").read_text())["SamplingFrequency"]
+def response_bins(cache, p, sources=SOURCES):
+    rows = pal.tsv(source(cache, p, "events.tsv", sources))
+    fs = json.loads(source(cache, p, "acq-bipolar_ieeg.json", sources).read_text())["SamplingFrequency"]
     lists, _, cue, voice = clocks(rows, fs)
     bins = np.digitize((voice-cue)/fs, (2., 3.)).reshape(-1, 6)
     return dict(zip(lists, bins))
@@ -215,8 +215,8 @@ def clock_model(cache, truth):
     return models
 
 
-def clock_performance(cache, p, rows, models):
-    bins = response_bins(cache, p)
+def clock_performance(cache, p, rows, models, sources=SOURCES):
+    bins = response_bins(cache, p, sources)
     result = Counter(reports=len(rows), errors=0, correct=0., six_first=0., error_first=0., ties=0)
     for number, j, c, y in rows:
         r = bins[number][j]

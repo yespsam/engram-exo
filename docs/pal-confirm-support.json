@@ -1,0 +1,398 @@
+{
+  "R1131M": {
+    "errors": 3,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 33,
+      "outside_time_rule": 6
+    },
+    "label_sha256": "031a60155bcca4f4053867ed0d9d8b49488bd8765014d402883ab778c34349e1",
+    "lists": {
+      "observed": 20,
+      "shuffled": 20
+    },
+    "reported": 81
+  },
+  "R1136N": {
+    "errors": 1,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 134
+    },
+    "label_sha256": "9b793a9d78050439c114a1340d1dcc9def4f58e5074a3a0e276539d743503541",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 10
+  },
+  "R1141T": {
+    "errors": 5,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 109,
+      "outside_time_rule": 2
+    },
+    "label_sha256": "d3959319e60235c6a0e15208c9d96661f242146fd597c1a628d46a4a3a504abb",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 33
+  },
+  "R1142N": {
+    "errors": 4,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 131,
+      "outside_time_rule": 11
+    },
+    "label_sha256": "44bd77b8123f8dc1eb47875ecab80b977239d84dddd1dd817b3e586a8a159e9e",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 8
+  },
+  "R1149N": {
+    "errors": 3,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 130,
+      "no_vocal_event": 1
+    },
+    "label_sha256": "3cc513fe542513bca08ed9979a397e26ef3eb0f892921b63494c2c10fa806ee9",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 13
+  },
+  "R1162N": {
+    "errors": 7,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 79,
+      "outside_time_rule": 8
+    },
+    "label_sha256": "d9bce097371f9bae27296d61e6cfbbaee459c61bd8a5f988eba4c37e72eae068",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 63
+  },
+  "R1175N": {
+    "errors": 4,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 105,
+      "outside_time_rule": 30
+    },
+    "label_sha256": "1d41bf58a59e86eb2ed77a97f7104d8cf4d48f5064d385216ddd21d298f3fa4b",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 9
+  },
+  "R1185N": {
+    "errors": 6,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 60
+    },
+    "label_sha256": "244f55a9cd5ae86b43a76dbab63b926ae82da42477974fd085eb07be0b1bdcbc",
+    "lists": {
+      "observed": 21,
+      "same_order": 2,
+      "shuffled": 19
+    },
+    "reported": 54
+  },
+  "R1196N": {
+    "errors": 0,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 50,
+      "outside_time_rule": 6
+    },
+    "label_sha256": "e93b439a51612e278c6f8e31145795bb981bea02b424322369bbe82b112e4540",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 94
+  },
+  "R1202M": {
+    "errors": 12,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 67,
+      "outside_time_rule": 5
+    },
+    "label_sha256": "b73da956e1f6ab9cd2942f9bc8859ea0f71a4d3bec85f5ff1184ed25277f484a",
+    "lists": {
+      "observed": 18,
+      "shuffled": 18
+    },
+    "reported": 36
+  },
+  "R1212P": {
+    "errors": 1,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 41,
+      "outside_time_rule": 3
+    },
+    "label_sha256": "214df16e6da98b93c2b891f7a74d35e52ad29538a126c3679b66bd9abec47e53",
+    "lists": {
+      "observed": 14,
+      "shuffled": 14
+    },
+    "reported": 40
+  },
+  "R1215M": {
+    "errors": 1,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 30,
+      "outside_time_rule": 6
+    },
+    "label_sha256": "1f9b6e16ebcdb8715f0d21411b453713f50c7466b83cbe85f5b9c6f38280d0fd",
+    "lists": {
+      "observed": 8,
+      "shuffled": 8
+    },
+    "reported": 12
+  },
+  "R1223E": {
+    "errors": 2,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 84
+    },
+    "label_sha256": "e3be625d0a840b33cd4720b72b3873e2714d15cf49ac6c3cabb2518bc8608731",
+    "lists": {
+      "observed": 15,
+      "shuffled": 15
+    },
+    "reported": 6
+  },
+  "R1228M": {
+    "errors": 2,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 50,
+      "outside_time_rule": 12
+    },
+    "label_sha256": "c0cc2b79d3fd1ca52d2d2fc27a9e5e0a19c33bf2d94508284f5ade09da3e5a14",
+    "lists": {
+      "observed": 20,
+      "shuffled": 20
+    },
+    "reported": 58
+  },
+  "R1229M": {
+    "errors": 3,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 64,
+      "outside_time_rule": 21
+    },
+    "label_sha256": "11db479381557ffbe78d7a9ae26ffccebad87a4f6b3df11f359b9e63e4afcc13",
+    "lists": {
+      "observed": 18,
+      "shuffled": 18
+    },
+    "reported": 23
+  },
+  "R1232N": {
+    "errors": 10,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 86,
+      "outside_time_rule": 6
+    },
+    "label_sha256": "f77c15e81afe65f835a1ee47389b89e5aacc13c30b78e0bd5c0108e9b1236521",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 58
+  },
+  "R1238N": {
+    "errors": 0,
+    "excluded": {},
+    "label_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "lists": {
+      "incomplete": 50,
+      "observed": 50
+    },
+    "reported": 0
+  },
+  "R1250N": {
+    "errors": 7,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 70,
+      "outside_time_rule": 3
+    },
+    "label_sha256": "c6954f62ef3671e1f39d08378ded1e22a61000d9a5f2ba73569bc6f1576601e2",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 77
+  },
+  "R1263C": {
+    "errors": 6,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 63,
+      "outside_time_rule": 4
+    },
+    "label_sha256": "07779a93bbe26c14415c2299db8ea6141ceb3d45560a314afca7b9c9c3a2340a",
+    "lists": {
+      "incomplete": 1,
+      "observed": 19,
+      "same_order": 1,
+      "shuffled": 17
+    },
+    "reported": 35
+  },
+  "R1276D": {
+    "errors": 3,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 21,
+      "outside_time_rule": 20
+    },
+    "label_sha256": "e3d5684ff5ef04d3621dc697ef00b83f66e25df752a3df9a4d61164d8e6f22ea",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 109
+  },
+  "R1278E": {
+    "errors": 0,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 96,
+      "outside_time_rule": 9
+    },
+    "label_sha256": "ae084166486b7dba18074890c5a1cd704ffe9c5b601e241966a9e9d3a9cc7253",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 45
+  },
+  "R1283T": {
+    "errors": 17,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 74,
+      "outside_time_rule": 2
+    },
+    "label_sha256": "b8e80ab42732cec400f2f2d935f937834b4f2c4b856f5d4190bbbc19c1b024bf",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 74
+  },
+  "R1284N": {
+    "errors": 14,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 94,
+      "no_vocal_event": 1,
+      "outside_time_rule": 19
+    },
+    "label_sha256": "e33c2b791845d110ae11796623f0a9bbd57c8ceff30718eb6b6fb113de0a6048",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 36
+  },
+  "R1297T": {
+    "errors": 2,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 36,
+      "outside_time_rule": 3
+    },
+    "label_sha256": "7841993554e385edacf88b8cbfd9489fc7a06c8f94603100cae35facc7ee9d73",
+    "lists": {
+      "observed": 10,
+      "shuffled": 10
+    },
+    "reported": 21
+  },
+  "R1303E": {
+    "errors": 24,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 105,
+      "outside_time_rule": 2
+    },
+    "label_sha256": "2720c9d2c08f955b47d3f33c2c0df6035580735650ea85eb62ca794c9ac097b9",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 37
+  },
+  "R1312N": {
+    "errors": 0,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 56,
+      "outside_time_rule": 15
+    },
+    "label_sha256": "8d5f97cc5aa70d2d8b424f7d2d4501aab99273f37b595c6756f5c4e184cede30",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 73
+  },
+  "R1318N": {
+    "errors": 1,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 7,
+      "outside_time_rule": 9
+    },
+    "label_sha256": "b3c0590e94101dc6fdcfafea6b9aeee794b287c74b2c9a2bf4ff8f9074146d53",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 128
+  },
+  "R1333N": {
+    "errors": 2,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 95,
+      "outside_time_rule": 14
+    },
+    "label_sha256": "044e4144d686861e0808f365a3b692ba03d60428afcd38b0947aebb6893ebfec",
+    "lists": {
+      "observed": 25,
+      "shuffled": 25
+    },
+    "reported": 41
+  },
+  "R1353N": {
+    "errors": 2,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 5,
+      "outside_time_rule": 131
+    },
+    "label_sha256": "db1dc7bdb22167ae5d70c3a448e615b613f5885643d0367eee9954176da34253",
+    "lists": {
+      "observed": 25,
+      "same_order": 1,
+      "shuffled": 24
+    },
+    "reported": 8
+  },
+  "R1392N": {
+    "errors": 6,
+    "excluded": {
+      "first_event_not_an_unprompted_list_word": 38,
+      "outside_time_rule": 69
+    },
+    "label_sha256": "8da144ce3370c9b3fc23b2ea20ea031a6a5b9dfab1a9ea31640378dc17fa2767",
+    "lists": {
+      "observed": 20,
+      "shuffled": 20
+    },
+    "reported": 13
+  }
+}

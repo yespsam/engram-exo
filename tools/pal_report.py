@@ -37,7 +37,9 @@ def phase_rows(rows):
     for row in rows:
         number = int(row["list"])
         if number > 0:
-            lists[number][row["trial_type"]].append(row)
+            kind = row["trial_type"]
+            # The Unity task uses PROBE_START for the same recall-probe onset.
+            lists[number]["TEST_PROBE" if kind == "PROBE_START" else kind].append(row)
     for number, phases in sorted(lists.items()):
         if not (phases["STUDY_PAIR"] or phases["TEST_PROBE"]):
             continue
