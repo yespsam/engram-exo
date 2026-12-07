@@ -1,0 +1,209 @@
+{
+  "accuracy": 0.42857142857142855,
+  "assignments": 56,
+  "both_speakers_correct": 4,
+  "by_film": {
+    "1": {
+      "credit": 1.0,
+      "total": 2
+    },
+    "2": {
+      "credit": 2.0,
+      "total": 2
+    },
+    "3": {
+      "credit": 3.0,
+      "total": 12
+    },
+    "5": {
+      "credit": 2.0,
+      "total": 6
+    },
+    "7": {
+      "credit": 3.0,
+      "total": 6
+    },
+    "10": {
+      "credit": 13.0,
+      "total": 28
+    }
+  },
+  "chronological_credit": 28,
+  "credit": 24.0,
+  "directions": {
+    "forward": {
+      "correct": 13,
+      "ties": 0,
+      "total": 28
+    },
+    "reverse": {
+      "correct": 11,
+      "ties": 0,
+      "total": 28
+    }
+  },
+  "four_windows_independently_correct": 1,
+  "groups": 28,
+  "neither_speaker_correct": 8,
+  "omit_one_participant": {
+    "02": 0.4,
+    "07": 0.4375,
+    "08": 0.4166666666666667,
+    "09": 0.375,
+    "10": 0.4444444444444444,
+    "11": 0.4230769230769231,
+    "12": 0.40384615384615385,
+    "16": 0.4473684210526316,
+    "17": 0.4444444444444444,
+    "18": 0.45652173913043476,
+    "19": 0.44,
+    "20": 0.46
+  },
+  "participants": 12,
+  "pass_gate": false,
+  "question_results": [
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": true,
+      "forward": 1.0,
+      "reverse": 1.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 0.0,
+      "reverse": 0.0
+    },
+    {
+      "all_four_single": false,
+      "forward": 1.0,
+      "reverse": 0.0
+    }
+  ],
+  "reference_draws": 9999,
+  "reference_exceedances": 8532,
+  "reference_p": 0.8533
+}
