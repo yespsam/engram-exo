@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 
 from tools.film_recall import grid_shift
-from tools.film_progress import credits, margins, matched_pairs, nuisance_scores, reference
+from tools.film_progress import credits, local_order, margins, matched_pairs, nuisance_scores, reference
 
 
 class ProgressMatchTests(unittest.TestCase):
@@ -19,6 +19,11 @@ class ProgressMatchTests(unittest.TestCase):
         film_pairs, _ = matched_pairs(records, "film", lengths)
         self.assertEqual(len(film_pairs), 1)
         self.assertEqual(film_pairs[0][-1], .02)
+
+    def test_local_order_counts_windows_of_the_same_film_only(self):
+        rows = {"a": [dict(window=15, film=4), dict(window=12, film=1), dict(window=7, film=4)]}
+        ranks = local_order(rows)
+        self.assertEqual([float(ranks["a", i]) for i in (7, 12, 15)], [.25, .5, .75])
 
     def test_grid_shift_preserves_world_coordinates(self):
         affine = np.diag([-2., 2., 2., 1.])

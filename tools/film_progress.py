@@ -134,7 +134,37 @@ def evaluate_task(records, calibration, brain, ids, groups, kind, lengths):
     return result
 
 
-def score(cache, directory):
+def local_order(records):
+    progress = {}
+    for person, rows in records.items():
+        by_film = defaultdict(list)
+        for row in rows:
+            by_film[row["film"]].append(row["window"])
+        for windows in by_film.values():
+            for rank, window in enumerate(sorted(windows)):
+                progress[person, window] = Fraction(2 * rank + 1, 2 * len(windows))
+    return progress
+
+
+def chronology_check(records, lengths, ids, brain):
+    pairs, _ = matched_pairs(records, "scene", lengths)
+    progress = local_order(records)
+    cols = {int(key): i for i, key in enumerate(ids)}
+    dyads = defaultdict(list)
+    cross = {k: Counter(pairs=0, brain_hits=0, brain_ties=0) for k in ("correct", "tied", "wrong")}
+    for a, b, i, j, x, y, _ in pairs:
+        direction = (progress[a, i] - progress[b, j]) * (cols[x] - cols[y])
+        category = "correct" if direction > 0 else "wrong" if direction < 0 else "tied"
+        dyads[a, b].append({"correct": 1., "tied": .5, "wrong": 0.}[category])
+        left, right = brain[a, i], brain[b, j]
+        margin = (left[cols[x]] - left[cols[y]]) + (right[cols[y]] - right[cols[x]])
+        cross[category].update(pairs=1, brain_hits=int(margin > TOL), brain_ties=int(abs(margin) <= TOL))
+    return dict(pairs=len(pairs), order_hits=cross["correct"]["pairs"], order_ties=cross["tied"]["pairs"],
+                dyad_balanced=float(np.mean([np.mean(v) for v in dyads.values()])) if pairs else None,
+                brain_by_order_outcome={k: dict(t) for k, t in cross.items()})
+
+
+def score(cache, directory, *, chronology=False):
     ledger = json.loads(LEDGER.read_bytes())
     records, calibration, audit, brain = {}, {}, {}, {"film": {}, "scene": {}}
     ids, groups = None, None
@@ -156,6 +186,8 @@ def score(cache, directory):
         records[p], excluded = recall_rows(cache, p, lengths[p], ids, groups, sources=SOURCES)
         audit[p] = dict(windows=lengths[p], film_windows=len(records[p]),
                         scene_windows=sum("scene" in r for r in records[p]), exclusions=excluded)
+    if chronology:
+        return chronology_check(records, lengths, ids, brain["scene"])
     old = json.loads(EARLIER_LEDGER.read_text())
     for p in film.PEOPLE:
         calibration[p], _ = recall_rows(cache, p, old[p]["windows"], ids, groups, sources=SOURCES)
@@ -172,16 +204,17 @@ def main():
     s.add_argument("person", choices=PEOPLE)
     s.add_argument("cache", type=Path)
     s.add_argument("bank", type=Path)
-    e = verbs.add_parser("score")
-    e.add_argument("cache", type=Path)
-    e.add_argument("directory", type=Path)
+    for name in ("score", "chronology"):
+        e = verbs.add_parser(name)
+        e.add_argument("cache", type=Path)
+        e.add_argument("directory", type=Path)
     args = parser.parse_args()
     if args.action == "fetch":
         film.fetch(args.cache, SOURCES)
     elif args.action == "seal":
         print(json.dumps(film.seal(args.cache, args.bank, args.person, SOURCES)))
     else:
-        print(json.dumps(score(args.cache, args.directory), indent=2, allow_nan=False))
+        print(json.dumps(score(args.cache, args.directory, chronology=args.action == "chronology"), indent=2, allow_nan=False))
 
 
 if __name__ == "__main__":

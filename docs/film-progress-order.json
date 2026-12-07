@@ -1,0 +1,23 @@
+{
+  "pairs": 43,
+  "order_hits": 42,
+  "order_ties": 0,
+  "dyad_balanced": 0.96875,
+  "brain_by_order_outcome": {
+    "correct": {
+      "pairs": 42,
+      "brain_hits": 30,
+      "brain_ties": 0
+    },
+    "tied": {
+      "pairs": 0,
+      "brain_hits": 0,
+      "brain_ties": 0
+    },
+    "wrong": {
+      "pairs": 1,
+      "brain_hits": 1,
+      "brain_ties": 0
+    }
+  }
+}
