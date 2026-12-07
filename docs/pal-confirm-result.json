@@ -1,0 +1,1055 @@
+{
+  "changes": {
+    "first_gained": 50,
+    "first_lost": 41,
+    "first_unchanged": 1199,
+    "pair_gained": 10,
+    "pair_lost": 18,
+    "pair_unchanged": 120
+  },
+  "methods": {
+    "baseline": {
+      "correct": 83.0,
+      "equal_person": 0.5202892695539755,
+      "error_first": 32.0,
+      "errors": 148,
+      "reports": 1290,
+      "six_first": 242.0,
+      "ties": 0
+    },
+    "blend": {
+      "correct": 74.0,
+      "equal_person": 0.4674423615600087,
+      "error_first": 25.0,
+      "errors": 148,
+      "reports": 1290,
+      "six_first": 241.0,
+      "ties": 0
+    },
+    "clock": {
+      "correct": 82.5,
+      "equal_person": 0.6253514867485456,
+      "error_first": 10.0,
+      "errors": 148,
+      "reports": 1290,
+      "six_first": 395.0,
+      "ties": 39
+    },
+    "protected": {
+      "correct": 75.0,
+      "equal_person": 0.45993320405085114,
+      "error_first": 27.0,
+      "errors": 148,
+      "reports": 1290,
+      "six_first": 251.0,
+      "ties": 0
+    }
+  },
+  "participants": {
+    "R1131M": {
+      "baseline": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 3,
+        "reports": 81,
+        "six_first": 16.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 81,
+        "six_first": 16.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 81,
+        "six_first": 30.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 3.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 81,
+        "six_first": 16.0,
+        "ties": 0
+      }
+    },
+    "R1136N": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 10,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 10,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 10,
+        "six_first": 4.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 10,
+        "six_first": 1.0,
+        "ties": 0
+      }
+    },
+    "R1141T": {
+      "baseline": {
+        "correct": 3.0,
+        "error_first": 2.0,
+        "errors": 5,
+        "reports": 33,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 2.0,
+        "errors": 5,
+        "reports": 33,
+        "six_first": 8.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 4.5,
+        "error_first": 0.0,
+        "errors": 5,
+        "reports": 33,
+        "six_first": 10.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 3.0,
+        "error_first": 2.0,
+        "errors": 5,
+        "reports": 33,
+        "six_first": 6.0,
+        "ties": 0
+      }
+    },
+    "R1142N": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 2.0,
+        "errors": 4,
+        "reports": 8,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 4.0,
+        "error_first": 3.0,
+        "errors": 4,
+        "reports": 8,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 8,
+        "six_first": 3.0,
+        "ties": 2
+      },
+      "protected": {
+        "correct": 3.0,
+        "error_first": 2.0,
+        "errors": 4,
+        "reports": 8,
+        "six_first": 2.0,
+        "ties": 0
+      }
+    },
+    "R1149N": {
+      "baseline": {
+        "correct": 3.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 13,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 13,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.5,
+        "error_first": 1.0,
+        "errors": 3,
+        "reports": 13,
+        "six_first": 7.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 13,
+        "six_first": 2.0,
+        "ties": 0
+      }
+    },
+    "R1162N": {
+      "baseline": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 63,
+        "six_first": 12.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 0.0,
+        "errors": 7,
+        "reports": 63,
+        "six_first": 14.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 4.0,
+        "error_first": 0.0,
+        "errors": 7,
+        "reports": 63,
+        "six_first": 15.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 63,
+        "six_first": 14.0,
+        "ties": 0
+      }
+    },
+    "R1175N": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 9,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 9,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 9,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 9,
+        "six_first": 3.0,
+        "ties": 0
+      }
+    },
+    "R1185N": {
+      "baseline": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 54,
+        "six_first": 11.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 4.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 54,
+        "six_first": 8.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 3.0,
+        "error_first": 0.0,
+        "errors": 6,
+        "reports": 54,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 54,
+        "six_first": 9.0,
+        "ties": 0
+      }
+    },
+    "R1196N": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 94,
+        "six_first": 21.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 94,
+        "six_first": 20.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 94,
+        "six_first": 29.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 94,
+        "six_first": 24.0,
+        "ties": 0
+      }
+    },
+    "R1202M": {
+      "baseline": {
+        "correct": 7.0,
+        "error_first": 3.0,
+        "errors": 12,
+        "reports": 36,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 5.0,
+        "error_first": 2.0,
+        "errors": 12,
+        "reports": 36,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 8.0,
+        "error_first": 0.0,
+        "errors": 12,
+        "reports": 36,
+        "six_first": 9.0,
+        "ties": 2
+      },
+      "protected": {
+        "correct": 6.0,
+        "error_first": 3.0,
+        "errors": 12,
+        "reports": 36,
+        "six_first": 11.0,
+        "ties": 0
+      }
+    },
+    "R1212P": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 40,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 40,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.5,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 40,
+        "six_first": 16.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 40,
+        "six_first": 6.0,
+        "ties": 0
+      }
+    },
+    "R1215M": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 12,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 12,
+        "six_first": 4.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 12,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 12,
+        "six_first": 4.0,
+        "ties": 0
+      }
+    },
+    "R1223E": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 6,
+        "six_first": 0.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 6,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 6,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 6,
+        "six_first": 0.0,
+        "ties": 0
+      }
+    },
+    "R1228M": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 58,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 58,
+        "six_first": 9.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.5,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 58,
+        "six_first": 19.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 58,
+        "six_first": 9.0,
+        "ties": 0
+      }
+    },
+    "R1229M": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 23,
+        "six_first": 4.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 3,
+        "reports": 23,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 23,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 23,
+        "six_first": 4.0,
+        "ties": 0
+      }
+    },
+    "R1232N": {
+      "baseline": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 10,
+        "reports": 58,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 2.0,
+        "errors": 10,
+        "reports": 58,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 7.0,
+        "error_first": 1.0,
+        "errors": 10,
+        "reports": 58,
+        "six_first": 19.0,
+        "ties": 4
+      },
+      "protected": {
+        "correct": 2.0,
+        "error_first": 2.0,
+        "errors": 10,
+        "reports": 58,
+        "six_first": 9.0,
+        "ties": 0
+      }
+    },
+    "R1250N": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 77,
+        "six_first": 17.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 77,
+        "six_first": 18.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 7,
+        "reports": 77,
+        "six_first": 29.0,
+        "ties": 2
+      },
+      "protected": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 77,
+        "six_first": 19.0,
+        "ties": 0
+      }
+    },
+    "R1263C": {
+      "baseline": {
+        "correct": 4.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 35,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 35,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 5.5,
+        "error_first": 0.0,
+        "errors": 6,
+        "reports": 35,
+        "six_first": 10.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 35,
+        "six_first": 6.0,
+        "ties": 0
+      }
+    },
+    "R1276D": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 3,
+        "reports": 109,
+        "six_first": 22.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 109,
+        "six_first": 11.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.5,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 109,
+        "six_first": 35.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 109,
+        "six_first": 18.0,
+        "ties": 0
+      }
+    },
+    "R1278E": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 45,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 45,
+        "six_first": 9.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 45,
+        "six_first": 13.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 45,
+        "six_first": 8.0,
+        "ties": 0
+      }
+    },
+    "R1283T": {
+      "baseline": {
+        "correct": 10.0,
+        "error_first": 6.0,
+        "errors": 17,
+        "reports": 74,
+        "six_first": 12.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 12.0,
+        "error_first": 2.0,
+        "errors": 17,
+        "reports": 74,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 6.5,
+        "error_first": 2.0,
+        "errors": 17,
+        "reports": 74,
+        "six_first": 21.0,
+        "ties": 1
+      },
+      "protected": {
+        "correct": 12.0,
+        "error_first": 3.0,
+        "errors": 17,
+        "reports": 74,
+        "six_first": 10.0,
+        "ties": 0
+      }
+    },
+    "R1284N": {
+      "baseline": {
+        "correct": 7.0,
+        "error_first": 4.0,
+        "errors": 14,
+        "reports": 36,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 7.0,
+        "error_first": 3.0,
+        "errors": 14,
+        "reports": 36,
+        "six_first": 8.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 14,
+        "reports": 36,
+        "six_first": 7.0,
+        "ties": 6
+      },
+      "protected": {
+        "correct": 8.0,
+        "error_first": 4.0,
+        "errors": 14,
+        "reports": 36,
+        "six_first": 10.0,
+        "ties": 0
+      }
+    },
+    "R1297T": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 21,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 21,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 21,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 21,
+        "six_first": 3.0,
+        "ties": 0
+      }
+    },
+    "R1303E": {
+      "baseline": {
+        "correct": 15.0,
+        "error_first": 5.0,
+        "errors": 24,
+        "reports": 37,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 10.0,
+        "error_first": 3.0,
+        "errors": 24,
+        "reports": 37,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 11.5,
+        "error_first": 3.0,
+        "errors": 24,
+        "reports": 37,
+        "six_first": 9.0,
+        "ties": 11
+      },
+      "protected": {
+        "correct": 10.0,
+        "error_first": 4.0,
+        "errors": 24,
+        "reports": 37,
+        "six_first": 6.0,
+        "ties": 0
+      }
+    },
+    "R1312N": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 73,
+        "six_first": 11.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 73,
+        "six_first": 12.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 73,
+        "six_first": 22.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 73,
+        "six_first": 11.0,
+        "ties": 0
+      }
+    },
+    "R1318N": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 123,
+        "six_first": 25.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 123,
+        "six_first": 28.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 123,
+        "six_first": 44.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 123,
+        "six_first": 27.0,
+        "ties": 0
+      }
+    },
+    "R1333N": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 41,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 41,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 41,
+        "six_first": 16.0,
+        "ties": 0
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 41,
+        "six_first": 7.0,
+        "ties": 0
+      }
+    },
+    "R1353N": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 8,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 8,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 8,
+        "six_first": 1.0,
+        "ties": 2
+      },
+      "protected": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 8,
+        "six_first": 2.0,
+        "ties": 0
+      }
+    },
+    "R1392N": {
+      "baseline": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 13,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 5.0,
+        "error_first": 2.0,
+        "errors": 6,
+        "reports": 13,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.5,
+        "error_first": 0.0,
+        "errors": 6,
+        "reports": 13,
+        "six_first": 4.0,
+        "ties": 3
+      },
+      "protected": {
+        "correct": 6.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 13,
+        "six_first": 4.0,
+        "ties": 0
+      }
+    }
+  },
+  "participants_with_errors": 26,
+  "passed": false,
+  "references": {
+    "baseline": {
+      "at_least": 60198912,
+      "p": 0.89703369140625,
+      "permutations": 67108864
+    },
+    "chance": {
+      "at_least": 49903872,
+      "p": 0.7436256408691406,
+      "permutations": 67108864
+    },
+    "clock": {
+      "at_least": 65696256,
+      "p": 0.9789505004882812,
+      "permutations": 67108864
+    }
+  }
+}
