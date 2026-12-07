@@ -1,0 +1,681 @@
+{
+  "chance_reference": {
+    "at_least": 230400,
+    "p": 0.2197265625,
+    "permutations": 1048576
+  },
+  "changes": {
+    "gained": 19,
+    "lost": 9,
+    "tied_comparisons": 0,
+    "unchanged": 64
+  },
+  "clock_reference": {
+    "at_least": 353448,
+    "p": 0.33707427978515625,
+    "permutations": 1048576
+  },
+  "methods": {
+    "baseline": {
+      "correct": 42.0,
+      "equal_person": 0.4810317460317459,
+      "error_first": 14.0,
+      "errors": 92,
+      "reports": 823,
+      "six_first": 147.0,
+      "ties": 0
+    },
+    "blend": {
+      "correct": 52.0,
+      "equal_person": 0.5582936507936508,
+      "error_first": 19.0,
+      "errors": 92,
+      "reports": 823,
+      "six_first": 138.0,
+      "ties": 0
+    },
+    "clock": {
+      "correct": 50.0,
+      "equal_person": 0.5075992063492064,
+      "error_first": 7.0,
+      "errors": 92,
+      "reports": 823,
+      "six_first": 248.0,
+      "ties": 26
+    }
+  },
+  "paired_reference": {
+    "at_least": 147968,
+    "p": 0.14111328125,
+    "permutations": 1048576
+  },
+  "participants": {
+    "R1056M": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 76,
+        "six_first": 14.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 76,
+        "six_first": 13.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 76,
+        "six_first": 23.0,
+        "ties": 0
+      }
+    },
+    "R1060M": {
+      "baseline": {
+        "correct": 8.0,
+        "error_first": 1.0,
+        "errors": 14,
+        "reports": 34,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 8.0,
+        "error_first": 2.0,
+        "errors": 14,
+        "reports": 34,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 8.5,
+        "error_first": 0.0,
+        "errors": 14,
+        "reports": 34,
+        "six_first": 5.0,
+        "ties": 5
+      }
+    },
+    "R1063C": {
+      "baseline": {
+        "correct": 4.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 34,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 5.0,
+        "error_first": 2.0,
+        "errors": 7,
+        "reports": 34,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 34,
+        "six_first": 10.0,
+        "ties": 4
+      }
+    },
+    "R1065J": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 87,
+        "six_first": 16.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 87,
+        "six_first": 13.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 87,
+        "six_first": 19.0,
+        "ties": 0
+      }
+    },
+    "R1066P": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 3,
+        "reports": 7,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 7,
+        "six_first": 0.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.5,
+        "error_first": 0.0,
+        "errors": 3,
+        "reports": 7,
+        "six_first": 1.0,
+        "ties": 1
+      }
+    },
+    "R1069M": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 1,
+        "reports": 75,
+        "six_first": 14.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 1,
+        "reports": 75,
+        "six_first": 15.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 75,
+        "six_first": 27.0,
+        "ties": 0
+      }
+    },
+    "R1078N": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 5,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 5,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.5,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 5,
+        "six_first": 1.0,
+        "ties": 1
+      }
+    },
+    "R1082N": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 1,
+        "reports": 24,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 1,
+        "reports": 24,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 24,
+        "six_first": 3.0,
+        "ties": 0
+      }
+    },
+    "R1086M": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 9,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 9,
+        "six_first": 0.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 9,
+        "six_first": 2.0,
+        "ties": 0
+      }
+    },
+    "R1087N": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 9,
+        "reports": 21,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 4.0,
+        "error_first": 0.0,
+        "errors": 9,
+        "reports": 21,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 6.5,
+        "error_first": 1.0,
+        "errors": 9,
+        "reports": 21,
+        "six_first": 5.0,
+        "ties": 1
+      }
+    },
+    "R1089P": {
+      "baseline": {
+        "correct": 5.0,
+        "error_first": 1.0,
+        "errors": 7,
+        "reports": 23,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 6.0,
+        "error_first": 3.0,
+        "errors": 7,
+        "reports": 23,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 4.5,
+        "error_first": 0.0,
+        "errors": 7,
+        "reports": 23,
+        "six_first": 8.0,
+        "ties": 1
+      }
+    },
+    "R1090C": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 4,
+        "reports": 54,
+        "six_first": 11.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 4,
+        "reports": 54,
+        "six_first": 6.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 54,
+        "six_first": 18.0,
+        "ties": 0
+      }
+    },
+    "R1091N": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 4,
+        "reports": 7,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 1.0,
+        "errors": 4,
+        "reports": 7,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 4,
+        "reports": 7,
+        "six_first": 1.0,
+        "ties": 0
+      }
+    },
+    "R1095N": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 45,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 45,
+        "six_first": 8.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.5,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 45,
+        "six_first": 13.0,
+        "ties": 1
+      }
+    },
+    "R1097N": {
+      "baseline": {
+        "correct": 4.0,
+        "error_first": 1.0,
+        "errors": 6,
+        "reports": 43,
+        "six_first": 8.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 0.0,
+        "errors": 6,
+        "reports": 43,
+        "six_first": 4.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.5,
+        "error_first": 0.0,
+        "errors": 6,
+        "reports": 43,
+        "six_first": 13.0,
+        "ties": 3
+      }
+    },
+    "R1100D": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 26,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 26,
+        "six_first": 0.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 26,
+        "six_first": 10.0,
+        "ties": 0
+      }
+    },
+    "R1102P": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 4,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 4,
+        "six_first": 1.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 4,
+        "six_first": 3.0,
+        "ties": 0
+      }
+    },
+    "R1106M": {
+      "baseline": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 7,
+        "reports": 21,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 3.0,
+        "error_first": 2.0,
+        "errors": 7,
+        "reports": 21,
+        "six_first": 3.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.5,
+        "error_first": 2.0,
+        "errors": 7,
+        "reports": 21,
+        "six_first": 6.0,
+        "ties": 3
+      }
+    },
+    "R1109N": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 87,
+        "six_first": 12.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 87,
+        "six_first": 15.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 87,
+        "six_first": 30.0,
+        "ties": 0
+      }
+    },
+    "R1111M": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 54,
+        "six_first": 10.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 54,
+        "six_first": 12.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 0,
+        "reports": 54,
+        "six_first": 23.0,
+        "ties": 0
+      }
+    },
+    "R1112M": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 5,
+        "reports": 24,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 5,
+        "reports": 24,
+        "six_first": 5.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 2.0,
+        "error_first": 0.0,
+        "errors": 5,
+        "reports": 24,
+        "six_first": 8.0,
+        "ties": 2
+      }
+    },
+    "R1118N": {
+      "baseline": {
+        "correct": 5.0,
+        "error_first": 3.0,
+        "errors": 12,
+        "reports": 28,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 9.0,
+        "error_first": 4.0,
+        "errors": 12,
+        "reports": 28,
+        "six_first": 7.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 7.5,
+        "error_first": 1.0,
+        "errors": 12,
+        "reports": 28,
+        "six_first": 9.0,
+        "ties": 3
+      }
+    },
+    "R1121M": {
+      "baseline": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 9,
+        "six_first": 0.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 1,
+        "reports": 9,
+        "six_first": 2.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.0,
+        "error_first": 0.0,
+        "errors": 1,
+        "reports": 9,
+        "six_first": 2.0,
+        "ties": 0
+      }
+    },
+    "R1130M": {
+      "baseline": {
+        "correct": 1.0,
+        "error_first": 1.0,
+        "errors": 2,
+        "reports": 26,
+        "six_first": 8.0,
+        "ties": 0
+      },
+      "blend": {
+        "correct": 1.0,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 26,
+        "six_first": 4.0,
+        "ties": 0
+      },
+      "clock": {
+        "correct": 0.5,
+        "error_first": 0.0,
+        "errors": 2,
+        "reports": 26,
+        "six_first": 8.0,
+        "ties": 1
+      }
+    }
+  },
+  "participants_with_errors": 20,
+  "passed": false,
+  "selected": "blend"
+}
