@@ -804,24 +804,7 @@
     "person_words": 0
   },
   "R1392N": {
-    "candidates": {
-      "3": 4,
-      "4": 1
-    },
-    "channels_sha256": "b202060911ec206c3e6f05ab23efe812bf69540c2bd2870aa36694aff9c31d9f",
-    "common_channels": 112,
-    "controlled_pairs": 0,
-    "eligible": 5,
-    "excluded": {
-      "missing_target": 41,
-      "one_candidate": 1
-    },
-    "items_sha256": "0cdcb7b0157530e561d447c02249d143b25b17f0462adbcbd9cdefe55a61caf2",
-    "new": 47,
-    "new_sha256": "edaddb52b58f565af90f87d90a8e834e9ac05c11ae64c8303e6790a3098e0a7a",
-    "old": 51,
-    "old_sha256": "d05cd6c288688ba6306517a8ca3b0073f408de1325c859bca00b5a768a15e6d5",
-    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "person_words": 5
+    "eligible": 0,
+    "reason": "ambiguous_sample_clock"
   }
 }

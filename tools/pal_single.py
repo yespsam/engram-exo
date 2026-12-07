@@ -36,6 +36,18 @@ def sources(p, session):
     return dyad.SOURCES if session else cross.first_sources(p)
 
 
+class AmbiguousClock(ValueError):
+    """The behavioral clock goes forward while valid raw samples go backward."""
+
+
+def verify_clock(events):
+    cues = sorted((r for r in events if r["trial_type"] in ("TEST_PROBE","PROBE_START")
+                   and int(r["list"])>0 and int(r["sample"])>=0),key=lambda r:float(r["onset"]))
+    if any(int(b["sample"])<=int(a["sample"]) and float(b["onset"])>float(a["onset"])
+           for a,b in zip(cues,cues[1:])):
+        raise AmbiguousClock("Prompt sample indices restart across the session")
+
+
 def collect(data, person, session):
     source = sources(person,session)
     def path(suffix):
@@ -43,6 +55,7 @@ def collect(data, person, session):
     meta = json.loads(path("acq-bipolar_ieeg.json").read_text())
     fs = meta["SamplingFrequency"]
     events = pal.tsv(path("events.tsv"))
+    verify_clock(events)
     channels = pal.tsv(path("acq-bipolar_channels.tsv"))
     used = [(r["name"],r["type"],r["units"],r["reference"]) for r in channels
             if r["type"] in ("ECOG","SEEG") and r.get("status")!="bad"]
@@ -142,8 +155,12 @@ def match_pairs(old, new, items, lists):
 def enroll(data):
     tasks,design = {},{}
     for p in dyad.people(dyad.SOURCES):
-        old,_,old_ch,_ = collect(data,p,0)
-        new,lists,new_ch,_ = collect(data,p,1)
+        try:
+            old,_,old_ch,_ = collect(data,p,0)
+            new,lists,new_ch,_ = collect(data,p,1)
+        except AmbiguousClock:
+            design[p] = dict(eligible=0,reason="ambiguous_sample_clock")
+            continue
         aligned = cross.align(old_ch,new_ch)
         if not aligned[0]:
             raise ValueError(f"No common derivation for {p}")

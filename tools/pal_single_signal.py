@@ -21,7 +21,8 @@ def seal(path, destination, person, session, probes, channels, fs):
     before = round(-.75*fs)+np.arange(width)
     after = round(.25*fs)+np.arange(width)
     # Read adjacent probes in one block per channel, avoiding long unused study intervals.
-    breaks = np.flatnonzero(np.diff(onsets)>12*fs)+1
+    steps = np.diff(onsets)
+    breaks = np.flatnonzero((steps<=0) | (steps>12*fs))+1
     blocks = np.split(np.arange(len(onsets)),breaks)
     erp = np.empty((len(onsets),len(channels),6),dtype="<f4")
     band = np.empty((len(onsets),len(channels),len(pal.BANDS)),dtype="<f4")

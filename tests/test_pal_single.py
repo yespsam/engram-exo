@@ -35,6 +35,13 @@ class SingleCueTests(unittest.TestCase):
         np.testing.assert_allclose(old,new)
         self.assertEqual(old.shape,(3,3))
 
+    def test_detects_reset_across_missing_clock_markers(self):
+        def row(t, sample):
+            return dict(trial_type="TEST_PROBE",list="1",onset=str(t),sample=str(sample))
+        study.verify_clock([row(10,1000),row(11,-1),row(12,1200)])
+        with self.assertRaises(study.AmbiguousClock):
+            study.verify_clock([row(10,1000),row(11,-1),row(12,200)])
+
     def test_time_bins_keep_a_brief_voltage_change(self):
         # Equal overall amplitudes with different temporal order remain distinguishable.
         training = np.array([[1.,4.,2.,3.],[4.,1.,3.,2.]])
