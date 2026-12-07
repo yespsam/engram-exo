@@ -1,0 +1,77 @@
+{
+  "model": "synthetic_repeated_odor",
+  "people": 0,
+  "animals": 0,
+  "histories": 96,
+  "legacy": {
+    "histories": 96,
+    "distinct_bytes": 54,
+    "max_correct_items": 288,
+    "total_items": 384,
+    "max_whole_histories": 54
+  },
+  "first_restart": {
+    "source": {
+      "correct": 384
+    },
+    "complete": {
+      "correct": 384
+    },
+    "restored_foils": {
+      "correct": 288
+    },
+    "complete_vs_source": {
+      "unchanged": 672,
+      "compared": 672
+    },
+    "stable_id_vs_original": {
+      "unknown": 384,
+      "correct": 1152
+    },
+    "positional_vs_original": {
+      "correct": 1056,
+      "unknown": 384,
+      "wrong": 96
+    },
+    "shifted_positional": {
+      "same_feedback": 96,
+      "different_feedback": 96
+    },
+    "surviving_ids": {
+      "correct": 1152
+    },
+    "missing_ids": {
+      "correct": 384
+    }
+  },
+  "second_restart": {
+    "surviving_old": {
+      "correct": 3072
+    },
+    "missing_old": {
+      "correct": 768
+    },
+    "third_A": {
+      "correct": 960
+    },
+    "other_foils": {
+      "correct": 1920
+    },
+    "third_A_after_loss_of_second_A": {
+      "correct": 192
+    }
+  },
+  "second_restart_cases": 960,
+  "retrieval_status_checks": {
+    "compared": 10080,
+    "correct": 10080
+  },
+  "identical_positional_archive": {
+    "first_A_truth": [
+      0,
+      1
+    ],
+    "sha256": "5f35cdb0bc1076ae77ff8f78ec8aa44ed3849a7fa54bd881cc6ec754edb4af35"
+  },
+  "sample_sha256": "05142df4901a0a7a31391f2a73cdc57a74dcc8f7fc69e8e6430ba00da6fe13a4"
+}
