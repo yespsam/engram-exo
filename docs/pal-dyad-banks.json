@@ -1,0 +1,206 @@
+{
+  "R1001P": {
+    "baseline_decisions": "93e640e8765df77a0dc96c5412ac55e47453dec4ae74b32d56eeeb2d53257041",
+    "cue": "523bee0a938e950a8225d4229af549c5639f15b5a604def0a307e90fac7c4918",
+    "voice": "0dfb75f5c85f87d8affe8322fe3c086838fa6cb53e88a02f6b4a7f10f776cc95",
+    "voice_decisions": "40a036d97776c41ea4f1c112a05b9eb7c3c706c0b98bac8e46fd6d331e5a2501"
+  },
+  "R1002P": {
+    "baseline_decisions": "dbc00b7d06a81be37ec86cd6dc182555908af13aceb4fc1239905ce2b3eaef3f",
+    "cue": "ffa8d844c50b686392f089d2ad2489dba42f09fb81d939cc728bfc860e853175",
+    "voice": "37dc3303138feb29de97b6bfcc695ea1c50226cfaa8fedcf62c41cff55c3758f",
+    "voice_decisions": "77c5acd350caf1b923f6eb8baafbcccf819c285814ec5803dddc0c34f5ed3aa6"
+  },
+  "R1003P": {
+    "baseline_decisions": "3a569f8de0a09be65f9ca4b14241379dd81aa359efb9ede25162c54b107d9d7f",
+    "cue": "21dc188b1ad43445c4263f1eaab164c6394d456a50a0863ce8a97f59b2efd387",
+    "voice": "43fcb5e6e7914a8d9ce91e55a8064bd1ea8b9c8335cad46e925970bf7b2f9ac6",
+    "voice_decisions": "6a4f6df78a2d7b13b045b8735d38754a793a632a7e9d4eb4259d4409524f912d"
+  },
+  "R1028M": {
+    "baseline_decisions": "928218fc09dc5e0f0033667c77fff6f2d9ab27f6ec763700bc5014f89a8c1f14",
+    "cue": "2363ec07efde795045afcb3d1775c9ee1ed093e53adb0bc2c745a23e21cb4e8f",
+    "voice": "095799d94d7a4c5ba98cf874841487bc56438e6f0c2062023b71d05e69fb89ef",
+    "voice_decisions": "f0eee42f9ddd6c551443fc3858de10c9bdbe574a801f96a6dff763a58fc1e5d4"
+  },
+  "R1065J": {
+    "baseline_decisions": "018f6976c62b61f5070b1d6543d540f2e868eb4f9869e676e87b865e760a1624",
+    "cue": "95beaeb093918ef1e8eff4d6cb6370016b9cbce971580a6810f41d049d922c8a",
+    "voice": "16ebd84a90fe93d60ec42f5ef8e0f62513a60752f4682feaff92e98e99ff8a74",
+    "voice_decisions": "fe9049fd6cf472e7579ac987a0769df9facfa20f2ca60d9fddce383cdef24ce5"
+  },
+  "R1082N": {
+    "baseline_decisions": "f015b1a18fa677c16e98202720d0ba54fa9ea42eadac51461118759b35af5a12",
+    "cue": "7b7886f3b80eb7dba0b8b3d0c584e84e6a9dab660bd424bc3f5888c0de76425d",
+    "voice": "27738fdb06b379bb50e3036c2a982c0b5013a38c0559e2a473cd0a6d9257ad71",
+    "voice_decisions": "a31caeef83668c4daeda19f4656c190a45a3066c9b7d3fd4e72c06708f7e6ff5"
+  },
+  "R1087N": {
+    "baseline_decisions": "9ccf9ad124fc48faac8da83eb78875d6c087b1cd5a2f60a0b0ce3dc841a9a6e8",
+    "cue": "856dc1c93aa05cce2f993e84089ffdd6f2ac4c5a19c6c17ae9a5b365b33bb92c",
+    "voice": "1a9abafb8036139288d8011a56ca30971ba29500dd22135ced641e9eebec8e85",
+    "voice_decisions": "7d88c8b0fe18dd642abe1c1cf5bd43787ae1ea3382a9d51c6bc59c034076c225"
+  },
+  "R1091N": {
+    "baseline_decisions": "40b6e1648dc8afa87838c650fc4b6b8fe499ad297353f44fb1d3e1b6f6b04c0f",
+    "cue": "369e98670cf5aadf19c249bb5404ffcb96b6faf8cb527536804934fa7cd05804",
+    "voice": "cae645c355efb4389eaff77026bb8f6f7ae9585eb50562a42282d61b00fe03d6",
+    "voice_decisions": "3fc25dad95cdff76c8feb0d609439c05c9a8a6e65c8804101b361854ebaa272c"
+  },
+  "R1095N": {
+    "baseline_decisions": "8cac01b63e608b47c3318ffbce1b8bc5081d3f0033ab4329b86d0ed4a5d4eea2",
+    "cue": "d87737c09e7c5f4f38704de7c3fa86fb1a61c986c34c55926553cae4ebccb915",
+    "voice": "a2531f2f8cea9e4b1d3ec1e1a6114aa4ca9d7938eabf309d0a1a7c96f2576568",
+    "voice_decisions": "e12ef2340a003f2c16d72bedfbf26ca32ef6c187df448d3e99024b0d1aaee332"
+  },
+  "R1097N": {
+    "baseline_decisions": "78ef89e8b2207134caf206ef56cd4bbd842148dcddcd068ce51c57c31f2bc43a",
+    "cue": "dfa3378879dff0714af89a8089bc7d0277892ccae06749ef123232adcc63ee43",
+    "voice": "b8b368860295f1c84e5f7bcea1446a7e15a2beb08505e5bee2faaf3765c6cc36",
+    "voice_decisions": "d6340178ebb1d6a61513c6e3b321985de56070bfdb19a5f0bd7152ab26f1ea3c"
+  },
+  "R1100D": {
+    "baseline_decisions": "7c0da8c482b6bc5b7495cbc8b5ddf6dbaf05fd45b00c71c729c365759f84c5d4",
+    "cue": "40e03bae6cca956559b36c9d72e43d5fbc1b8e74f8e8f98a93ae5b06b637c6c4",
+    "voice": "cd95eab6bf2dec1dafc93971ee64f7fd7e94ca7c1db6ad835ae5064e49bac58f",
+    "voice_decisions": "e3ebbd2619acf324c58dc0cf291883f92120c824a7540a2e6dbbb24551a0db25"
+  },
+  "R1109N": {
+    "baseline_decisions": "f0b82fa2d10b5e41ed3a3dd373c5be4ebd96dbfe2dce50ba3c9e8df91d67a306",
+    "cue": "29e6f4708336de4ce146bcc9ce6c54fe0919ac58e774e961cd0b5753aa5047bc",
+    "voice": "fbdf67ccc8d10fd46599e8d4557bd2e5f045817260d2333ed8db6253682abfce",
+    "voice_decisions": "76577c70a2cac0a64d5855b3995e67d0b9f66b0a7d7e57e876268290760cfc16"
+  },
+  "R1111M": {
+    "baseline_decisions": "f93f2148f3d8a41cf79d2c002322e56bfcb4a47cde67e83f90777ebd5c9f962a",
+    "cue": "c7c2365c10f2e8b241f24bba2cc94172b26c5b2213925a186536c8b98fbc035f",
+    "voice": "41529da407604b2851777d492ba49bc4a3f6e8e3ccbf054fc3d598d47b210d44",
+    "voice_decisions": "caf023f2309723006001160c0322baa8db917ef0503f3d6253ec4a9790ecaa4f"
+  },
+  "R1112M": {
+    "baseline_decisions": "f64f8b6b19e08ab6ba2cd9349f27cf8b0186938fa876cb7f716d3a095d1b0cc6",
+    "cue": "85522e0dbcfdc94b828b58a09844ddb3f3e06ab654a24a31b19ce2418949d5d7",
+    "voice": "2bd35df0cf624cb6a626d5265f413e81940fd47e9f4f84f1da39cf1f0b47c9a2",
+    "voice_decisions": "5f9fc48d268a0a2dbd58021cd6bcaceb3e3a0e76befec683d8799956f8b9781d"
+  },
+  "R1118N": {
+    "baseline_decisions": "f2227e0aa8a89f1978d8dac706eb1eb057886bdb6339deaaf4555bf631400a7d",
+    "cue": "fa0c57e8a246f76faa423dd8590f456246d4066941cf89a5a11422d007d7c7ca",
+    "voice": "45da719a0e6f8a76d7586243cf6e8f1cad3dd37e53c27885bd2e0b0723780532",
+    "voice_decisions": "b70a825e397637e643c40c5eeb2fe15a1753cef0516b451a5a649eba9f93891f"
+  },
+  "R1136N": {
+    "baseline_decisions": "09ba8c5ee26af02561c247bde6a5dad8f35bb4f09dd65fce0c583dffd281f4f6",
+    "cue": "32e3349dd4732e519f5ce1544ec672fe3ce51f95ee2dbd7b9f635f97b9c5f3dc",
+    "voice": "9a3fee5c7308baf46e7a0142af5dd03672ebcbcfacbb037eff49c4180f0a2aaf",
+    "voice_decisions": "83baa922257dc89af3245cd59bb2265a38f6523923fcd3aadc524e704b43736e"
+  },
+  "R1149N": {
+    "baseline_decisions": "7832147fed09c8204270ddcd81cd085620ac4d7a346e05c9df8fd7dc2be8137c",
+    "cue": "2c145f24d86d6a286ac1dfdf9d2c7b24288a5d031695d0c326894e85dbf9260a",
+    "voice": "3c967bbbe1e852fbdf8042078d85b67ac1ae621832d2d7947a22a679cc96a1ea",
+    "voice_decisions": "df1e888e6c546c60acb8786d173f9673ef59a9ae802647f34af0609a16234545"
+  },
+  "R1162N": {
+    "baseline_decisions": "c3bed18c0891546b634b25f2b7231f0a9f5792f714564e99b4fc289f7ea10622",
+    "cue": "f28df96969385837174f1adf2a13ed7229bb63ff75a0a355ac0d18887deb6292",
+    "voice": "58fe54ea0058deb450a56cb3980d15f67ab282e9bfd9cd306d412848c64c1d81",
+    "voice_decisions": "7fab13852d9587cbe0cae269d2cb932a11be5cc684c7a123d0bad77c513cc578"
+  },
+  "R1175N": {
+    "baseline_decisions": "f2d2e66e04cfb5bf848076729f7a390762ea268f6090ec16c18d7a7def632aaf",
+    "cue": "70c9ea003c63457e1d59077c416dd5ac2b5ec3cfe2ed9c2d82c6b8c10c45dc7f",
+    "voice": "36f8310a324f5dd60b9c490a31fe49a911a1ab41832c56f9cfa20fc1f32c5bf5",
+    "voice_decisions": "9981f1b0038c3748c4b3536c25f6ac36dfa617ca7a937b831fbeb37c6ef5bfb4"
+  },
+  "R1185N": {
+    "baseline_decisions": "055069deaa4f65ddbd720d0e77865b0c6a4f914662f619baf0aaad005a3e13bb",
+    "cue": "099a080ffbed71f43205f3f07b4be63c585081c485484d524695806ece86ef2c",
+    "voice": "4793d7849a0c5e0d550f13e35dc72e4ec58c87353a785f9400019fa81b502a66",
+    "voice_decisions": "7f6c0aae164a152fe9e8b25ebb99350f8895f2ec0b8fc74a3ceee65832e8dfc8"
+  },
+  "R1196N": {
+    "baseline_decisions": "bba9be059f9c3239444ff6db63c56c06c9fba5e81cecded2fe8cbceffdea1b8d",
+    "cue": "412465bc89f827560e107b9803c6251070361dcc14bc2f5b4eea2a40980a2784",
+    "voice": "3bb159ea5e5f025dcd7dd652eba4de42deebfc5bf31e1e4facccef09a732f7a7",
+    "voice_decisions": "a1c378e8fd13b08b0b1c61ce2c9afe515eabf55c557aada04ec02d2d4d54cbc6"
+  },
+  "R1212P": {
+    "baseline_decisions": "cc0a5dbf004c48a883623b03b60decd03803bfddd4e6155d0fa1856f4b978b56",
+    "cue": "c850d95fe1f052fdfc46fc3d656bd4c4eac3dae51e1134e927a061f5e8b4705f",
+    "voice": "5122d6691f13898b6f304030cc286a3aba18c79969e0f3e188bc7b3f020ec935",
+    "voice_decisions": "1247860d622b6e3a7f1827f19ee984e7c69b893961e923bca24dc2d2e3d393cd"
+  },
+  "R1232N": {
+    "baseline_decisions": "596bcdf79ea52e54bff93d8d0336c967ec92a6c5e3f92781299fc5b8826211d2",
+    "cue": "8060990b5216c1be3476415d473575160b0743aeaa690a7ed36bd232b11cbd64",
+    "voice": "8aebed57eaa716e9422add1ae3e96b0886cf156e0708fd59c49c2a3f74d932f9",
+    "voice_decisions": "d4529eeeac745dcef7f002bcbfac4ff344084370f6e454bd235cdf533326b00f"
+  },
+  "R1250N": {
+    "baseline_decisions": "4bd6828b9245fad3cb4994c65827a6fbd46856a66af0ff12b4e5ce09b563dd69",
+    "cue": "f7229f6a5f02bd027fbad3ac36122df75caae70861bc9ad562b787ac33b553bf",
+    "voice": "85f97508dfaff206d573b69a8f5c2e55affb733598e854cc4dc2ebfea1f91126",
+    "voice_decisions": "8fee9d6b7b5c19ffd14dc24ff435ec636039816d0ace90914914efc1cf455672"
+  },
+  "R1263C": {
+    "baseline_decisions": "1bbae48629ce83f520cb1aeeb6fc1cc6383893107a56905f1ebc33106bf5bc9b",
+    "cue": "bbeeda699ca52685a20998253c79e2d67700a2129e1a0486a9dc7d05099f2064",
+    "voice": "732222a5ea79ba89a089516921b03230f86b37cee502261d43e91fb7bd8c4f54",
+    "voice_decisions": "d38124702e016f26501b82b97378295352b79e87e06fa64f0e4c5b4038e0f12f"
+  },
+  "R1276D": {
+    "baseline_decisions": "c040b82292ff7a999ca88d57eb113c5ae1485eb38d7c39e6ab28a1a37fa6a215",
+    "cue": "c68c1fb5951ef645928f5cdcdc5297fcf7c6a46fc23e0fe549772ffb2ed0830c",
+    "voice": "5bbe741ce621124e04125f24b2a33d3787ed53790e0162c58a7a55ce6de64596",
+    "voice_decisions": "493816731d4ad4772a07fc8a1ddfab5f97df30bae0538eccf7c0488431470b1d"
+  },
+  "R1278E": {
+    "baseline_decisions": "0e8e899aa5608daf4bdd815559a229b7d485343ac3d37a2e200bedecabeaba12",
+    "cue": "5c951f9fe32ef2c9709617896a8bbb99666f3811c31d0d2a594c9c32e55b8d93",
+    "voice": "4f908ccef3f7678d16d19beaa83c5fc3fcc21abf0540c1f5e33bcb9e3e991ff7",
+    "voice_decisions": "5154211974c837d3f68d3c3f6e76d170518d7b80832bd37a3036e5b75b24a4fe"
+  },
+  "R1283T": {
+    "baseline_decisions": "bde1ffdff47e81b8287bf2f08bdffb37f201ca254c3601f1fb7a02e1d533165a",
+    "cue": "a0965d0b2c9b63f6e952846cae31939b51d9674ddcac5cb898be5f45e748529f",
+    "voice": "a9d92a74f36061c3280e312eb28c8b2e58e0eb5b321d45c3fe0dd6cf38092d47",
+    "voice_decisions": "6e94daa3ae705b7338ba8bdf14b1cc6c283cd2b1bcbcbd816d22571305355d5f"
+  },
+  "R1284N": {
+    "baseline_decisions": "d5ea6ae2148d2b9dfb0ac538d09a2254be6d7e5fe3fb77acfd8e3cbc13fdba30",
+    "cue": "d1caa99627783132efc83809756e73613b87d492f29a315e69e28cc4f66e4742",
+    "voice": "96beba0ce882914a899e1788f2feec39a6051ad869d2c07943c2283ceac97200",
+    "voice_decisions": "e0c5e75f2a5c9fb13a03836e4d988cba396150964eca0ac94fe966513b3ea306"
+  },
+  "R1297T": {
+    "baseline_decisions": "cccd96ab21e2217c49306478a1f361d3f04e84d9724657a79c4ae2ed55d95e6d",
+    "cue": "038f3363e11aeffcd4a7ff8bed95c480cae8f079ae175a140bf30ab0cbd0604a",
+    "voice": "eb3ce92a94d2a0a0d4e914fed3f403cfbf48ca6c191e18547ce2ff0f3c30ed7e",
+    "voice_decisions": "b9208672191bf7846696e2199dd290410e87156e73534192f09e15a5913d8a95"
+  },
+  "R1312N": {
+    "baseline_decisions": "82a8f126ad31eb087c305225ed77f3a771bbd5222748311da18d845f83295c0b",
+    "cue": "de326acabe4c08c9996546f9bba4de86912cabc2f2044505ced3a5c6c3ffd17f",
+    "voice": "1391118f13aeb8a214c4673a3a716c27352d46f5cb712c56c17104d03743ac2e",
+    "voice_decisions": "d1c0e78b69bfb416941409fd7f1c52f468f3b6e5d9739cc59e1473e0d198c5ef"
+  },
+  "R1333N": {
+    "baseline_decisions": "f4fba47ed2751c1e5bcb09dc72174f5bc09c614f87c6d6c87b45206e8a293e16",
+    "cue": "eccd906d3eb8acdf9419850e2571fafae6ce67c9acc095cfcfb81fc38c820d91",
+    "voice": "ead6e5fc47f3526406cf2ace9b4d41a5d2f689f3803d2c848939350f03f1b56b",
+    "voice_decisions": "eb58cdd1d3f0cf0cbffdc053cc6e86f3a14cdc8325fc2b5dca691fe5f0dbdc28"
+  },
+  "R1353N": {
+    "baseline_decisions": "fd516151ae09736077e08bf5e6ae49c5a123d5d0ab7f67ff776d60b89c3a3929",
+    "cue": "4cc2642500d9e10525b6eb33797c3eb9aeec440677f68b2768108c32fd36c575",
+    "voice": "fe3c0c1a0dae8dd0c58d9a4af9473547849c1acf7e6065993649082150939441",
+    "voice_decisions": "aea8dbf4a7e3c26beffb4086ab01d683cd5a31d5ef43b547bb0d0d8b632cbb37"
+  },
+  "R1392N": {
+    "baseline_decisions": "cfe3a8478ec42d67e84ac9df3bb2167e67512d4fe356f39ff14c04ed0e5e103f",
+    "cue": "38a45c564abc38607a8b491baaca09fa3271546866476e87484109cf7a7b457c",
+    "voice": "00ece434b42667584ba546c3b4882a93b132a6536c183bfd951fd10b367fb3be",
+    "voice_decisions": "496575f2a034cd41bc2e83d22cee2cb14ed867b932f737c9f4537c0cd39442b1"
+  }
+}

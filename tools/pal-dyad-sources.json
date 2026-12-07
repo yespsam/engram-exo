@@ -1,0 +1,614 @@
+{
+  "sub-R1001P_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "6aab9ceeb1905c9661aea259ac78e4fd742ff3c4260a4dceea365d39dcd4f8e6",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1001P/ses-1/ieeg/sub-R1001P_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1001P_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "1c72b99f65c856ecd62b6d8dc95362f98df9d66cd73951ae1097f250c35b03d8",
+    "bytes": 209798570,
+    "sha256": "1c72b99f65c856ecd62b6d8dc95362f98df9d66cd73951ae1097f250c35b03d8",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1001P/ses-1/ieeg/sub-R1001P_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1001P_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "e0144870e589a7d2b86fccba454e33ef7efbe1a465024752c89d3bc4ba3281eb",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1001P/ses-1/ieeg/sub-R1001P_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1001P_ses-1_task-PAL1_events.tsv": {
+    "sha256": "caf0e6d45472c293edb154e5ce2f4e468568e0913f3855206b5b0dc495e6a392",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1001P/ses-1/ieeg/sub-R1001P_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1002P_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "9c6e0055471e6350995183e8177de269d7fd39334b7fceda8e437dc0b2efd8c4",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1002P/ses-1/ieeg/sub-R1002P_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1002P_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "50b870a67375f2d0e19df3ff03d466543f5e12da1d632c13c5ed40ac60f837e3",
+    "bytes": 159538290,
+    "sha256": "50b870a67375f2d0e19df3ff03d466543f5e12da1d632c13c5ed40ac60f837e3",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1002P/ses-1/ieeg/sub-R1002P_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1002P_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "dda870ab48d50444ba054faf166ffd1c40399e844c7f83db4a6b814add68b453",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1002P/ses-1/ieeg/sub-R1002P_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1002P_ses-1_task-PAL1_events.tsv": {
+    "sha256": "75ff6f4795d1059c15a123c540f829f537091895a0f03cfa145ecc29908375ee",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1002P/ses-1/ieeg/sub-R1002P_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1003P_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "c7bccd1faf043b89be9da7e6cdc65e8aef8649f846eede874a959273952220c9",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1003P/ses-1/ieeg/sub-R1003P_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1003P_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "b01d6a21a8bf1039df2cdac1ff969e09441dd6d72f0a5f7cc7b0941eafe3f7e4",
+    "bytes": 341801126,
+    "sha256": "b01d6a21a8bf1039df2cdac1ff969e09441dd6d72f0a5f7cc7b0941eafe3f7e4",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1003P/ses-1/ieeg/sub-R1003P_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1003P_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "08e78bc6e84ef0859a28b90160274cc6834368c2f305bcfdcca893c5e445f9cf",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1003P/ses-1/ieeg/sub-R1003P_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1003P_ses-1_task-PAL1_events.tsv": {
+    "sha256": "9bfdcb174bd4d8838df151509ef22cfb60da7fde364ab8b320479989f691bfb0",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1003P/ses-1/ieeg/sub-R1003P_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1028M_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "e51a2fdb162a91d447c0dc3b797ccc9357ddc7976bb0579222a66fd5e321ae96",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1028M/ses-1/ieeg/sub-R1028M_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1028M_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "d6c873884b50ff173cadce62a4e7f9e7659863e9ea985a6bb37f8c5bc1ee2473",
+    "bytes": 242971010,
+    "sha256": "d6c873884b50ff173cadce62a4e7f9e7659863e9ea985a6bb37f8c5bc1ee2473",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1028M/ses-1/ieeg/sub-R1028M_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1028M_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "0dcfeff9343522edb21a9c27532e01ee6fc1b3f3f6a52f4c09af3db70ad4f759",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1028M/ses-1/ieeg/sub-R1028M_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1028M_ses-1_task-PAL1_events.tsv": {
+    "sha256": "644db95abbd8bdd41e6ac86093bbba1e198ee1c338c2393a86ae1b57d7f35973",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1028M/ses-1/ieeg/sub-R1028M_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1065J_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "66403f269683f47d937e86fefb1979dcf6f0b2fe1d7683f00a439a09c45dff82",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1065J/ses-1/ieeg/sub-R1065J_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1065J_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "301c7f9b096039bb568077e8ed9352e24c8a0c9c3a9da9eda9accde28922dd38",
+    "bytes": 989930840,
+    "sha256": "301c7f9b096039bb568077e8ed9352e24c8a0c9c3a9da9eda9accde28922dd38",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1065J/ses-1/ieeg/sub-R1065J_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1065J_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "14eeec76d4b2995925b4853c9ba2f3e66a17ca27460471004d8f85d7c381f212",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1065J/ses-1/ieeg/sub-R1065J_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1065J_ses-1_task-PAL1_events.tsv": {
+    "sha256": "e3d7cef0ebb0f18975557c2893091d38cbe9d3beeae760b5aa1866eb31f52fbf",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1065J/ses-1/ieeg/sub-R1065J_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1082N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "ed9c330742cbbd27b16e2a7d331314b3aaa64a9ffd8df07b6fc201a014fa95e4",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1082N/ses-1/ieeg/sub-R1082N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1082N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "46133865f8af48759d9b946ee8882edc9085ffdbc9c6761c623f2fd2b4746bb4",
+    "bytes": 1183230206,
+    "sha256": "46133865f8af48759d9b946ee8882edc9085ffdbc9c6761c623f2fd2b4746bb4",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1082N/ses-1/ieeg/sub-R1082N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1082N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "bf05cfbc6e9e680e4402da7a8ab2b0a45ddbc45e552329ba0fbce32b7e7f523e",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1082N/ses-1/ieeg/sub-R1082N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1082N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "f2d40b686e77dbf6b506c591bbc203ed7095a3ab9c0105b43941b119c6aee36e",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1082N/ses-1/ieeg/sub-R1082N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1087N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "9aabc621f38fd30c18806c54acdc56458b712c2c4f734eb67db86c62a116b48d",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1087N/ses-1/ieeg/sub-R1087N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1087N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "448ad48c1a418a687a47449cc448a43d9086157243726b79ef8616234ddc5dcb",
+    "bytes": 733004644,
+    "sha256": "448ad48c1a418a687a47449cc448a43d9086157243726b79ef8616234ddc5dcb",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1087N/ses-1/ieeg/sub-R1087N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1087N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "f4255382b75c24d46fa910253ef635e21d1f16ef4f99e364dfc047a0c60760c4",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1087N/ses-1/ieeg/sub-R1087N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1087N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "49c80be5175851ce5b5aaad11956c3b1a86845040066c4051397a1a08278e97f",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1087N/ses-1/ieeg/sub-R1087N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1091N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "8739119efe1377497973a4ad6e320aa08ff634182a712c3ba53b0f55731f5a82",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1091N/ses-1/ieeg/sub-R1091N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1091N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "8dcd22640f6ae85cfbd03c6afe4c5eb570d9c60e1965d44b0da0c8ba0629a642",
+    "bytes": 904256984,
+    "sha256": "8dcd22640f6ae85cfbd03c6afe4c5eb570d9c60e1965d44b0da0c8ba0629a642",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1091N/ses-1/ieeg/sub-R1091N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1091N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "18a50a1d9e6bc1175221695e14824651ffd5a2b3d9a7c5a6e3bc72921a0ec83a",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1091N/ses-1/ieeg/sub-R1091N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1091N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "71572ff58ef5c37c0b92ac6bd115ad3589e44a9fc3444bf1de66e2d3e398d188",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1091N/ses-1/ieeg/sub-R1091N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1095N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "c057d47b53faeb1c2f6a9b71303c9a11a600522501a548a826e2a41502ac7805",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1095N/ses-1/ieeg/sub-R1095N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1095N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "3d17c3989f6072672912939c67b512a4060393a2cd3e1c1f1a963dbe1758d107",
+    "bytes": 1541648704,
+    "sha256": "3d17c3989f6072672912939c67b512a4060393a2cd3e1c1f1a963dbe1758d107",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1095N/ses-1/ieeg/sub-R1095N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1095N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "a5c9ac0d29c88872ebefafab370746c302aa53d5080ad54062d1089a1613650b",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1095N/ses-1/ieeg/sub-R1095N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1095N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "955face40997ada1dcd1f5ed76bb15cf75b4f8d897d9da54187ca4538329464c",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1095N/ses-1/ieeg/sub-R1095N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1097N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "d75369de9ee00801daa54a7fe133db154ef01d84bc9d8163729af529909387ec",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1097N/ses-1/ieeg/sub-R1097N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1097N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "845e630a808b1436b28bdf2dd20865a1fba6ea9669fc698fcfe767250a1d309e",
+    "bytes": 822461302,
+    "sha256": "845e630a808b1436b28bdf2dd20865a1fba6ea9669fc698fcfe767250a1d309e",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1097N/ses-1/ieeg/sub-R1097N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1097N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "6bc64f2da0ef6587af96b919c3db35d98089b83de65e44166547fa33f4ad5cae",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1097N/ses-1/ieeg/sub-R1097N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1097N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "1fe35cbe23dc8177c5bb83935e5d668be806f802d52f88d300846bf1677257e6",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1097N/ses-1/ieeg/sub-R1097N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1100D_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "0f81957997f656ca55806dced0edad3f4c572bf72ec7877e75b3e00b0babbf74",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1100D/ses-1/ieeg/sub-R1100D_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1100D_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "4b9a59e2ec71e97094d1f02481674dcd5292f9136e22c68f3e564eb39b1045b3",
+    "bytes": 1524559688,
+    "sha256": "4b9a59e2ec71e97094d1f02481674dcd5292f9136e22c68f3e564eb39b1045b3",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1100D/ses-1/ieeg/sub-R1100D_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1100D_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "b3724a4502bda33f3d78cc259d4830906a4803a31a0466b00b4e8abe0456d20c",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1100D/ses-1/ieeg/sub-R1100D_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1100D_ses-1_task-PAL1_events.tsv": {
+    "sha256": "972d6e0532cbf4e11a533587114e338caa6ee13b2143d668f4aaeea7c2807a46",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1100D/ses-1/ieeg/sub-R1100D_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1109N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "f41ff71f77c3322c059a63852c3d3889acc78e7e92f37c23c9e0cbc0fabdbe67",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1109N/ses-1/ieeg/sub-R1109N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1109N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "c04df1770b06f6e12eb5349b0a9462b60bf37976172d82fd31c9c415447db9c6",
+    "bytes": 589560740,
+    "sha256": "c04df1770b06f6e12eb5349b0a9462b60bf37976172d82fd31c9c415447db9c6",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1109N/ses-1/ieeg/sub-R1109N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1109N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "81ea83ce67fe9a2d10cf786202f135f1afaa135028136831f0b1c926d29ebe9d",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1109N/ses-1/ieeg/sub-R1109N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1109N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "044e156820b51efbacb773cacc850bcf9e331513947b1935f4c042663a31fe2c",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1109N/ses-1/ieeg/sub-R1109N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1111M_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "bb927b2434ca8185c3bf48d5abc2d8dd1dffc835a686a50dfd3a1b5b91270d31",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1111M/ses-1/ieeg/sub-R1111M_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1111M_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "dab85f47ed20b25e0df6c992501ef99facccaa714589f58b1990d9323b5cde5d",
+    "bytes": 341673602,
+    "sha256": "dab85f47ed20b25e0df6c992501ef99facccaa714589f58b1990d9323b5cde5d",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1111M/ses-1/ieeg/sub-R1111M_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1111M_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "a74efe21b34407b47358001b2d31b001d51f9d3d3c1906e540d27be4a73644a8",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1111M/ses-1/ieeg/sub-R1111M_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1111M_ses-1_task-PAL1_events.tsv": {
+    "sha256": "75c7402c7abecb8d1bc40be04c2d45bca339046d822e58d3cd84eda4fb5256eb",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1111M/ses-1/ieeg/sub-R1111M_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1112M_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "92662ee275153baf373706f9de542549e3d3b9807e6c05ff224afdfc69764d24",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1112M/ses-1/ieeg/sub-R1112M_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1112M_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "3c345ade2d5f4f0cb871547e5836c56f7452c7bd3736ecca09514fc87ab597c2",
+    "bytes": 251336234,
+    "sha256": "3c345ade2d5f4f0cb871547e5836c56f7452c7bd3736ecca09514fc87ab597c2",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1112M/ses-1/ieeg/sub-R1112M_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1112M_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "1a43a0c7b1bf065415d97ed74409f583c79cd3380f71382a793a803f8cb34e48",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1112M/ses-1/ieeg/sub-R1112M_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1112M_ses-1_task-PAL1_events.tsv": {
+    "sha256": "dc0529f3c03c2e0b248c8d09b3ccd6615a45a0dbd86cab5c0396ecebfc7c71b8",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1112M/ses-1/ieeg/sub-R1112M_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1118N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "91e8d34fe055a0d3dd753428cd33ebfd9ca4766dc0bb56c324f65c50d5f4b4db",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1118N/ses-1/ieeg/sub-R1118N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1118N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "b0b4e333586cafed3bf36e1e0606a107ba6fba9b88f83bebd3d5ff340ae0c29b",
+    "bytes": 993204470,
+    "sha256": "b0b4e333586cafed3bf36e1e0606a107ba6fba9b88f83bebd3d5ff340ae0c29b",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1118N/ses-1/ieeg/sub-R1118N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1118N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "bae5d02282100e8c92f83b1f109e1f4c238307f62ea6cf2358109ecbb58fe0b6",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1118N/ses-1/ieeg/sub-R1118N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1118N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "2f37dacb2c82166b47eb81865e768157fc2ea19293c40d00df07b2150f3e115e",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1118N/ses-1/ieeg/sub-R1118N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1136N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "0aa05110d3c963b01044109469b524068c849abcb06f9cd5d1a11cdc2a4e1870",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1136N/ses-1/ieeg/sub-R1136N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1136N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "fc93b4c67530b72b718d75482528a7369bb64c5b2d9d7c5aa7ec3cf89c54b53a",
+    "bytes": 563950182,
+    "sha256": "fc93b4c67530b72b718d75482528a7369bb64c5b2d9d7c5aa7ec3cf89c54b53a",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1136N/ses-1/ieeg/sub-R1136N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1136N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "7b652a8141f52b5a4b9561cd48097949239a40d1204dde1417e0ddceb83c001f",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1136N/ses-1/ieeg/sub-R1136N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1136N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "66044964eee6cef3da1687759cd48daf3c8f713103fbea635b728d5fe7aad6fa",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1136N/ses-1/ieeg/sub-R1136N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1149N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "4d358443f460e8bc094cde1ed5fb52a5192d7e99297ad29a98b5550ec9f08a2b",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1149N/ses-1/ieeg/sub-R1149N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1149N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "e46e112f3cd3d155f26b81fbee0a6bdf5400d94d558d8486fbcac6688b3324cf",
+    "bytes": 683200096,
+    "sha256": "e46e112f3cd3d155f26b81fbee0a6bdf5400d94d558d8486fbcac6688b3324cf",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1149N/ses-1/ieeg/sub-R1149N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1149N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "3ce04f31e55c83154899fec09ef02fe5cd1f46273071d2e1b7a14ddfc3d35c01",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1149N/ses-1/ieeg/sub-R1149N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1149N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "88ddc2086031c62033df7cfc792489c32d82f5e30ec077f3623a2c700ba5f02b",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1149N/ses-1/ieeg/sub-R1149N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1162N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "73f8379379fda0a9b7af85bd6746e84b7e2ba01ab836aabe51f29a2c100ae49a",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1162N/ses-1/ieeg/sub-R1162N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1162N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "fa88360fc2fc15322d8789a510d66c0168092a6d807242066c28635483b48e33",
+    "bytes": 610290772,
+    "sha256": "fa88360fc2fc15322d8789a510d66c0168092a6d807242066c28635483b48e33",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1162N/ses-1/ieeg/sub-R1162N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1162N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "7f6a0391baf1d4c04ff7573b578eacacf0b2cb8a503827d6f35f5ac018aa45e3",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1162N/ses-1/ieeg/sub-R1162N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1162N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "0953e8cb39e2e27095499537165cc005c680af39db652b1d6985a1a8822fc370",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1162N/ses-1/ieeg/sub-R1162N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1175N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "77e8c7fc693715b981f497edb77ede293129694c548b25f3a52ebff0d76856e9",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1175N/ses-1/ieeg/sub-R1175N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1175N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "29a3ad4b381bebb681bec6b5df37e44c6a73c60be3a6893187a901f3d0b73384",
+    "bytes": 653182008,
+    "sha256": "29a3ad4b381bebb681bec6b5df37e44c6a73c60be3a6893187a901f3d0b73384",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1175N/ses-1/ieeg/sub-R1175N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1175N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "7b0dec45245c5b45a1a9deb06bc8e6742ea9eb324efc099aa546401a95c88a91",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1175N/ses-1/ieeg/sub-R1175N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1175N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "4d419ea53b8e488b26fc8b8369ddaf3a9567d9a5d5f2e08d709721050e7bc0bb",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1175N/ses-1/ieeg/sub-R1175N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1185N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "cbe2ebb5cc5ead7db24ff373b947d0a8b225856aea24e6e7d71ece1c7d2a8f2a",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1185N/ses-1/ieeg/sub-R1185N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1185N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "bacc9639fcba63f0a1f4560519e4f0861878cd1b77f71642f0658eca2e59ca3f",
+    "bytes": 1535623870,
+    "sha256": "bacc9639fcba63f0a1f4560519e4f0861878cd1b77f71642f0658eca2e59ca3f",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1185N/ses-1/ieeg/sub-R1185N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1185N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "64d325ac44c2c39d8c3e7507608b8618f3af935a2b477bc2d10a44eb4cbc720c",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1185N/ses-1/ieeg/sub-R1185N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1185N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "82ee9711d3413d246f1429846556931681bb941654ae4cccc7a5e2a126ca5fc7",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1185N/ses-1/ieeg/sub-R1185N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1196N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "f9e6c4ef305ead5f17b3251f8b225b499d5b69b44f52d8646e1538f3c3cebb41",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1196N/ses-1/ieeg/sub-R1196N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1196N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "58233369bf800c38cc929959760afa173069d4fe86b23530540d98ecd912f274",
+    "bytes": 768937552,
+    "sha256": "58233369bf800c38cc929959760afa173069d4fe86b23530540d98ecd912f274",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1196N/ses-1/ieeg/sub-R1196N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1196N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "dd9857d41c2e53ecdf38eb0ff79750f20a6cc7560b27164fa94fa5d5ee419422",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1196N/ses-1/ieeg/sub-R1196N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1196N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "2b45f971c83d12ec5c7e9c98992271ef2b7c60a0625553b4da04db08d3490feb",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1196N/ses-1/ieeg/sub-R1196N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1212P_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "938c076a300228ffb83bbbcc9602ed8c1818e80fe42895cb45131b74fc4f1231",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1212P/ses-1/ieeg/sub-R1212P_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1212P_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "1878416ffffb3d50bdcf75db8d3e9e2625098e3a963fe830bc7cafe2027a99bb",
+    "bytes": 925021024,
+    "sha256": "1878416ffffb3d50bdcf75db8d3e9e2625098e3a963fe830bc7cafe2027a99bb",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1212P/ses-1/ieeg/sub-R1212P_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1212P_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "8fd5e882c8ac33515184d2d4537c0db017a72943df0d49b7f9b1c65eb52f8c8c",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1212P/ses-1/ieeg/sub-R1212P_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1212P_ses-1_task-PAL1_events.tsv": {
+    "sha256": "193ad9b3c156ca4127dfd8a60d57898d456785d46d48d29319ae8fa5f9c6b0e6",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1212P/ses-1/ieeg/sub-R1212P_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1232N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "1d44a23652127395cbf51faa6db247ae7117002ac55d2188031e884f454ff4a8",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1232N/ses-1/ieeg/sub-R1232N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1232N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "38e69c8269881b11d98161668b08a9c1935a8918cf625f259d5b07e13aad0139",
+    "bytes": 582956456,
+    "sha256": "38e69c8269881b11d98161668b08a9c1935a8918cf625f259d5b07e13aad0139",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1232N/ses-1/ieeg/sub-R1232N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1232N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "7f1985924198a2284ff5972de26dd31c45b85bcf1234f191e6383b58fa8e16c1",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1232N/ses-1/ieeg/sub-R1232N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1232N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "f995fa1f8785268bbe58d6cec832abebad3f418487081d79d45017168f991d9b",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1232N/ses-1/ieeg/sub-R1232N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1250N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "838ff897663c534d87a26e15efa6483dd20803dd00bad66d95336c985c7358fa",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1250N/ses-1/ieeg/sub-R1250N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1250N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "6df3e9c4be71d139fc310b0329e0e7cbf3651e5237401982fe08caf3ae590902",
+    "bytes": 1549627000,
+    "sha256": "6df3e9c4be71d139fc310b0329e0e7cbf3651e5237401982fe08caf3ae590902",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1250N/ses-1/ieeg/sub-R1250N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1250N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "f27cd6b5d2fcb4322d19c13a6e49adaa9af355e1933c4cdd493b241d956b5087",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1250N/ses-1/ieeg/sub-R1250N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1250N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "fc45b0b74f151ca79e03390fbaee0a58484ae61ede1c5a67e5be3583a264d066",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1250N/ses-1/ieeg/sub-R1250N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1263C_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "44ecaa18c5b9d1edf57f46d03cbb96e635c133ae3f58a9009a712d193d59db31",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1263C/ses-1/ieeg/sub-R1263C_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1263C_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "d645ca25c671332ad5ba45ca010ca56cff564230a8ab75abddd55e581b1c5166",
+    "bytes": 191103202,
+    "sha256": "d645ca25c671332ad5ba45ca010ca56cff564230a8ab75abddd55e581b1c5166",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1263C/ses-1/ieeg/sub-R1263C_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1263C_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "16abe13efa6995bef522bcafd0408ce2f8600692218623593bbaaa94afe70074",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1263C/ses-1/ieeg/sub-R1263C_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1263C_ses-1_task-PAL1_events.tsv": {
+    "sha256": "179e586d97e994d6f47639b856c7b46ccab3e50b2c320cdd48875e0c83061e9f",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1263C/ses-1/ieeg/sub-R1263C_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1276D_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "f445daf2bb30ab927489c8b00d8c0131fbef93a2f2b1a0ca350baffb9d1f41ac",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1276D/ses-1/ieeg/sub-R1276D_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1276D_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "36412819cd6e364c1c7083c80e064faa25fd9d45e69cddc4e531d242b8d25780",
+    "bytes": 464241032,
+    "sha256": "36412819cd6e364c1c7083c80e064faa25fd9d45e69cddc4e531d242b8d25780",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1276D/ses-1/ieeg/sub-R1276D_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1276D_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "e8b61b2c0e88a591b1934b1f25fa9232b25bd646d52ec5bcbfc28d4e50a55c7b",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1276D/ses-1/ieeg/sub-R1276D_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1276D_ses-1_task-PAL1_events.tsv": {
+    "sha256": "c6e22b22e64061f639de6632062b3fce2d2107a53fb8848a01a58badadad6b73",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1276D/ses-1/ieeg/sub-R1276D_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1278E_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "c43237e05acefa3918257f147a09f233cec582efa926b9bacf22dea398c076bd",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1278E/ses-1/ieeg/sub-R1278E_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1278E_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "7305f0a320ff1d9dbf1250592c5443218d5b9e1758df33f60e0696e4fa9954d6",
+    "bytes": 711142906,
+    "sha256": "7305f0a320ff1d9dbf1250592c5443218d5b9e1758df33f60e0696e4fa9954d6",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1278E/ses-1/ieeg/sub-R1278E_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1278E_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "a68e8bf48584ed84647da3ff2a9d0597630508a05411f3bf05d0df2b6b28c0c6",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1278E/ses-1/ieeg/sub-R1278E_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1278E_ses-1_task-PAL1_events.tsv": {
+    "sha256": "4acd99b7a8b9c12e6d0d3b45a627d67ab05518553c8c96968c6b9b318f1026f7",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1278E/ses-1/ieeg/sub-R1278E_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1283T_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "6c2fdc71d13183c6f5413f7b2a79210ed5be4cb9521465a019da34165d8b9a38",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1283T/ses-1/ieeg/sub-R1283T_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1283T_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "138706af5548eb74f705c2d1f30a1e00542d2b70eba47d4c47fea45fc2b525fd",
+    "bytes": 386624846,
+    "sha256": "138706af5548eb74f705c2d1f30a1e00542d2b70eba47d4c47fea45fc2b525fd",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1283T/ses-1/ieeg/sub-R1283T_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1283T_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "3928376884632b5be37b709af5a3b6f8a88ad2f2e79cb0ee5fbfce4dcc09b383",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1283T/ses-1/ieeg/sub-R1283T_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1283T_ses-1_task-PAL1_events.tsv": {
+    "sha256": "a234b0a9f304e1392e7c98663d7288d4be0088b37e0ac6fa5b6bf6065e3967e2",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1283T/ses-1/ieeg/sub-R1283T_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1284N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "8ad518b165c5f2855a34e68237f50652104cfb3c27c5d2d2823cef3cc4d6ad13",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1284N/ses-1/ieeg/sub-R1284N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1284N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "dedb41ca81a16f5418cb929e72d17caaaa12c366e36b8d549181d16240acee82",
+    "bytes": 733041398,
+    "sha256": "dedb41ca81a16f5418cb929e72d17caaaa12c366e36b8d549181d16240acee82",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1284N/ses-1/ieeg/sub-R1284N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1284N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "835fcb331a95d89a23b6cd98fe21adf42ec82b5d00451e85873a6d142365fc8a",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1284N/ses-1/ieeg/sub-R1284N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1284N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "5c8c49b92ff470de9829a768ea09757fc1d4b007b65899562289824bb3516ab4",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1284N/ses-1/ieeg/sub-R1284N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1297T_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "81f9d3fc38642d492a816f52f9bb935f6da2f593ae232774d068cea52c2053ec",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1297T/ses-1/ieeg/sub-R1297T_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1297T_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "245b05482be16b0439c22761118d60004701bcf4b3b6b4dd37d5a6f015d532af",
+    "bytes": 658169532,
+    "sha256": "245b05482be16b0439c22761118d60004701bcf4b3b6b4dd37d5a6f015d532af",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1297T/ses-1/ieeg/sub-R1297T_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1297T_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "accbdfae1766b38bad114ba88e213a603b05c67683939b64c1b25192c71f058e",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1297T/ses-1/ieeg/sub-R1297T_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1297T_ses-1_task-PAL1_events.tsv": {
+    "sha256": "1db1fa973bafdbff7a0f181f0d75b7563463d28314ba2c3d77ff47fb647fe781",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1297T/ses-1/ieeg/sub-R1297T_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1312N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "6f26ff533c828dd2134f8ba213f8cddca5131b90f8e18d9a5319738c1f4c463d",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1312N/ses-1/ieeg/sub-R1312N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1312N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "bdfbc976e71bb3669e63c11a291c80922273c3fe255f09ace58e37a125248df4",
+    "bytes": 773872942,
+    "sha256": "bdfbc976e71bb3669e63c11a291c80922273c3fe255f09ace58e37a125248df4",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1312N/ses-1/ieeg/sub-R1312N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1312N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "1abf7f473eede82b99dece2ff7984d9b7a79d597c380d4d5bf3317f3bcf7b7a8",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1312N/ses-1/ieeg/sub-R1312N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1312N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "909d597607fdb1498c8044bebea8cd5da50cd2595affedb566dccc55cfdb5b7d",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1312N/ses-1/ieeg/sub-R1312N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1333N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "ae1ef5259e9ed2ae5e5c1f0fb5f6837bae0dae7a76eb7e66373b66c0b347633e",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1333N/ses-1/ieeg/sub-R1333N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1333N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "50e87e073fe888e8df3263e0e42da8cd14edcc0ea80a4df2a9bca72aeddc8bac",
+    "bytes": 532285932,
+    "sha256": "50e87e073fe888e8df3263e0e42da8cd14edcc0ea80a4df2a9bca72aeddc8bac",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1333N/ses-1/ieeg/sub-R1333N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1333N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "7822944f0529457adedb5da76aac6776c424c1970f7ddefc8f7ffaad3952e9dc",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1333N/ses-1/ieeg/sub-R1333N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1333N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "b9931f4a854db63db3a3ffc6d888e2192ad328038f0ba41a9c2b07f8bd0bb48d",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1333N/ses-1/ieeg/sub-R1333N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1353N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "16f931e08b96483dd9a4f6fec1ed03d98dd84d0a28a4f7232c68abddefea5a48",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1353N/ses-1/ieeg/sub-R1353N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1353N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "f667f900d357ec1354bfe4038498514ac4f2c2b8d2fe24c5abd18a76f1e37fbe",
+    "bytes": 909201664,
+    "sha256": "f667f900d357ec1354bfe4038498514ac4f2c2b8d2fe24c5abd18a76f1e37fbe",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1353N/ses-1/ieeg/sub-R1353N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1353N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "ce25cfd4477c4360b5b041c881e0ca84794ed47bfcd70f982d786f9faca56573",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1353N/ses-1/ieeg/sub-R1353N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1353N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "454727276aea2b63a5d2f9c1b31ea009b57fdaab7dcec6277f2101b775dc0bfb",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1353N/ses-1/ieeg/sub-R1353N_ses-1_task-PAL1_events.tsv"
+  },
+  "sub-R1392N_ses-1_task-PAL1_acq-bipolar_channels.tsv": {
+    "sha256": "5ac928002274893ae17697a636132ad17a0e0765a795e6a3f4d572ed6684d740",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1392N/ses-1/ieeg/sub-R1392N_ses-1_task-PAL1_acq-bipolar_channels.tsv"
+  },
+  "sub-R1392N_ses-1_task-PAL1_acq-bipolar_ieeg.edf": {
+    "annex": "9ffb8e1bd110e37b72746f2e9be7816e0161607f30b38b9c6a7bcabb6ebf21af",
+    "bytes": 394021596,
+    "sha256": "9ffb8e1bd110e37b72746f2e9be7816e0161607f30b38b9c6a7bcabb6ebf21af",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds005059/sub-R1392N/ses-1/ieeg/sub-R1392N_ses-1_task-PAL1_acq-bipolar_ieeg.edf"
+  },
+  "sub-R1392N_ses-1_task-PAL1_acq-bipolar_ieeg.json": {
+    "sha256": "45d7f96223770197df8f7915ea6f73ef61034f91224fedde61f5b3ab832c249a",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1392N/ses-1/ieeg/sub-R1392N_ses-1_task-PAL1_acq-bipolar_ieeg.json"
+  },
+  "sub-R1392N_ses-1_task-PAL1_events.tsv": {
+    "sha256": "1850f3b52c12ac00fed89d8d19098d9791b60055609e042adba093eeef385030",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005059/1be0ba9c8907e6aa0ec5dedb337b9d19063d00e6/sub-R1392N/ses-1/ieeg/sub-R1392N_ses-1_task-PAL1_events.tsv"
+  }
+}
