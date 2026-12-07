@@ -1,0 +1,1180 @@
+{
+  "by_participant": {
+    "R1001P": [
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 2,
+        "query": 2,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 2,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 3,
+        "query": 3,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.3333333333333333,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.3333333333333333,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 6,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 24,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      }
+    ],
+    "R1002P": [
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 5,
+        "other_list": 0.6666666666666666,
+        "query": 1
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 9,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 10,
+        "query": 2,
+        "within_pair": 0.0
+      }
+    ],
+    "R1003P": [
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 3,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 6,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 10,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 15,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 15,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 16,
+        "other_list": 0.5,
+        "query": 1
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 19,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 21,
+        "other_list": 1.0,
+        "query": 3
+      }
+    ],
+    "R1028M": [
+      {
+        "chance": 0.1111111111111111,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 16,
+        "query": 1
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.5,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 16,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 23,
+        "other_list": 0.05555555555555555,
+        "query": 2
+      }
+    ],
+    "R1082N": [
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 11,
+        "query": 3,
+        "within_pair": 0.0
+      }
+    ],
+    "R1087N": [
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 1,
+        "other_list": 0.0,
+        "query": 4
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "other_list": 0.0,
+        "query": 3
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 7,
+        "other_list": 1.0,
+        "query": 5,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.5,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 9,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.25,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 12,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 13,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 13,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 15,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 16,
+        "query": 3
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 17,
+        "other_list": 0.5,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 18,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 18,
+        "other_list": 0.0,
+        "query": 4
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 21,
+        "other_list": 0.0,
+        "query": 2,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 21,
+        "other_list": 0.0,
+        "query": 5,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 22,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 24,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 1.0
+      }
+    ],
+    "R1091N": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 9,
+        "query": 5
+      }
+    ],
+    "R1095N": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 6,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 1.0
+      }
+    ],
+    "R1100D": [
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 7,
+        "query": 2
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 13,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 21,
+        "query": 3,
+        "within_pair": 0.0
+      }
+    ],
+    "R1109N": [
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 15,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      }
+    ],
+    "R1112M": [
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.3333333333333333,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 8,
+        "query": 4,
+        "within_pair": 1.0
+      }
+    ],
+    "R1118N": [
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 2,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 9,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 12,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 19,
+        "query": 4,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 22,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 23,
+        "other_list": 0.0,
+        "query": 2,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 23,
+        "query": 5,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 24,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      }
+    ],
+    "R1136N": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 7,
+        "other_list": 0.0,
+        "query": 3
+      }
+    ],
+    "R1149N": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 5,
+        "other_list": 0.0,
+        "query": 0
+      },
+      {
+        "chance": 0.125,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 6,
+        "other_list": 0.3333333333333333,
+        "query": 2,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 10,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 10,
+        "other_list": 0.0,
+        "query": 2,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 12,
+        "other_list": 0.5,
+        "query": 2,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 17,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 24,
+        "other_list": 0.0,
+        "query": 2,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 24,
+        "other_list": 0.0,
+        "query": 5
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 25,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      }
+    ],
+    "R1162N": [
+      {
+        "chance": 0.1,
+        "clock": 0.3333333333333333,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 2,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 3,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 7,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 14,
+        "other_list": 0.0,
+        "query": 5,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 22,
+        "other_list": 0.0,
+        "query": 4
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 23,
+        "other_list": 0.14285714285714285,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.5,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 24,
+        "other_list": 0.2222222222222222,
+        "query": 5
+      }
+    ],
+    "R1175N": [
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 9,
+        "query": 5,
+        "within_pair": 1.0
+      }
+    ],
+    "R1185N": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 5,
+        "other_list": 0.0,
+        "query": 0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 14,
+        "query": 1,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 14,
+        "query": 3,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 16,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 20,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 1.0
+      }
+    ],
+    "R1196N": [
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 13,
+        "other_list": 0.18181818181818182,
+        "query": 0,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 22,
+        "other_list": 0.09090909090909091,
+        "query": 0,
+        "within_pair": 0.0
+      }
+    ],
+    "R1212P": [
+      {
+        "chance": 0.2,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.2,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 5,
+        "query": 5,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.2,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 14,
+        "other_list": 0.0,
+        "query": 1
+      },
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 22,
+        "other_list": 0.5,
+        "query": 4,
+        "within_pair": 0.0
+      }
+    ],
+    "R1232N": [
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 1,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 1,
+        "other_list": 0.0,
+        "query": 5,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 11,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 13,
+        "other_list": 0.0,
+        "query": 2,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 14,
+        "other_list": 0.5,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.5,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 15,
+        "other_list": 0.0,
+        "query": 5,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 20,
+        "other_list": 0.08333333333333333,
+        "query": 0,
+        "within_pair": 0.0
+      }
+    ],
+    "R1250N": [
+      {
+        "chance": 0.125,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 4,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 11,
+        "query": 1,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 1.0,
+        "number": 11,
+        "other_list": 0.0,
+        "query": 2
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 21,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 0.0
+      }
+    ],
+    "R1263C": [
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 10,
+        "other_list": 0.25,
+        "query": 2
+      }
+    ],
+    "R1276D": [
+      {
+        "chance": 0.125,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 11,
+        "query": 0
+      }
+    ],
+    "R1278E": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 5,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 0.0
+      }
+    ],
+    "R1283T": [
+      {
+        "chance": 0.16666666666666666,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 6,
+        "other_list": 0.0,
+        "query": 3
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 8,
+        "other_list": 0.0,
+        "query": 5,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 16,
+        "other_list": 0.0,
+        "query": 4,
+        "within_pair": 0.0
+      }
+    ],
+    "R1284N": [
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 1,
+        "query": 5,
+        "within_pair": 0.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 2,
+        "other_list": 0.0,
+        "query": 1,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 6,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 7,
+        "other_list": 0.0,
+        "query": 0,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 13,
+        "other_list": 0.5,
+        "query": 0,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.14285714285714285,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 18,
+        "other_list": 0.0,
+        "query": 3,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1111111111111111,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 19,
+        "other_list": 0.25,
+        "query": 4,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 24,
+        "other_list": 0.25,
+        "query": 0,
+        "within_pair": 1.0
+      }
+    ],
+    "R1392N": [
+      {
+        "chance": 0.1,
+        "clock": 0.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 1,
+        "query": 0,
+        "within_pair": 1.0
+      },
+      {
+        "chance": 0.1,
+        "clock": 1.0,
+        "half": 0.5,
+        "neural": 0.0,
+        "number": 5,
+        "other_list": 0.0,
+        "query": 2,
+        "within_pair": 0.0
+      }
+    ]
+  },
+  "main": {
+    "chance": {
+      "balanced": 0.049103468547913,
+      "hits": 10.0,
+      "people": 27,
+      "person_words": 109,
+      "reference_balanced": 0.12836033075781753,
+      "reference_hits": 13.592857142857122,
+      "sign": {
+        "at_least": 134106187,
+        "p": 0.9991689547896385,
+        "permutations": 134217728
+      },
+      "trials": 111
+    },
+    "clock": {
+      "balanced": 0.049103468547913,
+      "hits": 10.0,
+      "people": 27,
+      "person_words": 109,
+      "reference_balanced": 0.1091361699000588,
+      "reference_hits": 14.583333333333334,
+      "sign": {
+        "at_least": 131596288,
+        "p": 0.98046875,
+        "permutations": 134217728
+      },
+      "trials": 111
+    },
+    "other_list": {
+      "balanced": 0.06689342403628118,
+      "hits": 9.0,
+      "people": 21,
+      "person_words": 86,
+      "reference_balanced": 0.07577598138822628,
+      "reference_hits": 7.526695526695526,
+      "sign": {
+        "at_least": 1243904,
+        "p": 0.5931396484375,
+        "permutations": 2097152
+      },
+      "trials": 86
+    }
+  },
+  "passed": false,
+  "within_pair": {
+    "balanced": 0.35332988267770876,
+    "hits": 33.0,
+    "people": 23,
+    "person_words": 87,
+    "reference_balanced": 0.5,
+    "reference_hits": 44.5,
+    "sign": {
+      "at_least": 8100808,
+      "p": 0.9656915664672852,
+      "permutations": 8388608
+    },
+    "trials": 89
+  }
+}

@@ -177,17 +177,26 @@ def clock_choices(item, prior):
     return (preferred if preferred.any() else leaders).astype(float)
 
 
-def evaluate_person(root, p, items, channels, prior):
+def aligned_banks(root, p, channels):
     old,new = [load_features(file_for(root,p,s),p,s,channels[s]) for s in (0,1)]
     use = (old["scale"]>1e-8) & (new["scale"]>1e-8)
     if use.sum()<2:
         raise ValueError(f"Insufficient nonconstant features: {p}")
+    return old,new,use
+
+
+def word_templates(item, first_index, study):
+    return np.stack([np.mean([study[first_index[n],i] for n,i in c.occurrences],axis=0)
+                     for c in item.candidates])
+
+
+def evaluate_person(root, p, items, channels, prior):
+    old,new,use = aligned_banks(root,p,channels)
     study = standardize(old,0,use)
     recall = standardize(new,1,use)
     results = []
     for t in items:
-        templates = np.stack([np.mean([study[old["index"][n],i] for n,i in c.occurrences],axis=0)
-                              for c in t.candidates])
+        templates = word_templates(t,old["index"],study)
         queries = [(new["index"][n],j) for n,j in [(t.number,t.query),*t.controls]]
         if not all(new["valid"][i,j] for i,j in queries):
             raise ValueError("Missing speech window")
@@ -228,10 +237,45 @@ def summarize(people, method, comparator):
                 sign=confirm.exact((observed[:,0]-observed[:,1]).tolist()))
 
 
-def evaluate(root):
+def presentation_check(root, tasks):
+    groups = {}
+    for p,(items,channels) in tasks.items():
+        if not items:
+            continue
+        old,new,use = aligned_banks(root,p,channels)
+        study = standardize(old,0,use)
+        shown = standardize(new,0,use)
+        recall = standardize(new,1,use)
+        rows = []
+        for t in items:
+            # Only the target among the retained candidates was on screen at encoding.
+            partner = partner_index(t)
+            candidates = [i for i in range(len(t.candidates)) if i != partner]
+            target = next(i for i,c in enumerate(t.candidates) if c.word == t.target)
+            truth = candidates.index(target)
+            if len(candidates)<2:
+                continue
+            n = new["index"][t.number]
+            if not new["valid"][n,t.query]:
+                raise ValueError("Missing speech window")
+            features = np.stack([shown[n,t.candidates[target].position],recall[n,t.query]])
+            templates = word_templates(t,old["index"],study)[candidates]
+            visible,voice = pal.common.correlations(features,templates)
+            rows.append((t.target,dict(visible=float(pal.first_credit(visible,truth)),
+                                       voice=float(pal.first_credit(voice,truth)),
+                                       chance=1/len(templates))))
+        groups[p] = rows
+    return dict(visible_vs_chance=summarize(groups,"visible","chance"),
+                speech_vs_chance=summarize(groups,"voice","chance"),
+                visible_vs_speech=summarize(groups,"visible","voice"))
+
+
+def evaluate(root, *, presentation=False):
     tasks, design = prepare(root)
     if design != json.loads(DESIGN.read_text()):
         raise ValueError("Frozen enrollment or feature inputs changed")
+    if presentation:
+        return presentation_check(root,tasks)
     prior = np.asarray(json.loads(expanded.MODEL.read_text())["clocks"]["error"])
     groups = {p:evaluate_person(root,p,items,channels,prior) for p,(items,channels) in tasks.items() if items}
     for rows in groups.values():
@@ -249,8 +293,8 @@ def evaluate(root):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action",choices=("enroll","score"))
+    parser.add_argument("action",choices=("enroll","score","presentation"))
     parser.add_argument("inputs",type=Path)
     args = parser.parse_args()
-    output = prepare(args.inputs)[1] if args.action=="enroll" else evaluate(args.inputs)
+    output = prepare(args.inputs)[1] if args.action=="enroll" else evaluate(args.inputs,presentation=args.action=="presentation")
     print(json.dumps(output,sort_keys=True,indent=2))
