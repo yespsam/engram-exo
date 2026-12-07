@@ -1,0 +1,81 @@
+{
+  "decisions": {
+    "same_author": {
+      "masked": {
+        "foil": 8,
+        "target": 94,
+        "tie": 0
+      },
+      "unmasked": {
+        "foil": 5,
+        "target": 97,
+        "tie": 0
+      },
+      "unrelated": {
+        "foil": 48,
+        "target": 54,
+        "tie": 0
+      }
+    },
+    "same_prompt": {
+      "masked": {
+        "foil": 93,
+        "target": 1129,
+        "tie": 2
+      },
+      "unmasked": {
+        "foil": 87,
+        "target": 1136,
+        "tie": 1
+      },
+      "unrelated": {
+        "foil": 588,
+        "target": 635,
+        "tie": 1
+      }
+    },
+    "summary_only": {
+      "masked": {
+        "foil": 0,
+        "target": 0,
+        "tie": 1224
+      },
+      "unmasked": {
+        "foil": 0,
+        "target": 0,
+        "tie": 1224
+      },
+      "unrelated": {
+        "foil": 0,
+        "target": 0,
+        "tie": 1224
+      }
+    }
+  },
+  "masked_word_types_by_event": {
+    "in_imagined": 35270,
+    "in_original": 52986,
+    "retold_types": 149053
+  },
+  "selection": {
+    "source_rows": {
+      "imagined": 2756,
+      "recalled": 2779,
+      "retold": 1319
+    },
+    "target_authors": 1203,
+    "triplets": 1224,
+    "unique_originals_with_retest": 1309,
+    "with_another_event": 102
+  },
+  "source_zip_sha256": "cd27c69e43a3095eae98bad2d195b1f8ae20c30321160a904d65b9d1d43d385e",
+  "target_fraction_author_bootstrap_95": [
+    0.90709,
+    0.93704
+  ],
+  "transfer": {
+    "matching_text_digests": 5100,
+    "restored_archives": 2550,
+    "swap_consistent": 2550
+  }
+}
