@@ -133,6 +133,14 @@ def read_bank(archive):
     return blocks
 
 
+def control_scores(record, pairs, cue, models):
+    base = window(record, pairs, record["channels"][8:], -200, 0)
+    eye_score = ridge_scores(models["ocular"], cue_features(cue, base)["ocular"])
+    pre = window(record, pairs, record["channels"][:8], -800, 0)
+    pre_score = ridge_scores(models["posterior_alpha"], posterior(pre))
+    return eye_score, pre_score
+
+
 def check_session(block, record, pairs, models):
     if block["pairs"] != pairs.tolist():
         raise ValueError("Capture and scorer trial indices differ")
@@ -140,10 +148,7 @@ def check_session(block, record, pairs, models):
     choices = np.asarray(block["choices"], dtype=int).reshape(-1, 3)
     if not np.array_equal(choices, decisions(cue[:, :8], models["posterior_alpha"])):
         raise ValueError("Restored decisions differ from the source windows")
-    base = window(record, pairs, record["channels"][8:], -200, 0)
-    eye_score = ridge_scores(models["ocular"], cue_features(cue, base)["ocular"])
-    pre = window(record, pairs, record["channels"][:8], -800, 0)
-    pre_score = ridge_scores(models["posterior_alpha"], posterior(pre))
+    eye_score, pre_score = control_scores(record, pairs, cue, models)
     return choices, np.column_stack((choices[:, 2], rank(eye_score), rank(pre_score)))
 
 

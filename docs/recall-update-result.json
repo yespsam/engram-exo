@@ -1,0 +1,228 @@
+{
+  "archive_sha256": "77aeed0a0b8a927799af82a9377f952f3a5d781a88ef3c0d2633f9824d393c93",
+  "cohorts": {
+    "same_day": {
+      "people": 24,
+      "held_items": 41,
+      "counts": {
+        "stored": 518,
+        "unknown": 6
+      },
+      "scored": 512,
+      "changed": 188,
+      "stable": 324,
+      "both_absolute_directions_correct_on_changed": 48,
+      "cells": [
+        {
+          "first": "left",
+          "changed": false,
+          "n": 153,
+          "scalp_correct": 90
+        },
+        {
+          "first": "left",
+          "changed": true,
+          "n": 92,
+          "scalp_correct": 45
+        },
+        {
+          "first": "right",
+          "changed": false,
+          "n": 171,
+          "scalp_correct": 99
+        },
+        {
+          "first": "right",
+          "changed": true,
+          "n": 96,
+          "scalp_correct": 40
+        }
+      ],
+      "methods": {
+        "scalp": {
+          "correct_update": 85,
+          "false_update": 135,
+          "missed_update": 103,
+          "correct_keep": 189,
+          "update_precision": 0.38636363636363635,
+          "sensitivity": 0.4521276595744681,
+          "specificity": 0.5833333333333334,
+          "final_accuracy": 0.53515625,
+          "macro4": 0.5182449409969938,
+          "macro4_ci95": [
+            0.44872884566344745,
+            0.5878030046182269
+          ]
+        },
+        "ocular": {
+          "correct_update": 95,
+          "false_update": 132,
+          "missed_update": 93,
+          "correct_keep": 192,
+          "update_precision": 0.4185022026431718,
+          "sensitivity": 0.5053191489361702,
+          "specificity": 0.5925925925925926,
+          "final_accuracy": 0.560546875,
+          "macro4": 0.549591339682326,
+          "macro4_ci95": [
+            0.46555584307622705,
+            0.6292693614985521
+          ]
+        },
+        "before_cue": {
+          "correct_update": 91,
+          "false_update": 156,
+          "missed_update": 97,
+          "correct_keep": 168,
+          "update_precision": 0.3684210526315789,
+          "sensitivity": 0.48404255319148937,
+          "specificity": 0.5185185185185185,
+          "final_accuracy": 0.505859375,
+          "macro4": 0.5011629771092266,
+          "macro4_ci95": [
+            0.4211316636871991,
+            0.5788765861992043
+          ]
+        }
+      },
+      "keep_accuracy": 0.6328125,
+      "scalp_minus_keep": {
+        "delta": -0.09765625,
+        "ci95": [
+          -0.1909095205361746,
+          -0.0019336812245969806
+        ]
+      },
+      "scalp_minus_control": {
+        "ocular": {
+          "delta": -0.03134639868533218,
+          "ci95": [
+            -0.1379157891858906,
+            0.07923054156756572
+          ]
+        },
+        "before_cue": {
+          "delta": 0.01708196388776717,
+          "ci95": [
+            -0.09077696176839775,
+            0.12513879253719287
+          ]
+        }
+      },
+      "valid_draws": 10000,
+      "meets_criterion": false
+    },
+    "next_day": {
+      "people": 9,
+      "held_items": 60,
+      "counts": {
+        "stored": 400,
+        "unknown": 6
+      },
+      "scored": 394,
+      "changed": 35,
+      "stable": 359,
+      "both_absolute_directions_correct_on_changed": 7,
+      "cells": [
+        {
+          "first": "left",
+          "changed": false,
+          "n": 186,
+          "scalp_correct": 108
+        },
+        {
+          "first": "left",
+          "changed": true,
+          "n": 19,
+          "scalp_correct": 9
+        },
+        {
+          "first": "right",
+          "changed": false,
+          "n": 173,
+          "scalp_correct": 107
+        },
+        {
+          "first": "right",
+          "changed": true,
+          "n": 16,
+          "scalp_correct": 6
+        }
+      ],
+      "methods": {
+        "scalp": {
+          "correct_update": 15,
+          "false_update": 144,
+          "missed_update": 20,
+          "correct_keep": 215,
+          "update_precision": 0.09433962264150944,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.5988857938718662,
+          "final_accuracy": 0.583756345177665,
+          "macro4": 0.511956620410807,
+          "macro4_ci95": [
+            0.37764977113496395,
+            0.6743064892817642
+          ]
+        },
+        "ocular": {
+          "correct_update": 15,
+          "false_update": 149,
+          "missed_update": 20,
+          "correct_keep": 210,
+          "update_precision": 0.09146341463414634,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.584958217270195,
+          "final_accuracy": 0.5710659898477157,
+          "macro4": 0.5065922880457716,
+          "macro4_ci95": [
+            0.3560875732814746,
+            0.6590797235271625
+          ]
+        },
+        "before_cue": {
+          "correct_update": 13,
+          "false_update": 160,
+          "missed_update": 22,
+          "correct_keep": 199,
+          "update_precision": 0.07514450867052024,
+          "sensitivity": 0.37142857142857144,
+          "specificity": 0.5543175487465181,
+          "final_accuracy": 0.5380710659898477,
+          "macro4": 0.4631254477560674,
+          "macro4_ci95": [
+            0.3302096510847976,
+            0.6076925030378978
+          ]
+        }
+      },
+      "keep_accuracy": 0.9111675126903553,
+      "scalp_minus_keep": {
+        "delta": -0.32741116751269034,
+        "ci95": [
+          -0.44043025655240386,
+          -0.21464646464646464
+        ]
+      },
+      "scalp_minus_control": {
+        "ocular": {
+          "delta": 0.005364332365035418,
+          "ci95": [
+            -0.15510762592018232,
+            0.19563102222766293
+          ]
+        },
+        "before_cue": {
+          "delta": 0.04883117265473963,
+          "ci95": [
+            -0.1232637241749585,
+            0.22508118270306465
+          ]
+        }
+      },
+      "valid_draws": 9987,
+      "meets_criterion": false
+    }
+  },
+  "eligible_for_automatic_update": false
+}
