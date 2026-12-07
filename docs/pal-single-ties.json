@@ -1,0 +1,35 @@
+{
+  "combined": 554.9999999999999,
+  "n": 1229,
+  "original": 541.570238095238,
+  "tied": {
+    "other_list": {
+      "balanced": 0.40284443497678796,
+      "hits": 129.0,
+      "people": 30,
+      "person_words": 328,
+      "reference_balanced": 0.34870904714553796,
+      "reference_hits": 114.45694325678512,
+      "sign": {
+        "at_least": 45129117,
+        "p": 0.04202976543456316,
+        "permutations": 1073741824
+      },
+      "trials": 328
+    },
+    "position": {
+      "balanced": 0.4039380798939622,
+      "hits": 131.0,
+      "people": 30,
+      "person_words": 333,
+      "reference_balanced": 0.357134107722343,
+      "reference_hits": 117.57023809523807,
+      "sign": {
+        "at_least": 35239403,
+        "p": 0.03281925152987242,
+        "permutations": 1073741824
+      },
+      "trials": 333
+    }
+  }
+}
