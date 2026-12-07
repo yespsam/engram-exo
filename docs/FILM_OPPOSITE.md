@@ -33,6 +33,8 @@ python -m tools.film_opposite score build/film-opposite > build/film-opposite/re
 cmp docs/film-opposite-result.json build/film-opposite/result.json
 ```
 
-## 主结果揭晓后的九秒窗口核对方案
+## 把原来的窗口延长到九秒
 
 为判断现有资料能否测量窗口长度的影响，固定原 28 组及每段的三秒起点。只有原窗和随后两个连续的三秒窗均能由全部六个采样格唯一标到原来的同一场景，才可延长为九秒。分别统计可延长的窗口数、两个窗口都可延长的讲述者判断数，以及四个窗口都可延长的整组数。只在完整组内平均三个已封存的脑活动向量，再计算原二选一分配，和这些组原来的三秒分配作描述性对照。不得移窗、换题或单取较好方向。这项补充核对在得知 24/56 后制定，保留上述主结果与门槛。
+
+**能在原位延长的有 61/112 段。** 两幕都足够长的讲述者判断有 18/56 次，四段都够长、仍能保持顺倒叙平衡的只剩 3/28 组。在完全相同的这三组上，三秒窗答对 2/6 次，九秒窗答对 3/6 次。延长后多答对一次，样本太少，无法确定更长的窗口是否改善识别。独立复算确认了窗口支持数和这六次分配。用 `python -m tools.film_opposite duration data/film-opposite build/film-opposite` 可复查。[计算补充结果前已记录的规则](https://github.com/yespsam/engram-exo/blob/a3a12f0ad61c38344667eb8899cd93b44c19063d/docs/FILM_OPPOSITE.md) · [九秒窗口逐题结果](film-opposite-duration.json)

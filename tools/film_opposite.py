@@ -27,8 +27,8 @@ WIDTH = 2
 SEED = 20261207
 
 
-def representatives(path, templates):
-    """First complete 3-second window per scene and recall run, on the scanner clock."""
+def eligible_windows(path, templates):
+    """Identify complete single-scene windows on the scanner clock."""
     workbook = load_workbook(path, read_only=True, data_only=True)
     cells = defaultdict(lambda: (set(), set()))
     try:
@@ -54,8 +54,15 @@ def representatives(path, templates):
             continue
         g, s = next(iter(left[0])), next(iter(left[1]))
         if templates.get(s) == g:
-            selected.setdefault(s, i // WIDTH)
+            selected[i // WIDTH] = s
     return selected
+
+
+def representatives(path, templates):
+    first = {}
+    for index, scene in eligible_windows(path, templates).items():
+        first.setdefault(scene, index)
+    return first
 
 
 def disjoint(candidates):
@@ -189,6 +196,51 @@ def evaluate(directory, ledger_path=LEDGER):
                 omit_one_participant=omitted, question_results=results)
 
 
+def duration_check(cache, directory):
+    """Apply the post-result nine-second rule to the original, frozen anchors."""
+    questions = json.loads(QUESTIONS.read_text())["questions"]
+    ledger = json.loads(LEDGER.read_text())
+    eligible, banks, counts = {}, {}, {"windows": 0, "speakers": 0, "groups": 0}
+    details = []
+    for index, q in enumerate(questions):
+        g = q["film"]
+        m = 1 if g <= 5 else 2
+        x, y = q["scenes"]
+        speakers = []
+        for p, r, wx, wy in q["speakers"]:
+            name = bank_name(p, m, r)
+            if name not in banks:
+                path = directory / (name + ".nor")
+                if film.fingerprint(path) != ledger[name]["sha256"]:
+                    raise ValueError(f"Bank differs from commitment: {name}")
+                with np.load(io.BytesIO(read_nor(path.read_bytes())), allow_pickle=False) as data:
+                    banks[name] = (data["windows"], data["scenes"], data["scene_id"].tolist())
+                    template_films = dict(zip(data["scene_id"].tolist(), data["scene_film"].tolist()))
+                book = f"sub-{p}_recall{r if p in NEW else ''}.xlsx"
+                eligible[name] = eligible_windows(film.source(cache, book, LABELS), template_films)
+            windows, templates, ids = banks[name]
+            support = [w + 2 < len(windows) and all(eligible[name].get(i) == s for i in range(w, w + 3))
+                       for w, s in ((wx, x), (wy, y))]
+            counts["windows"] += sum(support)
+            counts["speakers"] += int(all(support))
+            if all(support):
+                speakers.append((windows, templates[[ids.index(x), ids.index(y)]], wx, wy))
+        if len(speakers) == 2:
+            counts["groups"] += 1
+            row = {"question": index + 1}
+            for length in (1, 3):
+                outcomes = {}
+                for windows, templates, wx, wy in speakers:
+                    means = [windows[w:w + length].mean(axis=0, dtype=float) for w in (wx, wy)]
+                    corr = film.correlations(np.stack(means), templates)
+                    margin = corr[0, 0] - corr[0, 1] + corr[1, 1] - corr[1, 0]
+                    outcomes["forward" if wx < wy else "reverse"] = float(credits(margin))
+                row[f"{length * 3}s"] = outcomes
+            details.append(row)
+    return {"extendable": counts, "complete_group_results": details,
+            "original": {"windows": 4 * len(questions), "speakers": 2 * len(questions), "groups": len(questions)}}
+
+
 def show(value):
     print(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True))
 
@@ -201,6 +253,9 @@ def main():
         sub.add_argument("cache", type=Path)
         if verb == "seal":
             sub.add_argument("directory", type=Path)
+    duration = verbs.add_parser("duration")
+    duration.add_argument("cache", type=Path)
+    duration.add_argument("directory", type=Path)
     score = verbs.add_parser("score")
     score.add_argument("directory", type=Path)
     score.add_argument("--ledger", type=Path, default=LEDGER,
@@ -221,6 +276,8 @@ def main():
                                      width=WIDTH, annotations=LABELS)
             audits[name]["sha256"] = film.fingerprint(path)
         show(audits)
+    elif args.action == "duration":
+        show(duration_check(args.cache, args.directory))
     else:
         show(evaluate(args.directory, args.ledger))
 

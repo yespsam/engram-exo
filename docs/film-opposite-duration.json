@@ -1,0 +1,47 @@
+{
+  "complete_group_results": [
+    {
+      "3s": {
+        "forward": 1.0,
+        "reverse": 0.0
+      },
+      "9s": {
+        "forward": 1.0,
+        "reverse": 1.0
+      },
+      "question": 3
+    },
+    {
+      "3s": {
+        "forward": 1.0,
+        "reverse": 0.0
+      },
+      "9s": {
+        "forward": 1.0,
+        "reverse": 0.0
+      },
+      "question": 15
+    },
+    {
+      "3s": {
+        "forward": 0.0,
+        "reverse": 0.0
+      },
+      "9s": {
+        "forward": 0.0,
+        "reverse": 0.0
+      },
+      "question": 26
+    }
+  ],
+  "extendable": {
+    "groups": 3,
+    "speakers": 18,
+    "windows": 61
+  },
+  "original": {
+    "groups": 28,
+    "speakers": 56,
+    "windows": 112
+  }
+}
