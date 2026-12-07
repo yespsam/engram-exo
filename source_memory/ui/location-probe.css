@@ -1,0 +1,11 @@
+main { max-width: 1000px; margin-top: 4vh; }
+.previews { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+figure { margin: 0; }
+figcaption { color: #bed2d1; padding: 5px 0; }
+canvas { width: 100%; height: auto; display: block; background: #676962; border-radius: 4px; }
+#watch canvas { max-height: 50vh; object-fit: contain; background: #0b1012; }
+.prompt-space { min-height: 9em; }
+#prompt h2 { font-size: clamp(18px, 3.3vw, 26px); }
+#retrospective { display: grid; gap: 4px; max-width: 32em; }
+#retrospective button { text-align: left; }
+#stop { margin-top: 16px; }

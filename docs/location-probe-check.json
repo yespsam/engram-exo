@@ -1,0 +1,101 @@
+{
+  "source": "synthetic",
+  "people": 0,
+  "planned_probes_per_sampled_block": 6,
+  "scenarios": {
+    "follows_view": {
+      "by_view": {
+        "A": {
+          "current_view": 3,
+          "other_view": 0,
+          "both": 0,
+          "other": 0,
+          "unsure": 0,
+          "missed": 0
+        },
+        "B": {
+          "current_view": 3,
+          "other_view": 0,
+          "both": 0,
+          "other": 0,
+          "unsure": 0,
+          "missed": 0
+        }
+      },
+      "sampled_recall": "simultaneous",
+      "unprobed_recall": "simultaneous"
+    },
+    "both_at_every_probe": {
+      "by_view": {
+        "A": {
+          "current_view": 0,
+          "other_view": 0,
+          "both": 3,
+          "other": 0,
+          "unsure": 0,
+          "missed": 0
+        },
+        "B": {
+          "current_view": 0,
+          "other_view": 0,
+          "both": 3,
+          "other": 0,
+          "unsure": 0,
+          "missed": 0
+        }
+      },
+      "sampled_recall": "simultaneous",
+      "unprobed_recall": "simultaneous"
+    },
+    "mixed": {
+      "by_view": {
+        "A": {
+          "current_view": 0,
+          "other_view": 0,
+          "both": 1,
+          "other": 1,
+          "unsure": 0,
+          "missed": 1
+        },
+        "B": {
+          "current_view": 1,
+          "other_view": 1,
+          "both": 0,
+          "other": 0,
+          "unsure": 1,
+          "missed": 0
+        }
+      },
+      "sampled_recall": "simultaneous",
+      "unprobed_recall": "simultaneous"
+    },
+    "all_missed": {
+      "by_view": {
+        "A": {
+          "current_view": 0,
+          "other_view": 0,
+          "both": 0,
+          "other": 0,
+          "unsure": 0,
+          "missed": 3
+        },
+        "B": {
+          "current_view": 0,
+          "other_view": 0,
+          "both": 0,
+          "other": 0,
+          "unsure": 0,
+          "missed": 3
+        }
+      },
+      "sampled_recall": "simultaneous",
+      "unprobed_recall": "simultaneous"
+    }
+  },
+  "ideal_schedule_sensitivity": {
+    "eligible_delays": 8001,
+    "probes": 6,
+    "any_hit_if_episode_at_9_to_10_s": 0.5511566000475014,
+    "any_hit_if_episode_at_0_to_1_s": 0.0
+  }
+}

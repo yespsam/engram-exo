@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>即时位置感 · ENGRAM//EXO</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="location-probe.css">
+<script defer src="location-room.js"></script><script defer src="location-probe.js"></script>
+</head><body>
+<header><strong>ENGRAM<span>//</span>EXO</strong><span class="lab">即时位置感</span></header>
+<main>
+<section id="setup"><h1>你觉得自己在哪里？</h1>
+<p>先熟悉同一间房的两个位置。门边是 A，窗边是 B。每段观看 2 分 40 秒，共两段，中间可以休息。</p>
+<div class="previews"><figure><canvas id="previewA" width="640" height="320"></canvas><figcaption>A · 门边座位的视野</figcaption></figure><figure><canvas id="previewB" width="640" height="320"></canvas><figcaption>B · 窗边座位的视野</figcaption></figure></div>
+<p>当提问出现，请按提示前一瞬间自己的感觉作答。若只觉得自己坐在屏幕前，可以选「其他位置」。没有标准答案。每次提示持续 5 秒，来不及回答可以略过。</p>
+<button id="start" class="primary">开始第一段</button><p class="note">只在本标签页保存匿名记录。Esc 或「停止」可结束并导出。</p></section>
+<section id="watch" hidden><canvas id="room" width="960" height="480" aria-label="房间视角"></canvas>
+<div class="prompt-space"><div id="prompt" hidden><h2>提示前一瞬间，你觉得自己在哪里？</h2><div id="choices"></div></div></div></section>
+<section id="review" hidden><h1>回顾刚结束的这一段</h1><p>就你自己的位置感而言，下面哪项最接近你刚才的经历？</p><div id="retrospective"></div></section>
+<section id="pause" hidden><h1>第一段已记录</h1><p>可以休息。准备好后，开始第二段。</p><button id="resume" class="primary">开始第二段</button></section>
+<section id="finished" hidden><h1 id="result"></h1><p id="reason"></p><button id="save" class="primary">导出场次记录</button> <button id="again">返回入口</button></section>
+<button id="stop" hidden>停止</button>
+</main></body></html>
