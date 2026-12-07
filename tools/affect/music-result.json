@@ -1,0 +1,820 @@
+{
+  "dataset": "ds002725",
+  "metrics": [
+    "aligned_r",
+    "shifted_16s_r",
+    "training_time_mean_r"
+  ],
+  "summary": {
+    "valence_report": {
+      "people": 4,
+      "trials": 8,
+      "means": [
+        0.06784993597436975,
+        0.008835887009536268,
+        0.4594721542884465
+      ]
+    },
+    "valence_tracking": {
+      "people": 4,
+      "trials": 18,
+      "means": [
+        0.06522183851178076,
+        -0.21074984567150495,
+        0.5509792813546701
+      ]
+    },
+    "arousal_report": {
+      "people": 4,
+      "trials": 8,
+      "means": [
+        0.18242803542232464,
+        -0.04666443740403675,
+        0.4398033704547478
+      ]
+    },
+    "arousal_tracking": {
+      "people": 4,
+      "trials": 18,
+      "means": [
+        -0.07599127287588592,
+        0.39660821550479586,
+        0.20658661554803553
+      ]
+    }
+  },
+  "by_person": {
+    "valence_report": {
+      "1": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 4
+        },
+        "means": null
+      },
+      "2": {
+        "training_windows": 105,
+        "counts": {
+          "scored": 2,
+          "too_few_common_windows": 1
+        },
+        "means": [
+          -0.17889033576448093,
+          0.02351971046762752,
+          0.12866251925228578
+        ]
+      },
+      "3": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 6
+        },
+        "means": null
+      },
+      "4": {
+        "training_windows": 121,
+        "counts": {
+          "too_few_common_windows": 3,
+          "scored": 2
+        },
+        "means": [
+          0.29633109911184247,
+          -0.28763985004532205,
+          0.7884019358239384
+        ]
+      },
+      "5": {
+        "training_windows": 110,
+        "counts": {
+          "too_few_common_windows": 2,
+          "scored": 1
+        },
+        "means": [
+          -0.2667818821334705,
+          0.5430725147619655,
+          0.6345035521736666
+        ]
+      },
+      "6": {
+        "training_windows": 142,
+        "counts": {
+          "too_few_common_windows": 5
+        },
+        "means": null
+      },
+      "7": {
+        "training_windows": 111,
+        "counts": {
+          "scored": 3
+        },
+        "means": [
+          0.42074086268358796,
+          -0.2436088271461259,
+          0.28632060990389535
+        ]
+      },
+      "8": {
+        "training_windows": 141,
+        "counts": {
+          "too_few_common_windows": 4
+        },
+        "means": null
+      }
+    },
+    "valence_tracking": {
+      "1": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      },
+      "2": {
+        "training_windows": 105,
+        "counts": {
+          "scored": 10,
+          "too_few_common_windows": 2
+        },
+        "means": [
+          -0.0608594575310674,
+          0.2512923693607132,
+          0.5784687847317478
+        ]
+      },
+      "3": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      },
+      "4": {
+        "training_windows": 121,
+        "counts": {
+          "scored": 5,
+          "too_few_common_windows": 7
+        },
+        "means": [
+          -0.11999436814527709,
+          -0.027221278379619095,
+          -0.04538713119892792
+        ]
+      },
+      "5": {
+        "training_windows": 110,
+        "counts": {
+          "scored": 1,
+          "too_few_common_windows": 11
+        },
+        "means": [
+          0.32966620969407473,
+          -0.7468048964281028,
+          0.9302729802872962
+        ]
+      },
+      "6": {
+        "training_windows": 142,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      },
+      "7": {
+        "training_windows": 111,
+        "counts": {
+          "too_few_common_windows": 10,
+          "scored": 2
+        },
+        "means": [
+          0.11207497002939279,
+          -0.3202655772390112,
+          0.740562491598564
+        ]
+      },
+      "8": {
+        "training_windows": 141,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      }
+    },
+    "arousal_report": {
+      "1": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 4
+        },
+        "means": null
+      },
+      "2": {
+        "training_windows": 105,
+        "counts": {
+          "scored": 2,
+          "too_few_common_windows": 1
+        },
+        "means": [
+          -0.24606511900275213,
+          0.18454690458014458,
+          0.21574412872516258
+        ]
+      },
+      "3": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 6
+        },
+        "means": null
+      },
+      "4": {
+        "training_windows": 121,
+        "counts": {
+          "too_few_common_windows": 3,
+          "scored": 2
+        },
+        "means": [
+          0.5606888343978947,
+          -0.4222452262484381,
+          0.6774265609890107
+        ]
+      },
+      "5": {
+        "training_windows": 110,
+        "counts": {
+          "too_few_common_windows": 2,
+          "scored": 1
+        },
+        "means": [
+          0.4284325183888328,
+          -0.024205117331504215,
+          0.42954472667023147
+        ]
+      },
+      "6": {
+        "training_windows": 142,
+        "counts": {
+          "too_few_common_windows": 5
+        },
+        "means": null
+      },
+      "7": {
+        "training_windows": 111,
+        "counts": {
+          "scored": 3
+        },
+        "means": [
+          -0.01334409209467686,
+          0.07524568938365071,
+          0.4364980654345864
+        ]
+      },
+      "8": {
+        "training_windows": 141,
+        "counts": {
+          "too_few_common_windows": 4
+        },
+        "means": null
+      }
+    },
+    "arousal_tracking": {
+      "1": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      },
+      "2": {
+        "training_windows": 105,
+        "counts": {
+          "scored": 10,
+          "too_few_common_windows": 2
+        },
+        "means": [
+          -0.15241091112405197,
+          0.04612156881037449,
+          0.2029720386574962
+        ]
+      },
+      "3": {
+        "training_windows": 146,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      },
+      "4": {
+        "training_windows": 121,
+        "counts": {
+          "scored": 5,
+          "too_few_common_windows": 7
+        },
+        "means": [
+          -0.01426160138078405,
+          -0.03716890716964546,
+          0.4214787505440455
+        ]
+      },
+      "5": {
+        "training_windows": 110,
+        "counts": {
+          "scored": 1,
+          "too_few_common_windows": 11
+        },
+        "means": [
+          0.36542976412690814,
+          0.8474802492332438,
+          0.6738153580597709
+        ]
+      },
+      "6": {
+        "training_windows": 142,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      },
+      "7": {
+        "training_windows": 111,
+        "counts": {
+          "too_few_common_windows": 10,
+          "scored": 2
+        },
+        "means": [
+          -0.5027223431256158,
+          0.7299999511452107,
+          -0.47191968506917026
+        ]
+      },
+      "8": {
+        "training_windows": 141,
+        "counts": {
+          "too_few_common_windows": 12
+        },
+        "means": null
+      }
+    }
+  },
+  "audit": {
+    "sub-01_task-genMusic01": {
+      "markers": 12,
+      "listen_only": 5,
+      "report": 6,
+      "sample_changes_valence": 192,
+      "sample_changes_arousal": 192,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "tracking": 1,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-01_task-genMusic02": {
+      "markers": 12,
+      "listen_only": 3,
+      "tracking": 3,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "report": 6,
+      "sample_changes_valence": 191,
+      "sample_changes_arousal": 192,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0
+    },
+    "sub-01_task-genMusic03": {
+      "markers": 12,
+      "listen_only": 4,
+      "tracking": 8,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-02_task-genMusic01": {
+      "markers": 12,
+      "report": 7,
+      "sample_changes_valence": 224,
+      "sample_changes_arousal": 223,
+      "report_clean_eeg_windows": 47,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "listen_only": 3,
+      "unverified_condition_or_music": 1,
+      "tracking": 1,
+      "tracking_clean_eeg_windows": 6,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-02_task-genMusic02": {
+      "markers": 12,
+      "listen_only": 5,
+      "report": 2,
+      "sample_changes_valence": 63,
+      "sample_changes_arousal": 64,
+      "report_clean_eeg_windows": 14,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "tracking": 4,
+      "tracking_clean_eeg_windows": 21,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 1
+    },
+    "sub-02_task-genMusic03": {
+      "markers": 12,
+      "tracking": 7,
+      "tracking_clean_eeg_windows": 47,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "listen_only": 4,
+      "unverified_condition_or_music": 1
+    },
+    "sub-03_task-genMusic01": {
+      "markers": 12,
+      "listen_only": 5,
+      "unverified_condition_or_music": 1,
+      "report": 6,
+      "sample_changes_valence": 192,
+      "sample_changes_arousal": 192,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0
+    },
+    "sub-03_task-genMusic02": {
+      "markers": 12,
+      "tracking": 4,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 3,
+      "listen_only": 2,
+      "report": 3,
+      "sample_changes_valence": 96,
+      "sample_changes_arousal": 95,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0
+    },
+    "sub-03_task-genMusic03": {
+      "markers": 12,
+      "tracking": 8,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "report": 1,
+      "sample_changes_valence": 32,
+      "sample_changes_arousal": 32,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "listen_only": 1,
+      "unverified_condition_or_music": 2
+    },
+    "sub-04_task-genMusic01": {
+      "markers": 12,
+      "listen_only": 3,
+      "report": 7,
+      "sample_changes_valence": 224,
+      "sample_changes_arousal": 222,
+      "report_clean_eeg_windows": 31,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "tracking": 2,
+      "tracking_clean_eeg_windows": 8,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-04_task-genMusic02": {
+      "markers": 12,
+      "tracking": 3,
+      "tracking_clean_eeg_windows": 17,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 1,
+      "listen_only": 5,
+      "report": 3,
+      "sample_changes_valence": 95,
+      "sample_changes_arousal": 96,
+      "report_clean_eeg_windows": 9,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0
+    },
+    "sub-04_task-genMusic03": {
+      "markers": 12,
+      "listen_only": 3,
+      "tracking": 7,
+      "tracking_clean_eeg_windows": 16,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 1,
+      "report": 1,
+      "sample_changes_valence": 32,
+      "sample_changes_arousal": 32,
+      "report_clean_eeg_windows": 7,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0
+    },
+    "sub-05_task-genMusic01": {
+      "markers": 12,
+      "report": 8,
+      "sample_changes_valence": 256,
+      "sample_changes_arousal": 255,
+      "report_clean_eeg_windows": 45,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "listen_only": 2,
+      "tracking": 1,
+      "tracking_clean_eeg_windows": 5,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 1
+    },
+    "sub-05_task-genMusic02": {
+      "markers": 12,
+      "report": 2,
+      "sample_changes_valence": 64,
+      "sample_changes_arousal": 64,
+      "report_clean_eeg_windows": 5,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "tracking": 7,
+      "tracking_clean_eeg_windows": 16,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "listen_only": 2,
+      "unverified_condition_or_music": 1
+    },
+    "sub-05_task-genMusic03": {
+      "markers": 12,
+      "listen_only": 6,
+      "report": 1,
+      "sample_changes_valence": 32,
+      "sample_changes_arousal": 32,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 1,
+      "tracking": 4,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-06_task-genMusic01": {
+      "markers": 12,
+      "report": 8,
+      "sample_changes_valence": 256,
+      "sample_changes_arousal": 255,
+      "report_clean_eeg_windows": 9,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "listen_only": 3,
+      "tracking": 1,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-06_task-genMusic02": {
+      "markers": 12,
+      "listen_only": 4,
+      "report": 4,
+      "sample_changes_valence": 128,
+      "sample_changes_arousal": 128,
+      "report_clean_eeg_windows": 0,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "tracking": 4,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-06_task-genMusic03": {
+      "markers": 12,
+      "listen_only": 5,
+      "tracking": 7,
+      "tracking_clean_eeg_windows": 0,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-07_task-genMusic01": {
+      "markers": 12,
+      "listen_only": 5,
+      "report": 6,
+      "sample_changes_valence": 192,
+      "sample_changes_arousal": 192,
+      "report_clean_eeg_windows": 37,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "unverified_condition_or_music": 1
+    },
+    "sub-07_task-genMusic02": {
+      "markers": 12,
+      "listen_only": 4,
+      "report": 4,
+      "sample_changes_valence": 128,
+      "sample_changes_arousal": 128,
+      "report_clean_eeg_windows": 18,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "tracking": 4,
+      "tracking_clean_eeg_windows": 18,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-07_task-genMusic03": {
+      "markers": 12,
+      "tracking": 8,
+      "tracking_clean_eeg_windows": 27,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "listen_only": 3,
+      "unverified_condition_or_music": 1
+    },
+    "sub-08_task-genMusic01": {
+      "markers": 12,
+      "report": 7,
+      "sample_changes_valence": 222,
+      "sample_changes_arousal": 223,
+      "report_clean_eeg_windows": 8,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "listen_only": 4,
+      "tracking": 1,
+      "tracking_clean_eeg_windows": 1,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-08_task-genMusic02": {
+      "markers": 12,
+      "unverified_condition_or_music": 1,
+      "report": 2,
+      "sample_changes_valence": 64,
+      "sample_changes_arousal": 64,
+      "report_clean_eeg_windows": 1,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0,
+      "listen_only": 4,
+      "tracking": 5,
+      "tracking_clean_eeg_windows": 10,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0
+    },
+    "sub-08_task-genMusic03": {
+      "markers": 12,
+      "tracking": 6,
+      "tracking_clean_eeg_windows": 5,
+      "tracking_missing_valence_windows": 0,
+      "tracking_missing_arousal_windows": 0,
+      "listen_only": 4,
+      "report": 2,
+      "sample_changes_valence": 64,
+      "sample_changes_arousal": 64,
+      "report_clean_eeg_windows": 2,
+      "report_missing_valence_windows": 0,
+      "report_missing_arousal_windows": 0
+    }
+  },
+  "archives": {
+    "sub-01_task-genMusic01": {
+      "traces": 6,
+      "values": 384000,
+      "raw_bytes": 768000,
+      "archive_bytes": 3164,
+      "verified": true
+    },
+    "sub-01_task-genMusic02": {
+      "traces": 6,
+      "values": 384000,
+      "raw_bytes": 768000,
+      "archive_bytes": 3164,
+      "verified": true
+    },
+    "sub-02_task-genMusic01": {
+      "traces": 7,
+      "values": 448000,
+      "raw_bytes": 896000,
+      "archive_bytes": 3499,
+      "verified": true
+    },
+    "sub-02_task-genMusic02": {
+      "traces": 2,
+      "values": 128000,
+      "raw_bytes": 256000,
+      "archive_bytes": 1610,
+      "verified": true
+    },
+    "sub-03_task-genMusic01": {
+      "traces": 6,
+      "values": 384000,
+      "raw_bytes": 768000,
+      "archive_bytes": 3132,
+      "verified": true
+    },
+    "sub-03_task-genMusic02": {
+      "traces": 3,
+      "values": 192000,
+      "raw_bytes": 384000,
+      "archive_bytes": 1986,
+      "verified": true
+    },
+    "sub-03_task-genMusic03": {
+      "traces": 1,
+      "values": 64000,
+      "raw_bytes": 128000,
+      "archive_bytes": 1234,
+      "verified": true
+    },
+    "sub-04_task-genMusic01": {
+      "traces": 7,
+      "values": 448000,
+      "raw_bytes": 896000,
+      "archive_bytes": 3490,
+      "verified": true
+    },
+    "sub-04_task-genMusic02": {
+      "traces": 3,
+      "values": 192000,
+      "raw_bytes": 384000,
+      "archive_bytes": 2004,
+      "verified": true
+    },
+    "sub-04_task-genMusic03": {
+      "traces": 1,
+      "values": 64000,
+      "raw_bytes": 128000,
+      "archive_bytes": 1236,
+      "verified": true
+    },
+    "sub-05_task-genMusic01": {
+      "traces": 8,
+      "values": 512000,
+      "raw_bytes": 1024000,
+      "archive_bytes": 3918,
+      "verified": true
+    },
+    "sub-05_task-genMusic02": {
+      "traces": 2,
+      "values": 128000,
+      "raw_bytes": 256000,
+      "archive_bytes": 1630,
+      "verified": true
+    },
+    "sub-05_task-genMusic03": {
+      "traces": 1,
+      "values": 64000,
+      "raw_bytes": 128000,
+      "archive_bytes": 1237,
+      "verified": true
+    },
+    "sub-06_task-genMusic01": {
+      "traces": 8,
+      "values": 512000,
+      "raw_bytes": 1024000,
+      "archive_bytes": 3920,
+      "verified": true
+    },
+    "sub-06_task-genMusic02": {
+      "traces": 4,
+      "values": 256000,
+      "raw_bytes": 512000,
+      "archive_bytes": 2400,
+      "verified": true
+    },
+    "sub-07_task-genMusic01": {
+      "traces": 6,
+      "values": 384000,
+      "raw_bytes": 768000,
+      "archive_bytes": 3162,
+      "verified": true
+    },
+    "sub-07_task-genMusic02": {
+      "traces": 4,
+      "values": 256000,
+      "raw_bytes": 512000,
+      "archive_bytes": 2402,
+      "verified": true
+    },
+    "sub-08_task-genMusic01": {
+      "traces": 7,
+      "values": 448000,
+      "raw_bytes": 896000,
+      "archive_bytes": 3448,
+      "verified": true
+    },
+    "sub-08_task-genMusic02": {
+      "traces": 2,
+      "values": 128000,
+      "raw_bytes": 256000,
+      "archive_bytes": 1610,
+      "verified": true
+    },
+    "sub-08_task-genMusic03": {
+      "traces": 2,
+      "values": 128000,
+      "raw_bytes": 256000,
+      "archive_bytes": 1625,
+      "verified": true
+    }
+  }
+}
