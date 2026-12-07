@@ -1,0 +1,94 @@
+{
+  "train_people": 18,
+  "train_side_counts": [
+    421,
+    459
+  ],
+  "test_people": 9,
+  "test_items": 60,
+  "test_trials": 459,
+  "unknown_reports": 4,
+  "transmission_changes": {
+    "eeg": 0,
+    "report": 0
+  },
+  "against_report": {
+    "posterior_alpha": {
+      "macro": 0.5292270063683557,
+      "ci95": [
+        0.45259076020208555,
+        0.6057672967651496
+      ],
+      "hits": 238,
+      "scored": 455
+    },
+    "ocular": {
+      "macro": 0.5461169577157778,
+      "ci95": [
+        0.47351927223553336,
+        0.6203460072274188
+      ],
+      "hits": 244,
+      "scored": 455
+    },
+    "before_cue": {
+      "macro": 0.5051217222453618,
+      "ci95": [
+        0.43864229497524276,
+        0.5722863078065944
+      ],
+      "hits": 237,
+      "scored": 455
+    },
+    "report": {
+      "macro": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "hits": 455,
+      "scored": 455
+    }
+  },
+  "against_studied": {
+    "posterior_alpha": {
+      "macro": 0.5351108046867252,
+      "ci95": [
+        0.4601593894476868,
+        0.6101361428848682
+      ],
+      "hits": 245,
+      "scored": 459
+    },
+    "report": {
+      "macro": 0.904461282947966,
+      "ci95": [
+        0.8556096395982712,
+        0.9469587719205776
+      ],
+      "hits": 410,
+      "scored": 455
+    }
+  },
+  "paired_controls": {
+    "ocular": {
+      "delta": -0.016889951347422105,
+      "ci95": [
+        -0.12597786543206513,
+        0.08700399751012011
+      ]
+    },
+    "before_cue": {
+      "delta": 0.024105284122993953,
+      "ci95": [
+        -0.06919561694608409,
+        0.11885600141811747
+      ]
+    }
+  },
+  "wrong_side_report": {
+    "count": 45,
+    "eeg_follows_report": 20
+  },
+  "extra_content_supported": false
+}
