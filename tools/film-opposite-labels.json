@@ -1,0 +1,90 @@
+{
+  "FilmFestival_movie_annotation_JL.xlsx": {
+    "sha256": "a35ce12aa5c6690da03f7105eefd871336ba729adce29218713615179aeab343",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/annotations/FilmFestival_movie_annotation_JL.xlsx"
+  },
+  "sub-01_recall.xlsx": {
+    "sha256": "56958d15ae86bbfc886fe2e5b2fb30eda7c4c005c586874c3de17ec2da4401bb",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-01_recall.xlsx"
+  },
+  "sub-02_recall.xlsx": {
+    "sha256": "e2f8f871e47a44dc86fe28c7a153da81b6af7268a5e2554168f166dbc977ccfb",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-02_recall.xlsx"
+  },
+  "sub-07_recall.xlsx": {
+    "sha256": "7c21ad41546763931d7b4888f1751e9d6a5661dea59fd6d2ac14751df423e2cd",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-07_recall.xlsx"
+  },
+  "sub-08_recall1.xlsx": {
+    "sha256": "5322b17cf57a8167b0eeb32a6d5e6b65b90ba3785b87f1359b136153d9a40269",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-08_recall1.xlsx"
+  },
+  "sub-08_recall2.xlsx": {
+    "sha256": "02d77085d11deb2485b94f9b602467e5c10d07833d81b54c4f968099ce41fcfc",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-08_recall2.xlsx"
+  },
+  "sub-09_recall.xlsx": {
+    "sha256": "545777585e4892dacedc489d0fcefc5a4bb28829e03c59b19726b16ea2f66f77",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-09_recall.xlsx"
+  },
+  "sub-10_recall1.xlsx": {
+    "sha256": "76ceb9591afe461860b7663aabc4db591386cb21a014cdbeb5760834186fb68c",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-10_recall1.xlsx"
+  },
+  "sub-10_recall2.xlsx": {
+    "sha256": "70b4d3d5eb86b6c1c750b2ce3a20c65c1af7005e3555b5a4a60f37ae58c8115f",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-10_recall2.xlsx"
+  },
+  "sub-11_recall.xlsx": {
+    "sha256": "e564e86a7da0cf5012008ec099536c9cff1c94bbcfa50076cd4ab7612fac745b",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-11_recall.xlsx"
+  },
+  "sub-12_recall.xlsx": {
+    "sha256": "8c8ec01c425979532dbcd35e8a8842851574d78ec3287c3bc8c46c0dacd7c9d3",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-12_recall.xlsx"
+  },
+  "sub-13_recall.xlsx": {
+    "sha256": "38ed90b961a98139b7d9a64a92f280db24747066c38cace07e1b9edfba432c6c",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-13_recall.xlsx"
+  },
+  "sub-14_recall.xlsx": {
+    "sha256": "689f0d6121025c1011d11a08e65a56b0bb1c3ad6ecb8ae4f0ad85599f62714c4",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-14_recall.xlsx"
+  },
+  "sub-16_recall1.xlsx": {
+    "sha256": "32ca75a734db3d18900450085fdb55b2d0f66844635c206a025500c51bc0d5b1",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-16_recall1.xlsx"
+  },
+  "sub-16_recall2.xlsx": {
+    "sha256": "03240008cef614b065bb5fb70f00dcc596c1875eece605fc6211a6703aecb0f9",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-16_recall2.xlsx"
+  },
+  "sub-17_recall.xlsx": {
+    "sha256": "cc0b34b890690165c5127469d6e389cd8a24421d6adc672c50c11e1fcb7b7eb7",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-17_recall.xlsx"
+  },
+  "sub-18_recall1.xlsx": {
+    "sha256": "9075e374350da66bd69216647dcc0ba825396bc297eade7df94cefdc0e8edf31",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-18_recall1.xlsx"
+  },
+  "sub-18_recall2.xlsx": {
+    "sha256": "6d375db3ecb4a6ed6f45c66ae394c86a9f6b6b1738f63423e99ce2cc7208d146",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-18_recall2.xlsx"
+  },
+  "sub-19_recall.xlsx": {
+    "sha256": "ccac3d7255e97cb3bb845e0e5327432c4165b705718133a6ddf356419184242e",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-19_recall.xlsx"
+  },
+  "sub-20_recall.xlsx": {
+    "sha256": "88b7111d2d6441f110c59a2e50a7edc137797ccae383d82d1e5a08cbb70e4cc2",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-20_recall.xlsx"
+  },
+  "task-movie_run-01_events.tsv": {
+    "sha256": "95a9bb319a0b8028ddfc7c622d64f351974a97407e734302543d68d5fb8c8a7a",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/task-movie_run-01_events.tsv"
+  },
+  "task-movie_run-02_events.tsv": {
+    "sha256": "6b1cf4890d0553d8682acd194de8f17cdd6a0c96fda9ff0f73698dc8c55fbed5",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/task-movie_run-02_events.tsv"
+  }
+}

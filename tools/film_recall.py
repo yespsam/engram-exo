@@ -147,28 +147,36 @@ def aligned_patterns(data, reference, fit, points, header_shift=None):
     return residual / np.where(scale > 1e-8, scale, 1), motion
 
 
-def movie_segments(cache):
+def movie_segments(cache, run=1, sources=SOURCES):
     from openpyxl import load_workbook
-    path = source(cache, "task-movie_run-01_events.tsv")
+    if run not in (1, 2):
+        raise ValueError("Expected viewing run 1 or 2")
+    path = source(cache, f"task-movie_run-{run:02}_events.tsv", sources)
     with path.open() as f:
         movies = list(csv.DictReader(f, delimiter="\t"))[1:]
     if len(movies) != 5:
         raise ValueError("Expected five viewing templates")
     films = [(i, float(r["onset"]), float(r["onset"]) + float(r["duration"]))
-             for i, r in enumerate(movies, 1)]
-    wb = load_workbook(source(cache, "FilmFestival_movie_annotation_JL.xlsx"), read_only=True, data_only=True)
+             for i, r in enumerate(movies, 1 + 5 * (run - 1))]
+    wb = load_workbook(source(cache, "FilmFestival_movie_annotation_JL.xlsx", sources), read_only=True, data_only=True)
     scenes = []
-    film = -1
+    film = 5 * (run - 1) - 1
+    active = None
+    offset = 0
     for row in list(wb.worksheets[0].values)[1:]:
-        if row[0] == "Run 2":
-            break
+        if row[0]:
+            active = row[0]
+        if active != f"Run {run}":
+            if run == 2 and active == "Run 1" and row[2] is not None:
+                offset = max(offset, int(row[2]))
+            continue
         if row[1]:
             film += 1
-        if row[2] is not None and film:
+        if row[2] is not None and film >= films[0][0]:
             minutes, seconds = divmod(round(100 * float(row[3])), 100)
             if seconds >= 60:
                 raise ValueError("Unexpected segment time notation")
-            scenes.append((int(row[2]), film, 60 * minutes + seconds))
+            scenes.append((offset + int(row[2]), film, 60 * minutes + seconds))
     wb.close()
     ends = [x[2] for x in scenes[1:]] + [films[-1][2]]
     return films, [(s, f, a, b) for (s, f, a), b in zip(scenes, ends) if b - a >= 6]
@@ -180,16 +188,17 @@ def pack(**values):
     return f.getvalue()
 
 
-def seal(cache, output, person, sources=SOURCES):
-    films, scenes = movie_segments(cache)
-    def scan(task):
-        return volumes(source(cache, f"sub-{person}_task-{task}_run-01_bold.nii.gz", sources))
-    viewing, affine = scan("movie")
+def seal(cache, output, person, sources=SOURCES, *, movie_run=1, recall_run=1,
+         width=WIDTH, annotations=SOURCES):
+    films, scenes = movie_segments(cache, movie_run, annotations)
+    def scan(task, run):
+        return volumes(source(cache, f"sub-{person}_task-{task}_run-{run:02}_bold.nii.gz", sources))
+    viewing, affine = scan("movie", movie_run)
     reference = np.median(viewing[4:40], axis=0)
     fit, points = mask_and_points(reference)
     movie, movie_motion = aligned_patterns(viewing, reference, fit, points)
     del viewing
-    recalling, other = scan("recall")
+    recalling, other = scan("recall", recall_run)
     shift = grid_shift(affine, other)
     recall, recall_motion = aligned_patterns(recalling, reference, fit, points, shift)
     times = (np.arange(len(movie)) - LAG + .5) * TR
@@ -198,8 +207,8 @@ def seal(cache, output, person, sources=SOURCES):
         if len(rows) == 0:
             raise ValueError("Empty viewing pattern")
         return rows.mean(axis=0)
-    n = (len(recall) - LAG) // WIDTH
-    windows = recall[LAG:LAG + n * WIDTH].reshape(n, WIDTH, len(points)).mean(axis=1)
+    n = (len(recall) - LAG) // width
+    windows = recall[LAG:LAG + n * width].reshape(n, width, len(points)).mean(axis=1)
     payload = pack(version=np.array(1), films=np.array([pattern(a, b) for _, a, b in films], "<f4"),
                    scenes=np.array([pattern(a, b) for _, _, a, b in scenes], "<f4"),
                    scene_id=np.array([s for s, _, _, _ in scenes], "<i2"),
