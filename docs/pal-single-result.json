@@ -1,0 +1,333 @@
+{
+  "main": {
+    "band": {
+      "balanced": 0.3022353995112889,
+      "hits": 349.0,
+      "people": 30,
+      "person_words": 1229,
+      "reference_balanced": 0.2906959916371498,
+      "reference_hits": 340.0,
+      "sign": {
+        "at_least": 300673756,
+        "p": 0.2800242565572262,
+        "permutations": 1073741824
+      },
+      "trials": 1229
+    },
+    "chance": {
+      "balanced": 0.3022353995112889,
+      "hits": 349.0,
+      "people": 30,
+      "person_words": 1229,
+      "reference_balanced": 0.2685243396434478,
+      "reference_hits": 314.2230158730141,
+      "sign": {
+        "at_least": 7145216,
+        "p": 0.006654500961303711,
+        "permutations": 1073741824
+      },
+      "trials": 1229
+    },
+    "other_list": {
+      "balanced": 0.3016805398098585,
+      "hits": 346.0,
+      "people": 30,
+      "person_words": 1220,
+      "reference_balanced": 0.26285469888222845,
+      "reference_hits": 307.42964063594536,
+      "sign": {
+        "at_least": 5816160,
+        "p": 0.0054167211055755615,
+        "permutations": 1073741824
+      },
+      "trials": 1220
+    },
+    "position": {
+      "balanced": 0.3022353995112889,
+      "hits": 349.0,
+      "people": 30,
+      "person_words": 1229,
+      "reference_balanced": 0.45291074489410094,
+      "reference_hits": 541.570238095238,
+      "sign": {
+        "at_least": 1073741715,
+        "p": 0.9999998984858394,
+        "permutations": 1073741824
+      },
+      "trials": 1229
+    }
+  },
+  "pairs": {
+    "band": {
+      "balanced": 0.4587301587301587,
+      "hits": 23.0,
+      "people": 21,
+      "person_words": 52,
+      "reference_balanced": 0.5,
+      "reference_hits": 26.0,
+      "sign": {
+        "at_least": 1475968,
+        "p": 0.70379638671875,
+        "permutations": 2097152
+      },
+      "trials": 52
+    },
+    "erp": {
+      "balanced": 0.3952380952380953,
+      "hits": 20.0,
+      "people": 21,
+      "person_words": 52,
+      "reference_balanced": 0.5,
+      "reference_hits": 26.0,
+      "sign": {
+        "at_least": 1936384,
+        "p": 0.92333984375,
+        "permutations": 2097152
+      },
+      "trials": 52
+    }
+  },
+  "participants": {
+    "R1001P": {
+      "band": 8.0,
+      "decisions_sha256": "73fdd3380e5562b99ce8d49e9c6f0fad9d6c4c226f6fb0d0d1231a3440c1cc3a",
+      "erp": 12.0,
+      "n": 42,
+      "paired_erp": 2.0,
+      "pairs": 3
+    },
+    "R1002P": {
+      "band": 8.0,
+      "decisions_sha256": "e7afbead85dd9b5bf8bf33938b7bbf714085f195208f24b8714a67ff3d90ebf6",
+      "erp": 7.0,
+      "n": 32,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1003P": {
+      "band": 14.0,
+      "decisions_sha256": "9c8b87799fb75760460931e0d6dc7e509f2cbe141db51db6a2f918cdc4d40885",
+      "erp": 17.0,
+      "n": 47,
+      "paired_erp": 1.0,
+      "pairs": 2
+    },
+    "R1028M": {
+      "band": 7.0,
+      "decisions_sha256": "27a89e9ead22573421e4d3696cf043d62c94e3dbb555cf4ef513e0cc643f2ad5",
+      "erp": 12.0,
+      "n": 41,
+      "paired_erp": 1.0,
+      "pairs": 3
+    },
+    "R1065J": {
+      "band": 10.0,
+      "decisions_sha256": "e2188a130d45ede3e5c77524116c31a6c9ba66093bb4121d7dd9296dfe5826a3",
+      "erp": 15.0,
+      "n": 53,
+      "paired_erp": 1.0,
+      "pairs": 4
+    },
+    "R1082N": {
+      "band": 11.0,
+      "decisions_sha256": "49a74d149da7a07d6119370c09128051c67a860304a4fdb90162f7d662c744d6",
+      "erp": 13.0,
+      "n": 46,
+      "paired_erp": 1.0,
+      "pairs": 2
+    },
+    "R1087N": {
+      "band": 13.0,
+      "decisions_sha256": "3ee4430f61d61645d8080727a96e433e49c87a10e76826841b59ffbf54350d2b",
+      "erp": 16.0,
+      "n": 54,
+      "paired_erp": 1.0,
+      "pairs": 2
+    },
+    "R1091N": {
+      "band": 16.0,
+      "decisions_sha256": "7171bb3c2745fd19fe0a560cfd38ab81e3f26dcfe8b45b3e97dda8014425952a",
+      "erp": 12.0,
+      "n": 47,
+      "paired_erp": 1.0,
+      "pairs": 1
+    },
+    "R1095N": {
+      "band": 6.0,
+      "decisions_sha256": "8a7d65cf5796976a6a7d1c59f56923782a939d335a446f04ae71d898ae96c68c",
+      "erp": 6.0,
+      "n": 11,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1097N": {
+      "band": 15.0,
+      "decisions_sha256": "1ff4acf42e334a3d36d3bc142690635d4c456b0b2538d8a7e1ef58c53cbd6602",
+      "erp": 16.0,
+      "n": 56,
+      "paired_erp": 2.0,
+      "pairs": 5
+    },
+    "R1100D": {
+      "band": 13.0,
+      "decisions_sha256": "43c1bea67de7ca6c81dd33b3c619e4b84a68ef72c85d7932823f4b4d54fd8e07",
+      "erp": 10.0,
+      "n": 51,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1109N": {
+      "band": 11.0,
+      "decisions_sha256": "474eb1d0dd11d719a124e8019234d1e6291f492f3bcb057e8e9df7f6d9ef6723",
+      "erp": 12.0,
+      "n": 53,
+      "paired_erp": 0.0,
+      "pairs": 2
+    },
+    "R1111M": {
+      "band": 4.0,
+      "decisions_sha256": "cc92eaf7da26364a5cce2e5208e9ff3fec9cd4361bdfd7cd7c59f1b97bbe6809",
+      "erp": 9.0,
+      "n": 25,
+      "paired_erp": 1.0,
+      "pairs": 1
+    },
+    "R1112M": {
+      "band": 6.0,
+      "decisions_sha256": "182f556c972e4863af80b2db005d611f6f1a446615f9c7ce6ba93f338351f1e1",
+      "erp": 3.0,
+      "n": 16,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1118N": {
+      "band": 13.0,
+      "decisions_sha256": "1125c97a28adcbbba9afae9826807260fd7d414d0df99378c29cf31e1c4d650e",
+      "erp": 6.0,
+      "n": 51,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1136N": {
+      "band": 17.0,
+      "decisions_sha256": "fbc9e90afdad570cbd211ee3eeec183f03fefe2bb12d2d2f64d5da3c38363850",
+      "erp": 11.0,
+      "n": 49,
+      "paired_erp": 1.0,
+      "pairs": 4
+    },
+    "R1149N": {
+      "band": 10.0,
+      "decisions_sha256": "2186efb4b201ee6a30befc6e7cacee2a30aca1b131b1f6363a0fa5366f00723e",
+      "erp": 9.0,
+      "n": 53,
+      "paired_erp": 1.0,
+      "pairs": 2
+    },
+    "R1162N": {
+      "band": 16.0,
+      "decisions_sha256": "0f5f9f59f926c9e5c26898b518d5ddcdfc639f2b0f55e35d2457edff0ff1a43d",
+      "erp": 12.0,
+      "n": 48,
+      "paired_erp": 2.0,
+      "pairs": 4
+    },
+    "R1175N": {
+      "band": 16.0,
+      "decisions_sha256": "e22415e6f110337699b40b8331f1049b0b1c44fc04a0d3bbef9c2306f5796f99",
+      "erp": 12.0,
+      "n": 37,
+      "paired_erp": 0.0,
+      "pairs": 1
+    },
+    "R1185N": {
+      "band": 11.0,
+      "decisions_sha256": "f4ba026f84f470d3f18242483448dfd17c1fa2c593f30e075467e0e8a5aa84a8",
+      "erp": 14.0,
+      "n": 43,
+      "paired_erp": 0.0,
+      "pairs": 1
+    },
+    "R1196N": {
+      "band": 18.0,
+      "decisions_sha256": "990fb6ac325027f6e13d999dc722a332269aa0839e497b356a990ccc6cd6813d",
+      "erp": 16.0,
+      "n": 57,
+      "paired_erp": 2.0,
+      "pairs": 4
+    },
+    "R1212P": {
+      "band": 8.0,
+      "decisions_sha256": "ff73ef66f4608f13802aed9ec5da336d041a4372ffc9a8612865f8830cc488a1",
+      "erp": 9.0,
+      "n": 22,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1232N": {
+      "band": 15.0,
+      "decisions_sha256": "3a722935a9db0ac5463c46c4447804dec7ecb70fa132946b55cd826db6ae8c26",
+      "erp": 7.0,
+      "n": 41,
+      "paired_erp": 0.0,
+      "pairs": 2
+    },
+    "R1250N": {
+      "band": 11.0,
+      "decisions_sha256": "a0ccd6b1d07ae50a394392cd78ecebe5913263459876d6cdf34e223ebbf84f01",
+      "erp": 17.0,
+      "n": 54,
+      "paired_erp": 0.0,
+      "pairs": 2
+    },
+    "R1263C": {
+      "band": 9.0,
+      "decisions_sha256": "b9449ddebc07a2a19ae6ca69d5bcd512af247dd76cc24dc112807da00b861c19",
+      "erp": 8.0,
+      "n": 24,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1276D": {
+      "band": 9.0,
+      "decisions_sha256": "60ba41b5fa00172fe1448fb8a79bf54ea0d27d81c9825dc2eadf57fe4d115645",
+      "erp": 11.0,
+      "n": 24,
+      "paired_erp": 0,
+      "pairs": 0
+    },
+    "R1278E": {
+      "band": 14.0,
+      "decisions_sha256": "f1b02c39dd605cb8c2378a169201b5e6f1ca5850e14bc1515dec780c5d7a9c51",
+      "erp": 17.0,
+      "n": 44,
+      "paired_erp": 0.0,
+      "pairs": 1
+    },
+    "R1283T": {
+      "band": 14.0,
+      "decisions_sha256": "17e8418525175b85681d9593d856ba413cb3a7b7c465c5362016e09de7ba231c",
+      "erp": 17.0,
+      "n": 52,
+      "paired_erp": 2.0,
+      "pairs": 5
+    },
+    "R1284N": {
+      "band": 12.0,
+      "decisions_sha256": "c2b152406da365be32c4660f511b97694827052416ce77a64bf3c3ccd79ca0b8",
+      "erp": 13.0,
+      "n": 38,
+      "paired_erp": 1.0,
+      "pairs": 1
+    },
+    "R1297T": {
+      "band": 5.0,
+      "decisions_sha256": "59585ac05435ad60fa251e8d5c3dfc8f50abee26234a2e0c01a5dd4298a46dc2",
+      "erp": 10.0,
+      "n": 18,
+      "paired_erp": 0,
+      "pairs": 0
+    }
+  },
+  "passed": false
+}

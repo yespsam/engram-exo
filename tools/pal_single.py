@@ -206,6 +206,7 @@ def score_person(task, signals):
     for i,t in enumerate(new):
         groups[t.query,t.bin].append(i)
     decisions = []
+    tie_rows = []
     for i,options in items:
         t = new[i]
         names = list(options)
@@ -219,6 +220,14 @@ def score_person(task, signals):
         trial = dict(erp=early,chance=1/len(names),position=float(pal.first_credit(rule,target)))
         if wrong:
             trial["other_list"] = float(np.mean([pal.first_credit(z,target) for z in scores[1:]]))
+        leaders = rule == rule.max()
+        if leaders.sum()>1:
+            alternatives = np.where(leaders,scores,-np.inf)
+            tied_result = dict(neural=float(pal.first_credit(alternatives[0],target)),
+                               position=trial["position"])
+            if wrong:
+                tied_result["other_list"] = float(np.mean([pal.first_credit(z,target) for z in alternatives[1:]]))
+            tie_rows.append((t.word,tied_result))
         start,stop = arrays["band"]
         freq_scores = template_scores(start,stop[[i]],options.values())
         trial["band"] = float(pal.first_credit(freq_scores[0],target))
@@ -231,7 +240,7 @@ def score_person(task, signals):
             margin = (sim[0,0]-sim[0,1])+(sim[1,1]-sim[1,0])
             result[method] = float(pal.credits(margin))
         matched.append((f"{i}/{j}",result))
-    return decisions,matched
+    return decisions,matched,tie_rows
 
 
 def expected_path(root,p,session):
@@ -243,14 +252,14 @@ def freeze(root, design):
             for p,v in design.items() if v["eligible"]}
 
 
-def run(root):
+def run(root, *, ties=False):
     from tools.pal_single_signal import unpack
     tasks,design = enroll(root/"data")
     if design!=json.loads(DESIGN.read_text()):
         raise ValueError("Frozen single-word enrollment changed")
     if freeze(root,design)!=json.loads(LEDGER.read_text()):
         raise ValueError("Frozen single-word features changed")
-    main,pairwise,persons = {},{},{}
+    main,pairwise,persons,tied = {},{},{},{}
     for p,task in tasks.items():
         if not task[4]:
             continue
@@ -258,11 +267,17 @@ def run(root):
         for session in (0,1):
             trials,_,channels,_ = collect(root/"data",p,session)
             signals.append(unpack(expected_path(root,p,session),p,session,trials,channels))
-        rows,pairs = score_person(task,signals)
+        rows,pairs,tied[p] = score_person(task,signals)
         main[p],pairwise[p] = rows,pairs
         persons[p] = dict(n=len(rows),erp=sum(x["erp"] for _,x in rows),band=sum(x["band"] for _,x in rows),
                           pairs=len(pairs),paired_erp=sum(x["erp"] for _,x in pairs),
                           decisions_sha256=dyad.digest([rows,pairs]))
+    if ties:
+        tied_summary = {k:cross.summarize(tied,"neural",k) for k in ("position","other_list")}
+        original = sum(score["position"] for group in main.values() for _,score in group)
+        improvement = tied_summary["position"]["hits"] - tied_summary["position"]["reference_hits"]
+        return dict(tied=tied_summary,original=original,combined=original+improvement,
+                    n=sum(map(len,main.values())))
     comparisons = {k:cross.summarize(main,"erp",k) for k in ("chance","position","other_list","band")}
     pairs = {k:cross.summarize(pairwise,k,"chance") for k in ("erp","band")}
     required = [comparisons[k] for k in ("chance","position","other_list")]+[pairs["erp"]]
@@ -275,7 +290,7 @@ def cli():
     from tools.pal_single_signal import seal
     parser = argparse.ArgumentParser(description=__doc__)
     verbs = parser.add_subparsers(dest="action",required=True)
-    for name in ("enroll","seal","freeze","score"):
+    for name in ("enroll","seal","freeze","score","ties"):
         sub = verbs.add_parser(name)
         sub.add_argument("root",type=Path,help="Directory containing data/ and banks/")
         if name=="seal":
@@ -293,7 +308,7 @@ def cli():
     elif args.action=="freeze":
         output = freeze(args.root,json.loads(DESIGN.read_text()))
     else:
-        output = run(args.root)
+        output = run(args.root,ties=args.action=="ties")
     print(json.dumps(output,sort_keys=True,indent=2))
 
 
