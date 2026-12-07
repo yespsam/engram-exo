@@ -1,0 +1,161 @@
+{
+  "brain_equal_person": 0.4873856209150326,
+  "chance_reference": {
+    "at_least": 616,
+    "p": 0.6015625,
+    "permutations": 1024
+  },
+  "error_participants": 10,
+  "passed": false,
+  "people": {
+    "R1001P": {
+      "brain_first": 1.0,
+      "cue_first": 2,
+      "error_first": 1.0,
+      "errors": 10,
+      "forced_ties": 0,
+      "reported_over_cue": 4.0,
+      "reports": 12,
+      "timing_first": 3.0,
+      "timing_over_cue": 6.0
+    },
+    "R1002P": {
+      "brain_first": 12.0,
+      "cue_first": 71,
+      "error_first": 1.0,
+      "errors": 6,
+      "forced_ties": 0,
+      "reported_over_cue": 4.0,
+      "reports": 77,
+      "timing_first": 23.0,
+      "timing_over_cue": 3.5
+    },
+    "R1003P": {
+      "brain_first": 8.0,
+      "cue_first": 19,
+      "error_first": 4.0,
+      "errors": 17,
+      "forced_ties": 0,
+      "reported_over_cue": 9.0,
+      "reports": 36,
+      "timing_first": 12.0,
+      "timing_over_cue": 10.0
+    },
+    "R1016M": {
+      "brain_first": 17.0,
+      "cue_first": 61,
+      "error_first": 0.0,
+      "errors": 5,
+      "forced_ties": 0,
+      "reported_over_cue": 1.0,
+      "reports": 66,
+      "timing_first": 26.0,
+      "timing_over_cue": 4.5
+    },
+    "R1018P": {
+      "brain_first": 1.0,
+      "cue_first": 7,
+      "error_first": 1.0,
+      "errors": 2,
+      "forced_ties": 0,
+      "reported_over_cue": 1.0,
+      "reports": 9,
+      "timing_first": 2.0,
+      "timing_over_cue": 1.0
+    },
+    "R1023J": {
+      "brain_first": 12.0,
+      "cue_first": 74,
+      "error_first": 0.0,
+      "errors": 0,
+      "forced_ties": 0,
+      "reported_over_cue": 0.0,
+      "reports": 74,
+      "timing_first": 29.0,
+      "timing_over_cue": 0.0
+    },
+    "R1028M": {
+      "brain_first": 15.0,
+      "cue_first": 120,
+      "error_first": 0.0,
+      "errors": 2,
+      "forced_ties": 0,
+      "reported_over_cue": 1.0,
+      "reports": 122,
+      "timing_first": 37.0,
+      "timing_over_cue": 0.0
+    },
+    "R1031M": {
+      "brain_first": 13.0,
+      "cue_first": 98,
+      "error_first": 2.0,
+      "errors": 5,
+      "forced_ties": 0,
+      "reported_over_cue": 4.0,
+      "reports": 103,
+      "timing_first": 37.0,
+      "timing_over_cue": 4.0
+    },
+    "R1035M": {
+      "brain_first": 1.0,
+      "cue_first": 14,
+      "error_first": 0.0,
+      "errors": 6,
+      "forced_ties": 0,
+      "reported_over_cue": 3.0,
+      "reports": 20,
+      "timing_first": 3.0,
+      "timing_over_cue": 3.0
+    },
+    "R1036M": {
+      "brain_first": 4.0,
+      "cue_first": 17,
+      "error_first": 1.0,
+      "errors": 9,
+      "forced_ties": 0,
+      "reported_over_cue": 4.0,
+      "reports": 26,
+      "timing_first": 8.0,
+      "timing_over_cue": 3.0
+    },
+    "R1042M": {
+      "brain_first": 11.0,
+      "cue_first": 81,
+      "error_first": 0.0,
+      "errors": 0,
+      "forced_ties": 0,
+      "reported_over_cue": 0.0,
+      "reports": 81,
+      "timing_first": 37.0,
+      "timing_over_cue": 0.0
+    },
+    "R1050M": {
+      "brain_first": 11.0,
+      "cue_first": 92,
+      "error_first": 0.0,
+      "errors": 3,
+      "forced_ties": 0,
+      "reported_over_cue": 1.0,
+      "reports": 95,
+      "timing_first": 27.0,
+      "timing_over_cue": 0.5
+    }
+  },
+  "timing_equal_person": 0.49715686274509807,
+  "timing_reference": {
+    "at_least": 576,
+    "p": 0.5625,
+    "permutations": 1024
+  },
+  "total": {
+    "brain_first": 106.0,
+    "cue_first": 656,
+    "error_first": 10.0,
+    "errors": 65,
+    "forced_ties": 0,
+    "reported_over_cue": 32.0,
+    "reports": 721,
+    "timing_first": 244.0,
+    "timing_over_cue": 35.5
+  }
+}
