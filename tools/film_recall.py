@@ -5,6 +5,10 @@ import gzip
 import hashlib
 import io
 import json
+import os
+import shutil
+import tempfile
+from urllib.request import urlopen
 from pathlib import Path
 
 import numpy as np
@@ -21,16 +25,37 @@ WIDTH = 6
 SOURCES = Path(__file__).with_name("film-recall-sources.json")
 
 
-def source(cache, name):
-    expected = json.loads(SOURCES.read_text())[name]["sha256"]
-    path = cache / name
+def fingerprint(path):
     check = hashlib.sha256()
     with path.open("rb") as stream:
         for block in iter(lambda: stream.read(1 << 20), b""):
             check.update(block)
-    if check.hexdigest() != expected:
+    return check.hexdigest()
+
+
+def source(cache, name):
+    path = cache / name
+    if fingerprint(path) != json.loads(SOURCES.read_text())[name]["sha256"]:
         raise ValueError(f"Source fingerprint differs: {name}")
     return path
+
+
+def fetch(cache):
+    cache.mkdir(parents=True, exist_ok=True)
+    for name, spec in json.loads(SOURCES.read_text()).items():
+        path = cache / name
+        if path.exists() and fingerprint(path) == spec["sha256"]:
+            continue
+        with tempfile.NamedTemporaryFile(dir=cache, delete=False) as temp:
+            pending = Path(temp.name)
+        try:
+            with urlopen(spec["url"], timeout=120) as response, pending.open("wb") as out:
+                shutil.copyfileobj(response, out, 1 << 20)
+            if fingerprint(pending) != spec["sha256"]:
+                raise ValueError(f"Download fingerprint differs: {name}")
+            os.replace(pending, path)
+        finally:
+            pending.unlink(missing_ok=True)
 
 
 def volumes(path):
@@ -76,6 +101,15 @@ def sample(volume, coordinates):
     return ndimage.map_coordinates(volume, coordinates.T, order=1, mode="nearest", prefilter=False)
 
 
+def finite_product(left, right):
+    # Some BLAS builds set spurious floating-point flags. Check the actual result.
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        result = left @ right
+    if not np.isfinite(result).all():
+        raise ValueError("Non-finite matrix product")
+    return result
+
+
 def aligned_patterns(data, reference, fit, points):
     """Align each coarse volume to one viewing reference; regress nuisance per run."""
     center = fit.mean(axis=0)
@@ -88,7 +122,7 @@ def aligned_patterns(data, reference, fit, points):
         gradients = np.gradient(volume)
         for _ in range(7):
             rotation = Rotation.from_rotvec(params[3:]).as_matrix()
-            offset = relative @ rotation.T
+            offset = finite_product(relative, rotation.T)
             coords = offset + center + params[:3]
             residual = target - sample(volume, coords)
             gradient = np.column_stack([sample(g, coords) for g in gradients])
@@ -103,7 +137,7 @@ def aligned_patterns(data, reference, fit, points):
         observations[t] = sample(volume, rotated + center + params[:3])
     time = np.linspace(-1, 1, len(data))
     design = np.column_stack([np.ones(len(time)), time, time**2, motion, observations.mean(axis=1)])
-    residual = observations - design @ np.linalg.lstsq(design, observations, rcond=None)[0]
+    residual = observations - finite_product(design, np.linalg.lstsq(design, observations, rcond=None)[0])
     scale = residual.std(axis=0)
     return residual / np.where(scale > 1e-8, scale, 1), motion
 
@@ -183,7 +217,10 @@ def correlations(windows, patterns):
         if not np.isfinite(norms).all() or (norms < 1e-10).any():
             raise ValueError("Invalid spatial pattern")
         return x / norms
-    return unit(windows) @ unit(patterns).T
+    scores = finite_product(unit(windows), unit(patterns).T)
+    if not np.isfinite(scores).all() or (np.abs(scores) > 1 + 1e-10).any():
+        raise ValueError("Invalid correlation result")
+    return scores
 
 
 def decode(bank, output):
@@ -199,6 +236,8 @@ def decode(bank, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     verbs = parser.add_subparsers(dest="action", required=True)
+    f = verbs.add_parser("fetch")
+    f.add_argument("cache", type=Path)
     s = verbs.add_parser("seal")
     s.add_argument("person", choices=PEOPLE)
     s.add_argument("cache", type=Path)
@@ -207,7 +246,9 @@ def main():
     d.add_argument("bank", type=Path)
     d.add_argument("output", type=Path)
     args = parser.parse_args()
-    if args.action == "seal":
+    if args.action == "fetch":
+        fetch(args.cache)
+    elif args.action == "seal":
         print(json.dumps(seal(args.cache, args.output, args.person)))
     else:
         decode(args.bank, args.output)

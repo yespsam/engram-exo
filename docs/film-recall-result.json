@@ -1,0 +1,298 @@
+{
+  "subjects": {
+    "01": {
+      "windows": 98,
+      "eligible": 32,
+      "exclusions": {
+        "ambiguous_or_insufficient": 27,
+        "other_film": 39
+      },
+      "films_represented": 5,
+      "methods": {
+        "brain": {
+          "hits": 7,
+          "film_balanced": 0.2563492063492063,
+          "rows_truth_columns_prediction": [
+            [
+              0,
+              1,
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              2,
+              1,
+              3,
+              2
+            ],
+            [
+              3,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              3,
+              1
+            ]
+          ]
+        },
+        "time": {
+          "hits": 12,
+          "film_balanced": 0.37142857142857144
+        },
+        "speech": {
+          "hits": 11,
+          "film_balanced": 0.34523809523809523
+        },
+        "time_and_speech": {
+          "hits": 10,
+          "film_balanced": 0.3095238095238095
+        }
+      },
+      "scene": {
+        "eligible": 5,
+        "distinct_events": 5,
+        "within_hits": 0,
+        "all_hits": 0,
+        "within_chance_hits": 0.2855128205128205
+      }
+    },
+    "02": {
+      "windows": 174,
+      "eligible": 66,
+      "exclusions": {
+        "ambiguous_or_insufficient": 20,
+        "other_film": 88
+      },
+      "films_represented": 5,
+      "methods": {
+        "brain": {
+          "hits": 22,
+          "film_balanced": 0.32903828197945845,
+          "rows_truth_columns_prediction": [
+            [
+              0,
+              4,
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              0,
+              3,
+              2
+            ],
+            [
+              8,
+              0,
+              8,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              5,
+              1,
+              7,
+              2,
+              6
+            ]
+          ]
+        },
+        "time": {
+          "hits": 21,
+          "film_balanced": 0.39365079365079364
+        },
+        "speech": {
+          "hits": 17,
+          "film_balanced": 0.2516153127917834
+        },
+        "time_and_speech": {
+          "hits": 13,
+          "film_balanced": 0.253968253968254
+        }
+      },
+      "scene": {
+        "eligible": 17,
+        "distinct_events": 14,
+        "within_hits": 2,
+        "all_hits": 1,
+        "within_chance_hits": 1.017179487179487
+      }
+    },
+    "07": {
+      "windows": 232,
+      "eligible": 113,
+      "exclusions": {
+        "ambiguous_or_insufficient": 12,
+        "other_film": 107
+      },
+      "films_represented": 5,
+      "methods": {
+        "brain": {
+          "hits": 37,
+          "film_balanced": 0.2761437908496732,
+          "rows_truth_columns_prediction": [
+            [
+              12,
+              6,
+              7,
+              7,
+              2
+            ],
+            [
+              0,
+              7,
+              9,
+              5,
+              0
+            ],
+            [
+              4,
+              6,
+              16,
+              7,
+              3
+            ],
+            [
+              3,
+              8,
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              2,
+              3,
+              0,
+              2
+            ]
+          ]
+        },
+        "time": {
+          "hits": 53,
+          "film_balanced": 0.3
+        },
+        "speech": {
+          "hits": 27,
+          "film_balanced": 0.19449112978524744
+        },
+        "time_and_speech": {
+          "hits": 42,
+          "film_balanced": 0.23529411764705882
+        }
+      },
+      "scene": {
+        "eligible": 52,
+        "distinct_events": 32,
+        "within_hits": 5,
+        "all_hits": 2,
+        "within_chance_hits": 3.0497435897435885
+      }
+    },
+    "09": {
+      "windows": 207,
+      "eligible": 109,
+      "exclusions": {
+        "ambiguous_or_insufficient": 25,
+        "other_film": 73
+      },
+      "films_represented": 5,
+      "methods": {
+        "brain": {
+          "hits": 24,
+          "film_balanced": 0.2485652278755727,
+          "rows_truth_columns_prediction": [
+            [
+              0,
+              7,
+              7,
+              4,
+              0
+            ],
+            [
+              0,
+              8,
+              0,
+              1,
+              3
+            ],
+            [
+              5,
+              10,
+              10,
+              11,
+              3
+            ],
+            [
+              5,
+              0,
+              0,
+              2,
+              4
+            ],
+            [
+              13,
+              11,
+              0,
+              1,
+              4
+            ]
+          ]
+        },
+        "time": {
+          "hits": 37,
+          "film_balanced": 0.4064102564102564
+        },
+        "speech": {
+          "hits": 32,
+          "film_balanced": 0.27135010583286445
+        },
+        "time_and_speech": {
+          "hits": 31,
+          "film_balanced": 0.3122015915119363
+        }
+      },
+      "scene": {
+        "eligible": 39,
+        "distinct_events": 25,
+        "within_hits": 3,
+        "all_hits": 2,
+        "within_chance_hits": 2.0376923076923092
+      }
+    }
+  },
+  "person_and_film_balanced": {
+    "brain": 0.27752412676347765,
+    "time": 0.3678724053724054,
+    "speech": 0.2656736609119976,
+    "time_and_speech": 0.27774694316276466
+  },
+  "at_least_observed_mappings": 6,
+  "total_mappings": 120,
+  "permutation_p": 0.05,
+  "five_film_criterion_met": false
+}
