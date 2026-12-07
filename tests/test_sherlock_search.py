@@ -10,6 +10,10 @@ class SherlockSearchTests(unittest.TestCase):
         labels = label_blocks([(1, 5), (4, 4), (6, 7), (9, 12)], [1, 2, 3, 4], 5)
         np.testing.assert_array_equal(labels, [1, 0, 0, 0, 4])
 
+    def test_overlapping_matlab_unsigned_scenes_are_excluded_from_training(self):
+        labels = label_blocks([(1, 4), (1, 2)], np.array([3, 4], dtype=np.uint8), 2)
+        np.testing.assert_array_equal(labels, [0, 3])
+
     def test_scene_weighting_and_rotations(self):
         rows = ranking(np.zeros((4, 50)))
         result, shifts = hit_summary(rows, np.array([1, 1, 1, 2]), np.ones(4, bool))

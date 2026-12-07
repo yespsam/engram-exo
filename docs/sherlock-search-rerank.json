@@ -1,0 +1,11 @@
+{
+  "balanced": 0.15889472428761464,
+  "changed": 1816,
+  "corrected": 285,
+  "hits": 414,
+  "sign_at_least": 28879,
+  "sign_total": 65536,
+  "spoiled": 335,
+  "timing_balanced": 0.15587490628431827,
+  "windows": 2344
+}

@@ -24,6 +24,7 @@ def label_blocks(intervals, scenes, length):
     for (a, b), scene in zip(intervals, scenes):
         if not 1 <= a <= b or not 1 <= scene <= len(SCENES):
             raise ValueError("Invalid source annotation")
+        scene = int(scene)
         region = codes[int(a)-1:int(b)]
         region[:] = np.where((region == 0) | (region == scene), scene, -1)
     left, right = codes[::2], codes[1::2]
@@ -125,25 +126,55 @@ def paired_reference(diffs):
     return int((perm >= observed - 1e-12).sum()), len(perm)
 
 
-def score(cache, predictions):
+def inputs(cache, predictions):
     locked = json.loads(COMMITMENT.read_text())
     if film.fingerprint(predictions) != locked["sha256"]:
         raise ValueError("Rankings differ from the label-blind commitment")
     truth, support = enrollment(cache)
     if support != json.loads(SUPPORT.read_text()):
         raise ValueError("Evaluation windows differ from the frozen set")
-    people = {}
-    all_rotations = []
     with np.load(predictions, allow_pickle=False) as data:
         for p, y in truth.items():
             guesses = data[f"s{p:02}"]
             if guesses.shape != (len(y), 50) or not np.all(np.sort(guesses, axis=1) == SCENES):
                 raise ValueError("Incomplete scene ranking")
-            take = np.isin(y, support["held_scenes"])
-            brain, shifts = hit_summary(guesses, y, take)
-            time, _ = hit_summary(timing_ranking(truth, p), y, take)
-            people[str(p)] = dict(brain=brain, time=time)
-            all_rotations.append(shifts)
+            yield p, y, np.isin(y, support["held_scenes"]), guesses, timing_ranking(truth, p)
+
+
+def rerank(cache, predictions):
+    counts = dict(corrected=0, spoiled=0, changed=0, hits=0, windows=0)
+    brain_time = []
+    time_only = []
+    for _, y, mask, brain, time in inputs(cache, predictions):
+        shortlist = time[mask, :5]
+        positions = np.argsort(brain[mask], axis=1)
+        rank_in_brain = np.take_along_axis(positions, shortlist.astype(int) - 1, axis=1)
+        first = shortlist[np.arange(len(shortlist)), rank_in_brain.argmin(axis=1)]
+        truth = y[mask]
+        before = shortlist[:, 0] == truth
+        after = first == truth
+        counts["corrected"] += int((~before & after).sum())
+        counts["spoiled"] += int((before & ~after).sum())
+        counts["changed"] += int((first != shortlist[:, 0]).sum())
+        counts["hits"] += int(after.sum())
+        counts["windows"] += len(truth)
+        for values, accuracies in ((before, time_only), (after, brain_time)):
+            accuracies.append(np.mean([values[truth == s].mean() for s in np.unique(truth)]))
+    exceed, n = paired_reference(np.subtract(brain_time, time_only))
+    return dict(**counts, balanced=float(np.mean(brain_time)), timing_balanced=float(np.mean(time_only)),
+                sign_at_least=exceed, sign_total=n)
+
+
+def score(cache, predictions):
+    people = {}
+    all_rotations = []
+    represented = set()
+    for p, y, take, guesses, time_ranks in inputs(cache, predictions):
+        brain, shifts = hit_summary(guesses, y, take)
+        time, _ = hit_summary(time_ranks, y, take)
+        people[str(p)] = dict(brain=brain, time=time)
+        all_rotations.append(shifts)
+        represented.update(np.unique(y[take]).tolist())
     totals = {}
     for method in ("brain", "time"):
         totals[method] = {}
@@ -155,7 +186,7 @@ def score(cache, predictions):
     mapping_count = int((rotated >= rotated[0] - 1e-12).sum())
     diffs = [v["brain"]["top1"]["balanced"] - v["time"]["top1"]["balanced"] for v in people.values()]
     exceed, n = paired_reference(diffs)
-    passed = (len(people) >= 8 and len(support["represented"]) >= 15 and rotated[0] > .02
+    passed = (len(people) >= 8 and len(represented) >= 15 and rotated[0] > .02
               and mapping_count/50 <= .05 and np.mean(diffs) > 0 and exceed/n <= .05)
     return dict(results=totals, participants=people, mapping_at_least=mapping_count, mapping_total=50,
                 timing_difference_at_least=exceed, timing_sign_total=n, passed=bool(passed))
@@ -164,7 +195,7 @@ def score(cache, predictions):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     verbs = parser.add_subparsers(dest="verb", required=True)
-    for verb in ("enroll", "predict", "score"):
+    for verb in ("enroll", "predict", "score", "rerank"):
         sub = verbs.add_parser(verb)
         sub.add_argument("directory", type=Path)
         if verb != "enroll":
@@ -174,6 +205,8 @@ def main():
         result = predict(args.directory, args.predictions)
     elif args.verb == "enroll":
         _, result = enrollment(args.directory)
+    elif args.verb == "rerank":
+        result = rerank(args.directory, args.predictions)
     else:
         result = score(args.directory, args.predictions)
     print(json.dumps(result, sort_keys=True, indent=2))
