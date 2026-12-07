@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.4740566037735849,
+  "both_correct": 45,
+  "early_credit": 102.0,
+  "late_credit": 99.0,
+  "matched_sha256": "72edfe77b9986faecb701e8569ad0984dce413ca8e51a6e8b9a35cf914d4ba61",
+  "pairs": 212,
+  "shared_clock_credit": 212,
+  "trials": 424,
+  "wrong_word_reports": 46
+}

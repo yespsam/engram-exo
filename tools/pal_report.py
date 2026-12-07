@@ -197,6 +197,50 @@ def exact_reference(differences):
     return dict(at_least=hits, permutations=n, p=hits/n)
 
 
+def read_scores(directory, p, ledger):
+    path = directory / (p + ".nor")
+    if common.fingerprint(path) != ledger[p]["sha256"]:
+        raise ValueError("Archive differs from commitment")
+    with np.load(io.BytesIO(read_nor(path.read_bytes())), allow_pickle=False) as blob:
+        if int(blob["version"]) != 1 or str(blob["person"]) != p:
+            raise ValueError("Unexpected archive")
+        all_scores = similarities(blob["values"])
+        if decision_digest(all_scores) != ledger[p]["decision_sha256"]:
+            raise ValueError("Candidate comparisons differ from commitment")
+        return dict(zip(blob["lists"].tolist(), all_scores))
+
+
+def matched_order(cache, directory, ledger_path):
+    truth, support = enrollment(cache)
+    if support != json.loads(SUPPORT.read_text()):
+        raise ValueError("Behavioral enrollment differs from commitment")
+    ledger = json.loads(ledger_path.read_text())
+    tables = {p: read_scores(directory, p, ledger) for p in PEOPLE}
+    cells = defaultdict(lambda: ([], []))
+    for p, rows in truth.items():
+        for number, j, cue, y in rows:
+            order = hashlib.sha256(f"PAL1/clock/{number}/{j+1}/{p}".encode()).digest()
+            cells[number, j][y//3].append((order, p, cue, y))
+    result = Counter(pairs=0, early_credit=0., late_credit=0., both_correct=0, wrong_word_reports=0)
+    matched = []
+    for (number, j), (early, late) in sorted(cells.items()):
+        for left, right in zip(sorted(early), sorted(late)):
+            hit = []
+            for half, (_, p, cue, y) in enumerate((left, right)):
+                v = tables[p][number][j]
+                best = np.flatnonzero(np.abs(v-v.max()) <= 1e-12)
+                hit.append(float((best//3 == half).mean()))
+                result["wrong_word_reports"] += int(cue != y)
+                matched.append([number, j+1, p, y+1])
+            result["pairs"] += 1
+            result["early_credit"] += hit[0]
+            result["late_credit"] += hit[1]
+            result["both_correct"] += int(hit == [1., 1.])
+    return dict(result, shared_clock_credit=result["pairs"], trials=len(matched),
+                accuracy=(result["early_credit"] + result["late_credit"])/len(matched),
+                matched_sha256=hashlib.sha256(json.dumps(matched).encode()).hexdigest())
+
+
 def score(cache, directory, ledger_path):
     truth, support = enrollment(cache)
     if support != json.loads(SUPPORT.read_text()):
@@ -204,16 +248,7 @@ def score(cache, directory, ledger_path):
     ledger = json.loads(ledger_path.read_text())
     people = {}
     for p, rows in truth.items():
-        path = directory / (p + ".nor")
-        if common.fingerprint(path) != ledger[p]["sha256"]:
-            raise ValueError("Archive differs from commitment")
-        with np.load(io.BytesIO(read_nor(path.read_bytes())), allow_pickle=False) as blob:
-            if int(blob["version"]) != 1 or str(blob["person"]) != p:
-                raise ValueError("Unexpected archive")
-            all_scores = similarities(blob["values"])
-            if decision_digest(all_scores) != ledger[p]["decision_sha256"]:
-                raise ValueError("Candidate comparisons differ from commitment")
-            scores = dict(zip(blob["lists"].tolist(), all_scores))
+        scores = read_scores(directory, p, ledger)
         timing = timing_model(truth, p, False)
         err_timing = timing_model(truth, p, True)
         summary = Counter(reports=len(rows), errors=0, reported_over_cue=0., forced_ties=0,
@@ -248,12 +283,12 @@ def score(cache, directory, ledger_path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     verbs = parser.add_subparsers(dest="verb", required=True)
-    for verb in ("fetch","enroll","seal","score"):
+    for verb in ("fetch", "enroll", "seal", "score", "matched"):
         sub = verbs.add_parser(verb)
         sub.add_argument("cache", type=Path)
-        if verb in ("seal","score"):
+        if verb in ("seal", "score", "matched"):
             sub.add_argument("directory", type=Path)
-        if verb == "score":
+        if verb in ("score", "matched"):
             sub.add_argument("--ledger", type=Path, default=LEDGER)
     args = parser.parse_args()
     if args.verb == "fetch":
@@ -263,6 +298,8 @@ def main():
         result = enrollment(args.cache)[1]
     elif args.verb == "seal":
         result = seal(args.cache, args.directory)
+    elif args.verb == "matched":
+        result = matched_order(args.cache, args.directory, args.ledger)
     else:
         result = score(args.cache, args.directory, args.ledger)
     print(json.dumps(result, indent=2, sort_keys=True))
