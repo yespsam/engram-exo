@@ -82,17 +82,27 @@ def decode(blob):
     return m, wave
 
 
-def nor_roundtrip(blob):
+def program_nor(blob):
     image = LENGTH.pack(len(blob)) + blob
     if len(image) > CAPACITY:
         raise ValueError("Archive exceeds a 2 MiB bank")
     bank = NorBank()
     for address in range(0, len(image), PAGE):
         bank.program(address, image[address:address + PAGE])
-    size, = LENGTH.unpack_from(bank.data)
+    return bank.data
+
+
+def read_nor(image):
+    if len(image) != CAPACITY:
+        raise ValueError("Expected one complete NOR bank")
+    size, = LENGTH.unpack_from(image)
     if not 0 < size <= CAPACITY - LENGTH.size:
         raise ValueError("Read back an invalid length")
-    restored = bytes(bank.data[LENGTH.size:LENGTH.size + size])
+    return bytes(image[LENGTH.size:LENGTH.size + size])
+
+
+def nor_roundtrip(blob):
+    restored = read_nor(program_nor(blob))
     if restored != blob:
         raise ValueError("NOR readback differs from programmed archive")
     return restored
