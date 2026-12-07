@@ -1,0 +1,113 @@
+{
+  "model_file_sha256": "4238a644eb73b372de2e92c0b6c0e76395081c869acbae4e4586542c27ed40d7",
+  "archive_sha256": "17e00464046ccac4e916db1ee962d3b3d9f0f25581d7f16560727c94df5b9d31",
+  "banks": 24,
+  "held_objects": 41,
+  "exact_readback_trials": 700,
+  "reports_scored": 695,
+  "reports_unknown": 5,
+  "matches_report": {
+    "posterior": {
+      "macro": 0.4974568082201596,
+      "ci95": [
+        0.42866749733929094,
+        0.566220311289829
+      ],
+      "hits": 340,
+      "scored": 695
+    },
+    "ocular": {
+      "macro": 0.5258804309331593,
+      "ci95": [
+        0.4679854013358435,
+        0.5846176197988585
+      ],
+      "hits": 358,
+      "scored": 695
+    },
+    "before_cue": {
+      "macro": 0.49101526036026805,
+      "ci95": [
+        0.4275462643427765,
+        0.5542435202706746
+      ],
+      "hits": 339,
+      "scored": 695
+    }
+  },
+  "posterior_minus_control": {
+    "ocular": {
+      "delta": -0.028423622712999697,
+      "ci95": [
+        -0.1222325898999834,
+        0.06823338445131523
+      ]
+    },
+    "before_cue": {
+      "delta": 0.006441547859891539,
+      "ci95": [
+        -0.0844405451936784,
+        0.09646697534394902
+      ]
+    }
+  },
+  "conflicting_reports": {
+    "posterior": {
+      "all": {
+        "trials": 279,
+        "follows_report": 147,
+        "follows_studied": 132
+      },
+      "reported_left": {
+        "trials": 130,
+        "follows_report": 53,
+        "follows_studied": 77
+      },
+      "reported_right": {
+        "trials": 149,
+        "follows_report": 94,
+        "follows_studied": 55
+      }
+    },
+    "ocular": {
+      "all": {
+        "trials": 279,
+        "follows_report": 148,
+        "follows_studied": 131
+      },
+      "reported_left": {
+        "trials": 130,
+        "follows_report": 82,
+        "follows_studied": 48
+      },
+      "reported_right": {
+        "trials": 149,
+        "follows_report": 66,
+        "follows_studied": 83
+      }
+    },
+    "before_cue": {
+      "all": {
+        "trials": 279,
+        "follows_report": 137,
+        "follows_studied": 142
+      },
+      "reported_left": {
+        "trials": 130,
+        "follows_report": 54,
+        "follows_studied": 76
+      },
+      "reported_right": {
+        "trials": 149,
+        "follows_report": 83,
+        "follows_studied": 66
+      }
+    }
+  },
+  "conditional_test": {
+    "observed_matches": 340,
+    "expected_matches": 333.8592324865275,
+    "one_sided_p": 0.32735605072262547
+  },
+  "evidence_criterion_met": false
+}
