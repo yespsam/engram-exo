@@ -1,0 +1,98 @@
+{
+  "R1001P": {
+    "channels": 72,
+    "decision_sha256": "7d2d59b6ac158bb8db6305abe9ba53e7bb4926706ebf2545e8815539c2086467",
+    "lists": 25,
+    "payload_bytes": 433080,
+    "sample_rate": 500,
+    "sha256": "359f2a7ed5b8f56c7d390ac6939bc8919c33c11a30e407995d5d18ba79a9c450"
+  },
+  "R1002P": {
+    "channels": 58,
+    "decision_sha256": "16b7f00517c3dad392fd7f0840803bc3a971837d09bf65cb22563436e4362e50",
+    "lists": 25,
+    "payload_bytes": 349080,
+    "sample_rate": 500,
+    "sha256": "e73f1f618ed597d6140401a4939dbc5a3946c96c3970ca84891c8026e0c72ca7"
+  },
+  "R1003P": {
+    "channels": 114,
+    "decision_sha256": "90039cb23c21ccf9af4768813fff230f470393c7316f6fe71ef769b7062550e3",
+    "lists": 24,
+    "payload_bytes": 657718,
+    "sample_rate": 500,
+    "sha256": "489ff012a95c735195f3e3de86a268f96180f311c00f1fab6834c173c47b2c6e"
+  },
+  "R1016M": {
+    "channels": 177,
+    "decision_sha256": "4854702b4e53f6c8f48b1065f2f3fc2b8923c227b7f3f4d9bc181da9e941e3ba",
+    "lists": 25,
+    "payload_bytes": 1063080,
+    "sample_rate": 500,
+    "sha256": "e6f0bc9a40f46f444a88ddcc4fb4cad2c4e5542f578512b07eaa20e8f73175e8"
+  },
+  "R1018P": {
+    "channels": 99,
+    "decision_sha256": "7a6a7dda7f255ac4156fe9c73fdc9015551d80646f469e5d51a70f391fc024ff",
+    "lists": 6,
+    "payload_bytes": 143602,
+    "sample_rate": 500,
+    "sha256": "ce6ebcfeb3febb6742cba8a7b866cb2ddd9c7333149074f0661de54cee409fd8"
+  },
+  "R1023J": {
+    "channels": 126,
+    "decision_sha256": "111b19f7b11e7b6dcd23d5ce23b9f6c3d66050889268200ac58a8cc77da88695",
+    "lists": 25,
+    "payload_bytes": 757080,
+    "sample_rate": 1000,
+    "sha256": "87c9918452a2f90dc118ad9b9871ee3cd2bd6c690cb481e1a0b9875a2dcc3a07"
+  },
+  "R1028M": {
+    "channels": 72,
+    "decision_sha256": "3580d7c2eb5a7aecb028bdb5fb096f6ff5e0b9aba14020bb2ba02090ae8e9b3d",
+    "lists": 25,
+    "payload_bytes": 433080,
+    "sample_rate": 500,
+    "sha256": "cbeddd647644daf89177368d0766c30dba663c20d8de8889a24e3e08e63fc9dc"
+  },
+  "R1031M": {
+    "channels": 14,
+    "decision_sha256": "76dcd75f9d6b41095e24c5edb24d1ba2702067bd24319943e3a1131cc9dd4843",
+    "lists": 25,
+    "payload_bytes": 85080,
+    "sample_rate": 500,
+    "sha256": "95ead85821711cd77adaf4ddd285a76e9f5eb66c1987d48b50bbc60cc8f85f93"
+  },
+  "R1035M": {
+    "channels": 88,
+    "decision_sha256": "5d97abb3d4a74ae2873fbadc557ee7b7f263a56420ae397d7e62156a4b996a47",
+    "lists": 20,
+    "payload_bytes": 423470,
+    "sample_rate": 500,
+    "sha256": "7bae532968af8d655f9fdbbad4c7106bbfb9cb9f39e303c0f119ec1aab924247"
+  },
+  "R1036M": {
+    "channels": 93,
+    "decision_sha256": "4227251d9b247f6b67e3715b1ea6818507b74aa83bccb31138b1c20e8b401941",
+    "lists": 25,
+    "payload_bytes": 559080,
+    "sample_rate": 500,
+    "sha256": "ad9e17c1212e307081ea1ecc85b1bad1e5d691e5ca24f7a07f7756f9b9affcbd"
+  },
+  "R1042M": {
+    "channels": 124,
+    "decision_sha256": "bb451f87520695ee0ba54ecbaf4136985d95fda39c6e044fedaef7fad7e4cd74",
+    "lists": 25,
+    "payload_bytes": 745080,
+    "sample_rate": 500,
+    "sha256": "12f4eda08bff5f35e381950b55c194bcb454e5ec7891300ff32f5567d2502e9f"
+  },
+  "R1050M": {
+    "channels": 112,
+    "decision_sha256": "4925764ee5af23459f2c15bd881b5ebfd0ce550b559b129350fced381e97c6cf",
+    "lists": 25,
+    "payload_bytes": 673080,
+    "sample_rate": 500,
+    "sha256": "fda3961e589fae35443d011a42806b53e9e73a2210c12b99d9072fed4f21621b"
+  }
+}
