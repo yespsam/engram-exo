@@ -32,8 +32,17 @@ class Probe:
         return int(self.delay_us >= 2_000_000) + int(self.delay_us >= 3_000_000)
 
 
+THIRD_SOURCES = pal.SOURCES.with_name("pal-tie-confirm-sources.json")
+
+
 def sources(p, session):
-    return dyad.SOURCES if session else cross.first_sources(p)
+    if session == 0:
+        return cross.first_sources(p)
+    if session == 1:
+        return dyad.SOURCES
+    if session == 2:
+        return THIRD_SOURCES
+    raise ValueError(f"Unsupported PAL1 session: {session}")
 
 
 class AmbiguousClock(ValueError):
@@ -152,12 +161,13 @@ def match_pairs(old, new, items, lists):
     return selected
 
 
-def enroll(data):
+def enroll(data, *, test_session=1):
+    test_sources = {1:dyad.SOURCES, 2:THIRD_SOURCES}[test_session]
     tasks,design = {},{}
-    for p in dyad.people(dyad.SOURCES):
+    for p in dyad.people(test_sources):
         try:
             old,_,old_ch,_ = collect(data,p,0)
-            new,lists,new_ch,_ = collect(data,p,1)
+            new,lists,new_ch,_ = collect(data,p,test_session)
         except AmbiguousClock:
             design[p] = dict(eligible=0,reason="ambiguous_sample_clock")
             continue
@@ -198,6 +208,11 @@ def position_counts(old):
     return freq
 
 
+def position_rule(freq, pairs, trial, names):
+    side_pos = {word:(pos,side) for pos,pair in enumerate(pairs) for side,word in enumerate(pair)}
+    return np.array([freq[trial.query,trial.bin][side_pos[name]] for name in names])
+
+
 def score_person(task, signals):
     old,new,lists,aligned,items,pairs = task
     arrays = {m:standardized([a[m] for a in signals],aligned) for m in ("erp","band")}
@@ -211,8 +226,7 @@ def score_person(task, signals):
         t = new[i]
         names = list(options)
         target = names.index(t.word)
-        side_pos = {w:(pos,side) for pos,pair in enumerate(lists[t.number]) for side,w in enumerate(pair)}
-        rule = np.array([freq[t.query,t.bin][side_pos[name]] for name in names])
+        rule = position_rule(freq,lists[t.number],t,names)
         wrong = [k for k in groups[t.query,t.bin] if new[k].number!=t.number]
         start,stop = arrays["erp"]
         scores = template_scores(start,stop[[i]+wrong],options.values())
@@ -247,8 +261,8 @@ def expected_path(root,p,session):
     return root/"banks"/f"{p}-{session}.nor"
 
 
-def freeze(root, design):
-    return {p:[pal.common.fingerprint(expected_path(root,p,s)) for s in (0,1)]
+def freeze(root, design, *, test_session=1):
+    return {p:[pal.common.fingerprint(expected_path(root,p,s)) for s in (0,test_session)]
             for p,v in design.items() if v["eligible"]}
 
 

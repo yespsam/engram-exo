@@ -1,0 +1,523 @@
+{
+  "R1002P": {
+    "candidates": {
+      "2": 3,
+      "3": 9,
+      "4": 10,
+      "5": 10,
+      "6": 7,
+      "7": 4
+    },
+    "channels_sha256": "363018f30aa60bdc6f1e45ee2b188b10e7c4861fd95dcda9bdbaf34789706bce",
+    "common_channels": 58,
+    "controlled_pairs": 1,
+    "eligible": 43,
+    "excluded": {
+      "missing_target": 99,
+      "one_candidate": 0
+    },
+    "items_sha256": "0df76e91eedc96587251df8c32f72e3576256f2ec8f8811d9d9a68371d6e4982",
+    "matched": 11,
+    "new": 142,
+    "new_sha256": "289f772f5d1f6db9acbc7e7b4bbc55fab90b4f8ff1beec07e75274a55f1f160e",
+    "old": 142,
+    "old_sha256": "2010646cfd1ecd8fbd55bd7aed91e3ea259d90975704b50db0a8b1b20596a994",
+    "pairs_sha256": "60eed67245c703e6631cc33a71aadb8135e2bd746983f4cf392dad6ca8bed020",
+    "person_words": 43,
+    "tied": 11,
+    "ties_sha256": "1fbda811daa5dcc1c6db2fbde5d0789b6edc1b2b5c604f56004e74986fa61c16"
+  },
+  "R1065J": {
+    "candidates": {
+      "2": 5,
+      "3": 6,
+      "4": 9,
+      "5": 8,
+      "6": 7,
+      "7": 3,
+      "8": 2,
+      "9": 1
+    },
+    "channels_sha256": "6859c60370a3a0c1b6cb36620f50c1a190a406d5013cd66342284e4d762d867f",
+    "common_channels": 173,
+    "controlled_pairs": 2,
+    "eligible": 41,
+    "excluded": {
+      "missing_target": 90,
+      "one_candidate": 1
+    },
+    "items_sha256": "2430be861af064f3cff6e9b35c61aaf8ac4b64d0ff9f4b2a8b823f65efe6d94d",
+    "matched": 6,
+    "new": 132,
+    "new_sha256": "37790bd3df4a456ed400c0b9570fbf0858db9fcdd49ea9837d3c19fa5dda4022",
+    "old": 142,
+    "old_sha256": "8e428f78e7c0b0b73f75e907e2574b793955c1024f5675df4164771b29a77474",
+    "pairs_sha256": "0cd6dc0af8e73d1ab9d338185498d8f67e0da798d93e49f9d802cafe82b8500e",
+    "person_words": 41,
+    "tied": 7,
+    "ties_sha256": "c59c75aac7de750f11e6f5fc18bf277ae0727c58f20bcd8e7be59bdf85ec504d"
+  },
+  "R1091N": {
+    "candidates": {
+      "3": 5,
+      "4": 7,
+      "5": 13,
+      "6": 8,
+      "7": 4,
+      "8": 1
+    },
+    "channels_sha256": "26c68f720270f9e93b2cb56ba63e46d58792adc86234e329789936218fea7c6d",
+    "common_channels": 110,
+    "controlled_pairs": 1,
+    "eligible": 38,
+    "excluded": {
+      "missing_target": 101,
+      "one_candidate": 3
+    },
+    "items_sha256": "4d0185923958af62b8f30f5b0fcd44f0f2bfa6453e5fcf8a3a300d227d43efe5",
+    "matched": 17,
+    "new": 142,
+    "new_sha256": "463805f20404bd868e845b9f8721b8125fe79d27247633ae3d1b37a2ade56c5d",
+    "old": 143,
+    "old_sha256": "0792aa46543f534dec92487f38fca1d1104b3f15578529f92f18055d5dcdfb84",
+    "pairs_sha256": "08d57be7ab18c46ed84ca9dc3cc682b23d5b6452ba6caf1334bec502c42552fc",
+    "person_words": 38,
+    "tied": 17,
+    "ties_sha256": "4921d96881b7be78aa38372aa8c7235793e499acc52f97bbeee708ef639e318d"
+  },
+  "R1095N": {
+    "candidates": {
+      "2": 4,
+      "3": 7
+    },
+    "channels_sha256": "098952700ebd04c4b968dbfbd85401aa00da450d9f63b3201c916e6f838a800a",
+    "common_channels": 107,
+    "controlled_pairs": 0,
+    "eligible": 11,
+    "excluded": {
+      "missing_target": 40,
+      "one_candidate": 0
+    },
+    "items_sha256": "eedcfde44b82b902dce513cb63bf3037d6a0da9dc43688f9856c2558f78ae1a8",
+    "matched": 2,
+    "new": 51,
+    "new_sha256": "2dc7cc08ca41f3b291522fc06459ae2e3dd8de9c448398c40628d6277fd32b91",
+    "old": 73,
+    "old_sha256": "8148ee66894890aae9bc7dcef1dd439319493921b4c7174d79220d08527c39f1",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 11,
+    "tied": 5,
+    "ties_sha256": "063e9f991396d0b0fc5ebafd9846b91567fe5dcc6f784b2110b37953d7fc6860"
+  },
+  "R1118N": {
+    "candidates": {
+      "2": 2,
+      "3": 8,
+      "4": 24,
+      "5": 10,
+      "6": 8,
+      "7": 5,
+      "8": 3
+    },
+    "channels_sha256": "7c3962cb09b8ae8a19307cb9e2e719c3df3ae0467ac296bfc6c97bfc1b506f3e",
+    "common_channels": 119,
+    "controlled_pairs": 0,
+    "eligible": 60,
+    "excluded": {
+      "missing_target": 89,
+      "one_candidate": 0
+    },
+    "items_sha256": "234194c8001906c8ab82f4065318cceb9b2fbdcc8737f0a1d09f5aacbeab88e6",
+    "matched": 14,
+    "new": 149,
+    "new_sha256": "aa3ffcee3fa5cf4384ecbd425f9fdfa732573d331ed5d326d753f1425ae4e608",
+    "old": 150,
+    "old_sha256": "5c3fa02944fb3f86e132f95ccd716ba3b0023f737e11daa3e35738865e300860",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 60,
+    "tied": 14,
+    "ties_sha256": "73dbf769229d978e12ab630d22f73485ffeb70b2594459b928e6218dc6449239"
+  },
+  "R1121M": {
+    "candidates": {},
+    "channels_sha256": "1e89d68150fac17b6ec655f984e3ff5cbb6ad320a99d0132c92a5187e92589b2",
+    "common_channels": 121,
+    "controlled_pairs": 0,
+    "eligible": 0,
+    "excluded": {
+      "missing_target": 15,
+      "one_candidate": 0
+    },
+    "items_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "matched": 0,
+    "new": 15,
+    "new_sha256": "21ec7e318b15cc7f3ccaad0501ef855f2aefd197fb68e9c791c8548076dd1e71",
+    "old": 11,
+    "old_sha256": "8cb9711cd5bc65d8ea92d8d40c25b971d79bd7b4548a01be11705bfc8a58fbba",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 0,
+    "tied": 0,
+    "ties_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "R1162N": {
+    "candidates": {
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 5,
+      "6": 1
+    },
+    "channels_sha256": "544f37bf225270f7afee0e6a69de7f4f5ec237e476b345135a2026cc1e304281",
+    "common_channels": 95,
+    "controlled_pairs": 0,
+    "eligible": 12,
+    "excluded": {
+      "missing_target": 28,
+      "one_candidate": 0
+    },
+    "items_sha256": "4983a4fea71e201872f79e9357e2aa4b180279e1794a8b47f10dce9f7b859215",
+    "matched": 2,
+    "new": 40,
+    "new_sha256": "d553f92a72d8a8989ca0c4bafa0216aa981b70831078716b48367d61685253d4",
+    "old": 142,
+    "old_sha256": "435a1ad6dbe9294252c547b8b3f246075a218874d2ef59c57ea77d0112a54c03",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 12,
+    "tied": 2,
+    "ties_sha256": "a67e70a15a4cb3b31e200f3dc6c0b397ee8bee620da66789018c34efefdccb90"
+  },
+  "R1175N": {
+    "candidates": {
+      "2": 5,
+      "3": 6,
+      "4": 2,
+      "5": 7,
+      "6": 3,
+      "7": 1
+    },
+    "channels_sha256": "b465b0f8e7168879aa5d99b62c1344f475c7876817de207595da72d8052e3f8c",
+    "common_channels": 83,
+    "controlled_pairs": 0,
+    "eligible": 24,
+    "excluded": {
+      "missing_target": 83,
+      "one_candidate": 0
+    },
+    "items_sha256": "d887b2914d316496ea5b6194705910cca49264b544a6f22deec8de9f5737da1e",
+    "matched": 6,
+    "new": 107,
+    "new_sha256": "41e2f15fe673ba90ed005913d265f054229cd3af9875432fc68cf0ade7c0da04",
+    "old": 120,
+    "old_sha256": "39a95873f01e118c17f3b26fb25ddc5ed6e2111f16e6546a7eadbdd33383d6fd",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 24,
+    "tied": 6,
+    "ties_sha256": "b71a6c8feb73b6f6e9e735ace7532333d7c03d2b878b886327d1ff42e9afdc44"
+  },
+  "R1185N": {
+    "candidates": {
+      "2": 6,
+      "3": 14,
+      "4": 13,
+      "5": 8,
+      "6": 2,
+      "7": 5,
+      "8": 3
+    },
+    "channels_sha256": "2e59f621e15b28298d34042e58b3d8d79394631e06f6e0845b9e3c3c53df73ab",
+    "common_channels": 127,
+    "controlled_pairs": 3,
+    "eligible": 51,
+    "excluded": {
+      "missing_target": 99,
+      "one_candidate": 0
+    },
+    "items_sha256": "dbb4734383f3663f0bb88a1f055152ea83925da0622ecbd41fcb774941b196d5",
+    "matched": 15,
+    "new": 150,
+    "new_sha256": "dfd0abff2c00c16f5c1c4867703255b0f3402b85a2b4d1725bf7ca963c5943d0",
+    "old": 126,
+    "old_sha256": "8ba03ecb6a1393e0b40c8b635e3019f4ff9e50ab9a7b60b0dee54858c2e60411",
+    "pairs_sha256": "128be05ac507297e1546607476ab5cd80d8ba5cc0d0265bbfe1905aa00a825f6",
+    "person_words": 51,
+    "tied": 15,
+    "ties_sha256": "d634838d914d056b0f8d615a98422476bc7c56176043eb369a4bd00b62a2afa7"
+  },
+  "R1196N": {
+    "candidates": {
+      "3": 6,
+      "4": 19,
+      "5": 16,
+      "6": 7,
+      "7": 1
+    },
+    "channels_sha256": "a7bf85cc15598a792ff7bdf7fe6dec0aacd1d7d71363882a266ae22061574ecd",
+    "common_channels": 85,
+    "controlled_pairs": 2,
+    "eligible": 49,
+    "excluded": {
+      "missing_target": 97,
+      "one_candidate": 1
+    },
+    "items_sha256": "b0ade5503e44a4aeda42efdc6c0e559d38e5f729e55b61ad01ee4d3d12880e38",
+    "matched": 25,
+    "new": 147,
+    "new_sha256": "ba42f3bd321d22f1b62698d39e81066c404638998dbe594c547d08f886ee77b6",
+    "old": 144,
+    "old_sha256": "b26383fee324c82fd5b4e59b50e42de023bbdf0b8d20fb4278210171912e3f5c",
+    "pairs_sha256": "b4afa9649d5af846dcbae152043748b71f3907bdd7b5df9c8e661649fc6f888d",
+    "person_words": 49,
+    "tied": 25,
+    "ties_sha256": "f199dbe2559f51f8a628b16c3b2b8887f78ade2a4c1636ca0e99778081a72846"
+  },
+  "R1212P": {
+    "candidates": {
+      "2": 12,
+      "3": 15,
+      "4": 4
+    },
+    "channels_sha256": "3fad9f0bbd1eaf225ea55cd295752e724a2823fcbea18e7ee4292b96488058a7",
+    "common_channels": 139,
+    "controlled_pairs": 0,
+    "eligible": 31,
+    "excluded": {
+      "missing_target": 113,
+      "one_candidate": 2
+    },
+    "items_sha256": "945de0e64c534f4aed7dbff582d200b572acc7e97cf69fd7613f71174de1fd94",
+    "matched": 4,
+    "new": 146,
+    "new_sha256": "db5ec9c0a097d58abdb1680310c88dbc22fee93ecba5541c168eeb414a0dc174",
+    "old": 81,
+    "old_sha256": "97154f2ea180786992041d52b6a7365ef889c2a33723ef5ceb6c396001a92593",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 31,
+    "tied": 4,
+    "ties_sha256": "4f779aa61bd304bfe3ed1b027c5ec285bb1bff3e3a9dcad4a993e3ae725cc8ac"
+  },
+  "R1232N": {
+    "candidates": {
+      "2": 3,
+      "3": 8,
+      "4": 11,
+      "5": 13,
+      "6": 9,
+      "7": 5,
+      "8": 1
+    },
+    "channels_sha256": "0750dacce6f4b21fabee43a4323ec9de19c3ca95c74e37ef9304dedd7257d0b3",
+    "common_channels": 87,
+    "controlled_pairs": 1,
+    "eligible": 50,
+    "excluded": {
+      "missing_target": 84,
+      "one_candidate": 0
+    },
+    "items_sha256": "d410409f8e5c7c2ddf27298ac3c36011e8103353e82b46d4584383932e88d336",
+    "matched": 18,
+    "new": 134,
+    "new_sha256": "be8625be586bf1c6223c3cc1bcf0bf820bc95916931c3f95d85b324d8145c7ae",
+    "old": 144,
+    "old_sha256": "8b51be60da54a71b98d6060db0ee8b49e2cfdcb81edc22ef425416e8e41df16b",
+    "pairs_sha256": "4d6c97d95c8c3ac80354445c2d9aa7eb0b74519abac7ae05b8a8315164a83b9c",
+    "person_words": 50,
+    "tied": 18,
+    "ties_sha256": "9b4f00771ec6eb1425fb88ec71138535e2337a1eff0766e80e48ecf99cb9dec0"
+  },
+  "R1250N": {
+    "candidates": {
+      "2": 2,
+      "3": 9,
+      "4": 10,
+      "5": 13,
+      "6": 9,
+      "7": 2,
+      "8": 3
+    },
+    "channels_sha256": "d2fdd4a15150950071c09dafef05e966754f65f462e633c85c4ba5f371063ea2",
+    "common_channels": 140,
+    "controlled_pairs": 1,
+    "eligible": 48,
+    "excluded": {
+      "missing_target": 98,
+      "one_candidate": 0
+    },
+    "items_sha256": "45dee0add26a6769aadc40b66bc337bd39af4c310183e080c8ce62fbe5a3d02a",
+    "matched": 14,
+    "new": 146,
+    "new_sha256": "42be810a7321c7f8b59b188f492c577e11f6fbf03fc61c502e494ec6f2b87c0a",
+    "old": 147,
+    "old_sha256": "788549c775f9ac8f164b0c4acdedb77c3fc5d33f0b713dc0cf3a9290b80430d5",
+    "pairs_sha256": "4d808668ab2cca5a1197e0226b90bdb36185eb97e65e0e0983f46ca41264e40d",
+    "person_words": 48,
+    "tied": 14,
+    "ties_sha256": "9f0e454d9289f29fc83d187805e6c87db4d56602639c4f6ae2e95ad9a036698f"
+  },
+  "R1278E": {
+    "candidates": {
+      "2": 3,
+      "3": 8,
+      "4": 5,
+      "5": 8,
+      "6": 8,
+      "7": 4,
+      "8": 2
+    },
+    "channels_sha256": "096a8bd0b4260bf5894b8d4043636c1cdd5eb66bc146f1e957e519a00b605c8d",
+    "common_channels": 112,
+    "controlled_pairs": 1,
+    "eligible": 38,
+    "excluded": {
+      "missing_target": 91,
+      "one_candidate": 0
+    },
+    "items_sha256": "fc678b561611c374b0f61866d24026398644d2802039cc5a85ed5702c50d06ec",
+    "matched": 12,
+    "new": 129,
+    "new_sha256": "36d4eb3dd0ac6ac95278c6cc3f65451fbee98ebb6c2c74087db76f4f11b3d4fe",
+    "old": 141,
+    "old_sha256": "bc00c54cba361dec38e30d0242d5f540d7cdf5799cf802b313f73542b8048964",
+    "pairs_sha256": "451f2fc3055e247124837c9040f7f96a83cdc91c711e61acc6adaad69f8fb207",
+    "person_words": 38,
+    "tied": 12,
+    "ties_sha256": "c9cdd32e38623879dec096f2bddcdb543f799e2a6cf0d4db9e07baba03299cae"
+  },
+  "R1284N": {
+    "candidates": {
+      "2": 4,
+      "3": 12,
+      "4": 10,
+      "5": 12,
+      "6": 8,
+      "7": 3,
+      "8": 1
+    },
+    "channels_sha256": "2ee1c889599ed70c3006ce8834dbc0120f11fc15fffeb4330c38b9f5948e9992",
+    "common_channels": 117,
+    "controlled_pairs": 3,
+    "eligible": 50,
+    "excluded": {
+      "missing_target": 88,
+      "one_candidate": 0
+    },
+    "items_sha256": "8228a4a0eb4a9796697e39c3f814af1fae24591c059ece044ecb4acf84d0ee8a",
+    "matched": 17,
+    "new": 138,
+    "new_sha256": "c0399bdefe7cce36e1298b96ced6ce965961288950c010c8df0d7d54b4ec584f",
+    "old": 130,
+    "old_sha256": "210648173176cd7977befdd12befc9e01ac9299a99da414d8e3d1826ebb67182",
+    "pairs_sha256": "ec19d872188cc39326f0fd60f62a1ec4fc339abfa289f2259428b2c084bef71f",
+    "person_words": 50,
+    "tied": 17,
+    "ties_sha256": "6310cc43f5b3bf2996ead90e17596ba43086d65dd91452ab23772335dd873ccc"
+  },
+  "R1297T": {
+    "candidates": {
+      "2": 6,
+      "3": 6,
+      "4": 1
+    },
+    "channels_sha256": "859799ac2aade208585cc805131dd46055beb8ff5f2507a640e29be4c1c1bd13",
+    "common_channels": 110,
+    "controlled_pairs": 0,
+    "eligible": 13,
+    "excluded": {
+      "missing_target": 127,
+      "one_candidate": 4
+    },
+    "items_sha256": "8d78ffb54ac93cf0a3d322f4f6f1480fcdaec7a878f93c5972c0e7a32b6712aa",
+    "matched": 6,
+    "new": 144,
+    "new_sha256": "bd99f731d2ef07e93281ad645662bf4c1ee43d8e1471d1a711146e4099a77f7f",
+    "old": 57,
+    "old_sha256": "c4fc7086888d394f9bd9c214cf75165632668d8d6d8c8770beb5d1e0220a4e3d",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 13,
+    "tied": 6,
+    "ties_sha256": "808ef28bffb463e9d2d5502ad46d516b5b63467b4a5c5628adfa60c3ac5cb238"
+  },
+  "R1312N": {
+    "candidates": {},
+    "channels_sha256": "d57da0df4a1df604a636afaea0543134ce2187b4090e57699c44fde83846fe4c",
+    "common_channels": 130,
+    "controlled_pairs": 0,
+    "eligible": 0,
+    "excluded": {
+      "missing_target": 150,
+      "one_candidate": 0
+    },
+    "items_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "matched": 0,
+    "new": 150,
+    "new_sha256": "03039f85d9f361bf94a410df973edb6d2d9c768aa67060e2d7d4b2c3b23082e2",
+    "old": 134,
+    "old_sha256": "bdb4cc85b90dec445c48c82294652d69d266f8f2c98464e16b451355dacb8fa3",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 0,
+    "tied": 0,
+    "ties_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "R1318N": {
+    "candidates": {},
+    "channels_sha256": "a2cd2a856879dd9b0814a49b6376b8e100d581dd549d47e7d3e477c13e0ad7f0",
+    "common_channels": 94,
+    "controlled_pairs": 0,
+    "eligible": 0,
+    "excluded": {
+      "missing_target": 149,
+      "one_candidate": 0
+    },
+    "items_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "matched": 0,
+    "new": 149,
+    "new_sha256": "b40467d2338a59732e8797c1e10f0faa29fca6ec6c863c52bbfcfd2f8646e8a7",
+    "old": 135,
+    "old_sha256": "c2970e407bd91f04c3452f0b97f703af17c86ef562c829c4084f15da389f3690",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 0,
+    "tied": 0,
+    "ties_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "R1333N": {
+    "candidates": {},
+    "channels_sha256": "b8c90e717bb8a0db58188c686b8a842c2fa7b9d57b9d094434032b0297d2e8e5",
+    "common_channels": 97,
+    "controlled_pairs": 0,
+    "eligible": 0,
+    "excluded": {
+      "missing_target": 44,
+      "one_candidate": 0
+    },
+    "items_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "matched": 0,
+    "new": 44,
+    "new_sha256": "7c271ce308decc669c4a3811f0be4f84791acf3a9b609b67d72bb2610be84e7d",
+    "old": 136,
+    "old_sha256": "907805a87fd8e06058e2c7b5f11e13e43c638d9ed1a56792d38a82dc243a0991",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 0,
+    "tied": 0,
+    "ties_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "R1353N": {
+    "candidates": {},
+    "channels_sha256": "04dd3cc62bd385cd21454ecaa8d3f9e40bd496f1bc8c9b04ddccdb9501587f27",
+    "common_channels": 142,
+    "controlled_pairs": 0,
+    "eligible": 0,
+    "excluded": {
+      "missing_target": 21,
+      "one_candidate": 0
+    },
+    "items_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "matched": 0,
+    "new": 21,
+    "new_sha256": "a30788bc8f42571f0862e2eafa8068cbc0b989407531b8cbb3028be69276c651",
+    "old": 14,
+    "old_sha256": "09756b610f6acd5e05181c23107a4dadeabf684e934c1b6d99b9622bc359c4fe",
+    "pairs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "person_words": 0,
+    "tied": 0,
+    "ties_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}
