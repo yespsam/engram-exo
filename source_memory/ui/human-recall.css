@@ -1,0 +1,23 @@
+.details, .status { color: #a6edd6; }
+.details { margin: 1.5rem 0; font-size: .95rem; }
+.status { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; font-size: .9rem; }
+#step { border-left: 1px solid #50636a; padding-left: 1rem; }
+#prompt { font-size: clamp(1.8rem, 5vw, 2.8rem); outline: none; }
+#stimulus:not(:empty) { margin: 1.5rem 0; }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .65rem; }
+.card { display: grid; gap: .8rem; justify-items: center; padding: 1.2rem .2rem; border: 1px solid #405055; background: #131c20; }
+.card b, .query { font-family: ui-monospace, Menlo, monospace; }
+.card b { font-size: 1.65rem; }
+.card span { font-size: 1.1rem; }
+.query { display: block; font-size: clamp(2rem, 7vw, 3.25rem); letter-spacing: .04em; }
+#hint { color: #bdc9c9; }
+#partial { margin-top: 1.5rem; }
+#actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+#actions button { min-height: 44px; }
+table { border-collapse: collapse; width: min(100%, 32rem); }
+caption { text-align: left; font-weight: 600; padding: .8rem 0; }
+th, td { text-align: left; padding: .65rem 0; border-bottom: 1px solid #34434b; }
+@media(max-width: 480px) {
+  .cards { gap: .35rem; }
+  #actions button { flex: 1 1 40%; }
+}

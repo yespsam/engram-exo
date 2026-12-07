@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>方向回忆 · ENGRAM//EXO</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="human-recall.css">
+  <script defer src="human-recall.js"></script>
+</head>
+<body>
+<header><strong>ENGRAM<span>//</span>EXO</strong><span class="lab">方向回忆实验</span></header>
+<main>
+  <section id="intro">
+    <div class="rule"></div>
+    <h1>你还记得它的方向吗？</h1>
+    <p>四个字母各有一个方向，你有 4 秒时间记住它们。提示消失后，先答一道算术题，再按顺序回忆两个字母的方向，并选出你对整题答案的把握。</p>
+    <p class="details">1 道练习 · 12 道正式题 · 无需设备</p>
+    <button id="start" class="primary">开始练习 →</button>
+    <p class="note">作答只留在本机。请保持页面在前台，每题之间可以休息。结束后可下载记录。</p>
+    <noscript>请启用浏览器的 JavaScript 以开始实验。</noscript>
+  </section>
+  <section id="task" hidden>
+    <div class="status"><span id="progress"></span><span id="step"></span></div>
+    <h1 id="prompt" tabindex="-1"></h1>
+    <div id="stimulus"></div>
+    <p id="hint"></p>
+    <div id="actions"></div>
+    <button id="partial" hidden>下载当前记录</button>
+  </section>
+  <section id="done" hidden>
+    <div class="rule"></div><h1 tabindex="-1" id="doneTitle">本场结果</h1>
+    <p id="counts"></p>
+    <table><caption>把握程度与实际命中</caption><thead><tr><th>你选择的把握</th><th>整题答对 / 作答</th></tr></thead><tbody id="confidenceRows"></tbody></table>
+    <p class="note">只有两个方向和顺序都正确才算整题答对。四种答案等概率，随机猜中整题的期望是 25%。</p>
+    <button id="download" class="primary">下载本场记录</button>
+    <button id="restart">开始新的一场</button>
+  </section>
+  <p class="note" id="storageNote" hidden>浏览器暂时无法保留刷新进度。可以在题间下载当前记录。</p>
+</main>
+</body>
+</html>
