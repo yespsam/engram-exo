@@ -1,0 +1,127 @@
+{
+  "source": "synthetic_odor_learning",
+  "people": 0,
+  "animals": 0,
+  "histories": 144,
+  "cue_seed": 8124,
+  "scores": {
+    "source": {
+      "association": {
+        "correct": 576
+      },
+      "order": {
+        "correct": 864
+      },
+      "novel": {
+        "wrong": 48,
+        "correct": 96
+      }
+    },
+    "complete": {
+      "association": {
+        "correct": 576
+      },
+      "order": {
+        "correct": 864
+      },
+      "novel": {
+        "wrong": 48,
+        "correct": 96
+      },
+      "masked_association": {
+        "correct": 4560,
+        "unknown": 48
+      }
+    },
+    "weights_only": {
+      "association": {
+        "correct": 576
+      },
+      "order": {
+        "unknown": 864
+      },
+      "novel": {
+        "wrong": 48,
+        "correct": 96
+      },
+      "masked_association": {
+        "correct": 4560,
+        "unknown": 48
+      }
+    },
+    "order_only": {
+      "association": {
+        "unknown": 576
+      },
+      "order": {
+        "correct": 864
+      },
+      "novel": {
+        "correct": 144
+      },
+      "masked_association": {
+        "unknown": 4608
+      }
+    },
+    "empty": {
+      "association": {
+        "unknown": 576
+      },
+      "order": {
+        "unknown": 864
+      },
+      "novel": {
+        "correct": 144
+      },
+      "masked_association": {
+        "unknown": 4608
+      }
+    },
+    "other_history": {
+      "association": {
+        "wrong": 576
+      },
+      "order": {
+        "wrong": 864
+      },
+      "novel": {
+        "wrong": 48,
+        "correct": 96
+      },
+      "masked_association": {
+        "wrong": 4560,
+        "unknown": 48
+      }
+    }
+  },
+  "complete_vs_source": {
+    "intact_answers_compared": 1584,
+    "unchanged": 1584,
+    "source_correct": 1536,
+    "source_correct_retained": 1536,
+    "new_wrong_attributions": 0
+  },
+  "complete_transfer_pass": true,
+  "distinct_weight_archives_per_assignment": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "sample": {
+    "rewarded": [
+      "A",
+      "C"
+    ],
+    "encounter_order": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "bytes": 287,
+    "sha256": "f614df9c8846ede23fdaa49d54f1d241780a6c2fd4aaa4b911b466b4140466eb"
+  }
+}
