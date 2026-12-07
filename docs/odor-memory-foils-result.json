@@ -1,0 +1,58 @@
+{
+  "histories": 144,
+  "unique_queries_per_checkpoint": 101,
+  "scores": {
+    "novel_E": {
+      "association": {
+        "wrong": 48,
+        "correct": 96
+      },
+      "corroborated": {
+        "correct": 144
+      }
+    },
+    "other_novel": {
+      "association": {
+        "correct": 4368,
+        "wrong": 240
+      },
+      "corroborated": {
+        "correct": 4608
+      }
+    },
+    "old": {
+      "association": {
+        "correct": 576
+      },
+      "corroborated": {
+        "correct": 576
+      }
+    },
+    "masked_old": {
+      "association": {
+        "correct": 4560,
+        "unknown": 48
+      },
+      "corroborated": {
+        "correct": 4608
+      }
+    },
+    "near_novel": {
+      "association": {
+        "wrong": 4608
+      },
+      "corroborated": {
+        "correct": 4608
+      }
+    },
+    "masked_near_novel": {
+      "association": {
+        "wrong": 4560,
+        "correct": 48
+      },
+      "corroborated": {
+        "wrong": 4608
+      }
+    }
+  }
+}
