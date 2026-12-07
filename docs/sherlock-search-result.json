@@ -1,0 +1,451 @@
+{
+  "mapping_at_least": 1,
+  "mapping_total": 50,
+  "participants": {
+    "1": {
+      "brain": {
+        "top1": {
+          "balanced": 0.0,
+          "hits": 0,
+          "total": 56
+        },
+        "top5": {
+          "balanced": 0.05714285714285714,
+          "hits": 2,
+          "total": 56
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.2757142857142857,
+          "hits": 11,
+          "total": 56
+        },
+        "top5": {
+          "balanced": 0.6857142857142857,
+          "hits": 34,
+          "total": 56
+        }
+      }
+    },
+    "10": {
+      "brain": {
+        "top1": {
+          "balanced": 0.023842592592592596,
+          "hits": 3,
+          "total": 141
+        },
+        "top5": {
+          "balanced": 0.12738095238095237,
+          "hits": 15,
+          "total": 141
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.18055555555555555,
+          "hits": 28,
+          "total": 141
+        },
+        "top5": {
+          "balanced": 0.6037037037037037,
+          "hits": 105,
+          "total": 141
+        }
+      }
+    },
+    "11": {
+      "brain": {
+        "top1": {
+          "balanced": 0.0,
+          "hits": 0,
+          "total": 77
+        },
+        "top5": {
+          "balanced": 0.1789814814814815,
+          "hits": 13,
+          "total": 77
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.20714285714285716,
+          "hits": 25,
+          "total": 77
+        },
+        "top5": {
+          "balanced": 0.6666666666666666,
+          "hits": 60,
+          "total": 77
+        }
+      }
+    },
+    "12": {
+      "brain": {
+        "top1": {
+          "balanced": 0.035084033613445385,
+          "hits": 5,
+          "total": 188
+        },
+        "top5": {
+          "balanced": 0.12756451065274593,
+          "hits": 21,
+          "total": 188
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.08277310924369748,
+          "hits": 29,
+          "total": 188
+        },
+        "top5": {
+          "balanced": 0.42595068330362446,
+          "hits": 102,
+          "total": 188
+        }
+      }
+    },
+    "13": {
+      "brain": {
+        "top1": {
+          "balanced": 0.07714404154896631,
+          "hits": 17,
+          "total": 320
+        },
+        "top5": {
+          "balanced": 0.15045611105398446,
+          "hits": 43,
+          "total": 320
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.08188948306595366,
+          "hits": 69,
+          "total": 320
+        },
+        "top5": {
+          "balanced": 0.39909090909090916,
+          "hits": 193,
+          "total": 320
+        }
+      }
+    },
+    "14": {
+      "brain": {
+        "top1": {
+          "balanced": 0.061084656084656075,
+          "hits": 10,
+          "total": 193
+        },
+        "top5": {
+          "balanced": 0.16840828924162257,
+          "hits": 32,
+          "total": 193
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.13746031746031745,
+          "hits": 47,
+          "total": 193
+        },
+        "top5": {
+          "balanced": 0.45784832451499113,
+          "hits": 119,
+          "total": 193
+        }
+      }
+    },
+    "15": {
+      "brain": {
+        "top1": {
+          "balanced": 0.009259259259259259,
+          "hits": 1,
+          "total": 92
+        },
+        "top5": {
+          "balanced": 0.1130864197530864,
+          "hits": 9,
+          "total": 92
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.260968660968661,
+          "hits": 42,
+          "total": 92
+        },
+        "top5": {
+          "balanced": 0.6666666666666666,
+          "hits": 75,
+          "total": 92
+        }
+      }
+    },
+    "16": {
+      "brain": {
+        "top1": {
+          "balanced": 0.057291666666666664,
+          "hits": 4,
+          "total": 141
+        },
+        "top5": {
+          "balanced": 0.1794871794871795,
+          "hits": 16,
+          "total": 141
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.17447916666666669,
+          "hits": 27,
+          "total": 141
+        },
+        "top5": {
+          "balanced": 0.625,
+          "hits": 113,
+          "total": 141
+        }
+      }
+    },
+    "17": {
+      "brain": {
+        "top1": {
+          "balanced": 0.04182536741487046,
+          "hits": 12,
+          "total": 281
+        },
+        "top5": {
+          "balanced": 0.23306094551587858,
+          "hits": 56,
+          "total": 281
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.09551093355761145,
+          "hits": 33,
+          "total": 281
+        },
+        "top5": {
+          "balanced": 0.6443974321050259,
+          "hits": 218,
+          "total": 281
+        }
+      }
+    },
+    "2": {
+      "brain": {
+        "top1": {
+          "balanced": 0.0595959595959596,
+          "hits": 9,
+          "total": 141
+        },
+        "top5": {
+          "balanced": 0.2389933820968304,
+          "hits": 35,
+          "total": 141
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.2727272727272727,
+          "hits": 45,
+          "total": 141
+        },
+        "top5": {
+          "balanced": 0.6878787878787879,
+          "hits": 102,
+          "total": 141
+        }
+      }
+    },
+    "3": {
+      "brain": {
+        "top1": {
+          "balanced": 0.038441558441558436,
+          "hits": 6,
+          "total": 118
+        },
+        "top5": {
+          "balanced": 0.1443001443001443,
+          "hits": 19,
+          "total": 118
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.19523809523809527,
+          "hits": 36,
+          "total": 118
+        },
+        "top5": {
+          "balanced": 0.6173737373737375,
+          "hits": 72,
+          "total": 118
+        }
+      }
+    },
+    "4": {
+      "brain": {
+        "top1": {
+          "balanced": 0.057145111832611825,
+          "hits": 6,
+          "total": 83
+        },
+        "top5": {
+          "balanced": 0.16593163780663778,
+          "hits": 17,
+          "total": 83
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.0125,
+          "hits": 1,
+          "total": 83
+        },
+        "top5": {
+          "balanced": 0.11527777777777778,
+          "hits": 11,
+          "total": 83
+        }
+      }
+    },
+    "6": {
+      "brain": {
+        "top1": {
+          "balanced": 0.035842391304347826,
+          "hits": 5,
+          "total": 158
+        },
+        "top5": {
+          "balanced": 0.1763871635610766,
+          "hits": 21,
+          "total": 158
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.125,
+          "hits": 11,
+          "total": 158
+        },
+        "top5": {
+          "balanced": 0.6141304347826086,
+          "hits": 109,
+          "total": 158
+        }
+      }
+    },
+    "7": {
+      "brain": {
+        "top1": {
+          "balanced": 0.06287878787878788,
+          "hits": 3,
+          "total": 91
+        },
+        "top5": {
+          "balanced": 0.22795260295260295,
+          "hits": 15,
+          "total": 91
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.09090909090909091,
+          "hits": 8,
+          "total": 91
+        },
+        "top5": {
+          "balanced": 0.4090909090909091,
+          "hits": 36,
+          "total": 91
+        }
+      }
+    },
+    "8": {
+      "brain": {
+        "top1": {
+          "balanced": 0.09950206043956043,
+          "hits": 10,
+          "total": 159
+        },
+        "top5": {
+          "balanced": 0.22822934877622378,
+          "hits": 31,
+          "total": 159
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.10267857142857142,
+          "hits": 16,
+          "total": 159
+        },
+        "top5": {
+          "balanced": 0.625,
+          "hits": 129,
+          "total": 159
+        }
+      }
+    },
+    "9": {
+      "brain": {
+        "top1": {
+          "balanced": 0.018566715542521994,
+          "hits": 3,
+          "total": 105
+        },
+        "top5": {
+          "balanced": 0.07747434017595307,
+          "hits": 9,
+          "total": 105
+        }
+      },
+      "time": {
+        "top1": {
+          "balanced": 0.2024193548387097,
+          "hits": 37,
+          "total": 105
+        },
+        "top5": {
+          "balanced": 0.6126623376623377,
+          "hits": 75,
+          "total": 105
+        }
+      }
+    }
+  },
+  "passed": false,
+  "results": {
+    "brain": {
+      "top1": {
+        "balanced": 0.0423440126384878,
+        "hits": 94,
+        "total": 2344
+      },
+      "top5": {
+        "balanced": 0.1621773353987036,
+        "hits": 354,
+        "total": 2344
+      }
+    },
+    "time": {
+      "top1": {
+        "balanced": 0.15612292215733414,
+        "hits": 465,
+        "total": 2344
+      },
+      "top5": {
+        "balanced": 0.553528291020752,
+        "hits": 1553,
+        "total": 2344
+      }
+    }
+  },
+  "timing_difference_at_least": 65528,
+  "timing_sign_total": 65536
+}
