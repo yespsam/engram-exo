@@ -1,7 +1,7 @@
 """Exercise the location-probe scoring rules with explicitly synthetic reports."""
 import json
 
-from tools.location_probe import SCHEMA, score
+from tools.location_probe import MAX_DELAY, MIN_DELAY, SCHEMA, score
 
 
 def fixture(answers, sampled_first=True, first="A"):
@@ -44,7 +44,7 @@ def check():
         results[name] = dict(by_view=record["sampled"]["by_view"], sampled_recall=record["sampled"]["recall"],
                              unprobed_recall=record["probe_free"]["recall"])
     # Ideal scheduling with no frame delay; a 1 s episode on every hold at [9 s, 10 s).
-    possible_delays = range(5000, 13001)
+    possible_delays = range(MIN_DELAY, MAX_DELAY + 1)
     one_hit = sum(9000 <= delay < 10000 for delay in possible_delays) / len(possible_delays)
     sensitivity = dict(eligible_delays=len(possible_delays), probes=6,
                        any_hit_if_episode_at_9_to_10_s=1-(1-one_hit)**6,

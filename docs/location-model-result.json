@@ -1,0 +1,263 @@
+{
+  "source": "machine_simulation",
+  "people": 0,
+  "tick_ms": 1,
+  "legal_onsets": 8001,
+  "brief_events": [
+    {
+      "start_ms": 0,
+      "duration_ms": 100,
+      "matching_onsets": 0,
+      "detect_if_every_hold": 0.0,
+      "detect_if_one_hold": 0.0
+    },
+    {
+      "start_ms": 0,
+      "duration_ms": 500,
+      "matching_onsets": 0,
+      "detect_if_every_hold": 0.0,
+      "detect_if_one_hold": 0.0
+    },
+    {
+      "start_ms": 0,
+      "duration_ms": 1000,
+      "matching_onsets": 0,
+      "detect_if_every_hold": 0.0,
+      "detect_if_one_hold": 0.0
+    },
+    {
+      "start_ms": 9000,
+      "duration_ms": 100,
+      "matching_onsets": 100,
+      "detect_if_every_hold": 0.07268614565281728,
+      "detect_if_one_hold": 0.009373828271466066
+    },
+    {
+      "start_ms": 9000,
+      "duration_ms": 500,
+      "matching_onsets": 500,
+      "detect_if_every_hold": 0.32103189993322545,
+      "detect_if_one_hold": 0.046869141357330335
+    },
+    {
+      "start_ms": 9000,
+      "duration_ms": 1000,
+      "matching_onsets": 1000,
+      "detect_if_every_hold": 0.5511566000475014,
+      "detect_if_one_hold": 0.09373828271466067
+    },
+    {
+      "start_ms": 16000,
+      "duration_ms": 100,
+      "matching_onsets": 0,
+      "detect_if_every_hold": 0.0,
+      "detect_if_one_hold": 0.0
+    },
+    {
+      "start_ms": 16000,
+      "duration_ms": 500,
+      "matching_onsets": 0,
+      "detect_if_every_hold": 0.0,
+      "detect_if_one_hold": 0.0
+    },
+    {
+      "start_ms": 16000,
+      "duration_ms": 1000,
+      "matching_onsets": 0,
+      "detect_if_every_hold": 0.0,
+      "detect_if_one_hold": 0.0
+    }
+  ],
+  "exclusive_switching": [
+    {
+      "dwell_ms": 50,
+      "window_ms": 1,
+      "false_both_onsets": 0,
+      "false_both_per_probe": 0.0,
+      "any_false_both_in_six": 0.0,
+      "false_both_under_each_camera": 0.0
+    },
+    {
+      "dwell_ms": 50,
+      "window_ms": 25,
+      "false_both_onsets": 3841,
+      "false_both_per_probe": 0.4800649918760155,
+      "any_false_both_in_six": 0.9802442118081784,
+      "false_both_under_each_camera": 0.7386452178333129
+    },
+    {
+      "dwell_ms": 50,
+      "window_ms": 100,
+      "false_both_onsets": 8001,
+      "false_both_per_probe": 1.0,
+      "any_false_both_in_six": 1.0,
+      "false_both_under_each_camera": 1.0
+    },
+    {
+      "dwell_ms": 50,
+      "window_ms": 200,
+      "false_both_onsets": 8001,
+      "false_both_per_probe": 1.0,
+      "any_false_both_in_six": 1.0,
+      "false_both_under_each_camera": 1.0
+    },
+    {
+      "dwell_ms": 100,
+      "window_ms": 1,
+      "false_both_onsets": 0,
+      "false_both_per_probe": 0.0,
+      "any_false_both_in_six": 0.0,
+      "false_both_under_each_camera": 0.0
+    },
+    {
+      "dwell_ms": 100,
+      "window_ms": 25,
+      "false_both_onsets": 1921,
+      "false_both_per_probe": 0.2400949881264842,
+      "any_false_both_in_six": 0.8074445331618386,
+      "false_both_under_each_camera": 0.31493261654730575
+    },
+    {
+      "dwell_ms": 100,
+      "window_ms": 100,
+      "false_both_onsets": 7921,
+      "false_both_per_probe": 0.9900012498437696,
+      "any_false_both_in_six": 0.9999999999990008,
+      "false_both_under_each_camera": 0.9999980007508118
+    },
+    {
+      "dwell_ms": 100,
+      "window_ms": 200,
+      "false_both_onsets": 8001,
+      "false_both_per_probe": 1.0,
+      "any_false_both_in_six": 1.0,
+      "false_both_under_each_camera": 1.0
+    },
+    {
+      "dwell_ms": 250,
+      "window_ms": 1,
+      "false_both_onsets": 0,
+      "false_both_per_probe": 0.0,
+      "any_false_both_in_six": 0.0,
+      "false_both_under_each_camera": 0.0
+    },
+    {
+      "dwell_ms": 250,
+      "window_ms": 25,
+      "false_both_onsets": 769,
+      "false_both_per_probe": 0.09611298587676541,
+      "any_false_both_in_six": 0.4546379891127583,
+      "false_both_under_each_camera": 0.06838941684598229
+    },
+    {
+      "dwell_ms": 250,
+      "window_ms": 100,
+      "false_both_onsets": 3169,
+      "false_both_per_probe": 0.3960754905636795,
+      "any_false_both_in_six": 0.9514827774239609,
+      "false_both_under_each_camera": 0.6079847149172328
+    },
+    {
+      "dwell_ms": 250,
+      "window_ms": 200,
+      "false_both_onsets": 6369,
+      "false_both_per_probe": 0.7960254968128984,
+      "any_false_both_in_six": 0.9999279796373217,
+      "false_both_under_each_camera": 0.9830990580191978
+    }
+  ],
+  "report_equivalence": {
+    "window_ms": 200,
+    "equal_onsets": 8001,
+    "both_onsets": [
+      8001,
+      8001
+    ],
+    "identical_records": true,
+    "identical_scores": true,
+    "first_record_sha256": "6ca7d7c20426ee5333bbc8010053f889d13c9e3015b68ddc0a272453124cbfad",
+    "scored_by_view": {
+      "A": {
+        "current_view": 0,
+        "other_view": 0,
+        "both": 3,
+        "other": 0,
+        "unsure": 0,
+        "missed": 0
+      },
+      "B": {
+        "current_view": 0,
+        "other_view": 0,
+        "both": 3,
+        "other": 0,
+        "unsure": 0,
+        "missed": 0
+      }
+    }
+  },
+  "two_channel_observation": {
+    "cycle_ms": 200,
+    "offset_range_ms": [
+      -100,
+      100
+    ],
+    "reference_joint_ticks": [
+      100,
+      0
+    ],
+    "columns": [
+      "concurrent_then_idle",
+      "alternating_only"
+    ],
+    "overlap_ticks_by_offset": {
+      "-100": [
+        0,
+        100
+      ],
+      "-75": [
+        25,
+        75
+      ],
+      "-50": [
+        50,
+        50
+      ],
+      "-49": [
+        51,
+        49
+      ],
+      "-25": [
+        75,
+        25
+      ],
+      "0": [
+        100,
+        0
+      ],
+      "25": [
+        75,
+        25
+      ],
+      "49": [
+        51,
+        49
+      ],
+      "50": [
+        50,
+        50
+      ],
+      "75": [
+        25,
+        75
+      ],
+      "100": [
+        0,
+        100
+      ]
+    },
+    "first_ambiguous_absolute_error_bound_ms": 50,
+    "equal_unmarked_traces_joint_plus50_alternating_minus50": true,
+    "offsets_checked": 201,
+    "marker_corrected_pairs_matching_reference": 201
+  }
+}

@@ -10,6 +10,8 @@ RECALL = {"simultaneous", "sequential", "A", "B", "other", "unsure"}
 GAP = 500
 HOLD = 20_000
 WINDOW = 5_000
+MIN_DELAY = 5_000
+MAX_DELAY = 13_000
 
 
 def number(value):
@@ -21,7 +23,7 @@ def number(value):
 def count_probe(view, start, end, probe):
     delay = probe["delay_ms"]
     shown, closed = number(probe["shown_ms"]), number(probe["closed_ms"])
-    if (type(delay) is not int or not 5000 <= delay <= 13000
+    if (type(delay) is not int or not MIN_DELAY <= delay <= MAX_DELAY
             or not delay <= shown-start <= delay+GAP or not shown <= closed <= end):
         raise ValueError("Probe timing outside the planned view")
     answer = probe["answer"]

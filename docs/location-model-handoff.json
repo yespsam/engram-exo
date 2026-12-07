@@ -1,0 +1,75 @@
+{
+  "source": "machine_simulation",
+  "people": 0,
+  "storage": "simulated_NOR",
+  "cases": {
+    "concurrent_then_idle": {
+      "reports": {
+        "bytes": 1956,
+        "sha256": "6ca7d7c20426ee5333bbc8010053f889d13c9e3015b68ddc0a272453124cbfad",
+        "receiver": {
+          "A": {
+            "current_view": 0,
+            "other_view": 0,
+            "both": 3,
+            "other": 0,
+            "unsure": 0,
+            "missed": 0
+          },
+          "B": {
+            "current_view": 0,
+            "other_view": 0,
+            "both": 3,
+            "other": 0,
+            "unsure": 0,
+            "missed": 0
+          }
+        }
+      },
+      "channels": {
+        "bytes": 40027,
+        "sha256": "f351a3ff001f10e3ca33ab21634561bddbe62c082b94d995b621052944a42e47",
+        "receiver": {
+          "samples": 20000,
+          "a_ms": 10000,
+          "b_ms": 10000,
+          "joint_ms": 10000
+        }
+      }
+    },
+    "alternating_only": {
+      "reports": {
+        "bytes": 1956,
+        "sha256": "6ca7d7c20426ee5333bbc8010053f889d13c9e3015b68ddc0a272453124cbfad",
+        "receiver": {
+          "A": {
+            "current_view": 0,
+            "other_view": 0,
+            "both": 3,
+            "other": 0,
+            "unsure": 0,
+            "missed": 0
+          },
+          "B": {
+            "current_view": 0,
+            "other_view": 0,
+            "both": 3,
+            "other": 0,
+            "unsure": 0,
+            "missed": 0
+          }
+        }
+      },
+      "channels": {
+        "bytes": 40027,
+        "sha256": "2b0738ba65e54a3c847ef9d95293ccb1b9b125039316c2f01fa197b74104e7e3",
+        "receiver": {
+          "samples": 20000,
+          "a_ms": 10000,
+          "b_ms": 10000,
+          "joint_ms": 0
+        }
+      }
+    }
+  }
+}
