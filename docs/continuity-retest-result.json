@@ -1,0 +1,184 @@
+{
+  "dataset": "ds004148",
+  "sessions": [
+    "ses-session1",
+    "ses-session3"
+  ],
+  "selected": 24,
+  "eligible": 17,
+  "qualified_windows_by_recording": {
+    "sub-01": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 14,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 15
+    },
+    "sub-02": {
+      "ses-session1_eyesclosed": 8,
+      "ses-session1_memory": 14,
+      "ses-session3_eyesclosed": 9,
+      "ses-session3_memory": 7
+    },
+    "sub-03": {
+      "ses-session1_eyesclosed": 13,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 9,
+      "ses-session3_memory": 9
+    },
+    "sub-04": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 10
+    },
+    "sub-05": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 14,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 15
+    },
+    "sub-06": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 15
+    },
+    "sub-07": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 13
+    },
+    "sub-08": {
+      "ses-session1_eyesclosed": 14,
+      "ses-session1_memory": 13,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 15
+    },
+    "sub-09": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 11
+    },
+    "sub-10": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 12
+    },
+    "sub-11": {
+      "ses-session1_eyesclosed": 12,
+      "ses-session1_memory": 2,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 12
+    },
+    "sub-12": {
+      "ses-session1_eyesclosed": 13,
+      "ses-session1_memory": 4,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 12
+    },
+    "sub-13": {
+      "ses-session1_eyesclosed": 9,
+      "ses-session1_memory": 6,
+      "ses-session3_eyesclosed": 10,
+      "ses-session3_memory": 2
+    },
+    "sub-14": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 14,
+      "ses-session3_eyesclosed": 14,
+      "ses-session3_memory": 14
+    },
+    "sub-15": {
+      "ses-session1_eyesclosed": 14,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 15
+    },
+    "sub-16": {
+      "ses-session1_eyesclosed": 12,
+      "ses-session1_memory": 0,
+      "ses-session3_eyesclosed": 11,
+      "ses-session3_memory": 6
+    },
+    "sub-17": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 14,
+      "ses-session3_memory": 1
+    },
+    "sub-18": {
+      "ses-session1_eyesclosed": 14,
+      "ses-session1_memory": 13,
+      "ses-session3_eyesclosed": 6,
+      "ses-session3_memory": 7
+    },
+    "sub-19": {
+      "ses-session1_eyesclosed": 14,
+      "ses-session1_memory": 13,
+      "ses-session3_eyesclosed": 14,
+      "ses-session3_memory": 15
+    },
+    "sub-20": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 14,
+      "ses-session3_memory": 9
+    },
+    "sub-21": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 0
+    },
+    "sub-22": {
+      "ses-session1_eyesclosed": 15,
+      "ses-session1_memory": 15,
+      "ses-session3_eyesclosed": 13,
+      "ses-session3_memory": 10
+    },
+    "sub-23": {
+      "ses-session1_eyesclosed": 14,
+      "ses-session1_memory": 14,
+      "ses-session3_eyesclosed": 11,
+      "ses-session3_memory": 0
+    },
+    "sub-24": {
+      "ses-session1_eyesclosed": 14,
+      "ses-session1_memory": 12,
+      "ses-session3_eyesclosed": 15,
+      "ses-session3_memory": 13
+    }
+  },
+  "scores": {
+    "contrast": {
+      "people": 17,
+      "correct": 2.0,
+      "top1": 0.11764705882352941,
+      "chance": 0.058823529411764705,
+      "permutations": 9999,
+      "greater_or_equal": 2550,
+      "permutation_p": 0.2551
+    },
+    "memory": {
+      "people": 17,
+      "correct": 7.0,
+      "top1": 0.4117647058823529,
+      "chance": 0.058823529411764705
+    },
+    "rest": {
+      "people": 17,
+      "correct": 10.0,
+      "top1": 0.5882352941176471,
+      "chance": 0.058823529411764705
+    },
+    "replay": {
+      "people": 17,
+      "correct": 17.0,
+      "top1": 1.0,
+      "chance": 0.058823529411764705
+    }
+  }
+}
