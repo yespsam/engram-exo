@@ -1,0 +1,26 @@
+{
+  "distinct_person_cues": 6,
+  "fr1_revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "matching_raw_pairs": {
+    "R1318N": 10
+  },
+  "new_people": [],
+  "people_with_tables": [
+    "R1118N",
+    "R1162N",
+    "R1185N",
+    "R1196N",
+    "R1250N",
+    "R1318N"
+  ],
+  "table_hashes": {
+    "sub-R1118N_ses-0_task-FR1_events.tsv": "1d7c684c4e1ea99c8e9b5e70fa7c97931bdb51e28237d7f21a524473c052c8f3",
+    "sub-R1118N_ses-1_task-FR1_events.tsv": "30ec01ac13208e81c6ba9d28d9ad32d30f01b3783bc3dee2389bf2df1b6cc0a3",
+    "sub-R1162N_ses-0_task-FR1_events.tsv": "23588d2c8e49589bf841ee0705863cfa5c50d69e25a3bfed0b938b73bb3980bb",
+    "sub-R1185N_ses-0_task-FR1_events.tsv": "9c7485dc33cb91012af2f6c18e35005596826cd646636e1ad0ac5121920b41af",
+    "sub-R1196N_ses-0_task-FR1_events.tsv": "6938ba83ccdc733995eaedb2dbb3310c305642908476fecd255ab2424381c0a0",
+    "sub-R1196N_ses-1_task-FR1_events.tsv": "e906a48c5a293dc62c7062bfe78f95d5b83d15414c9f2a9d7fcb232f3599f1d8",
+    "sub-R1250N_ses-0_task-FR1_events.tsv": "dc6fb6cfc26f9ea8dc3d3cfd16a79b7835a0130c2b600a07765edfc2586b6eb9",
+    "sub-R1318N_ses-0_task-FR1_events.tsv": "181864411a7291339db7174bb594a18c97104bcddf4337f8c791ded7b6c82c06"
+  }
+}

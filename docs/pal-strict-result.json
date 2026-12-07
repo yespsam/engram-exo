@@ -1,0 +1,138 @@
+{
+  "combined": {
+    "balanced": {
+      "chance": 0.5,
+      "context": 0.5,
+      "eeg": 0.5,
+      "latency": 0.10416666666666666
+    },
+    "context_strata": {
+      "tie": {
+        "eeg": 3.0,
+        "pairs": 7
+      }
+    },
+    "hits": {
+      "chance": 3.5,
+      "context": 3.5,
+      "eeg": 3.0,
+      "latency": 1.0
+    },
+    "pairs": 7,
+    "participants": {
+      "R1162N": {
+        "hits": [
+          1.0,
+          0.5,
+          0.5,
+          0.0
+        ],
+        "pairs": 1
+      },
+      "R1185N": {
+        "hits": [
+          0.0,
+          0.5,
+          0.5,
+          0.0
+        ],
+        "pairs": 1
+      },
+      "R1196N": {
+        "hits": [
+          2.0,
+          1.0,
+          1.0,
+          0.5
+        ],
+        "pairs": 2
+      },
+      "R1318N": {
+        "hits": [
+          0.0,
+          1.5,
+          1.5,
+          0.5
+        ],
+        "pairs": 3
+      }
+    },
+    "people": 4,
+    "sign": {
+      "chance": {
+        "at_least": 11,
+        "p": 0.6875,
+        "permutations": 16
+      },
+      "context": {
+        "at_least": 11,
+        "p": 0.6875,
+        "permutations": 16
+      },
+      "latency": {
+        "at_least": 4,
+        "p": 0.25,
+        "permutations": 16
+      }
+    }
+  },
+  "new_people": {
+    "balanced": {
+      "chance": 0.5,
+      "context": 0.5,
+      "eeg": 0.5,
+      "latency": 0.0
+    },
+    "context_strata": {
+      "tie": {
+        "eeg": 1.0,
+        "pairs": 2
+      }
+    },
+    "hits": {
+      "chance": 1.0,
+      "context": 1.0,
+      "eeg": 1.0,
+      "latency": 0.0
+    },
+    "pairs": 2,
+    "participants": {
+      "R1162N": {
+        "hits": [
+          1.0,
+          0.5,
+          0.5,
+          0.0
+        ],
+        "pairs": 1
+      },
+      "R1185N": {
+        "hits": [
+          0.0,
+          0.5,
+          0.5,
+          0.0
+        ],
+        "pairs": 1
+      }
+    },
+    "people": 2,
+    "sign": {
+      "chance": {
+        "at_least": 3,
+        "p": 0.75,
+        "permutations": 4
+      },
+      "context": {
+        "at_least": 3,
+        "p": 0.75,
+        "permutations": 4
+      },
+      "latency": {
+        "at_least": 2,
+        "p": 0.5,
+        "permutations": 4
+      }
+    }
+  }
+}
