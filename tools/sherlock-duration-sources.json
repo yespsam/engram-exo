@@ -1,0 +1,134 @@
+{
+  "pmc_nn_sherlock_movie_s1.mat": {
+    "sha256": "c2ca664373e38a4efd2bd2acc99be73c00ca828cf74b1407ea9fba4a53596905",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s1/sherlock_movie/pmc_nn_sherlock_movie_s1.mat"
+  },
+  "pmc_nn_sherlock_movie_s10.mat": {
+    "sha256": "5d36b1ea76bb356ef84624c428860a8b3606eb8dc07e1fe0a4ed441fac96ebf5",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s10/sherlock_movie/pmc_nn_sherlock_movie_s10.mat"
+  },
+  "pmc_nn_sherlock_movie_s11.mat": {
+    "sha256": "756ec7a4e45b6cc879e59de14dccb78469088c4a86ca1285cb036f9a0b712a04",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s11/sherlock_movie/pmc_nn_sherlock_movie_s11.mat"
+  },
+  "pmc_nn_sherlock_movie_s12.mat": {
+    "sha256": "47374cd7d3c116a3950e23f7bee5140b2634b6a51ac31bd05a31b243da17e9e9",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s12/sherlock_movie/pmc_nn_sherlock_movie_s12.mat"
+  },
+  "pmc_nn_sherlock_movie_s13.mat": {
+    "sha256": "eb04b6d7b88e4b55cc03afcdb1db829488997a3c0498e957cabdf239240e627a",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s13/sherlock_movie/pmc_nn_sherlock_movie_s13.mat"
+  },
+  "pmc_nn_sherlock_movie_s14.mat": {
+    "sha256": "d6a57fc235660bec487e82d55ec964427e5952addb4e71816a6a35ef780acbc2",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s14/sherlock_movie/pmc_nn_sherlock_movie_s14.mat"
+  },
+  "pmc_nn_sherlock_movie_s15.mat": {
+    "sha256": "4e51c8bfe25ba621819702d0b0152b669540c583851273a6491b2a7f4b3a0166",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s15/sherlock_movie/pmc_nn_sherlock_movie_s15.mat"
+  },
+  "pmc_nn_sherlock_movie_s16.mat": {
+    "sha256": "7e8ee31b182ac63430d4612166a10687dbbb88e39db5e5c3cacfb5f8f1feb931",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s16/sherlock_movie/pmc_nn_sherlock_movie_s16.mat"
+  },
+  "pmc_nn_sherlock_movie_s17.mat": {
+    "sha256": "c71bd668bbcedd68636660434576c653589b5594a73d4418b49d465b8114697e",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s17/sherlock_movie/pmc_nn_sherlock_movie_s17.mat"
+  },
+  "pmc_nn_sherlock_movie_s2.mat": {
+    "sha256": "4e970e73818956f2c4ad218cb7cc367f9283853993153f3f2d69bd73192e3c9d",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s2/sherlock_movie/pmc_nn_sherlock_movie_s2.mat"
+  },
+  "pmc_nn_sherlock_movie_s3.mat": {
+    "sha256": "864de204d3d7901820d69be23ab63880e566fd5e9c31cd1734a6b363c832a0fe",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s3/sherlock_movie/pmc_nn_sherlock_movie_s3.mat"
+  },
+  "pmc_nn_sherlock_movie_s4.mat": {
+    "sha256": "3087a42d03ab107bd0f03bc51abbd7b303c75fa81645a5a7f9c9144370afe5dc",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s4/sherlock_movie/pmc_nn_sherlock_movie_s4.mat"
+  },
+  "pmc_nn_sherlock_movie_s6.mat": {
+    "sha256": "1f106ef5376b3e759cea504b9344b5f7acf372cda5e5b24f256c9d9a93d3ff1d",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s6/sherlock_movie/pmc_nn_sherlock_movie_s6.mat"
+  },
+  "pmc_nn_sherlock_movie_s7.mat": {
+    "sha256": "0bf39a9651c8c11d14ed5c16537993d861f937b083a092f82373cac82980e823",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s7/sherlock_movie/pmc_nn_sherlock_movie_s7.mat"
+  },
+  "pmc_nn_sherlock_movie_s8.mat": {
+    "sha256": "05794d217f3646184b3b8bee5526ed0c6a3c76498e7196b0628e319c4c3130ad",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s8/sherlock_movie/pmc_nn_sherlock_movie_s8.mat"
+  },
+  "pmc_nn_sherlock_movie_s9.mat": {
+    "sha256": "d0c98a97d54fcaefd501a57c522f3316a9f567c02625b62b8a663469a063ae68",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s9/sherlock_movie/pmc_nn_sherlock_movie_s9.mat"
+  },
+  "pmc_nn_sherlock_recall_s1.mat": {
+    "sha256": "8f46089a16e9774da5e02a569ff906a93fcd376f7cca9bbb9c04e57857027eb6",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s1/sherlock_recall/pmc_nn_sherlock_recall_s1.mat"
+  },
+  "pmc_nn_sherlock_recall_s10.mat": {
+    "sha256": "f9e7890cadbc430ca0703f4a238e142a5cf563069e5b652ac44cd60043ba0b07",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s10/sherlock_recall/pmc_nn_sherlock_recall_s10.mat"
+  },
+  "pmc_nn_sherlock_recall_s11.mat": {
+    "sha256": "635856814c7f644fdec2ad27620c54cab26b3b916238b25f223bed1c1d498bb1",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s11/sherlock_recall/pmc_nn_sherlock_recall_s11.mat"
+  },
+  "pmc_nn_sherlock_recall_s12.mat": {
+    "sha256": "1bf324879381ecaf2387c1f2fc2a73827f3864bc4ce5c40795120786f05854d1",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s12/sherlock_recall/pmc_nn_sherlock_recall_s12.mat"
+  },
+  "pmc_nn_sherlock_recall_s13.mat": {
+    "sha256": "4f60441eb6fef8f759da0ae5fdb3f7b460c905abaa81054b29a38ee392da92bb",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s13/sherlock_recall/pmc_nn_sherlock_recall_s13.mat"
+  },
+  "pmc_nn_sherlock_recall_s14.mat": {
+    "sha256": "00e2de3aaf28fc05736f2d5b641e7fe99d985ed5e7b43abbfddcd5ec6c428ad9",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s14/sherlock_recall/pmc_nn_sherlock_recall_s14.mat"
+  },
+  "pmc_nn_sherlock_recall_s15.mat": {
+    "sha256": "3f27e3937c9bbf0a9c3788085399607f766218376ce5f462b69fa2059c491d40",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s15/sherlock_recall/pmc_nn_sherlock_recall_s15.mat"
+  },
+  "pmc_nn_sherlock_recall_s16.mat": {
+    "sha256": "df0f735c8e2c95e4da6387574e682bbc234924614bcb0c3eaa8d04e8da1012dd",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s16/sherlock_recall/pmc_nn_sherlock_recall_s16.mat"
+  },
+  "pmc_nn_sherlock_recall_s17.mat": {
+    "sha256": "261b239a32f01578c94209bb4e5ee0d5a1f376b201dd30544b75e893cb7c1ebb",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s17/sherlock_recall/pmc_nn_sherlock_recall_s17.mat"
+  },
+  "pmc_nn_sherlock_recall_s2.mat": {
+    "sha256": "c7684e1be5246a813ec0d8ed1f543722d16ef7be01fb4f649486daba294b8784",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s2/sherlock_recall/pmc_nn_sherlock_recall_s2.mat"
+  },
+  "pmc_nn_sherlock_recall_s3.mat": {
+    "sha256": "f2572aa1be0d49dadac8c60c1ea3db8ae750a83c967c4a03eb64a1f645635804",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s3/sherlock_recall/pmc_nn_sherlock_recall_s3.mat"
+  },
+  "pmc_nn_sherlock_recall_s4.mat": {
+    "sha256": "69fe51694f7330abe245c06beb66a23a211a8d5cdbe8d238fdba5b8a7c41be7c",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s4/sherlock_recall/pmc_nn_sherlock_recall_s4.mat"
+  },
+  "pmc_nn_sherlock_recall_s6.mat": {
+    "sha256": "0799be92a65676cd6e3b36ceb0006cc17f8cac8e474e7f44d32f762128b2dd16",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s6/sherlock_recall/pmc_nn_sherlock_recall_s6.mat"
+  },
+  "pmc_nn_sherlock_recall_s7.mat": {
+    "sha256": "2bb3e999032b5bc2901743821bb039df6148c448c62a4ac029833c5b3ab69cb5",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s7/sherlock_recall/pmc_nn_sherlock_recall_s7.mat"
+  },
+  "pmc_nn_sherlock_recall_s8.mat": {
+    "sha256": "e483c638529bde9e16d696864a6c4a0177038f3e3763f528b7256a87049e3a67",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s8/sherlock_recall/pmc_nn_sherlock_recall_s8.mat"
+  },
+  "pmc_nn_sherlock_recall_s9.mat": {
+    "sha256": "a51a920bb45152a00ba98609a2b01ad0ecb278e363b0ce90eebd85aec6deca84",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/s9/sherlock_recall/pmc_nn_sherlock_recall_s9.mat"
+  },
+  "sherlock_allsubs_events.mat": {
+    "sha256": "a61ae5defefebcb31523702c461dcf19e8e6a605564579e37cd8749d8d551d78",
+    "url": "https://raw.githubusercontent.com/Summer-MIND/mind_2018/77e8ee9102837b921883e033b72e246fc5e3c535/tutorials/sherlock_nifti_kit_v2_withdata/subjects/sherlock_allsubs_events.mat"
+  }
+}
