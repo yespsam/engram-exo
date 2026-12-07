@@ -156,7 +156,8 @@ def balanced(scores, cells, weights):
         w = weights[:, mask]
         n = w.sum(axis=1)
         valid &= n > 0
-        result += (w @ scores[mask]) / np.maximum(n, 1)[:, None] / 4
+        weighted = np.einsum("di,ij->dj", w, scores[mask])
+        result += weighted / np.maximum(n, 1)[:, None] / 4
     return result[valid]
 
 

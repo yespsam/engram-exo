@@ -1,0 +1,194 @@
+{
+  "archive_sha256": "77aeed0a0b8a927799af82a9377f952f3a5d781a88ef3c0d2633f9824d393c93",
+  "cohorts": {
+    "same_day": {
+      "counts": {
+        "candidates": 984,
+        "missing_visit": 0,
+        "artifact": 460,
+        "boundary": 6,
+        "stored": 518,
+        "unknown_report": 6,
+        "same_report": 324,
+        "reversed_report": 188
+      },
+      "people": 24,
+      "held_items": 41,
+      "people_with_reversal": 24,
+      "items_with_reversal": 41,
+      "scalp_both_threshold_calls_correct": 48,
+      "cells": [
+        {
+          "studied": "left",
+          "right_report_visit": 1,
+          "pairs": 74,
+          "scalp_hits": 45,
+          "scalp_ties": 0
+        },
+        {
+          "studied": "left",
+          "right_report_visit": 2,
+          "pairs": 21,
+          "scalp_hits": 13,
+          "scalp_ties": 0
+        },
+        {
+          "studied": "right",
+          "right_report_visit": 1,
+          "pairs": 22,
+          "scalp_hits": 15,
+          "scalp_ties": 0
+        },
+        {
+          "studied": "right",
+          "right_report_visit": 2,
+          "pairs": 71,
+          "scalp_hits": 40,
+          "scalp_ties": 0
+        }
+      ],
+      "usable_draws": 9998,
+      "estimates": {
+        "scalp": {
+          "hits": 113,
+          "ties": 0,
+          "balanced": 0.6180885476660125,
+          "ci95": [
+            0.4734270050172891,
+            0.7519692522153384
+          ]
+        },
+        "ocular": {
+          "hits": 95,
+          "ties": 0,
+          "balanced": 0.4582078877853526,
+          "ci95": [
+            0.31724640125955916,
+            0.6121298181223807
+          ]
+        },
+        "before_cue": {
+          "hits": 93,
+          "ties": 0,
+          "balanced": 0.49254268444409294,
+          "ci95": [
+            0.33766559829059833,
+            0.646145003551249
+          ]
+        }
+      },
+      "scalp_minus_control": {
+        "ocular": {
+          "delta": 0.15988065988065991,
+          "ci95": [
+            -0.05229754456070243,
+            0.361183149439474
+          ]
+        },
+        "before_cue": {
+          "delta": 0.12554586322191957,
+          "ci95": [
+            -0.08268754289485962,
+            0.3307028549240583
+          ]
+        }
+      },
+      "evidence_criterion_met": false
+    },
+    "next_day": {
+      "counts": {
+        "candidates": 540,
+        "missing_visit": 0,
+        "artifact": 140,
+        "boundary": 0,
+        "stored": 400,
+        "unknown_report": 6,
+        "same_report": 359,
+        "reversed_report": 35
+      },
+      "people": 9,
+      "held_items": 60,
+      "people_with_reversal": 9,
+      "items_with_reversal": 24,
+      "scalp_both_threshold_calls_correct": 7,
+      "cells": [
+        {
+          "studied": "left",
+          "right_report_visit": 1,
+          "pairs": 9,
+          "scalp_hits": 4,
+          "scalp_ties": 0
+        },
+        {
+          "studied": "left",
+          "right_report_visit": 2,
+          "pairs": 5,
+          "scalp_hits": 4,
+          "scalp_ties": 0
+        },
+        {
+          "studied": "right",
+          "right_report_visit": 1,
+          "pairs": 7,
+          "scalp_hits": 6,
+          "scalp_ties": 0
+        },
+        {
+          "studied": "right",
+          "right_report_visit": 2,
+          "pairs": 14,
+          "scalp_hits": 3,
+          "scalp_ties": 0
+        }
+      ],
+      "usable_draws": 8941,
+      "estimates": {
+        "scalp": {
+          "hits": 17,
+          "ties": 0,
+          "balanced": 0.578968253968254,
+          "ci95": [
+            0.3512488328664799,
+            0.8314560439560439
+          ]
+        },
+        "ocular": {
+          "hits": 20,
+          "ties": 0,
+          "balanced": 0.49444444444444446,
+          "ci95": [
+            0.25947966507177034,
+            0.7866241691184483
+          ]
+        },
+        "before_cue": {
+          "hits": 17,
+          "ties": 0,
+          "balanced": 0.428968253968254,
+          "ci95": [
+            0.1875,
+            0.71875
+          ]
+        }
+      },
+      "scalp_minus_control": {
+        "ocular": {
+          "delta": 0.08452380952380956,
+          "ci95": [
+            -0.3061584249084249,
+            0.4292478354978355
+          ]
+        },
+        "before_cue": {
+          "delta": 0.15000000000000002,
+          "ci95": [
+            -0.12307692307692314,
+            0.4756448412698413
+          ]
+        }
+      },
+      "evidence_criterion_met": false
+    }
+  },
+  "replicated": false
+}
