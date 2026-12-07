@@ -1,0 +1,241 @@
+{
+  "dataset": "ds003061",
+  "run": 2,
+  "seed": 20261207,
+  "primary_passed": true,
+  "no_button_passed": true,
+  "summary": {
+    "target": {
+      "people": 12,
+      "queries": 1289,
+      "pairs": 1289,
+      "post": 0.6535598534506898,
+      "pre": 0.5149802838493115,
+      "gain": 0.13857956960137838,
+      "paired_p": 0.00048828125
+    },
+    "no_button": {
+      "people": 12,
+      "queries": 1290,
+      "pairs": 1290,
+      "post": 0.5528804459946223,
+      "pre": 0.5091384828117469,
+      "gain": 0.04374196318287522,
+      "paired_p": 0.00634765625
+    },
+    "same_sound": {
+      "people": 12,
+      "queries": 1278,
+      "pairs": 639,
+      "post": 0.5,
+      "pre": 0.5,
+      "gain": 0.0
+    }
+  },
+  "people": {
+    "sub-002": {
+      "no_button": {
+        "queries": 102,
+        "post_hits": 57.0,
+        "pre_hits": 55.0
+      },
+      "same_sound": {
+        "queries": 104,
+        "post_hits": 52.0,
+        "pre_hits": 52.0
+      },
+      "target": {
+        "queries": 105,
+        "post_hits": 57.0,
+        "pre_hits": 57.0
+      }
+    },
+    "sub-003": {
+      "same_sound": {
+        "queries": 102,
+        "post_hits": 51.0,
+        "pre_hits": 51.0
+      },
+      "no_button": {
+        "queries": 103,
+        "post_hits": 59.0,
+        "pre_hits": 53.0
+      },
+      "target": {
+        "queries": 104,
+        "post_hits": 78.0,
+        "pre_hits": 51.0
+      }
+    },
+    "sub-004": {
+      "no_button": {
+        "queries": 108,
+        "post_hits": 52.0,
+        "pre_hits": 52.0
+      },
+      "same_sound": {
+        "queries": 104,
+        "post_hits": 52.0,
+        "pre_hits": 52.0
+      },
+      "target": {
+        "queries": 105,
+        "post_hits": 59.0,
+        "pre_hits": 52.0
+      }
+    },
+    "sub-005": {
+      "target": {
+        "queries": 109,
+        "post_hits": 74.0,
+        "pre_hits": 58.0
+      },
+      "same_sound": {
+        "queries": 108,
+        "post_hits": 54.0,
+        "pre_hits": 54.0
+      },
+      "no_button": {
+        "queries": 112,
+        "post_hits": 53.0,
+        "pre_hits": 49.0
+      }
+    },
+    "sub-006": {
+      "no_button": {
+        "queries": 112,
+        "post_hits": 64.0,
+        "pre_hits": 56.0
+      },
+      "same_sound": {
+        "queries": 112,
+        "post_hits": 56.0,
+        "pre_hits": 56.0
+      },
+      "target": {
+        "queries": 113,
+        "post_hits": 77.0,
+        "pre_hits": 68.0
+      }
+    },
+    "sub-007": {
+      "target": {
+        "queries": 109,
+        "post_hits": 62.0,
+        "pre_hits": 56.0
+      },
+      "no_button": {
+        "queries": 110,
+        "post_hits": 55.0,
+        "pre_hits": 56.0
+      },
+      "same_sound": {
+        "queries": 108,
+        "post_hits": 54.0,
+        "pre_hits": 54.0
+      }
+    },
+    "sub-008": {
+      "target": {
+        "queries": 107,
+        "post_hits": 81.0,
+        "pre_hits": 54.0
+      },
+      "same_sound": {
+        "queries": 106,
+        "post_hits": 53.0,
+        "pre_hits": 53.0
+      },
+      "no_button": {
+        "queries": 107,
+        "post_hits": 67.0,
+        "pre_hits": 65.0
+      }
+    },
+    "sub-009": {
+      "no_button": {
+        "queries": 111,
+        "post_hits": 65.0,
+        "pre_hits": 51.0
+      },
+      "target": {
+        "queries": 112,
+        "post_hits": 78.0,
+        "pre_hits": 54.0
+      },
+      "same_sound": {
+        "queries": 112,
+        "post_hits": 56.0,
+        "pre_hits": 56.0
+      }
+    },
+    "sub-010": {
+      "no_button": {
+        "queries": 110,
+        "post_hits": 59.0,
+        "pre_hits": 58.0
+      },
+      "target": {
+        "queries": 110,
+        "post_hits": 81.0,
+        "pre_hits": 59.0
+      },
+      "same_sound": {
+        "queries": 110,
+        "post_hits": 55.0,
+        "pre_hits": 55.0
+      }
+    },
+    "sub-011": {
+      "same_sound": {
+        "queries": 108,
+        "post_hits": 54.0,
+        "pre_hits": 54.0
+      },
+      "target": {
+        "queries": 109,
+        "post_hits": 69.0,
+        "pre_hits": 52.0
+      },
+      "no_button": {
+        "queries": 106,
+        "post_hits": 69.0,
+        "pre_hits": 58.0
+      }
+    },
+    "sub-012": {
+      "no_button": {
+        "queries": 101,
+        "post_hits": 49.0,
+        "pre_hits": 51.0
+      },
+      "target": {
+        "queries": 107,
+        "post_hits": 62.0,
+        "pre_hits": 49.0
+      },
+      "same_sound": {
+        "queries": 106,
+        "post_hits": 53.0,
+        "pre_hits": 53.0
+      }
+    },
+    "sub-013": {
+      "no_button": {
+        "queries": 108,
+        "post_hits": 64.0,
+        "pre_hits": 52.0
+      },
+      "target": {
+        "queries": 99,
+        "post_hits": 65.0,
+        "pre_hits": 54.0
+      },
+      "same_sound": {
+        "queries": 98,
+        "post_hits": 49.0,
+        "pre_hits": 49.0
+      }
+    }
+  }
+}
