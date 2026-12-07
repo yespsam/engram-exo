@@ -1,0 +1,428 @@
+{
+  "dyads": [
+    {
+      "baseline": 2.0,
+      "clock": 2.5,
+      "faster": 3.0,
+      "n": 5,
+      "people": [
+        "R1001P",
+        "R1002P"
+      ],
+      "voice": 4.0
+    },
+    {
+      "baseline": 2.0,
+      "clock": 3.0,
+      "faster": 2.0,
+      "n": 6,
+      "people": [
+        "R1003P",
+        "R1250N"
+      ],
+      "voice": 5.0
+    },
+    {
+      "baseline": 2.0,
+      "clock": 2.0,
+      "faster": 2.0,
+      "n": 4,
+      "people": [
+        "R1065J",
+        "R1212P"
+      ],
+      "voice": 0.0
+    },
+    {
+      "baseline": 3.0,
+      "clock": 2.5,
+      "faster": 2.0,
+      "n": 5,
+      "people": [
+        "R1087N",
+        "R1109N"
+      ],
+      "voice": 3.0
+    },
+    {
+      "baseline": 2.0,
+      "clock": 1.5,
+      "faster": 2.0,
+      "n": 3,
+      "people": [
+        "R1095N",
+        "R1097N"
+      ],
+      "voice": 3.0
+    },
+    {
+      "baseline": 1.0,
+      "clock": 0.5,
+      "faster": 0.0,
+      "n": 1,
+      "people": [
+        "R1111M",
+        "R1136N"
+      ],
+      "voice": 0.0
+    },
+    {
+      "baseline": 3.0,
+      "clock": 1.5,
+      "faster": 2.0,
+      "n": 3,
+      "people": [
+        "R1118N",
+        "R1297T"
+      ],
+      "voice": 2.0
+    },
+    {
+      "baseline": 3.0,
+      "clock": 3.0,
+      "faster": 0.0,
+      "n": 6,
+      "people": [
+        "R1149N",
+        "R1333N"
+      ],
+      "voice": 5.0
+    },
+    {
+      "baseline": 2.0,
+      "clock": 1.0,
+      "faster": 2.0,
+      "n": 2,
+      "people": [
+        "R1175N",
+        "R1276D"
+      ],
+      "voice": 1.0
+    },
+    {
+      "baseline": 2.0,
+      "clock": 1.5,
+      "faster": 1.0,
+      "n": 3,
+      "people": [
+        "R1196N",
+        "R1112M"
+      ],
+      "voice": 2.0
+    },
+    {
+      "baseline": 2.0,
+      "clock": 2.0,
+      "faster": 4.0,
+      "n": 4,
+      "people": [
+        "R1232N",
+        "R1028M"
+      ],
+      "voice": 2.0
+    },
+    {
+      "baseline": 7.0,
+      "clock": 4.0,
+      "faster": 5.0,
+      "n": 8,
+      "people": [
+        "R1263C",
+        "R1162N"
+      ],
+      "voice": 6.0
+    },
+    {
+      "baseline": 1.0,
+      "clock": 0.5,
+      "faster": 1.0,
+      "n": 1,
+      "people": [
+        "R1278E",
+        "R1392N"
+      ],
+      "voice": 1.0
+    },
+    {
+      "baseline": 1.0,
+      "clock": 3.5,
+      "faster": 4.0,
+      "n": 7,
+      "people": [
+        "R1284N",
+        "R1185N"
+      ],
+      "voice": 7.0
+    },
+    {
+      "baseline": 3.0,
+      "clock": 2.0,
+      "faster": 3.0,
+      "n": 4,
+      "people": [
+        "R1312N",
+        "R1283T"
+      ],
+      "voice": 3.0
+    }
+  ],
+  "intrusion_five": {
+    "equal": {
+      "baseline": 0.23001198642909873,
+      "clock": 0.21162631931348508,
+      "voice": 0.3080351169923362
+    },
+    "hits": {
+      "baseline": 30.0,
+      "clock": 37.66666666666667,
+      "voice": 37.0
+    },
+    "n": 153
+  },
+  "max_gap_ms": 249.0,
+  "median_gap_ms": 78.5,
+  "paired": {
+    "equal": {
+      "baseline": 0.6623015873015874,
+      "clock": 0.5,
+      "faster": 0.5630952380952381,
+      "voice": 0.66
+    },
+    "hits": {
+      "baseline": 36.0,
+      "clock": 31.0,
+      "faster": 33.0,
+      "voice": 44.0
+    },
+    "n": 62
+  },
+  "participants": {
+    "R1001P": {
+      "baseline": 2.0,
+      "clock": 1.6666666666666665,
+      "n": 6,
+      "voice": 2.0
+    },
+    "R1002P": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 4,
+      "voice": 0.0
+    },
+    "R1003P": {
+      "baseline": 0.0,
+      "clock": 6.333333333333333,
+      "n": 13,
+      "voice": 2.0
+    },
+    "R1028M": {
+      "baseline": 1.0,
+      "clock": 1.5,
+      "n": 3,
+      "voice": 2.0
+    },
+    "R1065J": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 0,
+      "voice": 0.0
+    },
+    "R1082N": {
+      "baseline": 0.0,
+      "clock": 1.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1087N": {
+      "baseline": 3.0,
+      "clock": 4.833333333333334,
+      "n": 17,
+      "voice": 1.0
+    },
+    "R1091N": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1095N": {
+      "baseline": 1.0,
+      "clock": 0.0,
+      "n": 2,
+      "voice": 1.0
+    },
+    "R1097N": {
+      "baseline": 1.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1100D": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 3,
+      "voice": 1.0
+    },
+    "R1109N": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1111M": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1112M": {
+      "baseline": 1.0,
+      "clock": 0.0,
+      "n": 2,
+      "voice": 1.0
+    },
+    "R1118N": {
+      "baseline": 3.0,
+      "clock": 1.0,
+      "n": 10,
+      "voice": 3.0
+    },
+    "R1136N": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 2,
+      "voice": 0.0
+    },
+    "R1149N": {
+      "baseline": 1.0,
+      "clock": 2.0,
+      "n": 11,
+      "voice": 3.0
+    },
+    "R1162N": {
+      "baseline": 2.0,
+      "clock": 3.1666666666666665,
+      "n": 10,
+      "voice": 2.0
+    },
+    "R1175N": {
+      "baseline": 3.0,
+      "clock": 0.5,
+      "n": 3,
+      "voice": 2.0
+    },
+    "R1185N": {
+      "baseline": 1.0,
+      "clock": 2.0,
+      "n": 9,
+      "voice": 2.0
+    },
+    "R1196N": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 2,
+      "voice": 0.0
+    },
+    "R1212P": {
+      "baseline": 3.0,
+      "clock": 1.0,
+      "n": 7,
+      "voice": 4.0
+    },
+    "R1232N": {
+      "baseline": 0.0,
+      "clock": 2.5,
+      "n": 9,
+      "voice": 1.0
+    },
+    "R1250N": {
+      "baseline": 1.0,
+      "clock": 3.0,
+      "n": 6,
+      "voice": 0.0
+    },
+    "R1263C": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1276D": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1278E": {
+      "baseline": 1.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1283T": {
+      "baseline": 1.0,
+      "clock": 0.3333333333333333,
+      "n": 6,
+      "voice": 0.0
+    },
+    "R1284N": {
+      "baseline": 2.0,
+      "clock": 0.8333333333333333,
+      "n": 8,
+      "voice": 3.0
+    },
+    "R1297T": {
+      "baseline": 0.0,
+      "clock": 0.0,
+      "n": 1,
+      "voice": 0.0
+    },
+    "R1312N": {
+      "baseline": 0.0,
+      "clock": 1.0,
+      "n": 1,
+      "voice": 1.0
+    },
+    "R1333N": {
+      "baseline": 1.0,
+      "clock": 3.5,
+      "n": 5,
+      "voice": 2.0
+    },
+    "R1353N": {
+      "baseline": 1.0,
+      "clock": 0.5,
+      "n": 3,
+      "voice": 0.0
+    },
+    "R1392N": {
+      "baseline": 1.0,
+      "clock": 1.0,
+      "n": 2,
+      "voice": 1.0
+    }
+  },
+  "passed": false,
+  "references": {
+    "paired_chance": {
+      "at_least": 1196,
+      "p": 0.0364990234375,
+      "permutations": 32768
+    },
+    "paired_faster": {
+      "at_least": 5696,
+      "p": 0.173828125,
+      "permutations": 32768
+    },
+    "specific_chance": {
+      "at_least": 324385116,
+      "p": 0.03776339767500758,
+      "permutations": 8589934592
+    },
+    "specific_clock": {
+      "at_least": 823588864,
+      "p": 0.09587836265563965,
+      "permutations": 8589934592
+    }
+  }
+}
