@@ -2,6 +2,7 @@ import unittest
 
 import numpy as np
 
+from tools.film_recall import grid_shift
 from tools.film_progress import credits, margins, matched_pairs, nuisance_scores, reference
 
 
@@ -18,6 +19,20 @@ class ProgressMatchTests(unittest.TestCase):
         film_pairs, _ = matched_pairs(records, "film", lengths)
         self.assertEqual(len(film_pairs), 1)
         self.assertEqual(film_pairs[0][-1], .02)
+
+    def test_grid_shift_preserves_world_coordinates(self):
+        affine = np.diag([-2., 2., 2., 1.])
+        other = affine.copy()
+        other[:3, 3] = [4., -12., 20.]
+        shift = grid_shift(affine, other)
+        for point in (np.array([1., 2., 3.]), np.array([12., 11., 7.])):
+            viewing = affine @ np.r_[4 * point + 1.5, 1.]
+            recalling = other @ np.r_[4 * (point + shift) + 1.5, 1.]
+            np.testing.assert_allclose(viewing, recalling)
+        self.assertIsNone(grid_shift(affine, affine))
+        other[1, 1] = 3
+        with self.assertRaises(ValueError):
+            grid_shift(affine, other)
 
     def test_joint_assignment_can_pass_with_one_wrong_individual_choice(self):
         left, right = np.array([[1., 3.]]), np.array([[2., 8.]])
