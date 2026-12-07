@@ -1,0 +1,217 @@
+"""Seal and decode predefined film-memory fMRI windows without recall annotations."""
+import argparse
+import csv
+import gzip
+import hashlib
+import io
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy import ndimage
+from scipy.spatial.transform import Rotation
+
+from engram.cartridge import atomic_write
+from tools.wave_archive import program_nor, read_nor
+
+PEOPLE = ("01", "02", "07", "09")
+TR = 1.5
+LAG = 3
+WIDTH = 6
+SOURCES = Path(__file__).with_name("film-recall-sources.json")
+
+
+def source(cache, name):
+    expected = json.loads(SOURCES.read_text())[name]["sha256"]
+    path = cache / name
+    check = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1 << 20), b""):
+            check.update(block)
+    if check.hexdigest() != expected:
+        raise ValueError(f"Source fingerprint differs: {name}")
+    return path
+
+
+def volumes(path):
+    """Stream NIfTI volumes in stored voxel order, reducing before retaining a run."""
+    from nibabel import Nifti1Header
+    with gzip.open(path, "rb") as stream:
+        header = Nifti1Header.from_fileobj(stream)
+        shape = header.get_data_shape()
+        if shape[:3] != (96, 96, 60) or not np.allclose(header.get_zooms(), (2, 2, 2, TR)):
+            raise ValueError(f"Unexpected image grid in {path.name}")
+        stream.seek(int(header["vox_offset"]))
+        dtype = header.get_data_dtype()
+        count = int(np.prod(shape[:3]))
+        data = np.empty((shape[3], 24, 24, 15), dtype=np.float32)
+        for t in range(len(data)):
+            raw = np.frombuffer(stream.read(count * dtype.itemsize), dtype)
+            volume = raw.reshape(shape[:3], order="F")
+            data[t] = volume.reshape(24, 4, 24, 4, 15, 4).mean(axis=(1, 3, 5))
+        slope, intercept = header.get_slope_inter()
+        if slope is not None:
+            data *= slope
+            data += intercept
+    return data, header.get_best_affine()
+
+
+def mask_and_points(reference):
+    mask = reference > .35 * np.percentile(reference, 95)
+    groups, count = ndimage.label(mask)
+    if not count:
+        raise ValueError("No connected image foreground")
+    largest = 1 + np.argmax(np.bincount(groups.ravel())[1:])
+    mask = ndimage.binary_fill_holes(groups == largest)
+    fit = np.argwhere(ndimage.binary_dilation(mask))
+    fit = fit[np.linspace(0, len(fit) - 1, min(len(fit), 1400), dtype=int)]
+    inside = np.argwhere(ndimage.binary_erosion(mask))
+    if len(inside) < 64:
+        raise ValueError("Registration foreground too small")
+    points = inside[np.linspace(0, len(inside) - 1, min(512, len(inside)), dtype=int)]
+    return fit, points
+
+
+def sample(volume, coordinates):
+    return ndimage.map_coordinates(volume, coordinates.T, order=1, mode="nearest", prefilter=False)
+
+
+def aligned_patterns(data, reference, fit, points):
+    """Align each coarse volume to one viewing reference; regress nuisance per run."""
+    center = fit.mean(axis=0)
+    relative = fit - center
+    target = sample(reference, fit)
+    observations = np.empty((len(data), len(points)))
+    motion = np.zeros((len(data), 6))
+    for t, volume in enumerate(data):
+        params = np.zeros(6) if t == 0 else motion[t - 1].copy()
+        gradients = np.gradient(volume)
+        for _ in range(7):
+            rotation = Rotation.from_rotvec(params[3:]).as_matrix()
+            offset = relative @ rotation.T
+            coords = offset + center + params[:3]
+            residual = target - sample(volume, coords)
+            gradient = np.column_stack([sample(g, coords) for g in gradients])
+            jacobian = np.column_stack([gradient, np.cross(offset, gradient)])
+            step = np.linalg.lstsq(jacobian, residual, rcond=None)[0]
+            params[:3] += np.clip(step[:3], -.4, .4)
+            params[3:] += np.clip(step[3:], -.035, .035)
+            if np.linalg.norm(step[:3]) + 8 * np.linalg.norm(step[3:]) < .015:
+                break
+        motion[t] = params
+        rotated = Rotation.from_rotvec(params[3:]).apply(points - center)
+        observations[t] = sample(volume, rotated + center + params[:3])
+    time = np.linspace(-1, 1, len(data))
+    design = np.column_stack([np.ones(len(time)), time, time**2, motion, observations.mean(axis=1)])
+    residual = observations - design @ np.linalg.lstsq(design, observations, rcond=None)[0]
+    scale = residual.std(axis=0)
+    return residual / np.where(scale > 1e-8, scale, 1), motion
+
+
+def movie_segments(cache):
+    from openpyxl import load_workbook
+    path = source(cache, "task-movie_run-01_events.tsv")
+    with path.open() as f:
+        movies = list(csv.DictReader(f, delimiter="\t"))[1:]
+    if len(movies) != 5:
+        raise ValueError("Expected five viewing templates")
+    films = [(i, float(r["onset"]), float(r["onset"]) + float(r["duration"]))
+             for i, r in enumerate(movies, 1)]
+    wb = load_workbook(source(cache, "FilmFestival_movie_annotation_JL.xlsx"), read_only=True, data_only=True)
+    scenes = []
+    film = -1
+    for row in list(wb.worksheets[0].values)[1:]:
+        if row[0] == "Run 2":
+            break
+        if row[1]:
+            film += 1
+        if row[2] is not None and film:
+            minutes, seconds = divmod(round(100 * float(row[3])), 100)
+            if seconds >= 60:
+                raise ValueError("Unexpected segment time notation")
+            scenes.append((int(row[2]), film, 60 * minutes + seconds))
+    wb.close()
+    ends = [x[2] for x in scenes[1:]] + [films[-1][2]]
+    return films, [(s, f, a, b) for (s, f, a), b in zip(scenes, ends) if b - a >= 6]
+
+
+def pack(**values):
+    f = io.BytesIO()
+    np.savez(f, **values)
+    return f.getvalue()
+
+
+def seal(cache, output, person):
+    films, scenes = movie_segments(cache)
+    def scan(task):
+        return volumes(source(cache, f"sub-{person}_task-{task}_run-01_bold.nii.gz"))
+    viewing, affine = scan("movie")
+    reference = np.median(viewing[4:40], axis=0)
+    fit, points = mask_and_points(reference)
+    movie, movie_motion = aligned_patterns(viewing, reference, fit, points)
+    del viewing
+    recalling, other = scan("recall")
+    if not np.allclose(affine, other, atol=1e-4):
+        raise ValueError("Viewing and recall geometry differ")
+    recall, recall_motion = aligned_patterns(recalling, reference, fit, points)
+    times = (np.arange(len(movie)) - LAG + .5) * TR
+    def pattern(start, stop):
+        rows = movie[(times >= start) & (times < stop)]
+        if len(rows) == 0:
+            raise ValueError("Empty viewing pattern")
+        return rows.mean(axis=0)
+    n = (len(recall) - LAG) // WIDTH
+    windows = recall[LAG:LAG + n * WIDTH].reshape(n, WIDTH, len(points)).mean(axis=1)
+    payload = pack(version=np.array(1), films=np.array([pattern(a, b) for _, a, b in films], "<f4"),
+                   scenes=np.array([pattern(a, b) for _, _, a, b in scenes], "<f4"),
+                   scene_id=np.array([s for s, _, _, _ in scenes], "<i2"),
+                   scene_film=np.array([f for _, f, _, _ in scenes], "u1"), windows=windows.astype("<f4"))
+    image = program_nor(payload)
+    if read_nor(image) != payload:
+        raise ValueError("NOR contents changed on programming")
+    atomic_write(output, image)
+    return dict(person=person, windows=n, locations=len(points), scene_candidates=len(scenes),
+                stored_bytes=len(payload), max_translation_grid_units=[
+                    float(np.linalg.norm(m[:, :3], axis=1).max()) for m in (movie_motion, recall_motion)])
+
+
+def correlations(windows, patterns):
+    def unit(data):
+        x = data.astype(float)
+        x -= x.mean(axis=1, keepdims=True)
+        norms = np.linalg.norm(x, axis=1, keepdims=True)
+        if not np.isfinite(norms).all() or (norms < 1e-10).any():
+            raise ValueError("Invalid spatial pattern")
+        return x / norms
+    return unit(windows) @ unit(patterns).T
+
+
+def decode(bank, output):
+    with np.load(io.BytesIO(read_nor(bank.read_bytes())), allow_pickle=False) as d:
+        if int(d["version"]) != 1:
+            raise ValueError("Unsupported film archive")
+        scores = pack(film_scores=correlations(d["windows"], d["films"]),
+                      scene_scores=correlations(d["windows"], d["scenes"]),
+                      scene_id=d["scene_id"], scene_film=d["scene_film"])
+    atomic_write(output, scores)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    verbs = parser.add_subparsers(dest="action", required=True)
+    s = verbs.add_parser("seal")
+    s.add_argument("person", choices=PEOPLE)
+    s.add_argument("cache", type=Path)
+    s.add_argument("output", type=Path)
+    d = verbs.add_parser("decode")
+    d.add_argument("bank", type=Path)
+    d.add_argument("output", type=Path)
+    args = parser.parse_args()
+    if args.action == "seal":
+        print(json.dumps(seal(args.cache, args.output, args.person)))
+    else:
+        decode(args.bank, args.output)
+
+
+if __name__ == "__main__":
+    main()

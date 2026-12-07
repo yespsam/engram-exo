@@ -1,0 +1,74 @@
+{
+  "FilmFestival_movie_annotation_JL.xlsx": {
+    "sha256": "a35ce12aa5c6690da03f7105eefd871336ba729adce29218713615179aeab343",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/annotations/FilmFestival_movie_annotation_JL.xlsx"
+  },
+  "sub-01_recall.xlsx": {
+    "sha256": "56958d15ae86bbfc886fe2e5b2fb30eda7c4c005c586874c3de17ec2da4401bb",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-01_recall.xlsx"
+  },
+  "sub-01_task-movie_run-01_bold.nii.gz": {
+    "sha256": "5b8de0bbf8e459b635bfc795986b9e27b8d1689723864cd0fd42cb74b6bba189",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-01/func/sub-01_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-01_task-recall_run-01_bold.nii.gz": {
+    "sha256": "fd71c55a9f0a05070b2d8759e5f989ba50d882d3ee539af83432c08e5308a872",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-01/func/sub-01_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-01_task-recall_run-01_events.tsv": {
+    "sha256": "966b42182bc8f7775fa0f2f1a3a1f1e507b7ff8f514db4f581b17297f2cc3df5",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-01/func/sub-01_task-recall_run-01_events.tsv"
+  },
+  "sub-02_recall.xlsx": {
+    "sha256": "e2f8f871e47a44dc86fe28c7a153da81b6af7268a5e2554168f166dbc977ccfb",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-02_recall.xlsx"
+  },
+  "sub-02_task-movie_run-01_bold.nii.gz": {
+    "sha256": "7c577988b8c78e5066ead6ab67b26a0cd232773996739722885d754aab04e5fc",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-02/func/sub-02_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-02_task-recall_run-01_bold.nii.gz": {
+    "sha256": "b6a4d2c2535d8b93e1281fbffb45a51619aee8e4d57fb98edf004e30bec76134",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-02/func/sub-02_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-02_task-recall_run-01_events.tsv": {
+    "sha256": "98db5d1d8c331df1c6c2b8353ca7768ca3b33899210be914b29f24d52cf98000",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-02/func/sub-02_task-recall_run-01_events.tsv"
+  },
+  "sub-07_recall.xlsx": {
+    "sha256": "7c21ad41546763931d7b4888f1751e9d6a5661dea59fd6d2ac14751df423e2cd",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-07_recall.xlsx"
+  },
+  "sub-07_task-movie_run-01_bold.nii.gz": {
+    "sha256": "80cf818063b0052de5b89df138008c71e6905db25824b3df6aeabfc6e9806b39",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-07/func/sub-07_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-07_task-recall_run-01_bold.nii.gz": {
+    "sha256": "e61b41f261b6adf83b7ce6679404e6d3ce0800fc3984732271a4da32fd28b936",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-07/func/sub-07_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-07_task-recall_run-01_events.tsv": {
+    "sha256": "c75594826cceef4e2c7428d9c98dfeb5e0488d4036525fa4c5d7bd7d87b38adc",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-07/func/sub-07_task-recall_run-01_events.tsv"
+  },
+  "sub-09_recall.xlsx": {
+    "sha256": "545777585e4892dacedc489d0fcefc5a4bb28829e03c59b19726b16ea2f66f77",
+    "url": "https://raw.githubusercontent.com/jchenlab-jhu/filmfest/0ffad622cba677484890d47082d1bc351b38bfe1/recall_scenematched/sub-09_recall.xlsx"
+  },
+  "sub-09_task-movie_run-01_bold.nii.gz": {
+    "sha256": "d759206dd12e29eb006f24ce20c02a96741c8cc5cf620bacad57731b4297495f",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-09/func/sub-09_task-movie_run-01_bold.nii.gz"
+  },
+  "sub-09_task-recall_run-01_bold.nii.gz": {
+    "sha256": "8a3dc06aae9b4f1f047e1673553c22f2f1807e51f64595980a25be2c955a0b9b",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-09/func/sub-09_task-recall_run-01_bold.nii.gz"
+  },
+  "sub-09_task-recall_run-01_events.tsv": {
+    "sha256": "82d7be30c76dec40bf8a61a5aa24bed3855fa7610ee87a3a6a10f63e0fb6c541",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/sub-09/func/sub-09_task-recall_run-01_events.tsv"
+  },
+  "task-movie_run-01_events.tsv": {
+    "sha256": "95a9bb319a0b8028ddfc7c622d64f351974a97407e734302543d68d5fb8c8a7a",
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004042/task-movie_run-01_events.tsv"
+  }
+}
