@@ -1,0 +1,258 @@
+{
+  "source": "deterministic_game",
+  "people": 0,
+  "saves": {
+    "situations": 14,
+    "histories": 4,
+    "totals": {
+      "journal": {
+        "journal_exact": 4,
+        "trust_exact": 0,
+        "mood_exact": 2,
+        "matched_choices": 42
+      },
+      "journal_trust": {
+        "journal_exact": 4,
+        "trust_exact": 4,
+        "mood_exact": 2,
+        "matched_choices": 54
+      },
+      "complete": {
+        "journal_exact": 4,
+        "trust_exact": 4,
+        "mood_exact": 4,
+        "matched_choices": 56
+      }
+    },
+    "cases": [
+      {
+        "initial_trust": -1,
+        "rescued": false,
+        "save": "journal",
+        "journal_exact": true,
+        "trust_exact": false,
+        "mood_exact": true,
+        "matched_choices": 12
+      },
+      {
+        "initial_trust": -1,
+        "rescued": false,
+        "save": "journal_trust",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": true,
+        "matched_choices": 14
+      },
+      {
+        "initial_trust": -1,
+        "rescued": false,
+        "save": "complete",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": true,
+        "matched_choices": 14
+      },
+      {
+        "initial_trust": -1,
+        "rescued": true,
+        "save": "journal",
+        "journal_exact": true,
+        "trust_exact": false,
+        "mood_exact": false,
+        "matched_choices": 11
+      },
+      {
+        "initial_trust": -1,
+        "rescued": true,
+        "save": "journal_trust",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": false,
+        "matched_choices": 13
+      },
+      {
+        "initial_trust": -1,
+        "rescued": true,
+        "save": "complete",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": true,
+        "matched_choices": 14
+      },
+      {
+        "initial_trust": 1,
+        "rescued": false,
+        "save": "journal",
+        "journal_exact": true,
+        "trust_exact": false,
+        "mood_exact": true,
+        "matched_choices": 12
+      },
+      {
+        "initial_trust": 1,
+        "rescued": false,
+        "save": "journal_trust",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": true,
+        "matched_choices": 14
+      },
+      {
+        "initial_trust": 1,
+        "rescued": false,
+        "save": "complete",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": true,
+        "matched_choices": 14
+      },
+      {
+        "initial_trust": 1,
+        "rescued": true,
+        "save": "journal",
+        "journal_exact": true,
+        "trust_exact": false,
+        "mood_exact": false,
+        "matched_choices": 7
+      },
+      {
+        "initial_trust": 1,
+        "rescued": true,
+        "save": "journal_trust",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": false,
+        "matched_choices": 13
+      },
+      {
+        "initial_trust": 1,
+        "rescued": true,
+        "save": "complete",
+        "journal_exact": true,
+        "trust_exact": true,
+        "mood_exact": true,
+        "matched_choices": 14
+      }
+    ]
+  },
+  "same_journal": [
+    {
+      "rescued": false,
+      "identical_save": true,
+      "differing_choices": 4
+    },
+    {
+      "rescued": true,
+      "identical_save": true,
+      "differing_choices": 4
+    }
+  ],
+  "branches": {
+    "each_matched_source_before_new_event": [
+      14,
+      14
+    ],
+    "common_journal_preserved": true,
+    "different_choices_after_events": 10,
+    "after_events": [
+      {
+        "journal": [
+          "entered_village",
+          "found_map",
+          "met_teammate",
+          "teammate_returned_during_alarm",
+          "teammate_kept_promise"
+        ],
+        "trust": 3,
+        "mood": 1
+      },
+      {
+        "journal": [
+          "entered_village",
+          "found_map",
+          "met_teammate",
+          "teammate_returned_during_alarm",
+          "teammate_broke_promise"
+        ],
+        "trust": -1,
+        "mood": -1
+      }
+    ]
+  },
+  "recordings": {
+    "bytes_per_handoff": 60010,
+    "identical_across_histories": {
+      "duplicate": true,
+      "separate_gap": false,
+      "shared_gap": true
+    },
+    "cases": [
+      {
+        "history": "complement",
+        "method": "duplicate",
+        "true_overlap_ms": 0,
+        "bounds_ms": [
+          0,
+          100
+        ],
+        "recovered_event": null,
+        "bytes": 60010
+      },
+      {
+        "history": "complement",
+        "method": "separate_gap",
+        "true_overlap_ms": 0,
+        "bounds_ms": [
+          0,
+          0
+        ],
+        "recovered_event": "teammate_absent_during_alarm",
+        "bytes": 60010
+      },
+      {
+        "history": "complement",
+        "method": "shared_gap",
+        "true_overlap_ms": 0,
+        "bounds_ms": [
+          0,
+          100
+        ],
+        "recovered_event": null,
+        "bytes": 60010
+      },
+      {
+        "history": "one_joint_cycle",
+        "method": "duplicate",
+        "true_overlap_ms": 100,
+        "bounds_ms": [
+          0,
+          100
+        ],
+        "recovered_event": null,
+        "bytes": 60010
+      },
+      {
+        "history": "one_joint_cycle",
+        "method": "separate_gap",
+        "true_overlap_ms": 100,
+        "bounds_ms": [
+          100,
+          100
+        ],
+        "recovered_event": "teammate_returned_during_alarm",
+        "bytes": 60010
+      },
+      {
+        "history": "one_joint_cycle",
+        "method": "shared_gap",
+        "true_overlap_ms": 100,
+        "bounds_ms": [
+          0,
+          100
+        ],
+        "recovered_event": null,
+        "bytes": 60010
+      }
+    ]
+  }
+}
