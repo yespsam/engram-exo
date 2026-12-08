@@ -15,7 +15,7 @@ from tools.repfr_repeat_inventory import untouched_visits
 from tools.repfr_word import REV, TASK
 
 
-def report_pairs(block, recall, omit, *, presentations=3):
+def valid_reports(block, recall):
     starts = [t for kind,t,_ in recall if kind=="REC_START"]
     ends = [t for kind,t,_ in recall if kind=="REC_END"]
     if len(starts)!=1 or len(ends)!=1 or not (block["times"][-1]+block["durations"][-1]<=starts[0]<ends[0]):
@@ -26,6 +26,13 @@ def report_pairs(block, recall, omit, *, presentations=3):
             if not starts[0]<=time<=ends[0]:
                 return
             reports[w]+=1
+    return reports
+
+
+def report_pairs(block, recall, omit, *, presentations=3):
+    reports = valid_reports(block,recall)
+    if reports is None:
+        return
     slots = defaultdict(list)
     for k,w in enumerate(block["words"]):
         slots[w].append(k)
