@@ -1,0 +1,11 @@
+{
+  "annex_revision": "269949ef99b9cd41e2c4466bda2267fddb6907e2",
+  "group_outcomes": {
+    "usable": 339
+  },
+  "ledger_sha256": "c3b9850318a82001aeb43a73b31c6f14f2ad90c57d75da40635ec630fbffef88",
+  "plan_sha256": "acf0da840b05fb15885161d3476e4e66940d8a89ed1615c2b58a343d20fe21c9",
+  "range_bytes": 2613484866,
+  "range_count": 4161,
+  "revision": "25d6f8c3ca6fca57f411366cdcb573bad2a4478d"
+}
