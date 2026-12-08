@@ -1,0 +1,12 @@
+{
+  "eligible_lists": 183,
+  "eligible_people": 113,
+  "plan_sha256": "2dc9c4c72c5e3d863ae86c9e9783dc78e855d6c32a04a4703b03569879e9654e",
+  "revision": "2af9e88db8d4517883dd71733b5be654aa80f088",
+  "screened_people": 244,
+  "test_candidate_lists": 65,
+  "test_candidate_people": 40,
+  "test_pairs": 8,
+  "test_people": 16,
+  "training_people": 16
+}
