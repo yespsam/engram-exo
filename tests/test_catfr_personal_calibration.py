@@ -1,5 +1,7 @@
 import unittest
 
+from tools.catfr_region_inventory import regional_counts
+from tools.catfr_category_ranking_check import score
 from tools.catfr_personal_calibration import allowed_lists, choose_question, make_pairs, summarize
 
 
@@ -39,3 +41,17 @@ class PersonalThreshold(unittest.TestCase):
         data["scores"][-2:]=[[11,0],[7,0]]
         self.assertEqual(summarize([(q,data)])["methods"]["post_personal"]["credit"],0.)
         self.assertFalse(summarize([])["gate"])
+
+    def test_ranking_uses_paired_windows(self):
+        q=dict(person="p",tool=1,tool_later=0)
+        r=dict(person="p",status="usable",scores=[[3,3,0,0],[4,2,0,0]])
+        out=score(dict(train=[],test=[q]),dict(train=[],test=[r]))
+        self.assertEqual(out["paired_post_vs_pre"]["wins"],1)
+        self.assertEqual(out["methods"]["post"]["credit"],1)
+        self.assertFalse(out["ranking_gate"])
+
+    def test_bipolar_endpoints_must_agree_on_region_and_hemisphere(self):
+        contacts=[dict(name=n,hemisphere=h,**{"ind.region":r}) for n,h,r in
+                  (("A-1","L","insula"),("A2","L","insula"),("A3","R","insula"),("A4","L","other"))]
+        channels=[dict(name="A-1-"+other,reference="bipolar",type="SEEG") for other in ("A2","A3","A4")]
+        self.assertEqual(regional_counts(contacts,channels),{("L","insula"):1})

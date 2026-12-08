@@ -32,3 +32,44 @@
 ## 另行锁定的同人排序复查
 
 为核对上轮出现的 29/42 同人排序命中，另取不在本轮校准题单、也不在此前研究中的 catFR1 参与者。同一人看见动物、工具各一个，仍要求两个留出词在本场正式列表中首次出现，来自不同列表且位置、长度、时长相同。沿用原模型的选题哈希与工具词早晚配平，不需要这批参与者提供较早的校准词。训练者、训练输入与上一轮完全相同。两项主比较是呈现后排序是否优于 50% 以及是否优于同题呈现前排序，至少 20 人且两项单侧按人精确符号检验均 p≤0.05、方向为正才能确认。此复查与个人阈值实验的人员和成绩都分别报告。
+
+### 排序复查结果
+
+剩余 10 人有合格的测试词对，按呈现先后配平后入组 8 人，全部通过质控。呈现后配对答对 **3/8**（对 50% 的单侧 p=0.855），呈现前答对 **5/8**。对同一个人逐题比较，呈现后有 0 人改善、2 人下降、6 人持平。工具词先出现时答对 2/4，后出现时答对 1/4。上轮的 29/42 没有在这批小样本中重现。逐词固定阈值结果为呈现后 9/16、呈现前 8/16。[复查题单](catfr-category-ranking-check-plan.json) · [完整结果](catfr-category-ranking-check-result.json)
+
+独立 EDF 复算核验了这 8 人的 64 个测试分数，并核验开发数据、人员隔离、词汇隔离与首次呈现。最大绝对误差约 2.20 × 10⁻¹⁴。题单、波形特征和汇总重跑后逐字节相同。[独立核验](catfr-category-ranking-check-audit.json)
+
+## 后续开发数据的脑区覆盖
+
+现有模型对所有合格电极一起取功率的四分位数，电极来自哪个脑区没有作为输入。我们检查了原始 66 位训练者在所选访问的电极和通道表。63 人具有所用标准空间的两张表，也都有至少两个脑区各自匹配到四条双极通道。计数要求通道两个触点的半球和个体解剖标签 `ind.region` 同时一致，由此排除跨区或标记不明的通道。左侧和右侧颞中回各有 35 人达到四条通道，左右名单可能重合。这些是元数据覆盖人数，按波形质控后可能减少。下一种可在开发数据上比较的模型，是按脑区分别提取相同频带特征，再用相同的受试者划分和词汇划分与原模型比较。[脑区覆盖清点](catfr-region-inventory.json)
+
+## 复现
+
+沿用上轮工作目录、固定版本 catFR1、排除用的题单和原模型的特征账本。两个外部数据源只需 Git 元数据，若该库有可用波形，提取工具按版本号读取需要的 EDF 字节。[原模型输入准备](CATFR_VISIBLE_CATEGORY.md)
+
+```sh
+out=work/catfr-personal-calibration
+check=work/catfr-category-ranking-check
+cache=work/catfr-first-category/cache
+mkdir -p "$out" "$check"
+git clone --bare --depth=1 --branch 1.0.0 https://github.com/OpenNeuroDatasets/ds005491.git "$out/ds005491"
+git clone --bare --depth=1 --branch 1.0.0 https://github.com/OpenNeuroDatasets/ds005558.git "$out/ds005558"
+git -C "$out/ds005491" fetch --depth=1 origin e83bf323c0149aa487213fd6959fc1b461e83b2a
+git -C "$out/ds005558" fetch --depth=1 origin bd95c510100a870a588ffe3a3b76bb75011b2356
+python -m tools.catfr_personal_calibration plan work "$out/plan.json" > "$out/plan-lock.json"
+cmp "$out/plan-lock.json" docs/catfr-personal-calibration-plan.json
+python -m tools.catfr_personal_calibration prepare work "$out/plan.json" "$cache" "$out/ledger.json" > "$out/features.json"
+cmp "$out/features.json" docs/catfr-personal-calibration-features.json
+python -m tools.catfr_personal_calibration score "$out/plan.json" "$out/ledger.json" > "$out/result.json"
+cmp "$out/result.json" docs/catfr-personal-calibration-result.json
+python -m tools.catfr_personal_calibration_audit work "$cache" "$out/plan.json" "$out/ledger.json" "$out/result.json"
+python -m tools.catfr_category_ranking_check plan work "$check/plan.json" > "$check/plan-lock.json"
+cmp "$check/plan-lock.json" docs/catfr-category-ranking-check-plan.json
+python -m tools.catfr_category_ranking_check prepare work "$check/plan.json" "$cache" "$check/ledger.json" > "$check/features.json"
+cmp "$check/features.json" docs/catfr-category-ranking-check-features.json
+python -m tools.catfr_category_ranking_check score "$check/plan.json" "$check/ledger.json" > "$check/result.json"
+cmp "$check/result.json" docs/catfr-category-ranking-check-result.json
+python -m tools.catfr_personal_calibration_audit work "$cache" "$check/plan.json" "$check/ledger.json" "$check/result.json" --ranking
+python -m tools.catfr_region_inventory work > "$check/regions.json"
+cmp "$check/regions.json" docs/catfr-region-inventory.json
+```

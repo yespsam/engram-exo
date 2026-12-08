@@ -1,0 +1,14 @@
+{
+  "improved": 0,
+  "max_feature_difference": 0.0,
+  "max_score_difference": 2.19824158875781e-14,
+  "paired_correct": 3.0,
+  "paired_pre_correct": 5.0,
+  "post_correct": 9.0,
+  "pre_correct": 8.0,
+  "test_people": 8,
+  "test_scores": 64,
+  "training_people": 66,
+  "word_presentations": 148,
+  "worsened": 2
+}

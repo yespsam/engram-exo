@@ -1,0 +1,123 @@
+{
+  "comparisons": {
+    "chance": {
+      "difference": 0.0625,
+      "interval": [
+        0.0,
+        0.1875
+      ],
+      "losses": 0,
+      "p": 0.5,
+      "ties": 7,
+      "wins": 1
+    },
+    "paired_chance": {
+      "difference": -0.125,
+      "interval": [
+        -0.375,
+        0.25
+      ],
+      "losses": 5,
+      "p": 0.85546875,
+      "ties": 0,
+      "wins": 3
+    },
+    "pre": {
+      "difference": 0.0625,
+      "interval": [
+        0.0,
+        0.1875
+      ],
+      "losses": 0,
+      "p": 0.5,
+      "ties": 7,
+      "wins": 1
+    }
+  },
+  "gate": false,
+  "methods": {
+    "animal": {
+      "credit": 3.0,
+      "decisions": 8,
+      "interval": [
+        0.125,
+        0.75
+      ],
+      "mean": 0.375
+    },
+    "onset": {
+      "credit": 18.0,
+      "decisions": 32,
+      "interval": [
+        0.5,
+        0.6875
+      ],
+      "mean": 0.5625
+    },
+    "paired_post": {
+      "credit": 3.0,
+      "decisions": 8,
+      "interval": [
+        0.125,
+        0.75
+      ],
+      "mean": 0.375
+    },
+    "paired_pre": {
+      "credit": 5.0,
+      "decisions": 8,
+      "interval": [
+        0.25,
+        0.875
+      ],
+      "mean": 0.625
+    },
+    "post": {
+      "credit": 9.0,
+      "decisions": 16,
+      "interval": [
+        0.5,
+        0.6875
+      ],
+      "mean": 0.5625
+    },
+    "pre": {
+      "credit": 8.0,
+      "decisions": 16,
+      "interval": [
+        0.5,
+        0.5
+      ],
+      "mean": 0.5
+    },
+    "tool": {
+      "credit": 6.0,
+      "decisions": 8,
+      "interval": [
+        0.375,
+        1.0
+      ],
+      "mean": 0.75
+    }
+  },
+  "paired_by_tool_timing": {
+    "0": {
+      "credit": 2.0,
+      "people": 4
+    },
+    "1": {
+      "credit": 1.0,
+      "people": 4
+    }
+  },
+  "paired_post_vs_pre": {
+    "difference": -0.25,
+    "losses": 2,
+    "p": 1.0,
+    "ties": 6,
+    "wins": 0
+  },
+  "people": 8,
+  "ranking_gate": false,
+  "training_people": 66
+}
