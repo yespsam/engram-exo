@@ -1,0 +1,7 @@
+{
+  "people": 23,
+  "plan_sha256": "564e5078aa5e0e0e5e9184abe30576219c96cc1d5e505297635f45c98487a9c1",
+  "revision": "25d6f8c3ca6fca57f411366cdcb573bad2a4478d",
+  "test_pairs": 84,
+  "train_pairs": 70
+}

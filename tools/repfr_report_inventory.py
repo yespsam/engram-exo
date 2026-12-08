@@ -15,16 +15,16 @@ from tools.repfr_repeat_inventory import untouched_visits
 from tools.repfr_word import REV, TASK
 
 
-def eligible(block, recall, omit):
+def report_pairs(block, recall, omit):
     starts = [t for kind,t,_ in recall if kind=="REC_START"]
     ends = [t for kind,t,_ in recall if kind=="REC_END"]
     if len(starts)!=1 or len(ends)!=1 or not (block["times"][-1]+block["durations"][-1]<=starts[0]<ends[0]):
-        return False
+        return
     reports = Counter()
     for kind,time,w in recall:
         if kind=="REC_WORD":
             if not starts[0]<=time<=ends[0]:
-                return False
+                return
             reports[w]+=1
     slots = defaultdict(list)
     for k,w in enumerate(block["words"]):
@@ -33,11 +33,14 @@ def eligible(block, recall, omit):
     for (a,i),(b,j) in combinations(choices,2):
         if (len(a)==len(b) and abs(i-j)<=3 and block["durations"][i]==block["durations"][j]
                 and {reports[a],reports[b]}=={0,1}):
-            return True
-    return False
+            yield (i,j) if reports[b] else (j,i)
 
 
-def inventory(repo,prior,state):
+def eligible(block, recall, omit):
+    return next(report_pairs(block,recall,omit),None) is not None
+
+
+def remaining_visits(repo,prior,state):
     tree = blob_index(repo,REV)
     visits = list(untouched_visits(repo,prior))
     by_visit = {(p,s):lists for p,s,lists,_ in visits}
@@ -49,8 +52,6 @@ def inventory(repo,prior,state):
                 for n,k in pair:
                     used.add((p,s,n))
                     state_words[p].add(by_visit[p,s][n]["words"][k])
-    people,sessions = set(),set()
-    total=found=0
     for p,s,lists,omit in visits:
         remaining={n:b for n,b in lists.items() if (p,s,n) not in used}
         if not remaining:
@@ -60,9 +61,16 @@ def inventory(repo,prior,state):
         for row in csv.DictReader(io.StringIO(raw),delimiter="\t"):
             if row["trial_type"] in ("REC_START","REC_END","REC_WORD"):
                 recall[int(row["list"])].append((row["trial_type"],float(row["onset"]),row["item_name"].strip().upper()))
+        yield p,s,remaining,recall,omit|state_words[p]
+
+
+def inventory(repo,prior,state):
+    people,sessions=set(),set()
+    total=found=0
+    for p,s,remaining,recall,omit in remaining_visits(repo,prior,state):
         total+=len(remaining)
         for n,b in remaining.items():
-            if eligible(b,recall[n],omit|state_words[p]):
+            if eligible(b,recall[n],omit):
                 people.add(p)
                 sessions.add((p,s))
                 found+=1
