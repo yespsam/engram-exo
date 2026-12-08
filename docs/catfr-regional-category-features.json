@@ -1,0 +1,28 @@
+{
+  "eligible": {
+    "check": 7,
+    "main": 39
+  },
+  "ledger_sha256": "b1baa7d5ac688233cfc7409f7b9bf40585c4a80f78a4448582b7e670fb320f58",
+  "plan_sha256": "23a45956c56cede562580f8e953123f5a93981c0678907d10a16c2551890c938",
+  "training_support": {
+    "L/inferiortemporal": 20,
+    "L/insula": 25,
+    "L/lateralorbitofrontal": 17,
+    "L/middletemporal": 35,
+    "L/rostralmiddlefrontal": 27,
+    "L/superiorfrontal": 15,
+    "L/superiortemporal": 22,
+    "L/supramarginal": 14,
+    "R/inferiorparietal": 15,
+    "R/inferiortemporal": 12,
+    "R/insula": 18,
+    "R/middletemporal": 35,
+    "R/postcentral": 12,
+    "R/precentral": 13,
+    "R/rostralmiddlefrontal": 21,
+    "R/superiorfrontal": 12,
+    "R/superiortemporal": 16,
+    "R/supramarginal": 18
+  }
+}
