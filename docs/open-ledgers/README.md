@@ -1,4 +1,4 @@
-# 已开封的 PEERS 逐题结果
+# 已开封的逐题预测与答案
 
 下列文件是当时参与计分的原始字节，保留原有顺序和文件结尾。首次锁定的 Git 提交可用于独立检查本次发布。**46 题现列为已开封探索集**，此后基于这 46 题选特征、调参或更换模型所得成绩只作探索。116 题复验的口述答案也已公开，新的验证性结论需要另行留出数据。
 
@@ -20,6 +20,10 @@
 python -m tools.peers_recall_blind_score --cohort 46 docs/open-ledgers/peers-46/ledger.json docs/open-ledgers/peers-46/answers.json
 python -m tools.peers_recall_blind_score --cohort 116 docs/open-ledgers/peers-116/ledger.json docs/open-ledgers/peers-116/answers.json
 ```
+
+## 主动发送的客观题回放
+
+1,631 次客观是非题尝试的两个读数和十次基线均已公开。用同一份 SHA256SUMS 可以核对这组文件。计分口径、开封前哈希和复现命令见实验报告。[逐题账本](active-send-objective/ledger.json) · [答案表](active-send-objective/answers.json) · [主动发送结果](../ACTIVE_SEND_AGREEMENT.md)
 
 ## 以后如何提交锁定记录
 

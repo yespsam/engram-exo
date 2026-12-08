@@ -1,0 +1,18 @@
+{
+  "attempts": 1631,
+  "correct_delivery": 732,
+  "correct_given_delivered": 0.7845659163987139,
+  "coverage": 0.572041692213366,
+  "delivered": 933,
+  "per_100_attempts": {
+    "correct_delivery": 44.88044144696505,
+    "retry": 42.795830778663394,
+    "wrong_delivery": 12.323727774371552
+  },
+  "retry": 698,
+  "ten_correct": 1220,
+  "ten_correct_on_delivered": 739,
+  "ten_correct_rate": 0.7480073574494175,
+  "ten_correct_rate_on_delivered": 0.7920685959271169,
+  "wrong_delivery": 201
+}

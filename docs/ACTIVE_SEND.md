@@ -42,3 +42,5 @@
 ```sh
 python3 -m tools.paired_memory_score path/to/predictions.json path/to/key.json
 ```
+
+已在同一批客观题上核验一致才交付的代价。每百次尝试约正确交付 44.9 次、错误交付 12.3 次、需重发 42.8 次。[接收端一致规则的回放](ACTIVE_SEND_AGREEMENT.md)
