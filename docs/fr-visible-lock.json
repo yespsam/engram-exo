@@ -1,0 +1,32 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "channel_range": {
+    "balanced": [
+      26,
+      224
+    ],
+    "original": [
+      46,
+      224
+    ]
+  },
+  "coverage": {
+    "balanced": {
+      "list_sample_clock": 2,
+      "missing_bipolar_source": 8,
+      "no_balanced_questions": 35,
+      "presentation_clock_reset": 2,
+      "usable": 113
+    },
+    "original": {
+      "missing_bipolar_source": 4,
+      "presentation_clock_reset": 1,
+      "usable": 56
+    }
+  },
+  "edf_range_bytes": 799614264,
+  "ledger_sha256": "30b1eb5d1e830f831bc7774754129c4cda0a330de669d54a52a3dd51b25ed10f",
+  "questions_sha256": "2c57847a81b6fbcb56c4233e72e380bf2e87d6e5d17aa7093347d5fb605ade66",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "unique_edf_ranges": 1890
+}
