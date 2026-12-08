@@ -1,0 +1,16 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "answers": "060f573c8aac74610e4ce72b774752fde39ec2080148afed07f1e6214486c02c",
+    "cartridge": "8eaa2abe9c6a413fe268aa4407503a7c1409e3c880a7660d127eb6092ef2b741",
+    "feature_code": "f8640f90817ddc7105e9bbe050e47adca348f53071ef234c53f76846aacf3aab",
+    "lock_code": "c6666bcb24270b6f051d6415af7ae796672a7f835611a0a73e6df81f4a0defff",
+    "nor": "f38ff9eeeaa8cc17f768d9ad146ac6d20df366b3bb30fc9acab019b473e4624b",
+    "protocol": "2c94fefd927147ee82aedd1117241ee1972719c698951d1c0acb9f3f675e5a59",
+    "receiver": "cd9cc355b8c7b60e65c206766d27e57b823bc525c13b4498aed8ffb4325337fc",
+    "ridge": "abd3867b2fc3011fa2678f103f6b502dadc090fe1f9e60f7a16174ac10c032dc",
+    "serialization": "fea2dc7eda03c9a5daf98e4bfd91689da609e7602419a7bc0500e80c976c2d61",
+    "sources": "b427093df7aee3fd23dc78ba4dec3809028ca45a7b927927d6da22346a61f34f",
+    "targets": "4cb633ff075a1a3c3a71cacd52c53a9dc60b9e98b8be34b860ea2472ee409c4a"
+  }
+}
