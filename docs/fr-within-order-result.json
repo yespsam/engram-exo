@@ -1,0 +1,31 @@
+{
+  "all_comparisons": {
+    "follows_both": 80,
+    "reverses_both": 14,
+    "unchanged": 62,
+    "unresolved": 0
+  },
+  "directional_test_passes": true,
+  "distinct_people_by_outcome": {
+    "follows_both": 39,
+    "reverses_both": 13,
+    "unchanged": 36,
+    "unresolved": 0
+  },
+  "people_who_changed_at_least_once": 43,
+  "plan_sha256": "00fd5185dd905daf665527fe1dbe04447b23264e8c81f7de2823e41cee7538e3",
+  "primary": {
+    "follows_both": 34,
+    "reverses_both": 3,
+    "unchanged": 24,
+    "unresolved": 0
+  },
+  "primary_changed": 37,
+  "primary_changed_ci95": [
+    0.47313607039386096,
+    0.7292710789303268
+  ],
+  "primary_changed_fraction": 0.6065573770491803,
+  "primary_directional_p": 6.165646482259035e-08,
+  "primary_usable": 61
+}

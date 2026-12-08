@@ -1,0 +1,36 @@
+{
+  "all_comparisons": {
+    "follows_both": 78,
+    "reverses_both": 14,
+    "unchanged": 62,
+    "unresolved": 0
+  },
+  "directional_test_passes": true,
+  "distinct_people_by_outcome": {
+    "follows_both": 37,
+    "reverses_both": 13,
+    "unchanged": 36,
+    "unresolved": 0
+  },
+  "filtered_sha256": "2f9deafdd8edf385b240daf82890b09f74991f3bf18d99cd00c07f573ff7e5c1",
+  "original_selected_retained": 59,
+  "people_who_changed_at_least_once": 41,
+  "people_with_repeated_schedules": 8,
+  "plan_sha256": "00fd5185dd905daf665527fe1dbe04447b23264e8c81f7de2823e41cee7538e3",
+  "posthoc": true,
+  "primary": {
+    "follows_both": 32,
+    "reverses_both": 3,
+    "unchanged": 24,
+    "unresolved": 0
+  },
+  "primary_changed": 35,
+  "primary_changed_ci95": [
+    0.4574518923828822,
+    0.7193037988374895
+  ],
+  "primary_changed_fraction": 0.5932203389830508,
+  "primary_directional_p": 2.0884908735752106e-07,
+  "primary_usable": 59,
+  "repeated_later_lists": 163
+}

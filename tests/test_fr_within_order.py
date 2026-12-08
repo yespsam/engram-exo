@@ -2,7 +2,7 @@ import unittest
 from collections import Counter
 
 from tools.fr_order import parse_list
-from tools.fr_within_order import LANG, candidates, category, choose, relaxed_list
+from tools.fr_within_order import LANG, candidates, category, choose, omit_repeated, relaxed_list
 
 
 def observation(reversed_order=False, repeated=False, pool="wordpool_EN.txt"):
@@ -34,6 +34,13 @@ class WithinOrderTests(unittest.TestCase):
         short = rows[1:]
         self.assertEqual(parse_list(short, False, allowed_pools=LANG)[1], "positions")
         self.assertNotIn("A", relaxed_list(short)[1])
+
+    def test_repeated_list_filter_applies_only_to_that_person_and_session(self):
+        one = [0, 1, 1, 1, "A", "B", True]
+        two = [0, 2, 2, 1, "A", "C", True]
+        plan = {"all_trials": {"x": [one, two], "y": [one]}}
+        filtered = omit_repeated(plan, {("x", 1, 1), ("y", 0, 1)})
+        self.assertEqual(filtered, {"all_trials": {"x": [two]}, "selected": {"x": two}})
 
     def test_follow_reverse_fixed_and_tied(self):
         row = [0, 1, 1, 2, "A", "B", False]

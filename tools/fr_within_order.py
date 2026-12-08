@@ -157,12 +157,57 @@ def tallies(counts):
     return {key: counts[key] for key in CATEGORIES}
 
 
-def analyze(repo, plan, lock):
+def repeated_schedules(repo, sources):
+    """Flag later presentations of the same complete word sequence across sessions."""
+    repeated = set()
+    for person, sessions in sources.items():
+        seen_sessions, prior_lists = set(), set()
+        for session, blob in sorted(sessions.items()):
+            lists = lists_for(repo, person, session, blob)
+            fingerprint = presentation_key(lists)
+            if fingerprint in seen_sessions:
+                continue
+            seen_sessions.add(fingerprint)
+            current = set()
+            for number, rows in lists.items():
+                words = sorted((r for r in rows if r["trial_type"] == "WORD"),
+                               key=lambda r: int(r["serialpos"]))
+                if [int(r["serialpos"]) for r in words] != list(range(1, 13)):
+                    continue
+                sequence = tuple(r["item_name"].strip().upper() for r in words)
+                if sequence in prior_lists:
+                    repeated.add((person, session, number))
+                current.add(sequence)
+            prior_lists.update(current)
+    return repeated
+
+
+def omit_repeated(plan, repeated):
+    remaining, selected = {}, {}
+    for person, trials in plan["all_trials"].items():
+        kept = [row for row in trials if (person, row[0], row[1]) not in repeated
+                and (person, row[2], row[3]) not in repeated]
+        if kept:
+            remaining[person] = kept
+            selected[person] = choose(person, kept)
+    return dict(all_trials=remaining, selected=selected)
+
+
+def analyze(repo, plan, lock, omit_repeated_schedules=False):
     sources = repeated_sources(repo)
     if (lock["revision"] != REV or lock["sources_sha256"] != digest(json_bytes(sources))
             or lock["plan_sha256"] != digest(json_bytes(plan))
             or lock["selected_sha256"] != digest(json_bytes(plan["selected"]))):
         raise ValueError("Source or plan disagrees with public lock")
+    extra = {}
+    if omit_repeated_schedules:
+        repeated = repeated_schedules(repo, sources)
+        filtered = omit_repeated(plan, repeated)
+        extra = dict(posthoc=True, people_with_repeated_schedules=len({r[0] for r in repeated}),
+                     repeated_later_lists=len(repeated), filtered_sha256=digest(json_bytes(filtered)),
+                     original_selected_retained=sum(question == filtered["selected"].get(person)
+                                                    for person, question in plan["selected"].items()))
+        plan = filtered
     primary, total, ever = Counter(), Counter(), Counter()
     for person, trials in plan["all_trials"].items():
         needed = defaultdict(set)
@@ -191,7 +236,7 @@ def analyze(repo, plan, lock):
                 primary_changed_ci95=list(map(float, ci)) if ci else None, primary_directional_p=p,
                 directional_test_passes=usable >= 20 and primary["follows_both"] > primary["reverses_both"] and p <= 0.05,
                 all_comparisons=tallies(total), distinct_people_by_outcome=tallies(ever),
-                people_who_changed_at_least_once=ever["changed"])
+                people_who_changed_at_least_once=ever["changed"], **extra)
 
 
 def main():
@@ -203,12 +248,14 @@ def main():
         cmd.add_argument("private_plan", type=Path)
         if action == "score":
             cmd.add_argument("public_lock", type=Path)
+            cmd.add_argument("--drop-repeated-lists", action="store_true", help="Post hoc schedule sensitivity check")
     args = parser.parse_args()
     if args.action == "lock":
         plan, result = make_plan(args.repo)
         args.private_plan.write_bytes(json_bytes(plan))
     else:
-        result = analyze(args.repo, json.loads(args.private_plan.read_bytes()), json.loads(args.public_lock.read_bytes()))
+        result = analyze(args.repo, json.loads(args.private_plan.read_bytes()), json.loads(args.public_lock.read_bytes()),
+                         omit_repeated_schedules=args.drop_repeated_lists)
     print(json.dumps(result, sort_keys=True, indent=2))
 
 
