@@ -28,8 +28,8 @@ def exclusions(repo,revision,previous,state):
     return out
 
 
-def oral(repo,revision,p,s):
-    path=f"sub-{p}/ses-{s}/ieeg/sub-{p}_ses-{s}_task-RepFR1_events.tsv"
+def oral(repo,revision,p,s,task="RepFR1"):
+    path=f"sub-{p}/ses-{s}/ieeg/sub-{p}_ses-{s}_task-{task}_events.tsv"
     raw=subprocess.check_output(["git","-C",str(repo),"show",revision+":"+path]).decode("utf-8-sig")
     groups=defaultdict(list)
     for r in csv.DictReader(io.StringIO(raw),delimiter="\t"):
