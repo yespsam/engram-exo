@@ -24,17 +24,20 @@ def blob_index(repo, revision):
     return {path: header.split()[2] for header, path in (line.split("\t", 1) for line in lines)}
 
 
-def raw_spec(repo, index, version_index, path):
+def raw_spec(repo, index, version_index, path, dataset="ds004789"):
     key = git(repo, "cat-file", "blob", index[path]).decode().strip().split("/")[-1]
     match = re.fullmatch(r"(SHA256E|MD5E)-s(\d+)--([a-f0-9]+)\.edf", key)
     if not match:
         raise ValueError("Unrecognized pinned annex key")
     lines = git(repo, "cat-file", "blob", version_index[key + ".log.rmet"]).decode().splitlines()
     versions = [m[1] for line in lines for m in re.finditer(r"\+([^\s#]+)#([^\s]+)", line)
-                if m[2] == "ds004789/" + path]
+                if m[2] == dataset + "/" + path]
     if not versions:
-        raise ValueError("Annex key has no versioned FR1 source")
-    return dict(path=path, size=int(match[2]), annex=key, version=versions[-1])
+        raise ValueError("Annex key has no versioned source in " + dataset)
+    spec = dict(path=path, size=int(match[2]), annex=key, version=versions[-1])
+    if dataset != "ds004789":  # Preserve historical FR1 receipt hashes.
+        spec["dataset"] = dataset
+    return spec
 
 
 class RangeReader:
@@ -52,7 +55,8 @@ class RangeReader:
         path = self.folder / name
         receipt = self.folder / (name + ".json")
         if not (path.is_file() and receipt.is_file()):
-            url = ("https://s3.amazonaws.com/openneuro.org/ds004789/" + quote(spec["path"]) +
+            url = ("https://s3.amazonaws.com/openneuro.org/" + spec.get("dataset", "ds004789") +
+                   "/" + quote(spec["path"]) +
                    "?versionId=" + quote(spec["version"], safe="") + "&exo_fr_bytes=" + name)
             with tempfile.TemporaryDirectory(dir=self.folder) as tmp:
                 body, header = Path(tmp) / "body", Path(tmp) / "headers"

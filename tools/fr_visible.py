@@ -18,8 +18,8 @@ from tools.fr_within_order import LANG, repeated_sources
 from tools.pal_report import power_change
 
 
-def prefix(person, session):
-    return f"sub-{person}/ses-{session}/ieeg/sub-{person}_ses-{session}_task-FR1"
+def prefix(person, session, task="FR1"):
+    return f"sub-{person}/ses-{session}/ieeg/sub-{person}_ses-{session}_task-{task}"
 
 
 def study_lists(repo, person, session, blob):
@@ -90,8 +90,8 @@ def select_balanced(person, old, new):
     return []
 
 
-def session_reader(repo, tree, versions, cache, person, session):
-    stem = prefix(person,session) + "_acq-bipolar"
+def session_reader(repo, tree, versions, cache, person, session, *, task="FR1", dataset="ds004789"):
+    stem = prefix(person,session,task) + "_acq-bipolar"
     edf, sidecar, tsv = (stem + suffix for suffix in ("_ieeg.edf","_ieeg.json","_channels.tsv"))
     if not all(path in tree for path in (edf,sidecar,tsv)):
         raise Unusable("missing_bipolar_source")
@@ -104,7 +104,7 @@ def session_reader(repo, tree, versions, cache, person, session):
                 raise ValueError("Ambiguous channel metadata")
             leads[name] = float(r["sampling_frequency"])
             ids[name] = (name,r["type"],r["units"],r["reference"].lower())
-    spec = raw_spec(repo,tree,versions,edf)
+    spec = raw_spec(repo,tree,versions,edf,dataset)
     src = RangeReader(spec,cache)
     return EpochReader(src,leads,rate), rate, ids
 
