@@ -19,3 +19,18 @@
 ## 与波形共存
 
 EXO1 按原规格存放单通道波形与事件。旁路保存包文件和校验清单，软件归档将这三份字节保存在同一份独立 NOR 镜像中。旧版波形读取器接收抽出的原始 `.exo` 或由它生成的 EXO1 专用 bank。见[EXO1 字段](PROTOCOL.md)与[本轮验收](STATUS.md)。
+
+## 从历史盲预测导出
+
+使用研究环境中的 Python。以下在既有审核目录上运行；预测文件仅含 trials 与 predictions。session_id 使用数据集名和匿名号组成的回放场次标识。三路标签沿用同题的 0＝no、1＝yes，眼电与 EEG 窗为 [120,360) ms，刺激前对照为 [−200,0) ms。未保存逐题置信度。
+
+```sh
+for input in data/active-send-audit/P*/predictions.json; do
+    subject=$(basename "$(dirname "$input")")
+    python -m tools.active_send export "$input" "build/active-packet-export/$subject.asend.jsonl" \
+        --subject-id "$subject" --session-id "reichert-2020-$subject" \
+        --timestamp-utc 2026-12-08T17:37:47Z || exit 1
+done
+```
+
+[导出汇总](active-packet-export.json)记录输入与旁路的 SHA-256。可用同一时间参数复现该次导出，逐文件对照。仅归档包的元数据使用该时间。

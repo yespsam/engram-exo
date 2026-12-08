@@ -9,6 +9,8 @@ import sys
 import tempfile
 import zlib
 
+from .active_packet import encode_sidecar
+
 HEADER = struct.Struct("<4sBBH6I32s")
 EVENT = struct.Struct("<IB3x")
 CAPACITY = 2 * 1024 * 1024
@@ -99,6 +101,11 @@ def atomic_write(path, data):
     finally:
         if os.path.exists(name):
             os.unlink(name)
+
+
+def write_sidecar(path, packets):
+    """Atomically replace a JSON Lines ledger after every receiver packet validates."""
+    atomic_write(path, encode_sidecar(packets))
 
 
 class NorBank:

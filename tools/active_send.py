@@ -1,5 +1,6 @@
 """Decode attention-coded binary answers before unblinding same-trial confirmations."""
 import argparse
+from datetime import datetime, timezone
 import hashlib
 import io
 import json
@@ -12,7 +13,7 @@ from urllib.request import urlopen
 import numpy as np
 from scipy.io import loadmat
 
-from engram.cartridge import atomic_write
+from engram.cartridge import atomic_write, write_sidecar
 from tools.paired_memory_score import error_counts
 from tools.recognition import predict
 from tools.wave_archive import nor_roundtrip
@@ -124,6 +125,33 @@ def receive(packet):
     return dict(trials=ids, predictions=result)
 
 
+def export_packets(ledger, subject_id, session_id, timestamp_utc):
+    """Convert a frozen receive() response without loading scoring references."""
+    if not isinstance(ledger, dict) or set(ledger) != {"trials", "predictions"}:
+        raise ValueError("expected a blind trials/predictions ledger")
+    trials, predictions = ledger["trials"], ledger["predictions"]
+    if (not isinstance(trials, list) or not trials
+            or any(type(t) is not int or not 49 <= t <= 168 for t in trials)
+            or len(trials) != len(set(trials))):
+        raise ValueError("invalid held-out trial IDs")
+    if not isinstance(predictions, dict) or set(predictions) != set(METHODS):
+        raise ValueError("expected exactly the three frozen prediction streams")
+    streams = (("eeg", "active_send_eeg", 120, 360), ("eye", "eog_control", 120, 360),
+               ("pre", "prestim_control", -200, 0))
+    for values in predictions.values():
+        if (not isinstance(values, list) or len(values) != len(trials)
+                or any(type(x) is not int or x not in (0, 1) for x in values)):
+            raise ValueError("invalid or misaligned binary predictions")
+    for i, trial in enumerate(trials):
+        for method, source_name, start, end in streams:
+            yield dict(schema="asend.v0", intent_label=("no", "yes")[predictions[method][i]],
+                       delivery_status="delivered", confidence=None, source=source_name,
+                       model_version="reichert-receiver@378c5945c86d3da4ed2a1cc145acacc98418be1f",
+                       subject_id=subject_id, session_id=session_id, trial_id=str(trial),
+                       timestamp_utc=timestamp_utc, sample_rate_hz=250,
+                       window_ms={"start": start, "end": end})
+
+
 def stats(x):
     a = np.asarray(x, dtype=float)
     if not len(a):
@@ -221,9 +249,24 @@ if __name__ == "__main__":
     lab.add_argument("output", type=Path)
     lab.add_argument("--fetch", action="store_true")
     lab.add_argument("--audit-dir", type=Path)
+    export = modes.add_parser("export", help="convert an existing blind predictions.json to ASEND v0")
+    export.add_argument("predictions", type=Path)
+    export.add_argument("sidecar", type=Path)
+    export.add_argument("--subject-id", required=True)
+    export.add_argument("--session-id", required=True)
+    export.add_argument("--timestamp-utc", help="packet export time; defaults to current UTC")
     args = parser.parse_args()
     if args.mode == "receive":
         print(json.dumps(receive(json.load(sys.stdin))))
+    elif args.mode == "export":
+        if args.sidecar.resolve() == args.predictions.resolve():
+            parser.error("choose a separate file for the ASEND sidecar")
+        stamp = args.timestamp_utc or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        try:
+            ledger = json.loads(args.predictions.read_bytes())
+            write_sidecar(args.sidecar, export_packets(ledger, args.subject_id, args.session_id, stamp))
+        except (ValueError, OSError) as exc:
+            parser.exit(2, f"export: {exc}\n")
     elif args.audit_dir:
         save(args.output, run(args.cache, args.fetch, args.audit_dir))
     else:
