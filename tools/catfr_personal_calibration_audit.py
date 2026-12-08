@@ -1,6 +1,7 @@
 """Independently reconstruct both reference thresholds and every held-word decision from EDF receipts."""
 import argparse
 import csv
+import hashlib
 import io
 import json
 from collections import Counter, defaultdict
@@ -95,7 +96,6 @@ def replay(root,cache,q,row,lexicon,groups):
 
 
 def audit(root,cache,plan,ledger,result):
-    import hashlib
     lex=json.loads(git(repo_path(root,"catFR1"),"show",REV+":stimuli/semantic_categories/categories_EN.json"))
     groups={}
     for c in ANIMALS|TOOLS:
@@ -156,10 +156,51 @@ def audit(root,cache,plan,ledger,result):
     return dict(people=n,raw_presentations=4*n,decision_scores_checked=checked,max_score_error=error,post=audit_counts)
 
 
+def audit_ranking(root,cache,plan,ledger,result):
+    from tools.catfr_visible_category_audit import audit as replay_visual
+    def prior(folder):
+        return verified(root/folder/"plan.json",DOCS/(folder+"-plan.json"),"plan_sha256")
+    original=prior("catfr-visible-category")
+    earlier,stable,recall=(prior(s) for s in ("fr-same-word-report","fr-stable-control","catfr-first-category"))
+    calibrated=prior("catfr-personal-calibration")
+    used=previous_people(root)|{q["person"] for q in calibrated}
+    require(plan["train"]==original["train"] and all(q["person"] not in used for q in plan["test"]),"Ranking cohort contamination")
+    repo=repo_path(root,"catFR1")
+    report=replay_visual(repo,cache,plan,ledger,result,earlier,stable,recall)
+    diffs=[]
+    for q,r in zip(plan["test"],ledger["test"]):
+        p,s=q["person"],q["session"]
+        path=f"sub-{p}/ses-{s}/ieeg/sub-{p}_ses-{s}_task-catFR1_events.tsv"
+        events=csv.DictReader(io.StringIO(git(repo,"show",REV+":"+path).decode("utf-8-sig")),delimiter="\t")
+        first={}
+        for e in events:
+            if e["trial_type"]=="WORD" and int(e["list"])>0:
+                w=e["item_name"].strip().upper()
+                candidate=(float(e["onset"]),int(e["list"]),int(e["serialpos"])-1)
+                if w not in first or candidate<first[w]:
+                    first[w]=candidate
+        require(all(first[w][1:]==tuple(slot) for w,slot in zip(q["words"],q["slots"])),"Earlier target exposure")
+        if r["status"]=="usable":
+            t=q["tool"]
+            x=np.array(r["scores"])
+            diffs.append(hit(x[t,0]-x[1-t,0])-hit(x[t,1]-x[1-t,1]))
+    gain=sum(v>0 for v in diffs)
+    loss=sum(v<0 for v in diffs)
+    pv=binomtest(gain,gain+loss,alternative="greater").pvalue if gain+loss else 1.
+    require((gain,loss,pv)==tuple(result["paired_post_vs_pre"][k] for k in ("wins","losses","p")),"Different paired pre comparison")
+    c=result["comparisons"]["paired_chance"]
+    passed=len(diffs)>=20 and sum(diffs)>0 and pv<=.05 and c["p"]<=.05 and c["difference"]>0
+    require(passed==result["ranking_gate"],"Different ranking gate")
+    report.update(paired_pre_correct=result["methods"]["paired_pre"]["credit"],improved=gain,worsened=loss)
+    return report
+
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     for name in ("root","cache","plan","ledger","result"):
         parser.add_argument(name,type=Path)
+    parser.add_argument("--ranking",action="store_true")
     args=parser.parse_args()
     files=[json.loads(f.read_bytes()) for f in (args.plan,args.ledger,args.result)]
-    print(json.dumps(audit(args.root,args.cache,*files),sort_keys=True,indent=2))
+    run=audit_ranking if args.ranking else audit
+    print(json.dumps(run(args.root,args.cache,*files),sort_keys=True,indent=2))
