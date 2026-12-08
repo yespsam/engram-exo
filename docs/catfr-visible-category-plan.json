@@ -1,0 +1,18 @@
+{
+  "plan_sha256": "056ebe507b8c64f3e7d68ac1d2810c71fcdcfb168f8dd11d2ecb939380cecbd8",
+  "revision": "2af9e88db8d4517883dd71733b5be654aa80f088",
+  "test": {
+    "animal_words": 18,
+    "eligible_people": 43,
+    "people": 42,
+    "tool_later": 21,
+    "tool_words": 11
+  },
+  "train": {
+    "animal_words": 18,
+    "eligible_people": 66,
+    "people": 66,
+    "tool_later": 33,
+    "tool_words": 11
+  }
+}
