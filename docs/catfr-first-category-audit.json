@@ -1,0 +1,14 @@
+{
+  "credit": {
+    "early": 3.0,
+    "individual_late": 7.0,
+    "late": 4.0,
+    "latency": 3.0
+  },
+  "dyads": 8,
+  "events_checked": 48,
+  "max_feature_error": 0.0,
+  "max_score_error": 1.609823385706477e-15,
+  "people": 16,
+  "scores_checked": 48
+}

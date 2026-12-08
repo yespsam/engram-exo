@@ -1,0 +1,66 @@
+{
+  "comparisons": {
+    "chance": {
+      "difference": 0.0,
+      "losses": 4,
+      "p": 0.63671875,
+      "ties": 0,
+      "wins": 4
+    },
+    "early": {
+      "difference": 0.125,
+      "losses": 0,
+      "p": 0.5,
+      "ties": 7,
+      "wins": 1
+    },
+    "latency": {
+      "difference": 0.125,
+      "losses": 2,
+      "p": 0.5,
+      "ties": 3,
+      "wins": 3
+    }
+  },
+  "dyads": 8,
+  "gate": false,
+  "methods": {
+    "early": {
+      "credit": 3.0,
+      "decisions": 8,
+      "interval": [
+        0.125,
+        0.75
+      ],
+      "mean": 0.375
+    },
+    "individual_late": {
+      "credit": 7.0,
+      "decisions": 16,
+      "interval": [
+        0.25,
+        0.625
+      ],
+      "mean": 0.4375
+    },
+    "late": {
+      "credit": 4.0,
+      "decisions": 8,
+      "interval": [
+        0.125,
+        0.875
+      ],
+      "mean": 0.5
+    },
+    "latency": {
+      "credit": 3.0,
+      "decisions": 8,
+      "interval": [
+        0.125,
+        0.75
+      ],
+      "mean": 0.375
+    }
+  },
+  "people": 16
+}
