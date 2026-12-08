@@ -56,7 +56,8 @@ def study_blocks(repo, tree, path, person, session):
         samples = [int(r["sample"]) for r in rows]
         if any(t<=u for u,t in zip(times,times[1:])) or min(samples)<0 or any(j<=i for i,j in zip(samples,samples[1:])):
             continue
-        blocks[n] = dict(words=words,times=times,samples=samples,durations=[float(r["duration"]) for r in rows])
+        blocks[n] = dict(words=words,times=times,samples=samples,pool=rows[0]["stim_file"],
+                         durations=[float(r["duration"]) for r in rows])
     return blocks
 
 
