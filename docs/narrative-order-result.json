@@ -1,0 +1,41 @@
+{
+  "conflict": {
+    "authors": 97,
+    "generic_author_mean": 0.5103092783505154,
+    "generic_correct": 38,
+    "generic_ties": 23,
+    "initial_author_mean": 0.5876288659793815,
+    "initial_correct": 57,
+    "initial_vs_generic": {
+      "losses": 26,
+      "mean_difference": 0.07731958762886598,
+      "one_sided_p": 0.1264271970940554,
+      "ties": 35,
+      "wins": 36
+    },
+    "initial_vs_half": {
+      "losses": 40,
+      "mean_difference": 0.08762886597938144,
+      "one_sided_p": 0.05188469143635893,
+      "ties": 0,
+      "wins": 57
+    },
+    "items": 97
+  },
+  "consensus": {
+    "authors": 104,
+    "both_sources_correct": 76,
+    "items": 104
+  },
+  "development_authors": 256,
+  "development_items": 258,
+  "heldout_authors": 947,
+  "heldout_items": 966,
+  "reference_eligible": {
+    "conflict": 593,
+    "consensus": 644
+  },
+  "supported": false,
+  "triplets": 1224,
+  "zip_sha256": "cd27c69e43a3095eae98bad2d195b1f8ae20c30321160a904d65b9d1d43d385e"
+}
