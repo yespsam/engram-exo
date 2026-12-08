@@ -1,0 +1,28 @@
+{
+  "people": 4,
+  "plan_sha256": "f4874cde1f37490ae68594ad2d4310006426b684dac6ffd74f15a1b5cf2fe1e7",
+  "sources": {
+    "catFR1": {
+      "calibration": 4,
+      "independent": 89,
+      "matched_test": 14,
+      "source": 244,
+      "strict": 0
+    },
+    "catFR2": {
+      "calibration": 0,
+      "independent": 2,
+      "matched_test": 0,
+      "source": 18,
+      "strict": 0
+    },
+    "catFR3": {
+      "calibration": 0,
+      "independent": 0,
+      "matched_test": 0,
+      "source": 7,
+      "strict": 0
+    }
+  },
+  "strict": 0
+}

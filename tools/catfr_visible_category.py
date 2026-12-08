@@ -35,14 +35,14 @@ def word_split(lexicon):
     return sides
 
 
-def study_blocks(repo,blob,p,s,lexicon):
+def study_blocks(repo,blob,p,s,lexicon,*,task="catFR1",pool="wordpool_categorized_EN.txt"):
     by_list = defaultdict(list)
     rows = csv.DictReader(io.StringIO(git(repo,"cat-file","blob",blob).decode("utf-8-sig")),delimiter="\t")
     for r in rows:
         n=int(r["list"])
         if n<=0 or r["trial_type"]!="WORD":
             continue
-        if (r["subject"],int(r["session"]),r["experiment"])!=(p,s,"catFR1"):
+        if (r["subject"],int(r["session"]),r["experiment"])!=(p,s,task):
             raise ValueError("Study event identity mismatch")
         by_list[n].append(r)
     clock=sorted((float(r["onset"]),int(r["sample"])) for rs in by_list.values() for r in rs if int(r["sample"])>=0)
@@ -52,7 +52,7 @@ def study_blocks(repo,blob,p,s,lexicon):
     for n,rs in by_list.items():
         rs.sort(key=lambda r:int(r["serialpos"]))
         if [int(r["serialpos"]) for r in rs]!=list(range(1,13)) or any(
-                Path(r["stim_file"]).name!="wordpool_categorized_EN.txt" for r in rs):
+                Path(r["stim_file"]).name!=pool for r in rs):
             continue
         words=[r["item_name"].strip().upper() for r in rs]
         cats=[r["category"].upper() for r in rs]
