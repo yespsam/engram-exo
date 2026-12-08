@@ -1,0 +1,103 @@
+"""ASEND v0 wire format for receiver outputs before feedback or scoring."""
+from datetime import datetime
+import json
+import math
+import re
+
+
+REQUIRED = frozenset("schema intent_label delivery_status confidence source model_version "
+                     "subject_id session_id trial_id timestamp_utc".split())
+OPTIONAL = {"sample_rate_hz", "window_ms", "controls", "notes"}
+LABELS = ("yes", "no", "left", "right", "unknown")
+SOURCES = ("active_send_eeg", "eog_control", "prestim_control", "report_button", "synthetic_fixture")
+ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.:@+-]{0,127}")
+UTC = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?Z")
+
+
+def _finite(value):
+    return type(value) is int or (type(value) is float and math.isfinite(value))
+
+
+def validate_packet(packet):
+    if not isinstance(packet, dict) or not REQUIRED <= packet.keys() <= REQUIRED | OPTIONAL:
+        raise ValueError("unexpected or missing ASEND fields")
+    if packet["schema"] != "asend.v0" or packet["source"] not in SOURCES:
+        raise ValueError("unknown ASEND schema or source")
+    label, status = packet["intent_label"], packet["delivery_status"]
+    if label not in LABELS or status not in ("delivered", "retry", "unknown"):
+        raise ValueError("invalid intent_label or delivery_status")
+    if (status == "delivered") != (label != "unknown"):
+        raise ValueError("only a delivered packet has a directional or binary label")
+    for key in ("subject_id", "session_id", "trial_id", "model_version"):
+        if not isinstance(packet[key], str) or not ID.fullmatch(packet[key]):
+            raise ValueError(f"invalid {key}")
+    stamp = packet["timestamp_utc"]
+    if not isinstance(stamp, str) or not UTC.fullmatch(stamp):
+        raise ValueError("expected ISO UTC timestamp ending in Z")
+    datetime.fromisoformat(stamp[:-1])
+    confidence = packet["confidence"]
+    if confidence is not None and not (_finite(confidence) and 0 <= confidence <= 1):
+        raise ValueError("confidence outside [0,1]")
+    rate = packet.get("sample_rate_hz")
+    if rate is not None and not (_finite(rate) and rate > 0):
+        raise ValueError("invalid sample rate")
+    window = packet.get("window_ms")
+    if window is not None and not (isinstance(window, dict) and window.keys() == {"start", "end"}
+                                   and all(_finite(v) for v in window.values())
+                                   and window["start"] < window["end"]):
+        raise ValueError("invalid decoding window")
+    controls = packet.get("controls")
+    if controls is not None and not (isinstance(controls, dict)
+                                     and controls.keys() <= {"eog_control", "prestim_control"}
+                                     and all(v in LABELS for v in controls.values())):
+        raise ValueError("invalid control summary")
+    notes = packet.get("notes")
+    if notes is not None and not (isinstance(notes, str) and len(notes) <= 240 and notes.isprintable()):
+        raise ValueError("notes must be short printable text")
+
+
+def encode_packet(packet):
+    validate_packet(packet)
+    return json.dumps(packet, ensure_ascii=False, allow_nan=False,
+                      sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+
+def _unique_fields(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON field")
+    return obj
+
+
+def decode_packet(data):
+    packet = json.loads(data.decode("utf-8"), object_pairs_hook=_unique_fields)
+    validate_packet(packet)
+    return packet
+
+
+def _check_identity(packet, seen):
+    identity = tuple(packet[k] for k in ("subject_id", "session_id", "trial_id", "source"))
+    if identity in seen:
+        raise ValueError("duplicate trial/source in ASEND sidecar")
+    seen.add(identity)
+
+
+def encode_sidecar(packets):
+    rows, seen = [], set()
+    for packet in packets:
+        rows.append(encode_packet(packet) + b"\n")
+        _check_identity(packet, seen)
+    if not rows:
+        raise ValueError("empty ASEND sidecar")
+    return b"".join(rows)
+
+
+def decode_sidecar(data):
+    if not data.endswith(b"\n"):
+        raise ValueError("ASEND JSON Lines requires a final LF")
+    packets, seen = [], set()
+    for row in data[:-1].split(b"\n"):
+        packet = decode_packet(row)
+        _check_identity(packet, seen)
+        packets.append(packet)
+    return packets
