@@ -1,0 +1,12 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "coverage": {
+    "usable": 56
+  },
+  "donor_coverage": {
+    "usable": 57
+  },
+  "ledger_sha256": "50931312eb0bdce48cb056fe40b9708c336b9aa71a6620b5cde57ba7883be5b4",
+  "plan_sha256": "4ca6807d80cdd5a67d84ad996323abbe70c8fe1bef7eed6d3e1a77b0f1ab15be",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6"
+}
