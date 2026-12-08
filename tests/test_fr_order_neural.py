@@ -4,10 +4,11 @@ import numpy as np
 
 from tools.fr_neural_wave import EpochReader, Unusable
 from tools.fr_order_neural import anchors, credits, events_for, fit_predict
+from tools.peers_recall_wave_check import read_window
 
 
-def fake_source():
-    names = ["A", "B", "C", "D", "EDF Annotations"]
+def fake_source(names=None):
+    names = names or ["A", "B", "C", "D", "EDF Annotations"]
     widths = [250, 250, 250, 250, 4]
     head = bytearray(b" " * 256)
     def field(offset, size, value):
@@ -33,6 +34,12 @@ def fake_source():
 
 
 class NeuralOrderTests(unittest.TestCase):
+    def test_calibrated_edf_accepts_explicit_eeg_type_and_excludes_ambiguous_labels(self):
+        names = ["EEG A","B","EEG B","EOG D","EDF Annotations"]
+        signals = read_window(fake_source(names),"edf",250,260,set("ABD"),signals=True)
+        self.assertEqual(set(signals),{"A"})
+        np.testing.assert_allclose(np.diff(signals["A"]),20/65535)
+
     def test_edf_record_boundaries_and_irregular_annotation_width(self):
         edf = EpochReader(fake_source(),{k:250 for k in "ABCD"},250)
         x,y = edf.windows(230,490,100)
