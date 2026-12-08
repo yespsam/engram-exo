@@ -40,7 +40,7 @@ def blobs(repo):
             proc.stdin.close()
 
 
-def read_visit(raw,person,session,meta,pool,tags):
+def read_visit(raw,person,session,meta,pool,tags,*,all_words=False):
     fs = float(meta["SamplingFrequency"])
     duration = float(meta["RecordingDuration"])
     if meta["TaskName"]!="ltpFR2" or fs<=0 or duration<=0:
@@ -49,14 +49,14 @@ def read_visit(raw,person,session,meta,pool,tags):
     for r in csv.DictReader(io.StringIO(raw.decode("utf-8-sig")),delimiter="\t"):
         if r["trial"] in ("n/a","") or int(r["trial"])<=0:
             continue
-        if (r["subject"],r["experiment"],int(r["session"]))!=(person,"ltpFR2",session):
-            raise ValueError("Event file identity mismatch")
+        if (r["subject"],r["experiment"],r["session"])!=(person,"ltpFR2",str(session)):
+            return "unverified_event_identity",[]
         lists[int(r["trial"])].append(r)
     if not any(r["trial_type"]=="WORD" for rs in lists.values() for r in rs):
-        return None
+        return "no_study_words",[]
     if any(r["stim_file"]!=POOL.removeprefix("stimuli/") or r["item_name"] not in pool
            for rs in lists.values() for r in rs if r["trial_type"]=="WORD"):
-        return None
+        return "nonstandard_word_pool",[]
     events = []
     for number,rows in lists.items():
         study = sorted((r for r in rows if r["trial_type"]=="WORD"),key=lambda r:float(r["onset"]))
@@ -67,7 +67,7 @@ def read_visit(raw,person,session,meta,pool,tags):
             continue
         first = oral[0]
         word = first["item_name"]
-        if first["trial_type"]!="REC_WORD" or word not in words or word not in tags:
+        if first["trial_type"]!="REC_WORD" or word not in words or (not all_words and word not in tags):
             continue
         if len(oral)>1 and float(oral[1]["onset"])==float(first["onset"]):
             continue
@@ -83,11 +83,11 @@ def read_visit(raw,person,session,meta,pool,tags):
         if lag_ms<1500 or lag_ms>75000:
             continue
         layout = "".join(tags.get(w,"X") for w in words)
-        if "A" not in layout or "T" not in layout:
+        if not all_words and ("A" not in layout or "T" not in layout):
             continue
-        events.append(dict(session=session,list=number,word=word,tag=tags[word],position=pos,layout=layout,
+        events.append(dict(session=session,list=number,word=word,tag=tags.get(word,"X"),position=pos,layout=layout,
                            words=words,lag_ms=lag_ms,sample=clocks[-1][1],fs=fs))
-    return events
+    return "standard",events
 
 
 def levels(a,b):
@@ -131,25 +131,10 @@ def select(person,visits):
     return maxima,{k:v for k,(_,v) in selected.items()}
 
 
-def inventory(repo,cat,pool_path):
-    tree = blob_index(repo,REV)
-    data = pool_path.read_bytes()
-    annex = Path(git(repo,"cat-file","blob",tree[POOL]).decode()).name
-    if annex!=f"SHA256E-s{len(data)}--{digest(data)}.txt":
-        raise ValueError("Word pool differs from pinned annex object")
-    pool = set(data.decode("utf-8-sig").upper().split())
-    if len(pool)!=576:
-        raise ValueError("Unexpected pool size")
-    lex = json.loads(git(cat,"show",CAT_REV+":stimuli/semantic_categories/categories_EN.json"))
-    tags = {}
-    for label,cats in (("A",ANIMAL),("T",TOOL)):
-        for category in cats:
-            for word in pool.intersection(lex[category]):
-                if word in tags:
-                    raise ValueError("Ambiguous category")
-                tags[word] = label
+def recordings(repo,tree,pool,tags,*,all_words=False):
     rosters,formats = defaultdict(dict),Counter()
     screened,standard_formats,raw_paths = set(),Counter(),{}
+    visit_status = Counter()
     with blobs(repo) as read:
         for path,oid in tree.items():
             match = EVENTS.fullmatch(path)
@@ -163,11 +148,41 @@ def inventory(repo,cat,pool_path):
             ext = files[0]
             formats[ext]+=1
             screened.add(person)
-            events = read_visit(read(oid),person,session,json.loads(read(tree[stem+"_eeg.json"])),pool,tags)
-            if events is not None:
+            status,events = read_visit(read(oid),person,session,json.loads(read(tree[stem+"_eeg.json"])),pool,tags,all_words=all_words)
+            visit_status[status]+=1
+            if status=="standard":
                 standard_formats[ext]+=1
                 rosters[person][session] = events
                 raw_paths[person,session] = stem+"_eeg."+ext
+    coverage = dict(screened_people=len(screened),visit_status=dict(visit_status),raw_files=dict(formats),
+                    standard_pool_raw_files=dict(standard_formats),standard_people=len(rosters),
+                    people_with_multiple_standard_sessions=sum(len(v)>=2 for v in rosters.values()))
+    return rosters,raw_paths,coverage
+
+
+def read_pool(repo,tree,pool_path):
+    data = pool_path.read_bytes()
+    annex = Path(git(repo,"cat-file","blob",tree[POOL]).decode()).name
+    if annex!=f"SHA256E-s{len(data)}--{digest(data)}.txt":
+        raise ValueError("Word pool differs from pinned annex object")
+    pool = set(data.decode("utf-8-sig").upper().split())
+    if len(pool)!=576:
+        raise ValueError("Unexpected pool size")
+    return pool,digest(data)
+
+
+def inventory(repo,cat,pool_path):
+    tree = blob_index(repo,REV)
+    pool,pool_hash = read_pool(repo,tree,pool_path)
+    lex = json.loads(git(cat,"show",CAT_REV+":stimuli/semantic_categories/categories_EN.json"))
+    tags = {}
+    for label,cats in (("A",ANIMAL),("T",TOOL)):
+        for category in cats:
+            for word in pool.intersection(lex[category]):
+                if word in tags:
+                    raise ValueError("Ambiguous category")
+                tags[word] = label
+    rosters,raw_paths,coverage = recordings(repo,tree,pool,tags)
     counts = {k:Counter({d:0 for d in DOSES}) for k in LEVELS}
     selected = {k:[] for k in LEVELS}
     for person,visits in sorted(rosters.items()):
@@ -184,10 +199,8 @@ def inventory(repo,cat,pool_path):
         words = [{r["targets"][i]["word"] for r in rows} for i in (0,1)]
         summaries[k] = dict(people=len(rows),test_responses=2*len(rows),distinct_animal_words=len(words[0]),
                             distinct_tool_words=len(words[1]))
-    return selected,dict(dataset_revision=REV,category_revision=CAT_REV,word_pool_sha256=digest(data),
-                         category_vocabulary=dict(Counter(tags.values())),screened_people=len(screened),
-                         raw_files=dict(formats),standard_pool_raw_files=dict(standard_formats),
-                         standard_people=len(rosters),people_with_multiple_standard_sessions=sum(len(v)>=2 for v in rosters.values()),
+    return selected,dict(dataset_revision=REV,category_revision=CAT_REV,word_pool_sha256=pool_hash,
+                         category_vocabulary=dict(Counter(tags.values())),**coverage,
                          qualifying_first_responses=sum(len(q) for v in rosters.values() for q in v.values()),
                          people_by_early_words_per_class=counts,selected_at_two_per_class=summaries,
                          selected_sha256=digest(json_bytes(selected)),eligible_for_primary_predictions=counts[LEVELS[0]][2]>=20)

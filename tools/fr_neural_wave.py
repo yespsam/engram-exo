@@ -26,8 +26,8 @@ def blob_index(repo, revision):
 
 def raw_spec(repo, index, version_index, path, dataset="ds004789"):
     key = git(repo, "cat-file", "blob", index[path]).decode().strip().split("/")[-1]
-    match = re.fullmatch(r"(SHA256E|MD5E)-s(\d+)--([a-f0-9]+)\.edf", key)
-    if not match:
+    match = re.fullmatch(r"(SHA256E|MD5E)-s(\d+)--([a-f0-9]+)\.(edf|bdf)", key)
+    if not match or not path.endswith("."+match[4]):
         raise ValueError("Unrecognized pinned annex key")
     lines = git(repo, "cat-file", "blob", version_index[key + ".log.rmet"]).decode().splitlines()
     versions = [m[1] for line in lines for m in re.finditer(r"\+([^\s#]+)#([^\s]+)", line)

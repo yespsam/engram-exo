@@ -1,0 +1,80 @@
+{
+  "category_revision": "2af9e88db8d4517883dd71733b5be654aa80f088",
+  "category_vocabulary": {
+    "A": 16,
+    "T": 6
+  },
+  "dataset_revision": "798377a4d33134c86a239f7424531c2e8570cf61",
+  "eligible_for_primary_predictions": false,
+  "people_by_early_words_per_class": {
+    "any_opposite": {
+      "0": 21,
+      "1": 5,
+      "2": 0,
+      "4": 0
+    },
+    "any_session_counts_position": {
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "4": 0
+    },
+    "same_session_counts_position": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "4": 0
+    },
+    "same_session_layout": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "4": 0
+    }
+  },
+  "people_with_multiple_standard_sessions": 122,
+  "qualifying_first_responses": 271,
+  "raw_files": {
+    "bdf": 999,
+    "edf": 1442
+  },
+  "screened_people": 127,
+  "selected_at_two_per_class": {
+    "any_opposite": {
+      "distinct_animal_words": 0,
+      "distinct_tool_words": 0,
+      "people": 0,
+      "test_responses": 0
+    },
+    "any_session_counts_position": {
+      "distinct_animal_words": 0,
+      "distinct_tool_words": 0,
+      "people": 0,
+      "test_responses": 0
+    },
+    "same_session_counts_position": {
+      "distinct_animal_words": 0,
+      "distinct_tool_words": 0,
+      "people": 0,
+      "test_responses": 0
+    },
+    "same_session_layout": {
+      "distinct_animal_words": 0,
+      "distinct_tool_words": 0,
+      "people": 0,
+      "test_responses": 0
+    }
+  },
+  "selected_sha256": "707c8226b67f54973e4c759e950a01d3db75591451b83c2734a4085d31b3c6d6",
+  "standard_people": 127,
+  "standard_pool_raw_files": {
+    "bdf": 962,
+    "edf": 1384
+  },
+  "visit_status": {
+    "nonstandard_word_pool": 94,
+    "standard": 2346,
+    "unverified_event_identity": 1
+  },
+  "word_pool_sha256": "4d0a0f7570d21ea7faabca40aff18900c831abcd3d91570d71efcd0b8ddd785b"
+}
