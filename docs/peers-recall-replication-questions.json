@@ -1,0 +1,22 @@
+{
+  "input_sha256": "70e076ac3ef4af15e4b459f7a40468a1ad8cbfcd9a297a00fb76b6bf11f46cf3",
+  "key_sha256": "56c43bc3ccbc0c5f7f209548e98963c6a474f2ddefe0a53a18fbb2e4e05aa506",
+  "people": 58,
+  "quality": {
+    "encoding_epochs": 232,
+    "formats": {
+      "bdf": 46,
+      "edf": 70
+    },
+    "lists_with_common_channels": 116,
+    "maximum_common_channels": 128,
+    "minimum_common_channels": 119,
+    "people": 58,
+    "plan_sha256": "c81ad25130917eeb7b89f9790e9ecb5f5b841e27bc6820a736a3b160f5862fb4",
+    "pre_speech_epochs": 116,
+    "receipt_sha256": "411642a2eb63269d4bdfb5fe07bdb6ee7822b068b0bb7b3b7ea2814dfb50778c",
+    "test_lists": 116
+  },
+  "questions": 116,
+  "source_receipts_sha256": "411642a2eb63269d4bdfb5fe07bdb6ee7822b068b0bb7b3b7ea2814dfb50778c"
+}
