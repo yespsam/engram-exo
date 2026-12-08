@@ -1,0 +1,108 @@
+{
+  "held": {
+    "all": {
+      "always_earlier": {
+        "n": 50,
+        "people": 35,
+        "person_accuracy": 0.7857142857142857,
+        "score": 39.0
+      },
+      "behavior": {
+        "n": 50,
+        "people": 35,
+        "person_accuracy": 0.7857142857142857,
+        "score": 39.0
+      },
+      "combined": {
+        "n": 50,
+        "people": 35,
+        "person_accuracy": 0.7857142857142857,
+        "score": 39.0
+      },
+      "displaced": {
+        "n": 50,
+        "people": 35,
+        "person_accuracy": 0.7857142857142857,
+        "score": 39.0
+      },
+      "template_only": {
+        "n": 50,
+        "people": 35,
+        "person_accuracy": 0.42857142857142855,
+        "score": 24.0
+      }
+    },
+    "conflict": {
+      "always_earlier": {
+        "n": 11,
+        "people": 10,
+        "person_accuracy": 0.0,
+        "score": 0.0
+      },
+      "behavior": {
+        "n": 11,
+        "people": 10,
+        "person_accuracy": 0.1,
+        "score": 1.0
+      },
+      "combined": {
+        "n": 11,
+        "people": 10,
+        "person_accuracy": 0.1,
+        "score": 1.0
+      },
+      "displaced": {
+        "n": 11,
+        "people": 10,
+        "person_accuracy": 0.1,
+        "score": 1.0
+      },
+      "template_only": {
+        "n": 11,
+        "people": 10,
+        "person_accuracy": 0.45,
+        "score": 5.0
+      }
+    },
+    "initial_voice": {
+      "always_earlier": {
+        "n": 21,
+        "people": 20,
+        "person_accuracy": 0.825,
+        "score": 17.0
+      },
+      "behavior": {
+        "n": 21,
+        "people": 20,
+        "person_accuracy": 0.825,
+        "score": 17.0
+      },
+      "combined": {
+        "n": 21,
+        "people": 20,
+        "person_accuracy": 0.825,
+        "score": 17.0
+      },
+      "displaced": {
+        "n": 21,
+        "people": 20,
+        "person_accuracy": 0.825,
+        "score": 17.0
+      },
+      "template_only": {
+        "n": 21,
+        "people": 20,
+        "person_accuracy": 0.525,
+        "score": 11.0
+      }
+    }
+  },
+  "paired": {
+    "losses": 0,
+    "mean_accuracy_difference": 0.0,
+    "one_sided_p": 1.0,
+    "ties": 35,
+    "wins": 0
+  },
+  "passes": false
+}
