@@ -58,12 +58,12 @@ class StudyList:
     counts: Counter
 
 
-def parse_list(rows, reveal):
+def parse_list(rows, reveal, *, allowed_pools=POOLS, first_mentions=False):
     words = sorted((r for r in rows if r["trial_type"] == "WORD"), key=lambda r: int(r["serialpos"]))
     if [int(r["serialpos"]) for r in words] != list(range(1, 13)):
         return None, "positions"
     pools = {r["stim_file"].split("/")[-1] for r in words}
-    if len(pools) != 1 or not pools <= POOLS:
+    if len(pools) != 1 or not pools.issubset(allowed_pools):
         return None, "pool"
     items = [r["item_name"].strip().upper() for r in words]
     if len(set(items)) != 12 or any(not item or item == "N/A" for item in items):
@@ -86,9 +86,9 @@ def parse_list(rows, reveal):
         if item in positions and starts[0] <= time <= ends[0]:
             counts[item] += 1
             if reveal:
-                reports[item] = time
+                reports[item] = min(reports.get(item, time), time)
     if reveal:
-        return {w: t for w, t in reports.items() if counts[w] == 1}, None
+        return {w: t for w, t in reports.items() if first_mentions or counts[w] == 1}, None
     return StudyList(pools.pop(), positions, counts), None
 
 

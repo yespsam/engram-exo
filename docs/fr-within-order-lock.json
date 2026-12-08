@@ -1,0 +1,29 @@
+{
+  "comparisons": {
+    "both_recalled": 156,
+    "each_mentioned_once": 147,
+    "opposite_exposure": 10366,
+    "relaxed_both_recalled": 156
+  },
+  "excluded_lists": {
+    "positions": 9,
+    "recall_window": 10
+  },
+  "lists": {
+    "broad_lists": 8464,
+    "duplicate_sessions": 2,
+    "strict_lists": 8445
+  },
+  "people": {
+    "both_recalled": 61,
+    "each_mentioned_once": 57,
+    "opposite_exposure": 142,
+    "relaxed_both_recalled": 61
+  },
+  "people_searched": 160,
+  "plan_sha256": "00fd5185dd905daf665527fe1dbe04447b23264e8c81f7de2823e41cee7538e3",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "selected_sha256": "fea6130a6fcd8b79174d6242ed7c351b3fca0d19b57cbd2134491a6750521f3e",
+  "sessions_searched": 440,
+  "sources_sha256": "91edb2a7f6a8a06ca902378cc18c8e15578f00e4f02d991affd79097a31ffc3a"
+}
