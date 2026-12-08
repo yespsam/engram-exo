@@ -50,8 +50,6 @@ def byte_maps(cache,receipt,anchors,names,rate):
             continue
         windows = []
         lo,hi = bounds[j]
-        pmin,pmax,unit = calibration[j]
-        scale = (pmax-pmin)/(hi-lo)*{"uv":1.,"mv":1e3,"v":1e6}[unit.lower().replace("µ","u").replace("μ","u")]
         for sample,a,b in anchors:
             begin,end = sample+round(a*rate),sample+round(b*rate)
             blocks = []
@@ -70,9 +68,12 @@ def byte_maps(cache,receipt,anchors,names,rate):
             x = np.concatenate(blocks)
             if np.ptp(x)==0 or ((x<=lo)|(x>=hi)).mean()>.01:
                 break
-            windows.append((x-lo)*scale+pmin*{"uv":1.,"mv":1e3,"v":1e6}[unit.lower().replace("µ","u").replace("μ","u")])
+            windows.append(x)
         if len(windows)==3:
-            all_traces.append(windows)
+            pmin,pmax,unit = calibration[j]
+            factor = {"uv":1.,"mv":1e3,"v":1e6}[unit.lower().replace("µ","u").replace("μ","u")]
+            scale = (pmax-pmin)/(hi-lo)*factor
+            all_traces.append((np.stack(windows)-lo)*scale+pmin*factor)
     require(len(all_traces)>=4,"Missing valid channels")
     x = np.stack(all_traces,axis=1)
     x -= x.mean(1,keepdims=True)

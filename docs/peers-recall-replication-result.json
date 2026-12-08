@@ -1,0 +1,29 @@
+{
+  "behavior_correct": 72,
+  "combined_correct": 69,
+  "key_sha256": "56c43bc3ccbc0c5f7f209548e98963c6a474f2ddefe0a53a18fbb2e4e05aa506",
+  "ledger_sha256": "3d2cd3572afe844df721ff9037a3b9a224546891933abdfb5bfa1b5de8c9dfa8",
+  "net_proportion": -0.02586206896551724,
+  "net_proportion_ci95": [
+    -0.11206896551724138,
+    0.05172413793103448
+  ],
+  "net_questions": -3,
+  "one_sided_person_swap_p": 0.795166015625,
+  "paired_counts": {
+    "behavior_only": 13,
+    "both_correct": 59,
+    "both_wrong": 34,
+    "eeg_added_only": 10
+  },
+  "passes_positive_gate": false,
+  "people": 58,
+  "people_by_net_questions": {
+    "-1": 7,
+    "-2": 2,
+    "0": 41,
+    "1": 8,
+    "2": 0
+  },
+  "questions": 116
+}
