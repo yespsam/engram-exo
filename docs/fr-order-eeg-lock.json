@@ -1,0 +1,53 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "bytes_in_ranges": 128309002,
+  "cases_by_outcome": {
+    "no_bipolar_source": {
+      "conflicts": 3,
+      "people": 4
+    },
+    "prior_or_simultaneous_vocal_onset": {
+      "conflicts": 13,
+      "people": 31
+    },
+    "session_clock_reset": {
+      "conflicts": 0,
+      "people": 1
+    },
+    "too_early_in_recall": {
+      "conflicts": 1,
+      "people": 11
+    },
+    "usable": {
+      "conflicts": 13,
+      "people": 46
+    }
+  },
+  "entered": 122,
+  "exclusive_outcomes": {
+    "no_bipolar_source": 8,
+    "prior_or_simultaneous_vocal_onset": 35,
+    "session_clock_reset": 1,
+    "too_early_in_recall": 12,
+    "usable": 66
+  },
+  "ledger_sha256": "21b04eaeb95e60c864129402a96beebbb543cbd6f33266eaa39360e3bab9c477",
+  "people": 61,
+  "range_count": 329,
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "splits": {
+    "development": {
+      "conflicts": 2,
+      "first_voice": 5,
+      "people": 11,
+      "records": 16
+    },
+    "held": {
+      "conflicts": 11,
+      "first_voice": 21,
+      "people": 35,
+      "records": 50
+    }
+  },
+  "usable_people": 46
+}
