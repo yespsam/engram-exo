@@ -1,0 +1,18 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "block_outcomes": {
+    "list_sample_clock": 6,
+    "usable": 165
+  },
+  "channels": [
+    46,
+    196
+  ],
+  "ledger_sha256": "4f0eaee8db05178b6bd4a1ec90a39de6f82d6d8fcabfd3fa3d12b5fe36554695",
+  "plan_sha256": "4069a64c8ef2b20341907d34c3b8e6e173e1602c437836fbf6c3f4b7fa349600",
+  "range_bytes": 1260667768,
+  "range_count": 2729,
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "usable_people": 59,
+  "usable_queries": 660
+}
