@@ -35,3 +35,13 @@ source-demo: build/exo-robot
 .PHONY: optical-demo
 optical-demo:
 	$(PYTHON) -m source_memory.optical demo build/optical-demo
+
+.PHONY: active-packet-demo
+PACKET_DEMO = build/active-packet-demo
+active-packet-demo: | build
+	$(PYTHON) -m engram.packet_bank fixture $(PACKET_DEMO)/input
+	$(PYTHON) -m engram.packet_bank write $(PACKET_DEMO)/input/waveform.exo $(PACKET_DEMO)/input/packets.asend.jsonl $(PACKET_DEMO)/archive.nor
+	$(PYTHON) -m engram.packet_bank read $(PACKET_DEMO)/archive.nor $(PACKET_DEMO)/readback
+	cmp $(PACKET_DEMO)/input/waveform.exo $(PACKET_DEMO)/readback/waveform.exo
+	cmp $(PACKET_DEMO)/input/packets.asend.jsonl $(PACKET_DEMO)/readback/packets.asend.jsonl
+	cmp $(PACKET_DEMO)/input/archive.manifest.json $(PACKET_DEMO)/readback/archive.manifest.json
