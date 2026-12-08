@@ -1,0 +1,9 @@
+{
+  "donors": 57,
+  "early": 28,
+  "late": 28,
+  "plan_sha256": "4ca6807d80cdd5a67d84ad996323abbe70c8fe1bef7eed6d3e1a77b0f1ab15be",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "stable_reported": 11,
+  "test_people": 56
+}
