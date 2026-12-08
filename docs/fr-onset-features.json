@@ -1,0 +1,10 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "coverage": {
+    "list_sample_clock": 1,
+    "missing_bipolar_source": 8,
+    "usable": 118
+  },
+  "ledger_sha256": "a8117c2a8c22991dd4dba2b8d72fd0bf2acd3ea4831b6352125e9ff6363d1130",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6"
+}
