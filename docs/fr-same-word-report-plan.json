@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "3cf194551f0a1ee2089ac8172db342dd3c878f50d47952bfc0cefffe9fb206bb",
+  "repfr_revision": "25d6f8c3ca6fca57f411366cdcb573bad2a4478d",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "test_people": 24,
+  "training_pairs": 456,
+  "training_people": 57,
+  "visit_pairs": 48
+}

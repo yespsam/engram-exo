@@ -17,8 +17,7 @@ from tools.repfr_report_inventory import valid_reports
 from tools.repfr_word import EVENTS as REP_EVENTS, REV as REP_REV
 
 
-def inventory(repo,rep_repo,root):
-    sources=repeated_sources(repo)
+def eligible_maps(repo,root,sources,rep_ids):
     omit=exclude_prior(root,sources)
     onset=verified(root/"fr-onset/plan.json",DOCS/"fr-onset-plan.json","plan_sha256")
     wave=verified(root/"fr-wave-word/plan.json",DOCS/"fr-wave-word-plan.json","plan_sha256")
@@ -29,10 +28,7 @@ def inventory(repo,rep_repo,root):
         for q in rec["items"]:
             for s,k in zip(rec["sessions"],("source","query")):
                 omit[p][s].update(n for n,_ in q[k])
-    rep_ids={m[1] for path in blob_index(rep_repo,REP_REV) for m in [REP_EVENTS.fullmatch(path)] if m}
     tree=blob_index(repo,REV)
-    people,balanced=set(),set()
-    contrasts=paired_visits=0
     for p,sessions in sorted(sources.items()):
         if p in rep_ids:
             continue
@@ -61,15 +57,36 @@ def inventory(repo,rep_repo,root):
                     if counts[w]==1 and clean_window(b,k) and reports[w] in (0,1):
                         events[w]=(n,k,b["durations"][k],b["language"],reports[w])
             maps[s]=events
+        yield p,maps
+
+
+def candidates(a,b):
+    directions=[[],[]]
+    for word in sorted(a.keys() & b.keys()):
+        x,y=a[word],b[word]
+        if x[1:4]==y[1:4] and x[-1]!=y[-1]:
+            directions[x[-1]].append(word)
+    pairs=[(u,v) for u in directions[0] for v in directions[1]
+           if a[u][0]!=a[v][0] and b[u][0]!=b[v][0]]
+    return sum(map(len,directions)),pairs
+
+
+def sources_and_exclusions(repo,rep_repo):
+    rep_ids={m[1] for path in blob_index(rep_repo,REP_REV) for m in [REP_EVENTS.fullmatch(path)] if m}
+    return repeated_sources(repo),rep_ids
+
+
+def inventory(repo,rep_repo,root):
+    sources,rep_ids=sources_and_exclusions(repo,rep_repo)
+    people,balanced=set(),set()
+    contrasts=paired_visits=0
+    for p,maps in eligible_maps(repo,root,sources,rep_ids):
         for a,b in combinations(maps.values(),2):
-            direction=[[],[]]
-            for word in a.keys() & b.keys():
-                x,y=a[word],b[word]
-                if x[1:4]==y[1:4] and x[-1]!=y[-1]:
-                    direction[x[-1]].append((x[0],y[0]))
-                    people.add(p)
-                    contrasts+=1
-            if any(n!=q and m!=r for n,m in direction[0] for q,r in direction[1]):
+            count,pairs=candidates(a,b)
+            if count:
+                people.add(p)
+                contrasts+=count
+            if pairs:
                 balanced.add(p)
                 paired_visits+=1
     return dict(revision=REV,multisession_ids=len(sources),screened_ids=len(set(sources)-rep_ids),
