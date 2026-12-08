@@ -1,0 +1,34 @@
+{
+  "annex_revision": "b34853fa0a1043d67d4397c34e0df946034539d4",
+  "development_coverage": {
+    "L/inferiortemporal": 20,
+    "L/insula": 25,
+    "L/lateralorbitofrontal": 17,
+    "L/middletemporal": 35,
+    "L/rostralmiddlefrontal": 27,
+    "L/superiorfrontal": 15,
+    "L/superiortemporal": 22,
+    "L/supramarginal": 14,
+    "R/inferiorparietal": 15,
+    "R/inferiortemporal": 12,
+    "R/insula": 18,
+    "R/middletemporal": 35,
+    "R/postcentral": 12,
+    "R/precentral": 13,
+    "R/rostralmiddlefrontal": 21,
+    "R/superiorfrontal": 12,
+    "R/superiortemporal": 16,
+    "R/supramarginal": 18
+  },
+  "people": {
+    "check": 8,
+    "main": 42,
+    "train": 66
+  },
+  "plan_sha256": "23a45956c56cede562580f8e953123f5a93981c0678907d10a16c2551890c938",
+  "revision": "2af9e88db8d4517883dd71733b5be654aa80f088",
+  "source_plans": {
+    "catfr-category-ranking-check": "8f0c922f3ae03f32707b5395e39ec61aaaa330c83efa3324adc2071ad4962f51",
+    "catfr-visible-category": "056ebe507b8c64f3e7d68ac1d2810c71fcdcfb168f8dd11d2ecb939380cecbd8"
+  }
+}

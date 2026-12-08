@@ -13,9 +13,9 @@ from tools.fr_order import git
 from tools.fr_visible import prefix
 
 
-def regional_counts(contacts,channels):
+def regional_labels(contacts,channels):
     lookup={r["name"]:r for r in contacts}
-    counts=Counter()
+    labels={}
     for ch in channels:
         if (ch["reference"].lower()!="bipolar" or ch["type"] not in ("ECOG","SEEG")
                 or ch.get("status","").lower()=="bad"):
@@ -28,8 +28,12 @@ def regional_counts(contacts,channels):
         tags=[(r.get("hemisphere","").strip().upper(),r.get("ind.region","").strip().lower()) for r in ends[0]]
         h,region=tags[0]
         if tags[0]==tags[1] and h in ("L","R") and region not in ("","n/a","nan","none","unknown","-999"):
-            counts[(h,region)]+=1
-    return counts
+            labels[name]=(h,region)
+    return labels
+
+
+def regional_counts(contacts,channels):
+    return Counter(regional_labels(contacts,channels).values())
 
 
 def inventory(root):
