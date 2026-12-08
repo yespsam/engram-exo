@@ -1,0 +1,14 @@
+{
+  "annex_revision": "b34853fa0a1043d67d4397c34e0df946034539d4",
+  "coverage": {
+    "test": {
+      "usable": 42
+    },
+    "train": {
+      "usable": 66
+    }
+  },
+  "ledger_sha256": "b3d4559b03d088b9d574fde49990a168fdff504a3b4e79dc119eac54657f559a",
+  "plan_sha256": "056ebe507b8c64f3e7d68ac1d2810c71fcdcfb168f8dd11d2ecb939380cecbd8",
+  "revision": "2af9e88db8d4517883dd71733b5be654aa80f088"
+}
