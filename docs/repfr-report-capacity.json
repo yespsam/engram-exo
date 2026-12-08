@@ -1,0 +1,9 @@
+{
+  "candidate_lists": 189,
+  "max_lists_per_person": 14,
+  "people_upper_bound_for_4_train_2_test": 12,
+  "people_upper_bound_for_8_train_4_test": 3,
+  "people_with_candidates": 40,
+  "revision": "25d6f8c3ca6fca57f411366cdcb573bad2a4478d",
+  "untouched_lists": 625
+}
