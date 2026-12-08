@@ -3,6 +3,7 @@ import unittest
 import numpy as np
 
 from tools.fr_neural_wave import Unusable
+from tools.fr_same_word_control_inventory import directions
 from tools.fr_same_word_report import evaluate, pooled, usable_groups
 from tools.fr_same_word_report_inventory import candidates
 
@@ -23,6 +24,16 @@ class SameWordReport(unittest.TestCase):
         np.testing.assert_array_equal(y,np.ones_like(y))
         with self.assertRaises(Unusable):
             usable_groups(bank[:-1],{"held"},{"held","other"})
+
+    def test_stable_control_must_keep_its_report_and_use_separate_lists(self):
+        a={"TARGET":(1,2,1.,"en",0),"CONTROL":(2,4,1.,"en",1)}
+        b={"TARGET":(3,2,1.,"en",1),"CONTROL":(4,4,1.,"en",1)}
+        self.assertEqual(directions(a,b),(True,{0}))
+        self.assertEqual(directions(b,a),(True,{1}))
+        b["CONTROL"]=(3,4,1.,"en",1)
+        self.assertEqual(directions(a,b),(True,set()))
+        b["CONTROL"]=(4,4,1.,"en",0)
+        self.assertEqual(directions(a,b),(True,set()))
 
     def test_quartiles_use_only_channel_axis(self):
         x=np.arange(2*2*7*5).reshape(2,2,7,5)

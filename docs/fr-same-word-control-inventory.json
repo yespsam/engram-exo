@@ -1,0 +1,11 @@
+{
+  "early_only": 26,
+  "either_direction": 8,
+  "excluded_previous_test_people": 24,
+  "late_only": 22,
+  "max_balanced_one_question_per_person": 56,
+  "people_with_stable_control": 56,
+  "remaining_with_target": 67,
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "visit_pairs": 80
+}
