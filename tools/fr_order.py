@@ -187,8 +187,8 @@ def score(plan, recalls):
     stats = distribution(values)
     concordant, reversed_pairs = stats["both_follow"], stats["both_reverse"]
     decisive = concordant + reversed_pairs
-    p = binomtest(concordant, decisive, alternative="greater").pvalue if decisive else 1.0
-    return dict(all=stats, tied_time_dyads=ambiguous, one_sided_p=float(p),
+    p = float(binomtest(concordant, decisive, alternative="greater").pvalue) if decisive else 1.0
+    return dict(all=stats, tied_time_dyads=ambiguous, one_sided_p=p,
                 difference_from_half=stats["accuracy"] - 0.5 if values else None,
                 passes=len(values) >= 20 and stats["accuracy"] > 0.5 and p <= 0.05,
                 same_slots=distribution(same_slots), interior_only=distribution(interior))

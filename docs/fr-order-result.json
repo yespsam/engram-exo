@@ -1,0 +1,66 @@
+{
+  "cohorts": {
+    "primary": {
+      "all": {
+        "accuracy": 0.6632653061224489,
+        "both_follow": 22,
+        "both_reverse": 6,
+        "dyads": 49,
+        "one_follows": 21,
+        "people_follow": 65
+      },
+      "difference_from_half": 0.16326530612244894,
+      "interior_only": {
+        "accuracy": 0.6176470588235294,
+        "both_follow": 7,
+        "both_reverse": 3,
+        "dyads": 17,
+        "one_follows": 7,
+        "people_follow": 21
+      },
+      "one_sided_p": 0.0018595829606056213,
+      "passes": true,
+      "same_slots": {
+        "accuracy": 1.0,
+        "both_follow": 1,
+        "both_reverse": 0,
+        "dyads": 1,
+        "one_follows": 0,
+        "people_follow": 2
+      },
+      "tied_time_dyads": 0
+    },
+    "replication": {
+      "all": {
+        "accuracy": 0.7625,
+        "both_follow": 24,
+        "both_reverse": 3,
+        "dyads": 40,
+        "one_follows": 13,
+        "people_follow": 61
+      },
+      "difference_from_half": 0.26249999999999996,
+      "interior_only": {
+        "accuracy": 0.7666666666666667,
+        "both_follow": 9,
+        "both_reverse": 1,
+        "dyads": 15,
+        "one_follows": 5,
+        "people_follow": 23
+      },
+      "one_sided_p": 2.4616718292236328e-05,
+      "passes": true,
+      "same_slots": {
+        "accuracy": 1.0,
+        "both_follow": 1,
+        "both_reverse": 0,
+        "dyads": 1,
+        "one_follows": 0,
+        "people_follow": 2
+      },
+      "tied_time_dyads": 0
+    }
+  },
+  "plan_sha256": "c4466db2409ca06577c1d7fe28ad6318cb473f71f08460675a03f4c0efb48dee",
+  "replicated": true
+}

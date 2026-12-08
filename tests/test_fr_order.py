@@ -1,3 +1,4 @@
+import json
 import unittest
 
 from tools.fr_order import cohort, match, parse_list, score
@@ -49,6 +50,8 @@ class OppositeOrderTests(unittest.TestCase):
         q, index, _ = plan[0]["reverse"]
         answers[q, index] = {"I": 25, "E": 35}
         self.assertEqual(score(plan, answers)["all"]["both_follow"], 1)
+        repeated = score(plan * 20, answers)
+        self.assertIs(json.loads(json.dumps(repeated))["passes"], True)
         answers[q, index]["E"] = 25
         self.assertEqual(score(plan, answers)["tied_time_dyads"], 1)
         self.assertFalse(score([], {})["passes"])
