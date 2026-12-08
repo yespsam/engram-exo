@@ -17,7 +17,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def load_session(repo, cache, revision, receipt):
+def load_session(repo, cache, revision, receipt, with_ids=False):
     spec = receipt["spec"]
     stem = spec["path"].removesuffix("_acq-bipolar_ieeg.edf")
     def source(path):
@@ -63,7 +63,12 @@ def load_session(repo, cache, revision, receipt):
             start += n
             count -= n
         return np.concatenate(chunks)
-    return lists,rate,channels,bounds,read
+    session = (lists,rate,channels,bounds,read)
+    if with_ids:
+        ids = {r["name"]:(r["name"],r["type"],r["units"],r["reference"].lower())
+               for r in rows("_acq-bipolar_channels.tsv") if r["name"] in labels}
+        return session + ({ch:ids[names[ch]] for ch in channels},)
+    return session
 
 
 def reconstruct(session, q):
