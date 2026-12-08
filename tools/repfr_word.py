@@ -147,7 +147,10 @@ def similarities(features, align):
     second = second[align]
     merged = np.array([[unit(a+b) for a,b in zip(one,two)] for one,two in zip(first,second)])
     def matrix(t,ref):
-        return np.round(t@ref.T,12).tolist()
+        scores = np.sum(t[:,None,:]*ref[None,:,:],axis=-1)
+        if not np.isfinite(scores).all() or (np.abs(scores)>1+1e-10).any():
+            raise ValueError("Invalid cosine score")
+        return scores.round(12).tolist()
     return dict(combined=matrix(query[:,1],merged[:,1]),pre=matrix(query[:,0],merged[:,0]),
                 post_to_pre=matrix(query[:,0],merged[:,1]),first=matrix(query[:,1],first[:,1]),
                 second=matrix(query[:,1],second[:,1]))
