@@ -1,0 +1,28 @@
+{
+  "cohorts": {
+    "primary": {
+      "candidate_combinations": 1175,
+      "locked_dyads": 49,
+      "locked_people": 98,
+      "people_with_eligible_lists": 140
+    },
+    "replication": {
+      "candidate_combinations": 997,
+      "locked_dyads": 40,
+      "locked_people": 80,
+      "people_with_eligible_lists": 127
+    }
+  },
+  "plan_sha256": "c4466db2409ca06577c1d7fe28ad6318cb473f71f08460675a03f4c0efb48dee",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "sources": {
+    "eligible_lists": 5055,
+    "excluded_lists": {
+      "pool": 97,
+      "positions": 10,
+      "recall_window": 6
+    },
+    "source_sha256": "054ec4162c367d93c2c7c20349de3a33d027a235a2cc10f663966aaee6b6935f",
+    "tables": 273
+  }
+}
