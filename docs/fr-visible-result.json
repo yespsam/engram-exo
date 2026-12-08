@@ -1,0 +1,72 @@
+{
+  "balanced": {
+    "chronological_order": {
+      "accuracy": 0.5,
+      "correct_equivalent": 226.0
+    },
+    "displaced": {
+      "accuracy": 0.5066371681415929,
+      "correct_equivalent": 229.0
+    },
+    "forced_assignment": {
+      "accuracy": 0.4911504424778761,
+      "correct_equivalent": 222.0
+    },
+    "people": 113,
+    "queries": 452,
+    "visible": {
+      "accuracy": 0.5508849557522124,
+      "correct_equivalent": 249.0
+    },
+    "vs_displaced": {
+      "difference": 0.04424778761061947,
+      "losses": 39,
+      "p": 0.2577128659419503,
+      "ties": 28,
+      "wins": 46
+    },
+    "vs_half": {
+      "difference": 0.05088495575221239,
+      "losses": 24,
+      "p": 0.0231767371664556,
+      "ties": 48,
+      "wins": 41
+    }
+  },
+  "original": {
+    "chronological_order": {
+      "accuracy": 0.0,
+      "correct_equivalent": 0.0
+    },
+    "displaced": {
+      "accuracy": 0.35714285714285715,
+      "correct_equivalent": 40.0
+    },
+    "forced_assignment": {
+      "accuracy": 0.48214285714285715,
+      "correct_equivalent": 54.0
+    },
+    "people": 56,
+    "queries": 112,
+    "visible": {
+      "accuracy": 0.45535714285714285,
+      "correct_equivalent": 51.0
+    },
+    "vs_displaced": {
+      "difference": 0.09821428571428571,
+      "losses": 14,
+      "p": 0.12149247701745483,
+      "ties": 20,
+      "wins": 22
+    },
+    "vs_half": {
+      "difference": -0.044642857142857144,
+      "losses": 12,
+      "p": 0.9164657592773438,
+      "ties": 37,
+      "wins": 7
+    }
+  },
+  "overlapping_people": 45,
+  "supported": false
+}

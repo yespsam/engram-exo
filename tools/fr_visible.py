@@ -285,9 +285,49 @@ def evaluate(records):
                 overlapping_people=len({r["person"] for r in panels["original"]} & {r["person"] for r in panels["balanced"]}))
 
 
+def repeat_inventory(repo):
+    """Count potential independent repeats from the study log, without reading waveforms."""
+    tree = blob_index(repo, REV)
+    sources = repeated_sources(repo)
+    within_people = three_visit_people = triple_count = 0
+    for person, sessions in sources.items():
+        seen_lists = set()
+        words_by_visit = {}
+        within_session = False
+        for session, blob in sorted(sessions.items()):
+            stem = prefix(person, session) + "_acq-bipolar"
+            if not all(stem + suffix in tree for suffix in ("_ieeg.edf", "_ieeg.json", "_channels.tsv")):
+                continue
+            lists, reset = study_lists(repo, person, session, blob)
+            if reset:
+                continue
+            counts = Counter()
+            for _, block in sorted(lists.items()):
+                sequence = tuple(block["words"])
+                if sequence in seen_lists:
+                    continue
+                seen_lists.add(sequence)
+                counts.update((block["language"], w) for w in sequence)
+            repeated = Counter(lang for (lang, _), n in counts.items() if n >= 2)
+            within_session |= any(n >= 2 for n in repeated.values())
+            if counts:
+                words_by_visit[session] = set(counts)
+        within_people += int(within_session)
+        triples = 0
+        for a, b, c in combinations(words_by_visit.values(), 3):
+            shared = Counter(lang for lang, _ in a & b & c)
+            triples += int(any(n >= 2 for n in shared.values()))
+        three_visit_people += int(triples > 0)
+        triple_count += triples
+    return dict(revision=REV, people_searched=len(sources), people_with_two_repeat_words_in_a_session=within_people,
+                people_with_two_words_in_three_sessions=three_visit_people, session_triples=triple_count)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest="action",required=True)
+    inventory=sub.add_parser("inventory")
+    inventory.add_argument("repo",type=Path)
     build=sub.add_parser("prepare")
     for arg in ("repo","old_plan","cache","ledger"):
         build.add_argument(arg,type=Path)
@@ -296,7 +336,9 @@ def main():
     score.add_argument("ledger",type=Path)
     score.add_argument("lock",type=Path)
     args=parser.parse_args()
-    if args.action=="prepare":
+    if args.action=="inventory":
+        result=repeat_inventory(args.repo)
+    elif args.action=="prepare":
         records=prepare(args.repo,args.old_plan,args.cache,args.workers)
         result=seal(records)
         args.ledger.write_bytes(json_bytes(records))
