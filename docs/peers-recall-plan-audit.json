@@ -1,0 +1,20 @@
+{
+  "checked_against_native_events": {
+    "matched_position_and_latency": {
+      "people": 23,
+      "test_responses": 46,
+      "training_responses": 184
+    },
+    "reciprocal": {
+      "people": 91,
+      "test_responses": 182,
+      "training_responses": 728
+    },
+    "same_order": {
+      "people": 81,
+      "test_responses": 162,
+      "training_responses": 648
+    }
+  },
+  "selected_sha256": "768fa06fe2bb6cb6806cae53dcb27918b6b1b63044d4095763d37c53bddfc459"
+}

@@ -1,0 +1,20 @@
+{
+  "annex_revision": "8ff10e917f1b950e1f023eae852cb8c93ad78181",
+  "checks": {
+    "bdf": {
+      "downloaded_bytes": 877056,
+      "format": "bdf",
+      "sampling_hz": 2048.0,
+      "varying_nonclipped_channels": 128,
+      "window_samples": 1024
+    },
+    "edf": {
+      "downloaded_bytes": 162650,
+      "format": "edf",
+      "sampling_hz": 500.0,
+      "varying_nonclipped_channels": 124,
+      "window_samples": 250
+    }
+  },
+  "receipts_sha256": "51712e15fccdc3d94894d0c01a2ea036a00ccefecac9b76e05d92584d01f08dd"
+}

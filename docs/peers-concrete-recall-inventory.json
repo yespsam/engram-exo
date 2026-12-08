@@ -1,0 +1,45 @@
+{
+  "dataset_revision": "798377a4d33134c86a239f7424531c2e8570cf61",
+  "groups": {
+    "matched_position_and_latency": {
+      "candidate_pairs_before_training_requirement": 27,
+      "different_test_words": 46,
+      "people": 23,
+      "people_before_training_requirement": 23,
+      "test_responses": 46
+    },
+    "reciprocal": {
+      "candidate_pairs_before_training_requirement": 1639,
+      "different_test_words": 162,
+      "people": 91,
+      "people_before_training_requirement": 91,
+      "test_responses": 182
+    },
+    "same_order": {
+      "candidate_pairs_before_training_requirement": 635,
+      "different_test_words": 141,
+      "people": 81,
+      "people_before_training_requirement": 81,
+      "test_responses": 162
+    }
+  },
+  "people_with_multiple_standard_sessions": 122,
+  "raw_files": {
+    "bdf": 999,
+    "edf": 1442
+  },
+  "screened_people": 127,
+  "selected_sha256": "768fa06fe2bb6cb6806cae53dcb27918b6b1b63044d4095763d37c53bddfc459",
+  "standard_people": 127,
+  "standard_pool_raw_files": {
+    "bdf": 962,
+    "edf": 1384
+  },
+  "valid_first_responses": 26358,
+  "visit_status": {
+    "nonstandard_word_pool": 94,
+    "standard": 2346,
+    "unverified_event_identity": 1
+  },
+  "word_pool_sha256": "4d0a0f7570d21ea7faabca40aff18900c831abcd3d91570d71efcd0b8ddd785b"
+}
