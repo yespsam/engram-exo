@@ -1,0 +1,20 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "donor_coverage": {
+    "usable": 57
+  },
+  "ledger_sha256": "f2e252f14554cb79c0a86cbea3cd159d4ee8319826405a26366c4cce66d94a7f",
+  "pair_coverage": {
+    "usable": 48
+  },
+  "plan_sha256": "3cf194551f0a1ee2089ac8172db342dd3c878f50d47952bfc0cefffe9fb206bb",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6",
+  "training_pairs_range": [
+    192,
+    324
+  ],
+  "training_people_range": [
+    48,
+    57
+  ]
+}
