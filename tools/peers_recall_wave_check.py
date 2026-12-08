@@ -23,7 +23,7 @@ def decode(buf,width):
     return (unsigned^0x800000)-0x800000
 
 
-def read_window(source,ext,fs,sample,channels,offsets=(-.75,-.25)):
+def read_window(source,ext,fs,sample,channels,offsets=(-.75,-.25),*,signals=False):
     first = source.read(0,256)
     require((ext=="edf" and first[:8].strip()==b"0") or
             (ext=="bdf" and first[:8]==b"\xffBIOSEMI"),"Recording signature differs")
@@ -39,6 +39,10 @@ def read_window(source,ext,fs,sample,channels,offsets=(-.75,-.25)):
     sizes = [int(k) for k in field(216,8)]
     floors = list(map(int,field(120,8)))
     ceilings = list(map(int,field(128,8)))
+    if signals:
+        units = field(96,8)
+        physical_min,physical_max = field(104,8),field(112,8)
+        traces = {}
     stride = sum(sizes)*width
     require(source.spec["size"]==header+records*stride,"Size differs from native header")
     window = tuple(sample+round(t*fs) for t in offsets)
@@ -55,8 +59,17 @@ def read_window(source,ext,fs,sample,channels,offsets=(-.75,-.25)):
             require(len(signal)==window[1]-window[0],"Short pre-speech signal")
             if signal.max()>signal.min() and np.mean((signal<=floors[i])|(signal>=ceilings[i]))<=.01:
                 good.append(label)
+                if signals:
+                    unit = units[i].replace("µ","u").replace("μ","u").lower()
+                    multiplier = {"uv":1.,"mv":1000.,"v":1e6}.get(unit)
+                    require(multiplier is not None,"Unknown EEG unit")
+                    lo,hi = float(physical_min[i]),float(physical_max[i])
+                    require(hi!=lo and ceilings[i]>floors[i],"Invalid signal calibration")
+                    traces[label] = multiplier*(lo+(signal.astype(float)-floors[i])*(hi-lo)/(ceilings[i]-floors[i]))
         offset+=size*width
     require(len(good)>0,"No varying EEG channel")
+    if signals:
+        return traces
     return set(good),dict(format=ext,sampling_hz=fs,window_samples=window[1]-window[0],
                 varying_nonclipped_channels=len(good),downloaded_bytes=sum(
                     int(b)-int(a)+1 for a,b in (k.split("-") for k in source.parts)))
