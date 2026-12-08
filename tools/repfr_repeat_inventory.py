@@ -36,15 +36,13 @@ def two_pairs(lists, omit_words):
     return False
 
 
-def inventory(repo,plan):
+def untouched_visits(repo,plan):
     tree = blob_index(repo,REV)
     paths = defaultdict(dict)
     for path in tree:
         m = EVENTS.fullmatch(path)
         if m:
             paths[m[1]][int(m[2])] = path
-    eligible = set()
-    sessions = total = 0
     for p,ps in paths.items():
         visits = {}
         for s,path in ps.items():
@@ -64,10 +62,17 @@ def inventory(repo,plan):
                 if seq not in seen:
                     new[n] = block
                 seen.add(seq)
-            total += len(new)
-            if two_pairs(new,omit_words):
-                sessions+=1
-                eligible.add(p)
+            yield p,s,new,omit_words
+
+
+def inventory(repo,plan):
+    eligible = set()
+    sessions = total = 0
+    for p,_,new,omit_words in untouched_visits(repo,plan):
+        total += len(new)
+        if two_pairs(new,omit_words):
+            sessions+=1
+            eligible.add(p)
     return dict(revision=REV,untouched_lists=total,people_with_two_pairs=len(eligible),
                 sessions_with_two_pairs=sessions)
 

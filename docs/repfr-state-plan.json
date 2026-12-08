@@ -1,0 +1,8 @@
+{
+  "people": 24,
+  "plan_sha256": "5a6562659fcd2ceb0216205905130b80bd7fcc89ddf0fddd2e582d8ed8390080",
+  "revision": "25d6f8c3ca6fca57f411366cdcb573bad2a4478d",
+  "sessions": 50,
+  "test_pairs": 226,
+  "train_pairs": 209
+}
