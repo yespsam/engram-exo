@@ -1,0 +1,15 @@
+{
+  "encoding_epochs": 92,
+  "formats": {
+    "bdf": 22,
+    "edf": 24
+  },
+  "lists_with_common_channels": 46,
+  "maximum_common_channels": 128,
+  "minimum_common_channels": 118,
+  "people": 23,
+  "plan_sha256": "768fa06fe2bb6cb6806cae53dcb27918b6b1b63044d4095763d37c53bddfc459",
+  "pre_speech_epochs": 46,
+  "receipt_sha256": "562aae6fd724a049fc86406c5dbdc0a5fd780bf79cd0d4a10e37db0f9b59cf1a",
+  "test_lists": 46
+}

@@ -23,7 +23,7 @@ def decode(buf,width):
     return (unsigned^0x800000)-0x800000
 
 
-def read_window(source,ext,fs,sample,channels):
+def read_window(source,ext,fs,sample,channels,offsets=(-.75,-.25)):
     first = source.read(0,256)
     require((ext=="edf" and first[:8].strip()==b"0") or
             (ext=="bdf" and first[:8]==b"\xffBIOSEMI"),"Recording signature differs")
@@ -41,7 +41,7 @@ def read_window(source,ext,fs,sample,channels):
     ceilings = list(map(int,field(128,8)))
     stride = sum(sizes)*width
     require(source.spec["size"]==header+records*stride,"Size differs from native header")
-    window = (sample-round(.75*fs),sample-round(.25*fs))
+    window = tuple(sample+round(t*fs) for t in offsets)
     count = round(fs*seconds)
     start,stop = window[0]//count,(window[1]-1)//count+1
     require(0<=start<stop<=records,"Epoch outside recording")
@@ -57,7 +57,7 @@ def read_window(source,ext,fs,sample,channels):
                 good.append(label)
         offset+=size*width
     require(len(good)>0,"No varying EEG channel")
-    return dict(format=ext,sampling_hz=fs,window_samples=window[1]-window[0],
+    return set(good),dict(format=ext,sampling_hz=fs,window_samples=window[1]-window[0],
                 varying_nonclipped_channels=len(good),downloaded_bytes=sum(
                     int(b)-int(a)+1 for a,b in (k.split("-") for k in source.parts)))
 
@@ -85,7 +85,7 @@ def check(repo,cache,plan,summary):
                     and abs(float(r["sampling_frequency"])-q["fs"])<.001}
         spec = raw_spec(repo,tree,versions,path,dataset="ds004395")
         source = RangeReader(spec,cache)
-        results[ext] = read_window(source,ext,q["fs"],q["sample"],channels)
+        _,results[ext] = read_window(source,ext,q["fs"],q["sample"],channels)
         receipts[ext] = dict(spec=spec,parts=source.parts)
     return receipts,dict(annex_revision=ANNEX,receipts_sha256=digest(json_bytes(receipts)),checks=results)
 

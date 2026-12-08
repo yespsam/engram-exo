@@ -19,3 +19,45 @@
 - 两张较晚的测试列表必须来自同一人不同场次，**都含甲和乙**。第一张首答甲，第二张首答乙。先计所有这样的参与者，再计两词相对呈现顺序相同的人，最后要求甲和乙各自的呈现位置在两张表中均落在同一个六词区间，并且两次开口延迟相差至多 1 秒。
 - 每个词对从较早训练列表中删除一切曾显示甲或乙的列表，至少保留 8 个不同的首答训练词。每人每层只选一对，按人员、场次和列表编号的固定哈希值排序；统计测试回答数和跨人的不同目标词数。后续可以用测试时两词各自呈现时的脑电作参照，在开口前作二选一。必须另与只看列表位置、词和开口延迟的对照比较。
 - 原动物／工具方案在两词/类训练档位没有可供波形抽查的题。因此另做单纯的读取验证，从具体词最宽层选中的首个列表按路径排序，每种文件格式检查首份，核验开口前 −750 至 −250 毫秒的原始波形。这个抽查不估算准确率。
+
+
+## 清点结果
+
+扫描 127 人、2,441 场同时带 EEG 文件与事件表的 ltpFR2 记录。94 场的词池与本轮标准不符。另有一场的部分事件缺少场次编号，程序排除整场。剩下 2,346 场，122 人有多场标准记录。PEERS 词池和原分类词典有 16 个动物词、6 个工具词重合。动物和工具都出现在列表、且第一声合格口述属于其中一类的记录有 271 次。即使允许跨晚期场次且只要求两次首答类别相反，有测试对的 21 人中也只有 5 人能在排除含测试词的列表后留下每类一个早期训练词，每类两个时为 0 人。主方案没有合格测试对。[动物／工具清点](peers-personal-recall-inventory.json)
+
+解除动物／工具限制后，26,358 个列表有可核对的首答。以下各行均要求早期训练保留 8 个不同的首答词，训练列表从未呈现该人本题的两个测试词。各行人员有重叠，每行每人只选一对。
+
+| 两张较晚的测试列表所满足的条件 | 有题的人数 | 选中的首答次数 | 测试回答中不同的词 |
+| --- | ---: | ---: | ---: |
+| 两张表都有甲和乙，一次先说甲、另一次先说乙 | 91 | 182 | 162 |
+| 再要求甲和乙的相对呈现顺序相同 | 81 | 162 | 141 |
+| 再要求两词各自的呈现位置落在相同六词区间，且开口延迟相差至多一秒 | **23** | **46** | **46** |
+
+最严格一层有 27 个候选列表对，按事先固定的顺序选了 23 对。独立程序从对应的原始事件表逐题复核两次学习时的词、位置、首个口述、采样点及训练数据。23 人共 184 次早期口述训练记录也通过了词汇隔离检查。两个候选词都在两张测试表中出现过，因此只知道该词出现在表中，还不足以决定哪一个先说出来。确切序位、词本身和发声准备仍可能提供线索。[具体词清点](peers-concrete-recall-inventory.json) · [原始事件复核](peers-recall-plan-audit.json)
+
+## 可用于下一轮的脑电
+
+先抽查 EDF 与 BDF 两种原始文件，再逐一读取严格组的 46 张测试列表，包括 24 份 EDF、22 份 BDF。每题提取两个候选词各自呈现后 150–650 毫秒及第一声口述前 750–250 毫秒，共 **92 个看词片段和 46 个开口前片段**。全部 46 题的三个片段都有同一批可用 EEG 通道，每题 118–128 条。读取时检查固定对象版本、字节范围、原始文件头和事件采样点，剔除波形恒定或削顶样点超过 1% 的通道。以上是片段可用性的检查。[文件格式抽查](peers-recall-wave-check.json) · [全体测试片段核验](peers-recall-epoch-check.json)
+
+测试输入已按题目哈希排序，每道题给出两个按字母排序的候选词、各自的学习片段和开口前片段。正确回答另存为独立答案表。已公布输入与答案的摘要以便复现，人员级数据保留在本地。本轮没有训练解码器，也没有记忆识别准确率。下一轮可在固定题目上比较只使用行为线索与加入开口前脑电的预测，先封存逐题分数再评分。该设计检验实验中可核验的 **两个已知词之间的选择**。[输入和答案的固定摘要](peers-recall-questions.json)
+
+## 复现
+
+从项目根目录运行，沿用前期 catFR1 的固定 Git 元数据库作分类词典。PEERS 只需克隆元数据，核验工具按字节范围读取所选波形。完整训练及测试题单由命令在本地重建。
+
+```sh
+d=work/peers-personal-recall
+mkdir -p "$d"
+git clone --bare --single-branch --depth=1 --branch 2.0.0 https://github.com/OpenNeuroDatasets/ds004395.git "$d/metadata"
+git -C "$d/metadata" fetch --depth=1 origin 8ff10e917f1b950e1f023eae852cb8c93ad78181
+curl -fsSL https://s3.amazonaws.com/openneuro.org/ds004395/stimuli/wordpools/wasnorm_wordpool_576.txt -o "$d/words.txt"
+python -m tools.peers_personal_recall "$d/metadata" work/catfr-first-category/ds004809 "$d/words.txt" "$d/category-plan.json" > "$d/category-summary.json"
+cmp "$d/category-summary.json" docs/peers-personal-recall-inventory.json
+python -m tools.peers_concrete_recall "$d/metadata" "$d/words.txt" "$d/word-plan.json" > "$d/word-inventory.json"
+cmp "$d/word-inventory.json" docs/peers-concrete-recall-inventory.json
+python -m tools.peers_recall_plan_audit "$d/metadata" "$d/word-plan.json" "$d/word-inventory.json"
+python -m tools.peers_recall_wave_check "$d/metadata" "$d/cache" "$d/word-plan.json" "$d/word-inventory.json" "$d/receipts.json"
+python -m tools.peers_recall_epoch_check "$d/metadata" "$d/cache" "$d/word-plan.json" "$d/strict-receipts.json" > "$d/epoch-summary.json"
+cmp "$d/epoch-summary.json" docs/peers-recall-epoch-check.json
+python -m tools.peers_recall_questions "$d/word-plan.json" "$d/strict-receipts.json" "$d/inputs.json" "$d/key.json"
+```
