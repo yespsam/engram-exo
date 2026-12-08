@@ -1,0 +1,69 @@
+{
+  "combined_minus": {
+    "first": {
+      "difference": -0.025423728813559313,
+      "losses": 22,
+      "p": 0.7852047460783069,
+      "ties": 19,
+      "wins": 18
+    },
+    "half": {
+      "difference": 0.017655367231638422,
+      "losses": 19,
+      "p": 0.1509978065948303,
+      "ties": 13,
+      "wins": 27
+    },
+    "pre": {
+      "difference": 0.009887005649717518,
+      "losses": 23,
+      "p": 0.3359055168826828,
+      "ties": 9,
+      "wins": 27
+    },
+    "second": {
+      "difference": 0.019774011299435033,
+      "losses": 23,
+      "p": 0.3359055168826828,
+      "ties": 9,
+      "wins": 27
+    },
+    "wrong_word": {
+      "difference": -0.01977401129943502,
+      "losses": 27,
+      "p": 0.8041985447262547,
+      "ties": 10,
+      "wins": 22
+    }
+  },
+  "improved_over_first": false,
+  "methods": {
+    "combined": {
+      "correct_equivalent": 343.0,
+      "person_accuracy": 0.5176553672316384
+    },
+    "first": {
+      "correct_equivalent": 358.0,
+      "person_accuracy": 0.5430790960451977
+    },
+    "pre": {
+      "correct_equivalent": 330.0,
+      "person_accuracy": 0.507768361581921
+    },
+    "second": {
+      "correct_equivalent": 333.0,
+      "person_accuracy": 0.49788135593220345
+    },
+    "wrong_word": {
+      "correct_equivalent": 348.0,
+      "person_accuracy": 0.5374293785310734
+    }
+  },
+  "paired_bootstrap95": [
+    -0.05932203,
+    0.00706215
+  ],
+  "people": 59,
+  "queries": 660,
+  "supports_two_word_specific_observations": false
+}

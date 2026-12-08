@@ -1,3 +1,4 @@
+import json
 import unittest
 
 import numpy as np
@@ -52,5 +53,5 @@ class ThirdVisitTests(unittest.TestCase):
         r = evaluate({"a":blocks(3),"b":blocks(1)},{"a":data(3,yes),"b":data(1,no)})
         self.assertEqual(r["methods"]["combined"]["person_accuracy"],.5)
         self.assertEqual(r["methods"]["combined"]["correct_equivalent"],12)
-        self.assertEqual(r["queries"],16)
+        self.assertEqual(json.loads(json.dumps(r))["queries"],16)
         self.assertFalse(r["improved_over_first"])

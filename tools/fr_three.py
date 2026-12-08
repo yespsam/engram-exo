@@ -225,7 +225,7 @@ def evaluate(plan, ledger):
                 scores[method].append(float(np.mean(per[method])))
     means = {m:np.asarray(scores[m]) for m in METHODS}
     diff = means["combined"]-means["first"]
-    contrasts = {key:comparison(list(means["combined"]-baseline)) for key,baseline in
+    contrasts = {key:comparison((means["combined"]-baseline).tolist()) for key,baseline in
                  [("first",means["first"]),("second",means["second"]),("wrong_word",means["wrong_word"]),
                   ("pre",means["pre"]),("half",.5)]}
     interval = None
