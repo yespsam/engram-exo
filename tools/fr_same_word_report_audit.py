@@ -103,17 +103,25 @@ def hits(value):
     return np.where(abs(value)<=1e-10,.5,value>0)
 
 
-def audit(repo,rep,cache,plan,ledger,result):
+def audit(repo,rep,cache,plan,ledger,result,stable_prior=None):
     first=visits(repo,REV,"FR1")
     other=visits(rep,REP_REV,"RepFR1")
     people={q["person"] for q in plan["targets"]}
     require(not (people & plan["donors"].keys()) and not ((people|plan["donors"].keys()) & other.keys())
             and all(len(first[p])==1 for p in plan["donors"]) and all(len(first[p])>=2 for p in people),"Cohort mismatch")
+    stable=stable_prior is not None
+    if stable:
+        require(not people & {q["person"] for q in stable_prior["targets"]} and plan["donors"]==stable_prior["donors"]
+                and len(people)==len(plan["targets"])==56 and sum(q["late"] for q in plan["targets"])==28,
+                "Stable-control cohort or external training set differs")
     bank=donors_from_bytes(repo,cache,plan["donors"],ledger["donors"])
     rates=defaultdict(list)
     totals=Counter()
     seen=set()
     scales=dict(post=1,pre=1,word_post=2,word_pre=2,onset=8)
+    if stable:
+        scales=dict(post=1,pre=1,raw_post=1,raw_pre=1,onset=8)
+    directions=defaultdict(Counter)
     error=0.
     comparisons=0
     for group in ledger["targets"]:
@@ -135,8 +143,15 @@ def audit(repo,rep,cache,plan,ledger,result):
             require([o[:-1] for o in obs[0]]==[o[:-1] for o in obs[1]],"Test word, position, duration or word pool differs")
             require([o[0] for o in obs[0]]==q["words"],"Different target words")
             labels=np.array([[o[-1] for o in v] for v in obs])
-            require(sorted(labels[0])==[0,1] and np.array_equal(1-labels[0],labels[1])
-                    and q["answers"]==labels[1].tolist(),"Incorrect oral-report assignment")
+            if stable:
+                different=np.flatnonzero(labels[0]!=labels[1])
+                require(set(labels.flat)<={0,1} and len(different)==1 and different[0]==q["target"],
+                        "Target/control labels disagree")
+                j=int(different[0])
+                require(q["late"]==labels[1,j] and q["stable"]==labels[0,1-j],"Target direction or stable type differs")
+            else:
+                require(sorted(labels[0])==[0,1] and np.array_equal(1-labels[0],labels[1])
+                        and q["answers"]==labels[1].tolist(),"Incorrect oral-report assignment")
             shared=sorted(sides[0][2].keys() & sides[1][2].keys())
             if len(shared)<4:
                 require(row["status"]=="insufficient_common_electrodes","Wrong exclusion")
@@ -164,9 +179,21 @@ def audit(repo,rep,cache,plan,ledger,result):
             require(error<1e-8,"Raw EDF replay differs")
             comparisons+=scores.size
             for col,k in enumerate(("post","pre")):
-                margins=(scores[1,:,col]-scores[0,:,col])*(labels[1]*2-1)
-                acc[k]+=float(hits(margins.sum()))
-                acc["word_"+k]+=float(hits(margins).sum())
+                if stable:
+                    reported=int(labels[1,j])
+                    other=1-reported
+                    target=scores[reported,j,col]-scores[other,j,col]
+                    offset=scores[reported,1-j,col]-scores[other,1-j,col]
+                    success=float(hits(target-offset))
+                    acc[k]+=success
+                    acc["raw_"+k]+=float(hits(target))
+                    if k=="post":
+                        d=directions["late" if reported else "early"]
+                        d.update(people=1,correct=success)
+                else:
+                    margins=(scores[1,:,col]-scores[0,:,col])*(labels[1]*2-1)
+                    acc[k]+=float(hits(margins.sum()))
+                    acc["word_"+k]+=float(hits(margins).sum())
             acc["onset"]+=float(hits(-scores[:,:,2]).sum()+hits(scores[:,:,3]).sum())
             count+=1
         if count:
@@ -180,6 +207,9 @@ def audit(repo,rep,cache,plan,ledger,result):
         rng=np.random.default_rng(7803)
         interval=np.percentile(np.mean(rng.choice(v,size=(20000,len(v)),replace=True),axis=1),[2.5,97.5])
         require(np.allclose(interval,m["interval"],atol=1e-12,rtol=0),"Participant interval differs")
+    if stable:
+        require(directions==result["directions"] and result["majority_direction"]==
+                max(d["people"] for d in directions.values())/result["people"],"Direction breakdown differs")
     passed=len(rates["post"])>=20
     for k,control in (("chance",.5),("pre",rates["pre"])):
         delta=np.array(rates["post"])-control
@@ -196,6 +226,12 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     for name in ("fr_repo","rep_repo","cache","plan","ledger","result"):
         parser.add_argument(name,type=Path)
+    parser.add_argument("--stable-after",type=Path,help="Previous, nonoverlapping target plan for the stable-control test")
     a=parser.parse_args()
     args=[json.loads(path.read_bytes()) for path in (a.plan,a.ledger,a.result)]
-    print(json.dumps(audit(a.fr_repo,a.rep_repo,a.cache,*args),sort_keys=True,indent=2))
+    prior=None
+    if a.stable_after is not None:
+        from tools.fr_onset import verified
+        from tools.fr_order_neural import DOCS
+        prior=verified(a.stable_after,DOCS/"fr-same-word-report-plan.json","plan_sha256")
+    print(json.dumps(audit(a.fr_repo,a.rep_repo,a.cache,*args,stable_prior=prior),sort_keys=True,indent=2))

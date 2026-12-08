@@ -1,0 +1,14 @@
+{
+  "credit": {
+    "onset": 247.0,
+    "post": 28.0,
+    "pre": 28.0,
+    "raw_post": 25.0,
+    "raw_pre": 27.0
+  },
+  "decision_scores_checked": 896,
+  "donors": 57,
+  "max_absolute_error": 8.881784197001252e-16,
+  "people": 56,
+  "visit_pairs": 56
+}
