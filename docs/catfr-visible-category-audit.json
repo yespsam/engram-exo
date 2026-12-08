@@ -1,0 +1,11 @@
+{
+  "max_feature_difference": 0.0,
+  "max_score_difference": 2.0511370379949767e-14,
+  "paired_correct": 29.0,
+  "post_correct": 44.0,
+  "pre_correct": 44.0,
+  "test_people": 42,
+  "test_scores": 336,
+  "training_people": 66,
+  "word_presentations": 216
+}

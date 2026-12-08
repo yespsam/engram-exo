@@ -2,6 +2,7 @@ import unittest
 
 import numpy as np
 
+from tools.catfr_category_calibration_inventory import eligible_directions
 from tools.catfr_first_category import ANIMAL, TOOL
 from tools.catfr_visible_category import balanced, evaluate, visit_options, word_split
 
@@ -55,3 +56,20 @@ class VisibleCategory(unittest.TestCase):
         self.assertEqual(out["methods"]["paired_post"]["mean"],1)
         self.assertEqual(out["methods"]["onset"]["credit"],4)
         self.assertFalse(out["gate"])
+
+    def test_calibration_requires_earlier_disjoint_lists(self):
+        def visit(words):
+            blocks={}
+            for i,(w,c) in enumerate(words):
+                t=10*i
+                blocks[i]=dict(words=["PEAR",w],categories=["FRUIT",c],times=[t,t+2],
+                               durations=[1.,1.],samples=[500*t,500*(t+2)])
+            return blocks
+        ref=[("CROW","BIRDS"),("FORK","KITCHENTOOLS")]
+        held=[("DUCK","BIRDS"),("DRILL","TOOLS")]
+        split={w:side for side,ws in (("train",ref),("test",held)) for w,_ in ws}
+        self.assertEqual(eligible_directions(visit(ref+held),"p",0,split,500),set())
+        held[1]=("RAKE","TOOLS")
+        split["RAKE"]="test"
+        self.assertEqual(eligible_directions(visit(ref+held),"p",0,split,500),{1})
+        self.assertEqual(eligible_directions(visit(held+ref),"p",0,split,500),set())

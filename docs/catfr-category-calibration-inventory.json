@@ -1,0 +1,12 @@
+{
+  "either_order": 0,
+  "eligible_people": 0,
+  "eligible_visits": 0,
+  "independent_people_with_sources": 89,
+  "independent_with_reference_pair": 14,
+  "independent_with_test_pair": 14,
+  "max_timing_balanced_people": 0,
+  "revision": "2af9e88db8d4517883dd71733b5be654aa80f088",
+  "tool_earlier_only": 0,
+  "tool_later_only": 0
+}
