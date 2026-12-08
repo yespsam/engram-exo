@@ -1,0 +1,43 @@
+{
+  "including_lower_numbered_visits_by_minimum_earlier_words_per_class": {
+    "0": {
+      "before_layout_and_delay_match": 13,
+      "matched": 0
+    },
+    "1": {
+      "before_layout_and_delay_match": 3,
+      "matched": 0
+    },
+    "2": {
+      "before_layout_and_delay_match": 0,
+      "matched": 0
+    },
+    "4": {
+      "before_layout_and_delay_match": 0,
+      "matched": 0
+    }
+  },
+  "people_with_qualifying_lists": 113,
+  "qualifying_lists": 183,
+  "revision": "2af9e88db8d4517883dd71733b5be654aa80f088",
+  "same_visit_by_minimum_earlier_words_per_class": {
+    "0": {
+      "before_layout_and_delay_match": 13,
+      "matched": 0
+    },
+    "1": {
+      "before_layout_and_delay_match": 0,
+      "matched": 0
+    },
+    "2": {
+      "before_layout_and_delay_match": 0,
+      "matched": 0
+    },
+    "4": {
+      "before_layout_and_delay_match": 0,
+      "matched": 0
+    }
+  },
+  "screened_people": 244,
+  "screened_sessions": 544
+}

@@ -1,0 +1,12 @@
+{
+  "aggregate_credits_and_sign_tests_verified": true,
+  "eligible": {
+    "check": 7,
+    "main": 39
+  },
+  "location_shuffles": 16,
+  "max_absolute_score_error": 8.881784197001252e-16,
+  "original_and_regional_decisions_verified": true,
+  "regions": 18,
+  "replayed_people": 116
+}

@@ -12,3 +12,49 @@
 - 公开两份承诺，先固定题目及分析规程，再固定所有预测并评分。项目只发布代码、覆盖信息和汇总结果。此任务的真值来自屏幕上显示的词，口述前自主回忆和换载体后的记忆保留需要各自的验证。
 
 [题目与脑区清单](catfr-regional-category-plan.json) · [分析实现](../tools/catfr_regional_category.py)
+
+
+## 脑区模型结果
+
+18 个候选区域全部达到训练门槛，每区有 12 至 35 位训练者。主组 42 人中有 39 人、补充组 8 人中有 7 人具备至少两个可用区。下表中每一列的各方法都使用相同的测试者和词。打乱位置一行报告 16 次重新训练的平均正确率。
+
+| 逐词判断 | 主组，39 人、78 词 | 补充组，7 人、14 词 |
+| --- | ---: | ---: |
+| 呈现后，保留真实脑区 | 35/78（44.87%） | 9/14（64.29%） |
+| 呈现后，原全电极模型 | 41/78（52.56%） | 8/14（57.14%） |
+| 呈现前，保留真实脑区 | 39/78（50.00%） | 6/14（42.86%） |
+| 呈现后，打乱脑区 | 50.80% | 46.43% |
+
+主组真实脑区模型比原全电极模型少答对 6 个词。按人配对的差为 −7.69 个百分点，描述性 95% 区间为 −17.95 至 +2.56 个百分点。39 人中有 6 人提高、12 人降低、21 人持平。在预定的优于全电极模型的单侧检验中 p=0.952。与呈现前相比差 −5.13 个百分点，与打乱位置相比差 −5.93 个百分点。主组未达到预定门槛。补充组多答对 1 个词，差值的 95% 区间为 −14.29 至 +28.57 个百分点。两个组的历史成绩均已知，补充组不能充当本轮的新样本复验。
+
+次要指标要求已知每人两个词各占一类，再用分数高低分配类别。真实脑区与全电极在主组分别答对 18/39 对和 27/39 对，在补充组分别答对 4/7 对和 2/7 对。将覆盖不足者交给旧模型后，主组 42 人合计答对 38/84 个词，全程使用旧模型为 44/84。补充组两种方案分别为 10/16 和 9/16。这些数字验证看词阶段的类别判断，无法据此判断一个人的具体记忆能否跨载体保留。[预测承诺](catfr-regional-category-features.json) · [逐项统计](catfr-regional-category-result.json)
+
+独立程序从原有 EDF 字节及电极标注重建 116 人的波形特征、真实分区和全部打乱模型。预测分数的最大绝对误差小于 1e−15，逐词得分和按人检验均一致。另以不同的并发数重跑主流程，题目、预测和结果逐字节一致。[独立核验](catfr-regional-category-audit.json)
+
+## 个人自由回忆的数据够不够
+
+另行清点同一数据集的 244 人、544 场记录，只读取事件表和采样元数据。沿用开口前类别实验的资格条件，包括每张表有四个动物词、四个工具词和四个其他词，第一声有效口述为表中的动物或工具词，回忆开始至少 1.5 秒后发声。113 人共有 183 张合格列表。对每人找同场两个较晚的列表，一次第一声说动物词、一次第一声说工具词。训练列表须在两个测试列表开始前结束，训练口述目标和测试口述目标无重叠。另作宽松清点，允许编号更小的访问也提供训练词，同场测试对的要求不变。该清点包括所有以往用过的人员，所得为筛选新队列前的上限。
+
+| 每类至少几个不同的早期口述训练词 | 同场训练，可组成测试对的人数 | 可加低编号场次，可组成测试对的人数 | 再要求测试列表类别位置一致且开口延迟相差不超过 1 秒 |
+| --- | ---: | ---: | ---: |
+| 0 | 13 | 13 | 0 |
+| 1 | 0 | 3 | 0 |
+| 2 | 0 | 0 | 0 |
+| 4 | 0 | 0 | 0 |
+
+即使只要求组成测试词对，严格匹配后也没有合格者。现有记录无法估计这个人内回忆方案的准确率。后续筛选数据的首要条件是同一人有足够多次可以核对原话的回忆，以及可以独立留出的测试词。[清点程序](../tools/catfr_personal_recall_inventory.py) · [完整计数](catfr-personal-recall-inventory.json)
+
+## 复现
+
+按原看词实验和补充组说明准备固定版本的 catFR1 元数据、两组题目、原特征账本及 EDF 字节缓存。从项目根目录执行下列命令。[看词实验数据准备](CATFR_VISIBLE_CATEGORY.md) · [补充组数据准备](CATFR_PERSONAL_CALIBRATION.md)
+
+```sh
+python -m tools.catfr_regional_category plan work > work/regional-plan-check.json
+cmp work/regional-plan-check.json docs/catfr-regional-category-plan.json
+python -m tools.catfr_regional_category prepare work > work/regional-features-check.json
+cmp work/regional-features-check.json docs/catfr-regional-category-features.json
+python -m tools.catfr_regional_category score work > work/regional-result-check.json
+cmp work/regional-result-check.json docs/catfr-regional-category-result.json
+python -m tools.catfr_regional_category_audit work
+python -m tools.catfr_personal_recall_inventory work/catfr-first-category/ds004809
+```
