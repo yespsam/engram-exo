@@ -1,0 +1,13 @@
+{
+  "decision_scores_checked": 32,
+  "max_score_error": 2.7755575615628914e-16,
+  "people": 4,
+  "post": {
+    "exploratory": {
+      "decisions": 8,
+      "fixed": 3.0,
+      "personal": 4.0
+    }
+  },
+  "raw_presentations": 16
+}

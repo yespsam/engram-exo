@@ -1,0 +1,101 @@
+{
+  "exploratory": {
+    "comparisons": {
+      "chance": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "losses": 0,
+        "p": 1.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "gain": {
+        "difference": 0.125,
+        "interval": [
+          0.0,
+          0.375
+        ],
+        "losses": 0,
+        "p": 0.5,
+        "ties": 3,
+        "wins": 1
+      },
+      "pre": {
+        "difference": -0.25,
+        "interval": [
+          -0.5,
+          0.0
+        ],
+        "losses": 2,
+        "p": 1.0,
+        "ties": 2,
+        "wins": 0
+      }
+    },
+    "gate": false,
+    "methods": {
+      "post_fixed": {
+        "credit": 3.0,
+        "decisions": 8,
+        "interval": [
+          0.125,
+          0.5
+        ],
+        "mean": 0.375
+      },
+      "post_pair": {
+        "credit": 0.0,
+        "decisions": 4,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "post_personal": {
+        "credit": 4.0,
+        "decisions": 8,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "mean": 0.5
+      },
+      "pre_fixed": {
+        "credit": 4.0,
+        "decisions": 8,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "mean": 0.5
+      },
+      "pre_pair": {
+        "credit": 3.0,
+        "decisions": 4,
+        "interval": [
+          0.25,
+          1.0
+        ],
+        "mean": 0.75
+      },
+      "pre_personal": {
+        "credit": 6.0,
+        "decisions": 8,
+        "interval": [
+          0.5,
+          1.0
+        ],
+        "mean": 0.75
+      }
+    },
+    "people": 4
+  },
+  "strict": {
+    "gate": false,
+    "people": 0
+  }
+}
