@@ -1,0 +1,9 @@
+{
+  "annex_revision": "3d0d0814555aa7db55a1ac0b60b674a57c43be82",
+  "coverage": {
+    "missing_bipolar_source": 7,
+    "usable": 37
+  },
+  "ledger_sha256": "826e478dbd729889f60afd8ac670d2592a5f0fb38f901be4fa3283af21a27b4d",
+  "revision": "d11145061fdd9b8996ce0ccd5ef30690bca560f6"
+}
