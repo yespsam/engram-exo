@@ -36,6 +36,10 @@ def read_window(source,ext,fs,sample,channels,offsets=(-.75,-.25),*,signals=Fals
     def field(offset,size):
         return [table[offset*n+i*size:offset*n+(i+1)*size].decode("latin1").strip() for i in range(n)]
     labels = field(0,16)
+    if signals:
+        # Some EDF exporters include the signal type in the header, BIDS stores it separately.
+        labels = [name[4:] if name.startswith("EEG ") and name[4:] in channels and name not in channels
+                  else name for name in labels]
     sizes = [int(k) for k in field(216,8)]
     floors = list(map(int,field(120,8)))
     ceilings = list(map(int,field(128,8)))
