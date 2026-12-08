@@ -8,3 +8,36 @@
 - 频带法使用已发表的五带对数功率差。时间法把目标段划为连续 50 个 10 毫秒格，逐通道减去基线均值，再除以基线标准差（下限一个数字计数）。两种方法均计算与每个候选模板的去均值余弦相似度，独立选更相似的词，不强制配对。10 毫秒是取平均的时间格宽，日志本身的绝对时间精度另计。
 - 用同一呈现后的模板再预测呈现前的词身份，基线为前 1250 至 750 毫秒，目标段为前 750 至 250 毫秒。这个对照可能含上一个词的反应。设计只要求目标词尚未出现。
 - 按人等权，至少 20 人；时间法要分别胜过机会水平、自己的呈现前对照和同题的五频带法，三项单侧按人符号检验均 p≤0.05 且平均差为正，才称为时间特征有可靠增益。95% 区间按人重抽样 20,000 次，种子 7803。任一题波形质控失败则该参与者不进入配平评分。记录的是看词期间的颅内脑电。
+
+## 结果
+
+44 人在两场中有合格且此前未用的配平题，其中 7 人缺少所需双极记录。37 人完成全部 148 次二选一。题单中的词表和上一项时点实验按人隔离；两项实验允许使用同一参与者。
+
+| 特征和查询时点 | 正确次数 | 正确率 | 按人重抽样 95% 区间 |
+| --- | ---: | ---: | ---: |
+| 10 毫秒时间格，词出现后 | 65 / 148 | 43.92% | 35.81%–52.03% |
+| 10 毫秒时间格，词出现前 | 70 / 148 | 47.30% | 37.84%–56.76% |
+| 五频带，词出现后 | 78 / 148 | 52.70% | 45.27%–60.14% |
+| 五频带，词出现前 | 77 / 148 | 52.03% | 43.92%–60.14% |
+
+时间格比同题五频带少答对 13 次，按人平均相差 −8.78 个百分点（95% 区间 −18.92 至 +1.35）；8 人提高、14 人降低、15 人持平。时间格相对机会、呈现前对照、五频带的预定单侧检验 p 分别为 0.798、0.808、0.933，均未通过。该结果也不足以断定时间格必然更差。实验测量的是视觉呈现时的已知两词选择，数据没有检验自发回忆、记忆写入或载体转移。[题单](fr-wave-word-plan.json) · [分数摘要](fr-wave-word-features.json) · [完整评分](fr-wave-word-result.json)
+
+### 下一项实验
+
+已核实 RepFR1 有另一种任务设计，同一场同一张表中有词重复呈现两次或三次，并有之后自由回忆的事件记录。下一轮可让一个词的前两次呈现建立模板，把第三次作为留出的查询，与同一列表内另一个同样出现三次的词进行二选一。两候选应配平重复次数、间隔及先后，并保留呈现前对照。这样能先检验单场内是否存在可重复的词身份信号，再考虑能否用于自由回忆。[RepFR1 固定版本说明](https://github.com/OpenNeuroDatasets/ds005411/blob/1.0.1/README)
+
+## 复现与核验
+
+准备[前项实验](FR_ONSET.md)的输入和题单。准备步骤会检查前项的预定门槛是否通过。
+
+```sh
+mkdir -p work/fr-wave-word
+python -m tools.fr_wave_word plan data/fr1 work work/fr-onset/plan.json work/fr-wave-word/plan.json > work/fr-wave-word/plan-lock.json
+cmp work/fr-wave-word/plan-lock.json docs/fr-wave-word-plan.json
+python -m tools.fr_wave_word prepare data/fr1 work/fr-wave-word/plan.json work/fr-eeg-cache work/fr-wave-word/ledger.json > work/fr-wave-word/features.json
+cmp work/fr-wave-word/features.json docs/fr-wave-word-features.json
+python -m tools.fr_wave_word score work/fr-wave-word/plan.json work/fr-wave-word/ledger.json > work/fr-wave-word/result.json
+cmp work/fr-wave-word/result.json docs/fr-wave-word-result.json
+```
+
+独立实现从缓存的原始 EDF 字节重新提取每个电极的波形并重算两套相似度，与封存值的最大绝对差小于 5.0 × 10⁻¹³。四列命中数全部一致。逐表核对了两项实验的旧题排除、词序副本和两项间的词表隔离。
