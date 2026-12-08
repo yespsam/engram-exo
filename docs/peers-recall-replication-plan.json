@@ -1,0 +1,15 @@
+{
+  "matching": {
+    "both_conditions": 0,
+    "both_words_in_same_quarters": 8,
+    "latencies_within_one_second": 20,
+    "median_largest_position_change": 9.0,
+    "median_latency_difference_ms": 1331.0
+  },
+  "people": 58,
+  "plan_sha256": "c81ad25130917eeb7b89f9790e9ecb5f5b841e27bc6820a736a3b160f5862fb4",
+  "previous_input_sha256": "bcc9e51022ba96d208eef7b142ed199f763922a7c1591d5699a3c62876b6d48b",
+  "previously_scored_people": 0,
+  "questions": 116,
+  "source_plan_sha256": "768fa06fe2bb6cb6806cae53dcb27918b6b1b63044d4095763d37c53bddfc459"
+}

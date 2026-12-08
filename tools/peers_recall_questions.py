@@ -8,9 +8,9 @@ from tools.fr_order_neural import DOCS
 from tools.repfr_word_audit import require
 
 
-def build(plan,receipts,plan_hash,receipt_hash):
+def build(plan,receipts,plan_hash,receipt_hash,group="matched_position_and_latency"):
     require(digest(json_bytes(plan))==plan_hash and digest(json_bytes(receipts))==receipt_hash,"Source seal differs")
-    chosen = plan["matched_position_and_latency"]
+    chosen = plan[group]
     require(len(receipts)==2*len(chosen),"Epoch roster differs")
     questions,key,train = [],{},{}
     for i,r in enumerate(chosen):

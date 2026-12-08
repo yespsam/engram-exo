@@ -117,8 +117,9 @@ def baseline(train,target):
     return z[b]-z[a]
 
 
-def audit(repo,cache,inputs,rows,evidence):
-    seal = json.loads((DOCS/"peers-recall-blind-predictions.json").read_bytes())
+def audit(repo,cache,inputs,rows,evidence,*,seal=None):
+    if seal is None:
+        seal = json.loads((DOCS/"peers-recall-blind-predictions.json").read_bytes())
     require(all(digest(json_bytes(obj))==seal[k+"_sha256"] for obj,k in (
         (inputs,"input"),(rows,"ledger"),(evidence,"evidence"))),"Public hashes differ")
     ledger = {r["id"]:r for r in rows}
@@ -167,7 +168,7 @@ def audit(repo,cache,inputs,rows,evidence):
                 pick = int(val>0) if abs(val)>1e-10 else int(digest(json_bytes(["peers-tie-v1",q["id"]]))[:8],16)%2
                 require(pick==old[k],"Independent choice differs")
             total+=1
-    require(total==46 and max_error<1e-5,"Independent score differs")
+    require(total==len(rows)==seal["questions"] and total==2*len(inputs["training"]) and max_error<1e-5,"Independent score differs")
     return dict(questions=total,choices_verified=2*total,early_trials=8*len(inputs["training"]),
                 maximum_absolute_score_error=max_error,ledger_sha256=seal["ledger_sha256"])
 

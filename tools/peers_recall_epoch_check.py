@@ -18,9 +18,12 @@ from tools.repfr_word_audit import require
 def check(repo,cache,plan,workers):
     lock = json.loads((DOCS/"peers-concrete-recall-inventory.json").read_bytes())
     require(digest(json_bytes(plan))==lock["selected_sha256"],"Test selection differs from public plan")
+    return check_selected(repo,cache,plan["matched_position_and_latency"],workers,lock["selected_sha256"])
+
+
+def check_selected(repo,cache,selected,workers,plan_hash,*,typed_labels=False):
     tree = blob_index(repo,REV)
     versions = {Path(p).name:v for p,v in blob_index(repo,ANNEX).items() if p.endswith(".log.rmet")}
-    selected = plan["matched_position_and_latency"]
     jobs = [(q,sorted(z["word"] for z in r["targets"])) for r in selected for q in r["targets"]]
     def one(job):
         q,words = job
@@ -51,13 +54,16 @@ def check(repo,cache,plan,workers):
         source = RangeReader(spec,cache)
         common = channels.copy()
         for start,offsets in epochs:
-            good,_ = read_window(source,ext,fs,start,channels,offsets)
+            if typed_labels:
+                good = read_window(source,ext,fs,start,channels,offsets,signals=True).keys()
+            else:
+                good,_ = read_window(source,ext,fs,start,channels,offsets)
             common.intersection_update(good)
         return dict(spec=spec,parts=source.parts,epochs=epochs,common_channels=sorted(common),format=ext)
     with ThreadPoolExecutor(workers) as pool:
         records = list(pool.map(one,jobs))
     counts = [len(r["common_channels"]) for r in records]
-    summary = dict(plan_sha256=lock["selected_sha256"],receipt_sha256=digest(json_bytes(records)),
+    summary = dict(plan_sha256=plan_hash,receipt_sha256=digest(json_bytes(records)),
                    people=len(selected),test_lists=len(jobs),encoding_epochs=2*len(jobs),pre_speech_epochs=len(jobs),
                    formats=dict(Counter(r["format"] for r in records)),lists_with_common_channels=sum(n>0 for n in counts),
                    minimum_common_channels=min(counts,default=0),maximum_common_channels=max(counts,default=0))

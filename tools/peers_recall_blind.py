@@ -178,7 +178,7 @@ def predict(repo,cache,inputs,workers):
             receipts[p] = raw
             weights[p] = cal
     ledger.sort(key=lambda q:q["id"])
-    require([r["id"] for r in ledger]==[q["id"] for q in inputs["questions"]] and len(ledger)==46,"Incomplete ledger")
+    require([r["id"] for r in ledger]==[q["id"] for q in inputs["questions"]] and len(ledger)==2*len(people),"Incomplete ledger")
     return ledger,dict(receipts=receipts,calibration=weights)
 
 
