@@ -10,7 +10,7 @@ from tools.fr_order_neural import DOCS
 from tools.peers_personal_recall import REV
 from tools.peers_recall_blind import predict, study_rows
 from tools.peers_recall_blind_audit import audit
-from tools.peers_recall_blind_score import score
+from tools.peers_recall_blind_score import score_files
 from tools.peers_recall_epoch_check import check_selected
 from tools.peers_recall_questions import build
 from tools.repfr_word_audit import require
@@ -92,12 +92,7 @@ def run(stage,source,out,workers):
         return dict(**seal,quality=quality)
     questions = lock("questions")
     if stage=="score":
-        seal = lock("predictions")
-        rows = verified(out/"predictions.json",seal["ledger_sha256"])
-        require(seal["input_sha256"]==questions["input_sha256"] and len(rows)==questions["questions"]==seal["questions"]
-                and len({r["person"] for r in rows})==questions["people"]==seal["people"],"Incomplete sealed roster")
-        key = verified(out/"key.json",questions["key_sha256"])
-        return dict(**score(rows,key),ledger_sha256=seal["ledger_sha256"],key_sha256=questions["key_sha256"])
+        return score_files(out/"predictions.json",out/"key.json",lock("predictions"),questions)
     inputs = verified(out/"inputs.json",questions["input_sha256"])
     if stage=="audit":
         return audit(repo,cache,inputs,read(out/"predictions.json"),read(out/"evidence.json"),seal=lock("predictions"))

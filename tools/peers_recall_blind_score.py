@@ -7,9 +7,9 @@ from pathlib import Path
 import numpy as np
 
 from tools.fr_onset import ci
-from tools.fr_order import digest, json_bytes
 from tools.fr_order_neural import DOCS
 from tools.repfr_word_audit import require
+from tools.research_lock import verified_json
 
 
 def swap_p(deltas):
@@ -47,18 +47,24 @@ def score(rows,key):
                 passes_positive_gate=sum(deltas)>0 and p<=.05)
 
 
+def score_files(ledger_path,key_path,lock,initial):
+    rows = verified_json(ledger_path,lock["ledger_sha256"])
+    require(lock["input_sha256"]==initial["input_sha256"]
+            and len(rows)==lock["questions"]==initial["questions"]
+            and len({r["person"] for r in rows})==lock["people"]==initial["people"],"Published prediction roster differs")
+    if "key_sha256" in lock:
+        require(lock["key_sha256"]==initial["key_sha256"],"Answer commitments disagree")
+    answers = verified_json(key_path,initial["key_sha256"])
+    return dict(**score(rows,answers),ledger_sha256=lock["ledger_sha256"],key_sha256=initial["key_sha256"])
+
+
 if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ledger",type=Path)
     parser.add_argument("key",type=Path)
+    parser.add_argument("--cohort",choices=("46","116"),default="46")
     args = parser.parse_args()
-    lock = json.loads((DOCS/"peers-recall-blind-predictions.json").read_bytes())
-    initial = json.loads((DOCS/"peers-recall-questions.json").read_bytes())
-    rows = json.loads(args.ledger.read_bytes())
-    require(digest(json_bytes(rows))==lock["ledger_sha256"] and lock["input_sha256"]==initial["input_sha256"]
-            and len(rows)==lock["questions"]==initial["questions"]==46 and
-            len({r["person"] for r in rows})==lock["people"]==initial["people"]==23,"Published predictions differ")
-    answers = json.loads(args.key.read_bytes())
-    require(digest(json_bytes(answers))==initial["key_sha256"],"Sealed answers differ")
-    print(json.dumps(dict(**score(rows,answers),ledger_sha256=lock["ledger_sha256"],key_sha256=initial["key_sha256"]),
-                     sort_keys=True,indent=2))
+    pred,questions = (("peers-recall-blind-predictions","peers-recall-questions") if args.cohort=="46"
+                      else ("peers-recall-replication-predictions","peers-recall-replication-questions"))
+    lock,initial = [json.loads((DOCS/(name+".json")).read_bytes()) for name in (pred,questions)]
+    print(json.dumps(score_files(args.ledger,args.key,lock,initial),sort_keys=True,indent=2))

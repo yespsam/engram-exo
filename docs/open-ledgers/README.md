@@ -12,3 +12,24 @@
 ```sh
 (cd docs/open-ledgers && shasum -a 256 -c SHA256SUMS)
 ```
+
+
+从项目的 NumPy / SciPy 环境可重新生成两份完整计分结果。计分入口先对文件原始字节核验，再核对题号、人数和数量。任何一份文件的哈希不符即以非零状态退出。
+
+```sh
+python -m tools.peers_recall_blind_score --cohort 46 docs/open-ledgers/peers-46/ledger.json docs/open-ledgers/peers-46/answers.json
+python -m tools.peers_recall_blind_score --cohort 116 docs/open-ledgers/peers-116/ledger.json docs/open-ledgers/peers-116/answers.json
+```
+
+## 以后如何提交锁定记录
+
+从现在起，每次锁定把相关文件的原始字节 SHA-256 **同时写入版本化清单和同一提交的正文**。方法锁定提交记录方案、代码与输入源的固定清单。揭晓前的预测提交记录方法锁定清单、实际输入或其固定清单、接收与计分代码、逐题账本及早先封存的答案摘要；有单独的证据文件时同时记录。新采集的答案由保管方先固定，预测方从该记录继承摘要即可。已发表的旧提交和模型输出按历史版本复现。一个完整示例如下，文件名由对应实验指定。
+
+```sh
+python -m tools.research_lock write --file protocol=protocol.md --file decoder=decoder.py --file scorer=scorer.py --file inputs=input-seal.json --file ledger=ledger.json --file evidence=evidence.json --from-lock 'answers=input-seal.json#key_sha256' > prediction-lock.json
+python -m tools.research_lock message 'Seal predictions before scoring' prediction-lock.json > commit-message.txt
+git add prediction-lock.json
+git commit -F commit-message.txt
+```
+
+保管方在揭晓时用 `python -m tools.research_lock verify prediction-lock.json` 加上全部对应的 `--file ROLE=PATH`，包括 `--file answers=answers.json`。角色缺失、多出或任一哈希不符都会报错。
