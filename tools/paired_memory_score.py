@@ -7,6 +7,10 @@ import math
 from pathlib import Path
 from statistics import NormalDist
 
+from engram.active_packet import decode_sidecar
+from engram.cartridge import atomic_write
+from engram.paired_packets import MODELS, paired_sidecar
+
 
 def error_counts(triples):
     table = [[0, 0], [0, 0]]
@@ -127,13 +131,61 @@ def grade(predictions, key):
     return result
 
 
+def check_packets(predictions, blob):
+    packets = decode_sidecar(blob)
+    header = packets[0]
+    policy = next((k for k, v in MODELS.items() if v == header["model_version"]), None)
+    expected = paired_sidecar(predictions, header["subject_id"], header["timestamp_utc"], policy)
+    if blob != expected:
+        raise ValueError("packets differ from the sealed blind decisions")
+    return packets
+
+
+def grade_packets(predictions, key, packets):
+    # Only deliveries carry a direction. Keep the cause of a non-delivery separately.
+    trials = []
+    for packet in packets:
+        delivered = packet["delivery_status"] == "delivered"
+        row = dict(trial=packet["trial_id"], decoded=packet["intent_label"] if delivered else None)
+        if "controls" in packet:
+            # Compare ten-flash controls on the same delivered trials as this receiver.
+            row["controls"] = {name: packet["controls"][source] if delivered else None for name, source in
+                               (("eye", "eog_control"), ("pre", "prestim_control"))}
+        trials.append(row)
+    result = grade(dict(predictions, trials=trials), key)
+    result["packet_status"] = dict(Counter(p["delivery_status"] for p in packets))
+    result["model_version"] = packets[0]["model_version"]
+    return result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("predictions", type=Path)
     parser.add_argument("key", type=Path)
     parser.add_argument("--prediction-sha256", help="digest recorded before opening the key")
+    parser.add_argument("--packets", type=Path, help="grade the independently restored ASEND ledger")
+    parser.add_argument("--packets-sha256", help="packet digest sealed before scoring")
+    parser.add_argument("--export-packets", type=Path, help="export verified blind packets alongside scoring")
     args = parser.parse_args()
+    if args.packets and not (args.prediction_sha256 and args.packets_sha256):
+        parser.error("packet scoring requires both independently recorded digests")
+    if not args.packets and (args.packets_sha256 or args.export_packets):
+        parser.error("packet options require --packets")
+    if args.export_packets and args.export_packets.resolve() in {p.resolve() for p in
+                                                                (args.key, args.predictions, args.packets)}:
+        parser.error("choose a separate packet export path")
     raw = args.predictions.read_bytes()
     if args.prediction_sha256 and hashlib.sha256(raw).hexdigest() != args.prediction_sha256:
         parser.error("Prediction file differs from the recorded digest")
-    print(json.dumps(grade(json.loads(raw), json.loads(args.key.read_bytes())), indent=2))
+    predictions = json.loads(raw)
+    if args.packets:
+        blob = args.packets.read_bytes()
+        if hashlib.sha256(blob).hexdigest() != args.packets_sha256:
+            parser.error("packet file differs from the recorded digest")
+        packets = check_packets(predictions, blob)
+        score = grade_packets(predictions, json.loads(args.key.read_bytes()), packets)
+        if args.export_packets:
+            atomic_write(args.export_packets, blob)
+    else:
+        score = grade(predictions, json.loads(args.key.read_bytes()))
+    print(json.dumps(score, indent=2))

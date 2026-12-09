@@ -54,6 +54,19 @@ class PairedSendTests(unittest.TestCase):
         self.assertEqual(result["study_to_report"], {"hits": 6, "scored": 11})
         self.assertEqual(result["report_to_receiver"], {"hits": 5, "scored": 10})
 
+    def test_flipping_only_last_four_flash_responses_requests_retry(self):
+        data = {k: np.asarray(v) for k, v in self.capture.items()}
+        data["uv"] = data["uv"].copy()
+        events, _ = groups(data["green_left"], data["green_right"])[48]
+        for side in (0, 1):
+            for at in [t for t, s in events if s == side][-2:]:
+                data["uv"][at+45:at+75, :8] *= -1
+        from engram.paired_packets import readout
+        received = blind_predict(self.log, data, agreement=True)["trials"]
+        self.assertEqual(received[0]["readings"], {"first": "left", "last": "right"})
+        self.assertEqual(readout(received[0], "agreement"), ("unknown", "retry"))
+        self.assertEqual(readout(received[-1], "agreement"), ("unknown", "unknown"))
+
     def test_indexed_blinding_and_clock(self):
         data = {k: np.asarray(v) for k,v in self.capture.items()}
         log = deepcopy(self.log)
