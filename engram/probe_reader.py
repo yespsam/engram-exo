@@ -11,6 +11,7 @@ from engram.recode_policy import audit_selection, semantic
 from engram.retest_policy import final_label, selection
 
 ARMS = ("A", "F", "P")
+SINGLE_GAP = "single-gap"
 SCHEDULE = "LRRLRLLR"
 PROBES = tuple(f"p{i}" for i in range(len(SCHEDULE)))
 STATUS = {"L": "delivered", "R": "delivered", "x": "retry", "-": "unknown"}
@@ -34,20 +35,33 @@ def detect(reads):
     return None
 
 
+def sole_gaps(first):
+    if len(first) != len(IDS) or any(c not in STATUS for c in first):
+        raise ValueError("invalid original field roster or readings")
+    indices = set()
+    for start in range(0, len(IDS), 3):
+        gaps = [i for i in range(start, start + 3) if STATUS[first[i]] != "delivered"]
+        if len(gaps) == 1:
+            indices.add(gaps[0])
+    return indices
+
+
 def allocation(first, unit, arm, probe_reads):
-    if arm not in ARMS or (arm == "A") != (probe_reads is None):
+    unprobed = arm in ("A", SINGLE_GAP)
+    if arm not in (*ARMS, SINGLE_GAP) or unprobed != (probe_reads is None):
         raise ValueError("unexpected probe evidence for this arm")
     if len(first) != len(IDS) or any(c not in STATUS for c in first):
         raise ValueError("invalid original field roster or readings")
     flag = detect(probe_reads) if probe_reads is not None else None
     reverse = arm == "P" and flag is not None
     statuses = [STATUS[c] for c in first]
-    budget = N if arm == "A" else N - len(PROBES)
+    budget = N if unprobed else N - len(PROBES)
     salt = "probe-unit-" + unit
     if reverse:
         selected = audit_selection(statuses, budget, budget // 2, salt)[1]
     else:
-        selected = selection(statuses, budget, salt, prioritize=True)
+        priority = sole_gaps(first) if arm == SINGLE_GAP else ()
+        selected = selection(statuses, budget, salt, prioritize=True, priority_indices=priority)
     return flag, reverse, selected
 
 
@@ -110,7 +124,7 @@ def read(arm, first_dir, second_dir, probe_dir=None):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("arm", choices=ARMS)
+    cli.add_argument("arm", choices=(*ARMS, SINGLE_GAP))
     cli.add_argument("first", type=Path)
     cli.add_argument("retest", type=Path)
     cli.add_argument("--probe", type=Path)

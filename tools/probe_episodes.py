@@ -5,7 +5,7 @@ from pathlib import Path
 from shutil import copyfile
 from tempfile import TemporaryDirectory
 
-from engram.probe_reader import ARMS, IDS, PROBES, SCHEDULE, allocation, bound_session, symbol
+from engram.probe_reader import ARMS, IDS, PROBES, SCHEDULE, SINGLE_GAP, allocation, bound_session, symbol
 from tools.active_send import save
 from tools.active_send_archive import child
 from tools.budget_stress import calibration, seal, signal
@@ -52,12 +52,13 @@ def send(batch, out):
 def read_isolated(base, arm):
     with TemporaryDirectory() as tmp:
         isolated = Path(tmp)
-        names = ["first", arm] if arm == "A" else ["first", arm, "probe"]
+        unprobed = arm in ("A", SINGLE_GAP)
+        names = ["first", arm] if unprobed else ["first", arm, "probe"]
         for name in names:
             (isolated / name).mkdir()
             for member in FILES:
                 copyfile(base / name / member, isolated / name / member)
-        args = [] if arm == "A" else ["--probe", isolated / "probe"]
+        args = [] if unprobed else ["--probe", isolated / "probe"]
         return json.loads(child("engram.probe_reader", arm, isolated / "first", isolated / arm, *args).stdout)
 
 

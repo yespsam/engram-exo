@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 
 from engram.cartridge import atomic_write
-from engram.probe_reader import ARMS, IDS, N, allocation, compact_answers
+from engram.probe_reader import ARMS, IDS, N, SINGLE_GAP, allocation, compact_answers
 from tools.episode_score import compare
 from tools.probe_design import BATCHES, CONDITIONS, session_id, unpack
 from tools.recode_episode_score import field_origins
@@ -35,7 +35,7 @@ def verify_arm(row, arm, seed):
     if row["answers"] != compact_answers(row["first"], chosen, row["second"], reverse):
         raise ValueError("cold answers disagree with physical readings")
     pins = [row["first_sha"], row["second_sha"]]
-    if arm == "A":
+    if arm in ("A", SINGLE_GAP):
         if row["probe_sha"] is not None:
             raise ValueError("unexpected probe archive")
     else:
