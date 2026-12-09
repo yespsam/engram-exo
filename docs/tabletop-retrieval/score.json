@@ -1,0 +1,235 @@
+{
+  "batches": {
+    "initial": {
+      "upstream": {
+        "sensor_wrong": 34,
+        "channel_reversed": 29,
+        "channel_unknown": 80,
+        "recorded": 384
+      },
+      "by_pose": {
+        "near": {
+          "opportunities": 384,
+          "counts": {
+            "own": {
+              "retrieved": 229,
+              "wrong_tray": 51,
+              "missed_grip": 24,
+              "abstained": 80
+            },
+            "swap": {
+              "retrieved": 46,
+              "wrong_tray": 253,
+              "missed_grip": 5,
+              "abstained": 80
+            },
+            "empty": {
+              "retrieved": 174,
+              "wrong_tray": 192,
+              "missed_grip": 18,
+              "abstained": 0
+            },
+            "oracle": {
+              "retrieved": 348,
+              "wrong_tray": 0,
+              "missed_grip": 36,
+              "abstained": 0
+            }
+          },
+          "paired": {
+            "empty": {
+              "gained": 106,
+              "lost": 51,
+              "net": 55
+            },
+            "swap": {
+              "gained": 203,
+              "lost": 20,
+              "net": 183
+            }
+          },
+          "mapping_errors": {
+            "own": 0,
+            "swap": 0,
+            "empty": 0
+          },
+          "gates": {
+            "net_gain": true,
+            "wrong_tray": false,
+            "mapping": true
+          },
+          "passed": false
+        },
+        "far": {
+          "opportunities": 384,
+          "counts": {
+            "own": {
+              "retrieved": 229,
+              "wrong_tray": 51,
+              "missed_grip": 24,
+              "abstained": 80
+            },
+            "swap": {
+              "retrieved": 46,
+              "wrong_tray": 253,
+              "missed_grip": 5,
+              "abstained": 80
+            },
+            "empty": {
+              "retrieved": 174,
+              "wrong_tray": 192,
+              "missed_grip": 18,
+              "abstained": 0
+            },
+            "oracle": {
+              "retrieved": 348,
+              "wrong_tray": 0,
+              "missed_grip": 36,
+              "abstained": 0
+            }
+          },
+          "paired": {
+            "empty": {
+              "gained": 123,
+              "lost": 68,
+              "net": 55
+            },
+            "swap": {
+              "gained": 203,
+              "lost": 20,
+              "net": 183
+            }
+          },
+          "mapping_errors": {
+            "own": 0,
+            "swap": 0,
+            "empty": 0
+          },
+          "gates": {
+            "net_gain": true,
+            "wrong_tray": false,
+            "mapping": true
+          },
+          "passed": false
+        }
+      },
+      "passed": false
+    },
+    "replication": {
+      "upstream": {
+        "sensor_wrong": 18,
+        "channel_reversed": 19,
+        "channel_unknown": 62,
+        "recorded": 384
+      },
+      "by_pose": {
+        "near": {
+          "opportunities": 384,
+          "counts": {
+            "own": {
+              "retrieved": 249,
+              "wrong_tray": 33,
+              "missed_grip": 40,
+              "abstained": 62
+            },
+            "swap": {
+              "retrieved": 25,
+              "wrong_tray": 289,
+              "missed_grip": 8,
+              "abstained": 62
+            },
+            "empty": {
+              "retrieved": 163,
+              "wrong_tray": 192,
+              "missed_grip": 29,
+              "abstained": 0
+            },
+            "oracle": {
+              "retrieved": 326,
+              "wrong_tray": 0,
+              "missed_grip": 58,
+              "abstained": 0
+            }
+          },
+          "paired": {
+            "empty": {
+              "gained": 118,
+              "lost": 32,
+              "net": 86
+            },
+            "swap": {
+              "gained": 237,
+              "lost": 13,
+              "net": 224
+            }
+          },
+          "mapping_errors": {
+            "own": 0,
+            "swap": 0,
+            "empty": 0
+          },
+          "gates": {
+            "net_gain": true,
+            "wrong_tray": true,
+            "mapping": true
+          },
+          "passed": true
+        },
+        "far": {
+          "opportunities": 384,
+          "counts": {
+            "own": {
+              "retrieved": 249,
+              "wrong_tray": 33,
+              "missed_grip": 40,
+              "abstained": 62
+            },
+            "swap": {
+              "retrieved": 25,
+              "wrong_tray": 289,
+              "missed_grip": 8,
+              "abstained": 62
+            },
+            "empty": {
+              "retrieved": 163,
+              "wrong_tray": 192,
+              "missed_grip": 29,
+              "abstained": 0
+            },
+            "oracle": {
+              "retrieved": 326,
+              "wrong_tray": 0,
+              "missed_grip": 58,
+              "abstained": 0
+            }
+          },
+          "paired": {
+            "empty": {
+              "gained": 131,
+              "lost": 45,
+              "net": 86
+            },
+            "swap": {
+              "gained": 237,
+              "lost": 13,
+              "net": 224
+            }
+          },
+          "mapping_errors": {
+            "own": 0,
+            "swap": 0,
+            "empty": 0
+          },
+          "gates": {
+            "net_gain": true,
+            "wrong_tray": true,
+            "mapping": true
+          },
+          "passed": true
+        }
+      },
+      "passed": true
+    }
+  },
+  "passed": false
+}
