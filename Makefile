@@ -154,6 +154,21 @@ PHOTO_CACHE ?= build/photo-intake
 CUP_REF = docs/cup-locator
 CUP_RUN = build/cup-locator
 
+ANNOTATED_REF = docs/annotated-handoff
+ANNOTATED_RUN = build/annotated-handoff
+
+.PHONY: annotated-handoff annotated-handoff-initial annotated-handoff-replication annotated-handoff-score
+annotated-handoff-initial annotated-handoff-replication: annotated-handoff-%: | build
+	$(PYTHON) -m tools.annotated_handoff predict $* $(ANNOTATED_RUN)/$*
+
+annotated-handoff: annotated-handoff-initial annotated-handoff-replication
+	$(PYTHON) -m tools.annotated_handoff_score $(ANNOTATED_RUN) $(ANNOTATED_REF) $(ANNOTATED_RUN)/score.json
+	cmp $(ANNOTATED_REF)/score.json $(ANNOTATED_RUN)/score.json
+
+annotated-handoff-score: | build
+	$(PYTHON) -m tools.annotated_handoff_score $(ANNOTATED_REF) $(ANNOTATED_REF) $(ANNOTATED_RUN)/score.json
+	cmp $(ANNOTATED_REF)/score.json $(ANNOTATED_RUN)/score.json
+
 .PHONY: cup-locator cup-locator-initial cup-locator-replication cup-locator-score
 cup-locator-initial cup-locator-replication: cup-locator-%: | build
 	$(PYTHON) -m tools.cup_locator_trial predict $* $(PHOTO_CACHE) $(CUP_REF) $(CUP_RUN)/$*
