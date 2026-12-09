@@ -1,0 +1,2098 @@
+{
+  "initial": {
+    "photos": [
+      {
+        "id": 444546,
+        "size": [
+          424,
+          640
+        ],
+        "x": 33,
+        "cup": 677355,
+        "box": [
+          267.24,
+          379.15,
+          53.69,
+          85.9
+        ],
+        "table": 1618628,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3729/9715775978_4094dd5bff_z.jpg",
+        "jpeg_sha256": "eafe29a0a90de19bad6c228bd1bb62e2945dacb6adf85a36f0d499eff7f25900",
+        "gray_sha256": "1bfcd0b9e683d3b59503bf026f85f9fc2ded6620fad12be82edaf8d1e70350cc"
+      },
+      {
+        "id": 535842,
+        "size": [
+          484,
+          640
+        ],
+        "x": 34,
+        "cup": 678650,
+        "box": [
+          226.73,
+          11.48,
+          251.12,
+          342.96
+        ],
+        "table": 1958734,
+        "license": 2,
+        "flickr": "http://farm9.staticflickr.com/8527/8458124957_a772050c74_z.jpg",
+        "jpeg_sha256": "6cbf8cf4cde29bb207c27c10bbe22e38c4e93c0e89a22dc0cedf507ce0edd730",
+        "gray_sha256": "61f6d3ace7bee8971c8d473fbde236dc0eb5206f4e8f08db580454438ea05d78"
+      },
+      {
+        "id": 368588,
+        "size": [
+          640,
+          480
+        ],
+        "x": 8,
+        "cup": 1886857,
+        "box": [
+          51.53,
+          37.1,
+          111.26,
+          183.17
+        ],
+        "table": 390654,
+        "license": 3,
+        "flickr": "http://farm3.staticflickr.com/2702/5852317142_ed0be4d607_z.jpg",
+        "jpeg_sha256": "1cfb848499cc446cacef080e524fa0d84c46741aa1a08039ea5b38db02fe25c0",
+        "gray_sha256": "eaf46ee81b782e2eca74c1c27269e29d7cf160f38412613c8b1246e13f84c0e9"
+      },
+      {
+        "id": 301912,
+        "size": [
+          640,
+          421
+        ],
+        "x": 37,
+        "cup": 678553,
+        "box": [
+          434.22,
+          133.05,
+          133.09,
+          143.48
+        ],
+        "table": 392255,
+        "license": 2,
+        "flickr": "http://farm3.staticflickr.com/2750/4136430669_9e89f79c5a_z.jpg",
+        "jpeg_sha256": "dc13d24d8da914f262871d33813fba72e623dad25e128ba5148815bb75976695",
+        "gray_sha256": "8f72bacdad5cfa35195e4e94d63462578be2b3f6f61d8f5a8d835fb712e4c94b"
+      },
+      {
+        "id": 536891,
+        "size": [
+          640,
+          499
+        ],
+        "x": 15,
+        "cup": 668672,
+        "box": [
+          191.05,
+          304.12,
+          34.85,
+          70.68
+        ],
+        "table": 122057,
+        "license": 1,
+        "flickr": "http://farm3.staticflickr.com/2102/2333725551_9931900a55_z.jpg",
+        "jpeg_sha256": "d3effa0fbbf6f4291e2cd1451349194dd5ab9ac29c208e960cc74e9fb480bf2d",
+        "gray_sha256": "8961e44cf45a604b7773984b66f96795b7be0e1ec293836d1e51d5d6c8db5d72"
+      },
+      {
+        "id": 280270,
+        "size": [
+          550,
+          640
+        ],
+        "x": 35,
+        "cup": 672580,
+        "box": [
+          345.3,
+          234.5,
+          122.82,
+          180.76
+        ],
+        "table": 391806,
+        "license": 2,
+        "flickr": "http://farm3.staticflickr.com/2243/2509415496_9069dc7ccd_z.jpg",
+        "jpeg_sha256": "85379c93f011b5bfb10b7238191a9100710b41d77804fcf68ec6482d71684a29",
+        "gray_sha256": "00fc265cf5056dfface07b9c55fc51698570fd6259255a21416a8d698d990345"
+      },
+      {
+        "id": 416733,
+        "size": [
+          480,
+          640
+        ],
+        "x": 34,
+        "cup": 1885540,
+        "box": [
+          344.19,
+          576.39,
+          8.59,
+          10.29
+        ],
+        "table": 1963150,
+        "license": 1,
+        "flickr": "http://farm1.staticflickr.com/253/460781011_008b1ed4cc_z.jpg",
+        "jpeg_sha256": "18b13f1e549da48500874636cae2c42ce94db13d6bc886219416cee9d606f8b1",
+        "gray_sha256": "9b610d12bc8973e4a4dffb9133e81fdef642d8ef67e3241625f6c7f15f875b4e"
+      },
+      {
+        "id": 123074,
+        "size": [
+          480,
+          640
+        ],
+        "x": 33,
+        "cup": 669343,
+        "box": [
+          245.35,
+          29.42,
+          183.16,
+          282.84
+        ],
+        "table": 118190,
+        "license": 4,
+        "flickr": "http://farm9.staticflickr.com/8461/8044229393_4027033067_z.jpg",
+        "jpeg_sha256": "464fe30a065923397ae3e98931745ed7fe77a7e59c5ed6535a3241041983f7e1",
+        "gray_sha256": "98f2c9734b25be5fd6e0443a02f7fd1bd79611edc0bb10b8d0bfbe45a2c7a8db"
+      },
+      {
+        "id": 538330,
+        "size": [
+          640,
+          360
+        ],
+        "x": 38,
+        "cup": 669061,
+        "box": [
+          438.47,
+          25.89,
+          143.19,
+          215.19
+        ],
+        "table": 392935,
+        "license": 5,
+        "flickr": "http://farm7.staticflickr.com/6183/6091281645_f600cf6187_z.jpg",
+        "jpeg_sha256": "8d9ae48b7c51629b12ffdce4488c82750089e533672fab3513bf4fff0be01e2e",
+        "gray_sha256": "8fd0ac0ad6bd64974892b7f5356d9d246a83e63bc00e68970fe845d9edf411a9"
+      },
+      {
+        "id": 78260,
+        "size": [
+          640,
+          425
+        ],
+        "x": 14,
+        "cup": 1504362,
+        "box": [
+          185.62,
+          249.99,
+          25.36,
+          27.7
+        ],
+        "table": 1613794,
+        "license": 3,
+        "flickr": "http://farm9.staticflickr.com/8482/8220733353_2947788988_z.jpg",
+        "jpeg_sha256": "90cd9b89e2c740892daae164fd22aba855d2b9303f7f57bd9ee78aacb72a4add",
+        "gray_sha256": "762f6dd464dff8ceaefb36dc200239cff5b0cd2cca7c20913a482e0172c9c75a"
+      },
+      {
+        "id": 337689,
+        "size": [
+          640,
+          480
+        ],
+        "x": 10,
+        "cup": 670743,
+        "box": [
+          63.64,
+          8.63,
+          154.25,
+          242.7
+        ],
+        "table": 120015,
+        "license": 2,
+        "flickr": "http://farm5.staticflickr.com/4093/4783875645_d5607dd2ea_z.jpg",
+        "jpeg_sha256": "feeb260cc5d12d7f976aaf72e28cacb8d3cdf1e307c2be6a14b54d8de2d8e9ec",
+        "gray_sha256": "9379f57a116a08b25ea209bae5e1f7156e7cd0f49c8b3d6efbbcabd1c29f9a1a"
+      },
+      {
+        "id": 60040,
+        "size": [
+          640,
+          427
+        ],
+        "x": 14,
+        "cup": 681651,
+        "box": [
+          110.44,
+          173.54,
+          157.78,
+          150.21
+        ],
+        "table": 420210,
+        "license": 5,
+        "flickr": "http://farm4.staticflickr.com/3412/3551854886_f49161bb2b_z.jpg",
+        "jpeg_sha256": "5e55f8e4aed813f8405437c745be462ef0ba386168bff7de0e3610478c74d98c",
+        "gray_sha256": "0779832ad1f2ec22a0ee56793e87b22ad3837d14e6a3c474ef282bcca9acad15"
+      },
+      {
+        "id": 51376,
+        "size": [
+          640,
+          480
+        ],
+        "x": 34,
+        "cup": 1877826,
+        "box": [
+          404.42,
+          0.0,
+          101.25,
+          88.59
+        ],
+        "table": 389969,
+        "license": 1,
+        "flickr": "http://farm8.staticflickr.com/7314/9489233015_af50203816_z.jpg",
+        "jpeg_sha256": "12c1516a83b693bcb0f51c3802cf65a2e595923e3d382bf91c87c677e406465b",
+        "gray_sha256": "fad74782a01c19cafd150a6d9348438d39b1a0e49e7d30230780932dc03ce4a3"
+      },
+      {
+        "id": 546379,
+        "size": [
+          640,
+          480
+        ],
+        "x": 11,
+        "cup": 673942,
+        "box": [
+          28.91,
+          123.32,
+          239.82,
+          168.56
+        ],
+        "table": 413472,
+        "license": 4,
+        "flickr": "http://farm8.staticflickr.com/7006/6811070981_99486f0509_z.jpg",
+        "jpeg_sha256": "c690a30703144347d1c92e512935416bc973474b82262122a5bf500a6f62e323",
+        "gray_sha256": "b256b1c0146a29805ef400b2429ea78814869155186ddefe486bba53aba9238d"
+      },
+      {
+        "id": 420610,
+        "size": [
+          640,
+          478
+        ],
+        "x": 12,
+        "cup": 672561,
+        "box": [
+          134.4,
+          0.46,
+          67.21,
+          93.3
+        ],
+        "table": 390436,
+        "license": 4,
+        "flickr": "http://farm8.staticflickr.com/7180/6854268785_7b85815b1f_z.jpg",
+        "jpeg_sha256": "41c5ec6b4b7f8d633ae8692968da5fee9939013bb19335ebf5079b190158c66a",
+        "gray_sha256": "a9c43cb7e4d733eea28504a2154f3056747e42a0edabb8131d6a7cc872632f0d"
+      },
+      {
+        "id": 169682,
+        "size": [
+          500,
+          375
+        ],
+        "x": 35,
+        "cup": 1503470,
+        "box": [
+          301.31,
+          9.6,
+          142.74,
+          177.01
+        ],
+        "table": 1614913,
+        "license": 3,
+        "flickr": "http://farm2.staticflickr.com/1120/1127101402_7292867fd9_z.jpg",
+        "jpeg_sha256": "920353695e6e181f4242439f3947ec672bfc957bd428414799ae6d910062314a",
+        "gray_sha256": "50986a9d062fb10061a25c81625a8c81e9d3e013f939da4a53bc767c1797a7c0"
+      },
+      {
+        "id": 181475,
+        "size": [
+          640,
+          544
+        ],
+        "x": 33,
+        "cup": 670635,
+        "box": [
+          385.59,
+          457.73,
+          110.52,
+          78.6
+        ],
+        "table": 1616183,
+        "license": 5,
+        "flickr": "http://farm4.staticflickr.com/3061/2756155093_294ea0d7ae_z.jpg",
+        "jpeg_sha256": "b13bdcbe88e9494f93eeb9f558771c8b2ce9fc12ba50d965e402bbe6b7efd774",
+        "gray_sha256": "fb41268f027e23337e3cec0287ef8793e78911de010e328f793c27f04ed2cf64"
+      },
+      {
+        "id": 167248,
+        "size": [
+          640,
+          362
+        ],
+        "x": 14,
+        "cup": 1505933,
+        "box": [
+          134.22,
+          61.82,
+          119.59,
+          104.94
+        ],
+        "table": 1960124,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3737/9350034816_ed7711d9cb_z.jpg",
+        "jpeg_sha256": "f92b17b0371f5d710a532387fe8dd0054743642239565da4f0d646409d9cc97b",
+        "gray_sha256": "b4b3efca52d8aef95e743f4ebea4aeb02003256be7f026db5d3e573de238671e"
+      },
+      {
+        "id": 119923,
+        "size": [
+          640,
+          480
+        ],
+        "x": 39,
+        "cup": 674110,
+        "box": [
+          461.91,
+          93.25,
+          142.03,
+          268.11
+        ],
+        "table": 1620946,
+        "license": 6,
+        "flickr": "http://farm9.staticflickr.com/8236/8349407459_0c0f2b62f6_z.jpg",
+        "jpeg_sha256": "6af75f847588e5da20376c42adf19d320f50be374da9efba9e7aff8bddaa4262",
+        "gray_sha256": "79f75daa8dd7c4671c658307bccc7eb3f86ddc1c3962b64aaf20904f7ce7f55c"
+      },
+      {
+        "id": 384788,
+        "size": [
+          640,
+          475
+        ],
+        "x": 16,
+        "cup": 677857,
+        "box": [
+          54.32,
+          38.34,
+          341.87,
+          347.2
+        ],
+        "table": 1966867,
+        "license": 1,
+        "flickr": "http://farm1.staticflickr.com/42/116598830_31155c5173_z.jpg",
+        "jpeg_sha256": "965fd130af52c1f6cd3f9f4cda99b5ed980cc2eb32b9dcbd1692e757cb28356c",
+        "gray_sha256": "380225f3c76ac49070614f046328aadf5c6fc698731d879ebce83e81c88516db"
+      },
+      {
+        "id": 77889,
+        "size": [
+          640,
+          480
+        ],
+        "x": 16,
+        "cup": 1508190,
+        "box": [
+          168.94,
+          3.63,
+          110.1,
+          111.63
+        ],
+        "table": 1619527,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8529/8626350440_d374025a70_z.jpg",
+        "jpeg_sha256": "93b738c61ca7fc3204ad85145d0f63a181bee3ff0384ea49c26d6a0bfae68436",
+        "gray_sha256": "187664127906e3b983b3b32199bfb9e63f9b07d5c343c471f5b541f8d84feed1"
+      },
+      {
+        "id": 344955,
+        "size": [
+          640,
+          425
+        ],
+        "x": 13,
+        "cup": 1507778,
+        "box": [
+          178.57,
+          205.63,
+          10.66,
+          17.28
+        ],
+        "table": 117969,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8551/8927833907_81d29efc7e_z.jpg",
+        "jpeg_sha256": "e88f3041c9261a57440ed4014ecb95adffcdbe1eca6739ca0ff9c68f1639e92b",
+        "gray_sha256": "391be8b6ebc4135776a5c276dc32cb19aa137ca149b10a5416bd36d9dd5c69b5"
+      },
+      {
+        "id": 266859,
+        "size": [
+          640,
+          480
+        ],
+        "x": 13,
+        "cup": 1878730,
+        "box": [
+          122.18,
+          220.68,
+          112.21,
+          163.32
+        ],
+        "table": 2131087,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3380/3590871736_2ca8867904_z.jpg",
+        "jpeg_sha256": "1a66d5c67f2d77e65f0d57ca9f131f8fd853e005f538bfc8ba4a78106be05847",
+        "gray_sha256": "7023ed9f9969043eadd88393bb7930a11feb88a7f2b913193f1f53e2abb19a69"
+      },
+      {
+        "id": 387429,
+        "size": [
+          640,
+          480
+        ],
+        "x": 35,
+        "cup": 670767,
+        "box": [
+          466.89,
+          322.02,
+          21.8,
+          29.25
+        ],
+        "table": 391162,
+        "license": 1,
+        "flickr": "http://farm7.staticflickr.com/6159/6167786272_54a6bb72cd_z.jpg",
+        "jpeg_sha256": "b835623d9da2f04f7f4ed70b9aab3a8180d74634d10f9a84973024e0e972bfcf",
+        "gray_sha256": "9acd019303a14313207fdbf443d437ac3d95b296ace8b1c6be4bdb833e251940"
+      },
+      {
+        "id": 183785,
+        "size": [
+          480,
+          640
+        ],
+        "x": 11,
+        "cup": 677755,
+        "box": [
+          48.79,
+          0.0,
+          134.89,
+          206.64
+        ],
+        "table": 420418,
+        "license": 3,
+        "flickr": "http://farm9.staticflickr.com/8003/7462304812_ba4bca1bf1_z.jpg",
+        "jpeg_sha256": "346ba25534c6be81083c1af2544e42c560087c9f35e1e3ed15b6722db2458a7d",
+        "gray_sha256": "41c7e798b84de3030fe8e29cf0f92ca6b1c4ea858845737d0a371db47bc9bfcb"
+      },
+      {
+        "id": 305231,
+        "size": [
+          640,
+          424
+        ],
+        "x": 38,
+        "cup": 676984,
+        "box": [
+          468.52,
+          288.36,
+          84.21,
+          90.33
+        ],
+        "table": 1615914,
+        "license": 3,
+        "flickr": "http://farm9.staticflickr.com/8139/8701464259_4bb3e36154_z.jpg",
+        "jpeg_sha256": "df41e9e44e4c8cb9c940bf28ab32aeda90e64fc7a13e3b667de9886556808d58",
+        "gray_sha256": "2f420a68e5d8ac0a50a8aa93bb772e02e39d9c1e777c4ae4444ea36eff08a69c"
+      },
+      {
+        "id": 406121,
+        "size": [
+          640,
+          424
+        ],
+        "x": 38,
+        "cup": 674619,
+        "box": [
+          470.0,
+          313.82,
+          75.82,
+          93.97
+        ],
+        "table": 1617173,
+        "license": 3,
+        "flickr": "http://farm9.staticflickr.com/8087/8550974823_02dac0996e_z.jpg",
+        "jpeg_sha256": "f15771811d06a2a72e19b59e20e654a919e9a05bf73cf1931880269b26ae6c92",
+        "gray_sha256": "859cb3212b9b84dcd339b20c1557bea673351f2eb65ce4bcb97201df62783af6"
+      },
+      {
+        "id": 233790,
+        "size": [
+          640,
+          360
+        ],
+        "x": 34,
+        "cup": 674652,
+        "box": [
+          416.66,
+          0.0,
+          86.38,
+          53.43
+        ],
+        "table": 391454,
+        "license": 3,
+        "flickr": "http://farm4.staticflickr.com/3759/9598686874_29ccdf72cb_z.jpg",
+        "jpeg_sha256": "14e7de3e0e9cc067cf64830017328914fb4af918727407c6cbf5b83f89018b8f",
+        "gray_sha256": "2370246fe95db9f22b7a90cc11eb50cdf86ca15487f9ccea5956756ca564aa14"
+      },
+      {
+        "id": 167180,
+        "size": [
+          640,
+          480
+        ],
+        "x": 39,
+        "cup": 1511167,
+        "box": [
+          450.55,
+          46.89,
+          157.78,
+          154.21
+        ],
+        "table": 1618202,
+        "license": 3,
+        "flickr": "http://farm5.staticflickr.com/4016/4585692144_5e60a51794_z.jpg",
+        "jpeg_sha256": "c700117690b1bcd807deda06657a57a625d65d94707a88d592427b115da9688c",
+        "gray_sha256": "12f5762b2e50e335b9a6903406467600e4db7004c8565df868fc43b5757f3aa9"
+      },
+      {
+        "id": 553548,
+        "size": [
+          640,
+          428
+        ],
+        "x": 31,
+        "cup": 677434,
+        "box": [
+          413.84,
+          204.5,
+          24.8,
+          54.36
+        ],
+        "table": 1962424,
+        "license": 1,
+        "flickr": "http://farm3.staticflickr.com/2619/4056668812_ff7d6cbec3_z.jpg",
+        "jpeg_sha256": "b0fc9b492351513301b95ad776be8992102b456b9a5d13c24c973b50bfc0d59a",
+        "gray_sha256": "09382237a4d04bff827d021b179ecf4325cd89dbb9bae353eeb9a887200b6666"
+      },
+      {
+        "id": 304858,
+        "size": [
+          640,
+          389
+        ],
+        "x": 10,
+        "cup": 676124,
+        "box": [
+          13.11,
+          10.49,
+          262.25,
+          286.72
+        ],
+        "table": 419695,
+        "license": 1,
+        "flickr": "http://farm6.staticflickr.com/5185/5793425887_9b0d465c0c_z.jpg",
+        "jpeg_sha256": "85e7c34381b539b7330425b68e90ddc3c2668a01355d1a4a1b79dfd717217539",
+        "gray_sha256": "cb7238ac24cd7a4f61c59cd994979701bef4d5f68cc519713bcd6c08ecf2a24b"
+      },
+      {
+        "id": 213453,
+        "size": [
+          640,
+          480
+        ],
+        "x": 38,
+        "cup": 677141,
+        "box": [
+          468.15,
+          0.14,
+          99.66,
+          52.64
+        ],
+        "table": 1617865,
+        "license": 3,
+        "flickr": "http://farm2.staticflickr.com/1162/534240416_7f2d99763b_z.jpg",
+        "jpeg_sha256": "e93420dbfc33fb176cc7eb9cb6e84bdcf336de4d8d5661eb3f0411bfbb2d1a2e",
+        "gray_sha256": "892a5844f651eaa36aeda388610d0f4a1301b150409a7c75763378f45bf4f8c9"
+      },
+      {
+        "id": 70255,
+        "size": [
+          448,
+          300
+        ],
+        "x": 11,
+        "cup": 674354,
+        "box": [
+          69.59,
+          165.88,
+          79.06,
+          122.97
+        ],
+        "table": 118643,
+        "license": 3,
+        "flickr": "http://farm7.staticflickr.com/6192/6079971448_26d2391bcb_z.jpg",
+        "jpeg_sha256": "229e32355eb567ce7a685c7041850ce1b7e6dde0836505a5d2f0ffa9146e942a",
+        "gray_sha256": "1f3a7637ec7bed877402626a546193cd451be9c50d3db3d0a5803294be0175b6"
+      },
+      {
+        "id": 64619,
+        "size": [
+          640,
+          481
+        ],
+        "x": 13,
+        "cup": 2100794,
+        "box": [
+          162.8,
+          255.7,
+          29.36,
+          41.37
+        ],
+        "table": 392579,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8208/8268552046_bf2c241430_z.jpg",
+        "jpeg_sha256": "66f51d1efb78f0f12e48d6a97acc98d9ff1dd9a1884b7dd646f8fb89c5604063",
+        "gray_sha256": "e2f88e1d8529075996b553e825f529de07c7739d9dbee84792fdbc328197da71"
+      },
+      {
+        "id": 492178,
+        "size": [
+          640,
+          480
+        ],
+        "x": 12,
+        "cup": 671312,
+        "box": [
+          100.31,
+          3.24,
+          122.97,
+          111.1
+        ],
+        "table": 1615583,
+        "license": 3,
+        "flickr": "http://farm8.staticflickr.com/7069/6899791201_05350b5062_z.jpg",
+        "jpeg_sha256": "7b000ac6cb498f1b2b2c34d8dc78e2df76842e360e72eba974d7ecc531fcd17e",
+        "gray_sha256": "06dd77eb8b24067803f1372e195c8b6b334a9decfd7ff6ff85b3d900437b806d"
+      },
+      {
+        "id": 313071,
+        "size": [
+          640,
+          480
+        ],
+        "x": 37,
+        "cup": 677670,
+        "box": [
+          478.56,
+          367.25,
+          51.81,
+          51.81
+        ],
+        "table": 415566,
+        "license": 2,
+        "flickr": "http://farm4.staticflickr.com/3573/3307227182_761fb393b7_z.jpg",
+        "jpeg_sha256": "aab8b1604a64e766282685ee99bfbad912f29921ed521f93e959a67a8fc717d9",
+        "gray_sha256": "c896c3782f4ff46601412c2b2fd7cadd60fd7f798c54a0a193cdd5c2b7044933"
+      },
+      {
+        "id": 410331,
+        "size": [
+          640,
+          640
+        ],
+        "x": 12,
+        "cup": 2213822,
+        "box": [
+          114.71,
+          448.12,
+          95.34,
+          172.14
+        ],
+        "table": 123097,
+        "license": 2,
+        "flickr": "http://farm5.staticflickr.com/4097/4879708623_8f831a4991_z.jpg",
+        "jpeg_sha256": "c2901db8d8c9fb39710f3e60a3ad9363715132bc04d86699d23a43b63a139dd0",
+        "gray_sha256": "3d0a7d6cda3146c5366f5f6bb53f680acac2f8d8bf3088adb24188406f1e2312"
+      },
+      {
+        "id": 332124,
+        "size": [
+          446,
+          335
+        ],
+        "x": 31,
+        "cup": 673481,
+        "box": [
+          283.06,
+          260.99,
+          13.55,
+          26.35
+        ],
+        "table": 120025,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3547/3803387408_8db1d8c7f9_z.jpg",
+        "jpeg_sha256": "f1b47fab6cf3a699d793c8ff86bbb673886ca2f6b58a101a90bd1a2f37a9067e",
+        "gray_sha256": "f14ed6203adbd25af8ddae40fffa8d76724e1347b76848a17df266b8d43481b4"
+      },
+      {
+        "id": 237277,
+        "size": [
+          385,
+          308
+        ],
+        "x": 35,
+        "cup": 1503684,
+        "box": [
+          234.07,
+          0.13,
+          106.21,
+          153.64
+        ],
+        "table": 2133226,
+        "license": 5,
+        "flickr": "http://farm9.staticflickr.com/8368/8593976082_fdfaca26fa_z.jpg",
+        "jpeg_sha256": "2448417b6b881ea8c8e4ca4f9e6e398e97f9a1577b09d57d6ee395c0beddc538",
+        "gray_sha256": "5c4d3c7d561785b88dc02f616644ff82b6d417c1ddfa69fe5dd09ca61a8c332e"
+      },
+      {
+        "id": 529260,
+        "size": [
+          500,
+          375
+        ],
+        "x": 12,
+        "cup": 668978,
+        "box": [
+          63.2,
+          62.57,
+          127.25,
+          169.38
+        ],
+        "table": 1620031,
+        "license": 6,
+        "flickr": "http://farm1.staticflickr.com/47/163458021_902bc7a4f1_z.jpg",
+        "jpeg_sha256": "b5a880361c2787bcd4aa901d60b0a8a551d0b32ab33ff7d9b33181f00faf4c4a",
+        "gray_sha256": "148dde3b2d23082f3e0daa7beec4a7e687a3b9041fea2bc98c3e5c7175e7aa30"
+      },
+      {
+        "id": 525721,
+        "size": [
+          640,
+          429
+        ],
+        "x": 32,
+        "cup": 675770,
+        "box": [
+          412.79,
+          302.61,
+          44.98,
+          33.86
+        ],
+        "table": 1612749,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8443/7814647494_0cd08d2320_z.jpg",
+        "jpeg_sha256": "5a438847ca5e183b7fc956731d92ba5745cdeeea2880fa1ce5fe1b2ed6853967",
+        "gray_sha256": "e43b41f0dc859d9f2164bccbb7255b937d302753adc7aaf2977fcec74a66a11b"
+      },
+      {
+        "id": 210584,
+        "size": [
+          640,
+          427
+        ],
+        "x": 8,
+        "cup": 669765,
+        "box": [
+          67.02,
+          0.91,
+          101.48,
+          65.1
+        ],
+        "table": 1616321,
+        "license": 5,
+        "flickr": "http://farm8.staticflickr.com/7152/6799293303_d540f7519c_z.jpg",
+        "jpeg_sha256": "9b26cb705b842d76c64d3be4ba6d24bcabbf0ba8cd3af0957abfc1a85808f2b4",
+        "gray_sha256": "17fea0bdb6c1579607f318daf9629869773b081b9b317599e105a70b64e6d202"
+      },
+      {
+        "id": 459382,
+        "size": [
+          500,
+          500
+        ],
+        "x": 9,
+        "cup": 668900,
+        "box": [
+          9.26,
+          7.92,
+          170.03,
+          241.06
+        ],
+        "table": 391373,
+        "license": 1,
+        "flickr": "http://farm1.staticflickr.com/75/180322203_8ee723034d_z.jpg",
+        "jpeg_sha256": "6e5f9f5821cab8aa770cb216b72dac1efff7978a9e7c46a000cc4716148bd692",
+        "gray_sha256": "df41b09fc51cd3c342aac3d7313a2d207698dd06150f7a6d41eb78e68d4f3ef4"
+      },
+      {
+        "id": 580374,
+        "size": [
+          640,
+          427
+        ],
+        "x": 9,
+        "cup": 668884,
+        "box": [
+          109.44,
+          237.75,
+          47.66,
+          109.92
+        ],
+        "table": 121500,
+        "license": 4,
+        "flickr": "http://farm7.staticflickr.com/6119/6213815309_f5dde212fe_z.jpg",
+        "jpeg_sha256": "257176a6993c9087533660f3f5f9a3308102eaf65c34d47f802aa4f57a26a8c1",
+        "gray_sha256": "bdd46e58488838889ac49737ee6841a5672ae77d9df3b83ed64a29d9c7120837"
+      },
+      {
+        "id": 215582,
+        "size": [
+          640,
+          428
+        ],
+        "x": 10,
+        "cup": 673730,
+        "box": [
+          117.97,
+          211.21,
+          36.46,
+          59.94
+        ],
+        "table": 420898,
+        "license": 6,
+        "flickr": "http://farm8.staticflickr.com/7133/7425949404_cd3693bcbf_z.jpg",
+        "jpeg_sha256": "b8ea6800a2f2fd89428e76ed3d36cbb31b8c112104945bea745ac1c58a093134",
+        "gray_sha256": "a07dd78c247fb9bbebe8116438e4326d911ec7b62163b93c73fd3d81af4c48a5"
+      },
+      {
+        "id": 96973,
+        "size": [
+          640,
+          427
+        ],
+        "x": 9,
+        "cup": 679162,
+        "box": [
+          62.97,
+          140.42,
+          121.88,
+          92.23
+        ],
+        "table": 392120,
+        "license": 3,
+        "flickr": "http://farm6.staticflickr.com/5482/9762438771_ba5e9d8878_z.jpg",
+        "jpeg_sha256": "097cc7ff639e372c736ed5ddfe5271c83d0f3ed8c23168e86e17280a1f1d6679",
+        "gray_sha256": "5a477703f0a6bc6dd84000d992e9f78cba1772f2b57d5ae76518d6a15b5eded9"
+      },
+      {
+        "id": 237831,
+        "size": [
+          427,
+          640
+        ],
+        "x": 38,
+        "cup": 670744,
+        "box": [
+          331.8,
+          251.3,
+          21.02,
+          38.53
+        ],
+        "table": 390212,
+        "license": 3,
+        "flickr": "http://farm8.staticflickr.com/7084/7324069526_7fe6d3465f_z.jpg",
+        "jpeg_sha256": "b0f33f0ef6fd76d778cad0c7c177f118b72b6a6049c8155e80cb67aab076a936",
+        "gray_sha256": "a2ede8734ea135b66dbeafb3fc4fe9a5c1a8c9e345571acbefec41132a4ff3c5"
+      },
+      {
+        "id": 320832,
+        "size": [
+          640,
+          427
+        ],
+        "x": 33,
+        "cup": 1880871,
+        "box": [
+          414.23,
+          0.0,
+          65.65,
+          120.79
+        ],
+        "table": 393605,
+        "license": 4,
+        "flickr": "http://farm7.staticflickr.com/6155/6188826315_55be271873_z.jpg",
+        "jpeg_sha256": "de84bb52bf811c930badc10b4313573ded0fad95c4df53f133dbf3ec2bec1b29",
+        "gray_sha256": "994bd4533a4e6676f20a2f7c5b9bccf5a6e537a82c9c8b0a38be2aed8ca756e2"
+      },
+      {
+        "id": 466627,
+        "size": [
+          640,
+          429
+        ],
+        "x": 34,
+        "cup": 676839,
+        "box": [
+          396.22,
+          48.2,
+          117.62,
+          188.96
+        ],
+        "table": 390774,
+        "license": 6,
+        "flickr": "http://farm8.staticflickr.com/7071/7161982323_9ab1d1a20c_z.jpg",
+        "jpeg_sha256": "06383e885a8780565e9f9727c965bea0ceda1c4b0301b7b9d15de5cddf49b62e",
+        "gray_sha256": "c893e54d203c4365865118c13b150985201c843744b9fe01783e4cb587a6983c"
+      },
+      {
+        "id": 546018,
+        "size": [
+          500,
+          375
+        ],
+        "x": 10,
+        "cup": 681340,
+        "box": [
+          14.29,
+          85.2,
+          180.78,
+          239.63
+        ],
+        "table": 1618563,
+        "license": 1,
+        "flickr": "http://farm3.staticflickr.com/2346/1988092542_6a2ffe9747_z.jpg",
+        "jpeg_sha256": "18b89513912d307d20c4cf96722435e57d5166d405999fede2a791f8e5ae4f1e",
+        "gray_sha256": "b2424d308f4f254a7e16a05f517fbcd87dad083cd59f5e93a1725154278a34b1"
+      },
+      {
+        "id": 298347,
+        "size": [
+          612,
+          612
+        ],
+        "x": 11,
+        "cup": 668855,
+        "box": [
+          29.92,
+          340.67,
+          229.22,
+          257.92
+        ],
+        "table": 1616299,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8384/8649826703_5b6961cce1_z.jpg",
+        "jpeg_sha256": "53f530a7c7404f02baec7464f4e6607a74a1b4f903ccc5222e130e624f05d9a7",
+        "gray_sha256": "e1e03b6c622701ba0d276a7db18d025acd88e0454afc2f854ac596595d5945b1"
+      },
+      {
+        "id": 170937,
+        "size": [
+          612,
+          612
+        ],
+        "x": 33,
+        "cup": 1511065,
+        "box": [
+          310.55,
+          269.82,
+          232.25,
+          230.81
+        ],
+        "table": 1965045,
+        "license": 5,
+        "flickr": "http://farm8.staticflickr.com/7393/8761176146_181b0e165a_z.jpg",
+        "jpeg_sha256": "3280079f0e8d15ad2f0adb866c6ff2380bb38849fb3ca64e5a7b9364a1ac9cad",
+        "gray_sha256": "e9dfa26ebb8ab1bb767509a6ac6895220b19292ce50478f3fd714f09f51f9e7a"
+      }
+    ],
+    "cameras": {
+      "A": "7f019f9619546cf7cb6cef853092c2d8c875161db0a8a4e1c178bb62ef0aa682",
+      "B": "8a821e07933b6a75901d27bb75c640187628d02316abb7c5dc4467feff12a543"
+    }
+  },
+  "replication": {
+    "photos": [
+      {
+        "id": 316482,
+        "size": [
+          612,
+          612
+        ],
+        "x": 34,
+        "cup": 676322,
+        "box": [
+          292.93,
+          159.53,
+          305.32,
+          357.58
+        ],
+        "table": 391841,
+        "license": 5,
+        "flickr": "http://farm9.staticflickr.com/8195/8115089883_67f6b5f9b5_z.jpg",
+        "jpeg_sha256": "b91dd9b8eb0631cc1038fe02441b5b74d11f5f3136b09cff3b492559ebec976e",
+        "gray_sha256": "8bed73dc6d7e4d047b640af13eb13bf084ab7e215451a2798285d013a35e753e"
+      },
+      {
+        "id": 517049,
+        "size": [
+          640,
+          481
+        ],
+        "x": 39,
+        "cup": 669355,
+        "box": [
+          478.84,
+          323.19,
+          96.2,
+          135.11
+        ],
+        "table": 1618206,
+        "license": 1,
+        "flickr": "http://farm5.staticflickr.com/4037/4296707756_ede5dac0ef_z.jpg",
+        "jpeg_sha256": "03c6a3471fba1a98ea06a1f349a4fea2bcc288e4139cd7891cc3f4110544c058",
+        "gray_sha256": "3fdaa570f7fe314090f2e48c89bb5330b437676bab096d8fbe72e160d4ec38ec"
+      },
+      {
+        "id": 154621,
+        "size": [
+          500,
+          375
+        ],
+        "x": 33,
+        "cup": 1507284,
+        "box": [
+          285.67,
+          7.58,
+          131.46,
+          92.7
+        ],
+        "table": 119228,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3143/2965140335_dc0c41c1b0_z.jpg",
+        "jpeg_sha256": "d8b26d966459766711a545dfc34875c0acd230d34ca26be75c134fd70155ee71",
+        "gray_sha256": "f6b2e055b68868c56ceeb14c52e9bfcc6166d33b19b8e1b615b890c61538bb06"
+      },
+      {
+        "id": 250579,
+        "size": [
+          612,
+          612
+        ],
+        "x": 10,
+        "cup": 2098456,
+        "box": [
+          90.89,
+          311.47,
+          81.2,
+          30.56
+        ],
+        "table": 2130798,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8039/8031557171_9b6f6690f9_z.jpg",
+        "jpeg_sha256": "fbc8f30e7834e0837556d19b4f14c9670aaea89130ada57192f437d078a94f28",
+        "gray_sha256": "ecf0b9c14e6fee9b62ec4a48d3987e829cd884ad9c1eff562ad0a8dc378c52db"
+      },
+      {
+        "id": 183456,
+        "size": [
+          500,
+          375
+        ],
+        "x": 9,
+        "cup": 674221,
+        "box": [
+          75.17,
+          7.55,
+          52.36,
+          70.94
+        ],
+        "table": 1618199,
+        "license": 3,
+        "flickr": "http://farm3.staticflickr.com/2623/3981178173_f4bb459f77_z.jpg",
+        "jpeg_sha256": "394117adfa29f5c64fc0f0cc5c891fc649f4842970109378a7bc5f35abeb8e87",
+        "gray_sha256": "a8310a42aa6896e73cc4e8319e65b95675745505cbf536ed203146418a54c698"
+      },
+      {
+        "id": 290076,
+        "size": [
+          424,
+          640
+        ],
+        "x": 39,
+        "cup": 1501388,
+        "box": [
+          334.67,
+          328.68,
+          36.1,
+          55.73
+        ],
+        "table": 2130192,
+        "license": 3,
+        "flickr": "http://farm4.staticflickr.com/3716/9110757104_f2791a7aa9_z.jpg",
+        "jpeg_sha256": "91772331fd2fe8dbbc0c5a78778d726f21e470a8e46d3894e0dd8f49c2156a5d",
+        "gray_sha256": "37e32646ed61673032f057eb4afd34189612d7e1dd90d25b06527e642dc68018"
+      },
+      {
+        "id": 448511,
+        "size": [
+          385,
+          289
+        ],
+        "x": 9,
+        "cup": 677077,
+        "box": [
+          16.24,
+          0.0,
+          114.3,
+          88.97
+        ],
+        "table": 1958079,
+        "license": 5,
+        "flickr": "http://farm9.staticflickr.com/8419/8854461989_b5221ebdc3_z.jpg",
+        "jpeg_sha256": "16572770feaad370734565ec49c80bfd6f195962d1750865c81399632f40a401",
+        "gray_sha256": "e3e70b8a5bc1dfad39263bddf89d6136a8759f83f0a9b24704956b9d0b336da2"
+      },
+      {
+        "id": 202008,
+        "size": [
+          640,
+          360
+        ],
+        "x": 32,
+        "cup": 1507560,
+        "box": [
+          407.84,
+          143.11,
+          55.94,
+          58.38
+        ],
+        "table": 1964682,
+        "license": 1,
+        "flickr": "http://farm5.staticflickr.com/4070/4535560542_ef88f2f821_z.jpg",
+        "jpeg_sha256": "029f6f09de041415eef290c9d643259b138ccc87361b1fb438abfc48c8e2e400",
+        "gray_sha256": "6e6795d549c093e66fa16e10f2eb11295d0b898ae5bd97c03fc678a84a20ac8f"
+      },
+      {
+        "id": 513220,
+        "size": [
+          320,
+          240
+        ],
+        "x": 15,
+        "cup": 1501435,
+        "box": [
+          78.0,
+          0.01,
+          52.39,
+          29.52
+        ],
+        "table": 2132601,
+        "license": 2,
+        "flickr": "http://farm4.staticflickr.com/3612/3358819452_5fa8ddd769_z.jpg",
+        "jpeg_sha256": "46ae71c25403a9d1dd02d84713d50deb03410f81be2b6489cc103c9713fc82b9",
+        "gray_sha256": "aba876a4be849329225d3f9800701b7d98a4c2a317647227940ce16e87045e45"
+      },
+      {
+        "id": 152273,
+        "size": [
+          640,
+          480
+        ],
+        "x": 14,
+        "cup": 1878052,
+        "box": [
+          130.91,
+          0.0,
+          130.91,
+          66.08
+        ],
+        "table": 2226999,
+        "license": 5,
+        "flickr": "http://farm4.staticflickr.com/3018/2904234291_96ba64bc37_z.jpg",
+        "jpeg_sha256": "3931296805c812d8702468930b33f02ce36f79134fec2a5d702a9cf2a63b6b93",
+        "gray_sha256": "18a1bdf679a5e19d6a941db5791d8102c9a9a9a7c5d6d2effd5707a498e15aeb"
+      },
+      {
+        "id": 291574,
+        "size": [
+          480,
+          640
+        ],
+        "x": 36,
+        "cup": 680059,
+        "box": [
+          284.66,
+          194.27,
+          164.62,
+          308.94
+        ],
+        "table": 1959789,
+        "license": 3,
+        "flickr": "http://farm5.staticflickr.com/4023/4587716516_3a5b50bd6c_z.jpg",
+        "jpeg_sha256": "55b8d4ed1444eb13e023e1c34ae69f2228070df9cdeb54e10448828687a76aa8",
+        "gray_sha256": "217eb37ec73c638a63ee91e176b048016703783c504d1140e59f19f751ce800b"
+      },
+      {
+        "id": 547154,
+        "size": [
+          640,
+          480
+        ],
+        "x": 36,
+        "cup": 1880068,
+        "box": [
+          391.48,
+          38.65,
+          200.73,
+          246.86
+        ],
+        "table": 121132,
+        "license": 1,
+        "flickr": "http://farm8.staticflickr.com/7057/6908719665_6e3e18fde0_z.jpg",
+        "jpeg_sha256": "b234965877800d4a4ac025f5438fbf7a1d55f06b886c1a81c7607059d1493e4d",
+        "gray_sha256": "1df79e86329fc99b31dd3725102043f95e11693e7e528783db3eb2a9c847106e"
+      },
+      {
+        "id": 551581,
+        "size": [
+          597,
+          640
+        ],
+        "x": 11,
+        "cup": 673002,
+        "box": [
+          69.35,
+          388.58,
+          145.1,
+          247.31
+        ],
+        "table": 1966528,
+        "license": 6,
+        "flickr": "http://farm9.staticflickr.com/8236/8553315048_2b30b841af_z.jpg",
+        "jpeg_sha256": "f2ab1e6289b2436dc1639ae55d12ba74dbbc42a35912b7fc5ac88484b80a191c",
+        "gray_sha256": "be6dd5a2d7d5b74f331a61acac291f83667fea8a0a9d44bf93c889c3164c1ba0"
+      },
+      {
+        "id": 190826,
+        "size": [
+          478,
+          640
+        ],
+        "x": 32,
+        "cup": 2098718,
+        "box": [
+          258.86,
+          0.0,
+          126.83,
+          49.38
+        ],
+        "table": 1622314,
+        "license": 1,
+        "flickr": "http://farm6.staticflickr.com/5310/5617042060_31cb9cbc1b_z.jpg",
+        "jpeg_sha256": "7691d5db66506a29029f06f5bd30f0111b2fcca546cfdc6db46d8335537c9a3c",
+        "gray_sha256": "ef69cc599027ed9f058c7c439958ba4d228e50f4703c36cb068e5ac98310a01b"
+      },
+      {
+        "id": 457962,
+        "size": [
+          640,
+          426
+        ],
+        "x": 10,
+        "cup": 2183220,
+        "box": [
+          99.53,
+          293.29,
+          74.16,
+          116.27
+        ],
+        "table": 1961850,
+        "license": 2,
+        "flickr": "http://farm9.staticflickr.com/8287/7778153576_a9b6768e0d_z.jpg",
+        "jpeg_sha256": "89d96f753c6bf2acba6cf637d4f83169286310fbedb8169f46af948b52ac46e4",
+        "gray_sha256": "356b6ffdbda2f56e8a17b2e8a6a2324456a1300040e4eb453241cb5d26c057de"
+      },
+      {
+        "id": 264365,
+        "size": [
+          640,
+          426
+        ],
+        "x": 10,
+        "cup": 670467,
+        "box": [
+          11.64,
+          66.26,
+          253.72,
+          258.58
+        ],
+        "table": 1617044,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3517/3470401140_3b096804e2_z.jpg",
+        "jpeg_sha256": "241f117421080ff12d85f90cc36444b17272262d6684308dbebc9ff4491b8ab4",
+        "gray_sha256": "77ab3f0de62317cb0f95b624dda3e2a1b46d630f0251b320ba4fa1f3164896f8"
+      },
+      {
+        "id": 462712,
+        "size": [
+          640,
+          480
+        ],
+        "x": 13,
+        "cup": 1508796,
+        "box": [
+          176.9,
+          213.56,
+          9.09,
+          14.55
+        ],
+        "table": 119577,
+        "license": 4,
+        "flickr": "http://farm5.staticflickr.com/4060/4694300446_25328b68c6_z.jpg",
+        "jpeg_sha256": "33392f2ab9c8b35782e60d2bcbaff2862f3e48f5529aed1d2c6955e8407b5ed7",
+        "gray_sha256": "cc83a05e7787bc6dd7c684094ac43d40b11a4d669fc03a8904708e89d7064554"
+      },
+      {
+        "id": 503567,
+        "size": [
+          500,
+          382
+        ],
+        "x": 35,
+        "cup": 1502467,
+        "box": [
+          352.76,
+          154.01,
+          26.15,
+          91.54
+        ],
+        "table": 2131282,
+        "license": 3,
+        "flickr": "http://farm1.staticflickr.com/46/133839334_d91034aae9_z.jpg",
+        "jpeg_sha256": "1db40b4b35e8c31c4722e15eab0bd881fa2af7a45011b0519a0db893498c667a",
+        "gray_sha256": "fd215c90723897c0d31032b4e4a68b2343f5d0fc3a6ee0dac9061211532fab4c"
+      },
+      {
+        "id": 168544,
+        "size": [
+          500,
+          375
+        ],
+        "x": 31,
+        "cup": 674220,
+        "box": [
+          250.56,
+          2.33,
+          147.3,
+          222.63
+        ],
+        "table": 392894,
+        "license": 2,
+        "flickr": "http://farm3.staticflickr.com/2525/3775262700_e35cfaa9ba_z.jpg",
+        "jpeg_sha256": "7bab2595533e118cc9c642f474c275d15b232d5059c909c47875c7d357324a42",
+        "gray_sha256": "46ffa779008765d9e4c895fcf2e97f42663872e9b761114bcfa00d02fae2a4f6"
+      },
+      {
+        "id": 23451,
+        "size": [
+          640,
+          424
+        ],
+        "x": 12,
+        "cup": 1502856,
+        "box": [
+          93.38,
+          125.06,
+          143.87,
+          154.35
+        ],
+        "table": 414559,
+        "license": 1,
+        "flickr": "http://farm3.staticflickr.com/2833/9765458514_693d99ddf8_z.jpg",
+        "jpeg_sha256": "e3f47f2c4924e69c28254abd61d603452ef1db4926b19533bdf7f7d6088f9b17",
+        "gray_sha256": "b5efa4b51d95b4c24feac70797233fe15f179469dabe3db4faac6ac53d80621f"
+      },
+      {
+        "id": 126826,
+        "size": [
+          640,
+          480
+        ],
+        "x": 32,
+        "cup": 672552,
+        "box": [
+          376.75,
+          0.0,
+          104.73,
+          37.68
+        ],
+        "table": 2132230,
+        "license": 2,
+        "flickr": "http://farm5.staticflickr.com/4016/5138818323_ea61672674_z.jpg",
+        "jpeg_sha256": "03816c35c674120b8261aabe5869ac88104e4e0022bae0917d368998c036ccff",
+        "gray_sha256": "b349bb3f55d9db5df6f0b7aabd0cafed02dfb76c8769c04f9e60db8fa326d080"
+      },
+      {
+        "id": 107770,
+        "size": [
+          426,
+          640
+        ],
+        "x": 31,
+        "cup": 669337,
+        "box": [
+          208.07,
+          86.96,
+          142.06,
+          248.25
+        ],
+        "table": 1616086,
+        "license": 3,
+        "flickr": "http://farm6.staticflickr.com/5447/8965226984_f6604bb558_z.jpg",
+        "jpeg_sha256": "ba76a1c7e9e4cdb8e83d8e1423dbecf4f8ee2920ca61278d0331d4c2d7d69892",
+        "gray_sha256": "a937a9418aa47df77b046257a6a2878610aaa5b49d2ca3b8f7b37e15ded3d88e"
+      },
+      {
+        "id": 141040,
+        "size": [
+          640,
+          427
+        ],
+        "x": 39,
+        "cup": 2184520,
+        "box": [
+          503.85,
+          321.05,
+          34.58,
+          48.65
+        ],
+        "table": 2130934,
+        "license": 3,
+        "flickr": "http://farm4.staticflickr.com/3800/9780007196_1335656452_z.jpg",
+        "jpeg_sha256": "51fb42f7517c16083596f540d89b2b02626a9927ca19884d2243ac846a58dbad",
+        "gray_sha256": "b33b24ec39cbf4f3d0f49c82b7938e028c81a011d9ef16381bd4faaa17a32483"
+      },
+      {
+        "id": 557888,
+        "size": [
+          427,
+          640
+        ],
+        "x": 12,
+        "cup": 672231,
+        "box": [
+          66.74,
+          352.51,
+          82.14,
+          165.99
+        ],
+        "table": 1616291,
+        "license": 1,
+        "flickr": "http://farm3.staticflickr.com/2467/3776117049_63a4c1bc6e_z.jpg",
+        "jpeg_sha256": "832a5cb3c1c71fb15181f60d20446faceef06b691ce69931f36d188b4b1c0d0b",
+        "gray_sha256": "815f03cdc4e31807555d112d76e7fa3e6c42711831e295caa40f0557f70eb287"
+      },
+      {
+        "id": 326947,
+        "size": [
+          640,
+          480
+        ],
+        "x": 12,
+        "cup": 677143,
+        "box": [
+          157.83,
+          267.56,
+          24.83,
+          35.74
+        ],
+        "table": 393110,
+        "license": 5,
+        "flickr": "http://farm8.staticflickr.com/7242/7346544342_a54c893476_z.jpg",
+        "jpeg_sha256": "0767a34cf3ededff856c7c9142dcce0a9c46f85306b73652ec018c75e301d3c7",
+        "gray_sha256": "2ad5d207422083846e13c9ca03ded75ad21af72a5271111890aa240593d097d6"
+      },
+      {
+        "id": 440212,
+        "size": [
+          640,
+          480
+        ],
+        "x": 39,
+        "cup": 1505954,
+        "box": [
+          422.96,
+          34.01,
+          217.04,
+          246.46
+        ],
+        "table": 122509,
+        "license": 3,
+        "flickr": "http://farm7.staticflickr.com/6199/6067250469_b36a7cdc71_z.jpg",
+        "jpeg_sha256": "7fcd6eb685bf89f4e490885b01fe3b76fcf647108113ceff723bc740c781abe0",
+        "gray_sha256": "725ac7c879094ff68bfa2138364a7bf3279573c632351a2f574232166a75b378"
+      },
+      {
+        "id": 261326,
+        "size": [
+          640,
+          427
+        ],
+        "x": 13,
+        "cup": 676607,
+        "box": [
+          73.89,
+          254.28,
+          211.1,
+          154.49
+        ],
+        "table": 419767,
+        "license": 5,
+        "flickr": "http://farm6.staticflickr.com/5468/8824769494_fa3e23621a_z.jpg",
+        "jpeg_sha256": "2c18e1ceb318829cf83517cd84bf33d7b331444044a01115508f9b7e4a18c478",
+        "gray_sha256": "2b844a592146227a985508d63a201336b54e2dfecf6763bd7ed04af2107b8150"
+      },
+      {
+        "id": 272157,
+        "size": [
+          640,
+          360
+        ],
+        "x": 16,
+        "cup": 1502392,
+        "box": [
+          154.98,
+          0.0,
+          124.3,
+          208.74
+        ],
+        "table": 1616679,
+        "license": 2,
+        "flickr": "http://farm8.staticflickr.com/7449/9015123333_dc2a545571_z.jpg",
+        "jpeg_sha256": "8423088965223ae5193da668722a58773038b4d186391b2fe6f5fca6c4a2e512",
+        "gray_sha256": "1056ebeb4a17f173778b0dab27cb3348e840663b6ab570d3686e802a090da716"
+      },
+      {
+        "id": 505619,
+        "size": [
+          427,
+          640
+        ],
+        "x": 10,
+        "cup": 673119,
+        "box": [
+          36.5,
+          478.46,
+          122.54,
+          104.05
+        ],
+        "table": 2130846,
+        "license": 3,
+        "flickr": "http://farm8.staticflickr.com/7302/8733767055_2bdbac4588_z.jpg",
+        "jpeg_sha256": "8a66bd2418fe9cf17534f22b58d30105ae8c5b0f151f417f137538d825f2e344",
+        "gray_sha256": "0c9c766edc13beb08e2d6afb337155d030e6775ac93b056779f193f909a13302"
+      },
+      {
+        "id": 225458,
+        "size": [
+          480,
+          640
+        ],
+        "x": 9,
+        "cup": 670284,
+        "box": [
+          7.21,
+          2.04,
+          167.95,
+          219.18
+        ],
+        "table": 1962388,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8283/7785243614_10327646e9_z.jpg",
+        "jpeg_sha256": "98752da885590be30ca037a2e4a6798c66fde7e5469544e25e395599029c40b8",
+        "gray_sha256": "a5c7686b0bf3b0e6d6b90f0692b5f89c7e5f58b2bf79415367d7cd598e3e6178"
+      },
+      {
+        "id": 383594,
+        "size": [
+          640,
+          480
+        ],
+        "x": 37,
+        "cup": 1880422,
+        "box": [
+          432.75,
+          0.0,
+          128.08,
+          154.94
+        ],
+        "table": 412909,
+        "license": 3,
+        "flickr": "http://farm2.staticflickr.com/1404/1206700401_f75f0418f8_z.jpg",
+        "jpeg_sha256": "84e2563d593d638b2f0df6b8db11831d5abf73c6147c5c1501b800dd0a3800b8",
+        "gray_sha256": "3143bdac87a2dbddefa87c30b6b497001d5f020a8b88a921558ffac26604ffa8"
+      },
+      {
+        "id": 307238,
+        "size": [
+          640,
+          427
+        ],
+        "x": 14,
+        "cup": 673731,
+        "box": [
+          176.55,
+          284.52,
+          33.84,
+          55.1
+        ],
+        "table": 392231,
+        "license": 4,
+        "flickr": "http://farm8.staticflickr.com/7325/9060312405_6688d4006c_z.jpg",
+        "jpeg_sha256": "efd305eba10312f09cf330f5f8106ee1d0ac82d0dc3a879f43ec1caad8f80a56",
+        "gray_sha256": "bcfb3a9dcc49a73190876eb91271cb89adc1c4750b1bffd6c6db1e0d50cf13fc"
+      },
+      {
+        "id": 362825,
+        "size": [
+          500,
+          375
+        ],
+        "x": 14,
+        "cup": 670572,
+        "box": [
+          69.1,
+          9.33,
+          169.38,
+          171.91
+        ],
+        "table": 1614965,
+        "license": 1,
+        "flickr": "http://farm1.staticflickr.com/58/204240477_c833e371e6_z.jpg",
+        "jpeg_sha256": "ad017f5fabf2cf2c95f5bd0037f59b70f81f11e874201b2db65af6bab9f3a30e",
+        "gray_sha256": "4f4e91e95fea01ae40c52d2d2cae04924d14b2d5068cad4379d4a5907a0948ed"
+      },
+      {
+        "id": 462803,
+        "size": [
+          640,
+          480
+        ],
+        "x": 11,
+        "cup": 672688,
+        "box": [
+          0.0,
+          0.0,
+          303.5,
+          447.28
+        ],
+        "table": 1967193,
+        "license": 2,
+        "flickr": "http://farm3.staticflickr.com/2684/4054291266_7bb23e862e_z.jpg",
+        "jpeg_sha256": "eda5e07df7aaeb5f245ab1c013ce6b6778e1796700ec57d0d10a93dfc4122d2d",
+        "gray_sha256": "e2feaff59c55f3a3984efeb99a9b3eaef7e9d9f2babcee7e880f1b001aa997cb"
+      },
+      {
+        "id": 330220,
+        "size": [
+          640,
+          360
+        ],
+        "x": 38,
+        "cup": 1886877,
+        "box": [
+          475.36,
+          0.0,
+          86.71,
+          24.95
+        ],
+        "table": 1619655,
+        "license": 4,
+        "flickr": "http://farm9.staticflickr.com/8211/8274386974_d3d1ace274_z.jpg",
+        "jpeg_sha256": "d049d1b343ff822469998d6d6515cc9e2a657740c503ecd25db60170e70c9c5c",
+        "gray_sha256": "4a501586cb8834cdf34d4910d3133ad89cb14505c30759b258eb94f2a3403d93"
+      },
+      {
+        "id": 237781,
+        "size": [
+          480,
+          640
+        ],
+        "x": 16,
+        "cup": 1510945,
+        "box": [
+          155.21,
+          263.25,
+          24.15,
+          33.11
+        ],
+        "table": 1621386,
+        "license": 1,
+        "flickr": "http://farm1.staticflickr.com/34/104557586_8105f65e5b_z.jpg",
+        "jpeg_sha256": "613d07a86408a3a203e3c0380de04c895e15a71ef5c23e3ed9430d7b7c316703",
+        "gray_sha256": "0f1d2ec91a82c4122784b747409ca8ede5f6e3a771c8c0a11a822bd4104bd035"
+      },
+      {
+        "id": 581040,
+        "size": [
+          480,
+          640
+        ],
+        "x": 31,
+        "cup": 1501939,
+        "box": [
+          300.45,
+          501.66,
+          28.01,
+          44.36
+        ],
+        "table": 1090627,
+        "license": 4,
+        "flickr": "http://farm9.staticflickr.com/8422/7747689828_16bc6e44cb_z.jpg",
+        "jpeg_sha256": "eaea94fccd4b2302ef4a51b0335c9de0e1a400d515f271297e62e87de8df329d",
+        "gray_sha256": "f0bb7f2278dddd696cf38407afe73b0165747e81a2f101dbe13dc81a85cde537"
+      },
+      {
+        "id": 204052,
+        "size": [
+          612,
+          612
+        ],
+        "x": 32,
+        "cup": 669292,
+        "box": [
+          290.09,
+          9.36,
+          246.35,
+          191.22
+        ],
+        "table": 2130030,
+        "license": 3,
+        "flickr": "http://farm9.staticflickr.com/8035/8035654750_5d1f151672_z.jpg",
+        "jpeg_sha256": "470b299bb9835c0e976fb93e09cfdd0d25e56caeed5fe79244baa9ffe9cd35ef",
+        "gray_sha256": "7292fa9404f88ee1cc2894b064463bc85f8e36d9ae42b5ff61e396d89f7212b6"
+      },
+      {
+        "id": 418196,
+        "size": [
+          396,
+          640
+        ],
+        "x": 34,
+        "cup": 669047,
+        "box": [
+          222.69,
+          127.26,
+          116.84,
+          76.1
+        ],
+        "table": 2194312,
+        "license": 4,
+        "flickr": "http://farm9.staticflickr.com/8333/8121597305_50c8da648d_z.jpg",
+        "jpeg_sha256": "d3c561085426fbf85dbc79ad69827906c923d494f6adc084c82819327b0762e8",
+        "gray_sha256": "ec39fad6e998ef614ae10aedd708ea67fb5e3793c7315a922b911df46ca6cac8"
+      },
+      {
+        "id": 407173,
+        "size": [
+          480,
+          640
+        ],
+        "x": 12,
+        "cup": 681301,
+        "box": [
+          91.64,
+          424.39,
+          63.85,
+          77.0
+        ],
+        "table": 1961995,
+        "license": 1,
+        "flickr": "http://farm2.staticflickr.com/1212/1390233564_702280cc60_z.jpg",
+        "jpeg_sha256": "3934d1e002f22067ac633a4a92497627a0357b580761da3b0ebb0ffda1d7e088",
+        "gray_sha256": "4854c71f27c0816dd8f79631b8b19c67739f4d550a27b239e6d8e794263d5543"
+      },
+      {
+        "id": 580057,
+        "size": [
+          640,
+          427
+        ],
+        "x": 31,
+        "cup": 677616,
+        "box": [
+          413.57,
+          179.44,
+          15.35,
+          19.19
+        ],
+        "table": 413850,
+        "license": 1,
+        "flickr": "http://farm8.staticflickr.com/7369/8726808065_b2913ec5aa_z.jpg",
+        "jpeg_sha256": "cfe72ced41039e4e730474e252abe9410f946c51f169d121609f347b1c65d097",
+        "gray_sha256": "364bea5dcce1dffe49d00a0d4b6d306a640a68631bb69e504d50ebdc7a81e6ca"
+      },
+      {
+        "id": 514781,
+        "size": [
+          640,
+          480
+        ],
+        "x": 36,
+        "cup": 672529,
+        "box": [
+          412.59,
+          0.0,
+          143.42,
+          74.81
+        ],
+        "table": 1959330,
+        "license": 4,
+        "flickr": "http://farm2.staticflickr.com/1422/5182928517_fb152bcf47_z.jpg",
+        "jpeg_sha256": "fb575ef3a15cd6439317f35bb4ad3444477c90f5552640539ad22f9d7c77a56a",
+        "gray_sha256": "82b23e17ad0f7f106446dbe1b1c09d448aa5803d8995d742ce75071af4a91700"
+      },
+      {
+        "id": 520405,
+        "size": [
+          640,
+          425
+        ],
+        "x": 35,
+        "cup": 676140,
+        "box": [
+          445.06,
+          303.71,
+          48.7,
+          78.31
+        ],
+        "table": 119116,
+        "license": 2,
+        "flickr": "http://farm1.staticflickr.com/66/198165703_16d916c94f_z.jpg",
+        "jpeg_sha256": "e4a7b0b6bbfff6c06ee3ffb291a919716ba306f7076d1d112b79dee54dac43d9",
+        "gray_sha256": "265943182710abfb079de1532ced24459d2d08c596be9669944f41fe520e44d1"
+      },
+      {
+        "id": 181627,
+        "size": [
+          640,
+          480
+        ],
+        "x": 11,
+        "cup": 1510442,
+        "box": [
+          88.25,
+          0.0,
+          119.46,
+          112.57
+        ],
+        "table": 413027,
+        "license": 4,
+        "flickr": "http://farm5.staticflickr.com/4097/4850017742_cbbd36bc66_z.jpg",
+        "jpeg_sha256": "736e6022af999bc87f1e370203e41c87a00d3008b1548a1bfc500314aaee7940",
+        "gray_sha256": "ee6f6c15bbcaf969d2316a1064a5e2b7f9e46c03d6c8fffa3863e8eeb5172ef0"
+      },
+      {
+        "id": 16757,
+        "size": [
+          640,
+          359
+        ],
+        "x": 13,
+        "cup": 669135,
+        "box": [
+          119.56,
+          68.88,
+          108.2,
+          129.84
+        ],
+        "table": 413193,
+        "license": 1,
+        "flickr": "http://farm9.staticflickr.com/8361/8306182890_f460feca6d_z.jpg",
+        "jpeg_sha256": "d81bf730ceb3d366e68b30556408338c9897324d81774c0aaad131c1860b4f8b",
+        "gray_sha256": "2f5de37f68a87e6abf6a04203bc8d8c4f669aed51482a66a82a933f2aa267dc3"
+      },
+      {
+        "id": 302678,
+        "size": [
+          612,
+          612
+        ],
+        "x": 38,
+        "cup": 674161,
+        "box": [
+          366.65,
+          22.74,
+          245.35,
+          332.19
+        ],
+        "table": 1961863,
+        "license": 4,
+        "flickr": "http://farm3.staticflickr.com/2852/10158287843_b1a4cdc7ed_z.jpg",
+        "jpeg_sha256": "6fbe72003d3e708e22aa42ea4af3ea1f0ea0e9f0188ad6b3762ea6a5d184249a",
+        "gray_sha256": "98197ebdc276385ca0e73cc659c243d52c343b9e3ee5de0b623342eb1658d5c0"
+      },
+      {
+        "id": 115866,
+        "size": [
+          640,
+          480
+        ],
+        "x": 13,
+        "cup": 668768,
+        "box": [
+          108.94,
+          49.62,
+          154.25,
+          149.93
+        ],
+        "table": 122180,
+        "license": 1,
+        "flickr": "http://farm4.staticflickr.com/3291/2376888727_852a4fed87_z.jpg",
+        "jpeg_sha256": "770b834210b2691b04a1af9c70cf7ca77efe9f4ba4d711f5770df4fb11c1539c",
+        "gray_sha256": "464d432f371daa9a0fb78ba49a90a328851617ffa28e40250653b6879a016f10"
+      },
+      {
+        "id": 93992,
+        "size": [
+          612,
+          612
+        ],
+        "x": 14,
+        "cup": 2215538,
+        "box": [
+          122.91,
+          179.27,
+          123.59,
+          151.86
+        ],
+        "table": 2132475,
+        "license": 2,
+        "flickr": "http://farm3.staticflickr.com/2864/9384015531_2dfc85185b_z.jpg",
+        "jpeg_sha256": "8f574005eedb0098bf1d46754cdcdeb02d2eabbc6c207e36d7bc94b322c66dbf",
+        "gray_sha256": "798fed3a2906427a9ccf98b55baffa97237f9fad5d063de9b68b394facc28211"
+      },
+      {
+        "id": 44830,
+        "size": [
+          640,
+          480
+        ],
+        "x": 38,
+        "cup": 1879096,
+        "box": [
+          393.75,
+          4.38,
+          246.25,
+          263.75
+        ],
+        "table": 1090936,
+        "license": 3,
+        "flickr": "http://farm3.staticflickr.com/2658/5845826633_68a1b0daf5_z.jpg",
+        "jpeg_sha256": "a244caf793e47ca5c349b360a8ae14f22286fe2b9efe3afc2c24ae4fde802702",
+        "gray_sha256": "0a09d9685e63ef64dc9c2dc006806ce3fe7bb5befa76915c7d749ab43e9c9e5d"
+      },
+      {
+        "id": 502581,
+        "size": [
+          640,
+          480
+        ],
+        "x": 38,
+        "cup": 1879817,
+        "box": [
+          481.3,
+          270.97,
+          68.91,
+          117.35
+        ],
+        "table": 390641,
+        "license": 6,
+        "flickr": "http://farm9.staticflickr.com/8354/8305794882_b166dae929_z.jpg",
+        "jpeg_sha256": "288088403f5b34b2b934ad653f56e854a0d4a8ba5538811dc5b24149110df89f",
+        "gray_sha256": "e9c72e6f6a33997b5e8585f8357eb19d45e05e858d165ff016097db61c3e7135"
+      },
+      {
+        "id": 144951,
+        "size": [
+          640,
+          426
+        ],
+        "x": 38,
+        "cup": 2183865,
+        "box": [
+          400.55,
+          2.21,
+          220.19,
+          331.95
+        ],
+        "table": 393206,
+        "license": 1,
+        "flickr": "http://farm3.staticflickr.com/2713/4381763074_aaf7894791_z.jpg",
+        "jpeg_sha256": "fc643274a11028dd563077099edd0340f2ed1ad61d0fb272989dd9799dbc0dbf",
+        "gray_sha256": "bc41f41676080095f97c8216e442f442af75feab6804d4f5630bb69b0037290a"
+      },
+      {
+        "id": 382278,
+        "size": [
+          480,
+          640
+        ],
+        "x": 10,
+        "cup": 678228,
+        "box": [
+          76.11,
+          431.92,
+          66.36,
+          97.66
+        ],
+        "table": 412464,
+        "license": 4,
+        "flickr": "http://farm4.staticflickr.com/3783/9164513136_b4d37e2a56_z.jpg",
+        "jpeg_sha256": "93a557732f2851240e5f8823ed9f7d3fbe17dc4895b2c187bdcc91f2f27d32d0",
+        "gray_sha256": "1b364f0d44c7bd6f9ed9cceda71f7e60a0c015f6d4f20583be4cbbed4367a387"
+      }
+    ],
+    "cameras": {
+      "A": "a5006e4184e6d82eb7e93da6d87fa2cc7e465576348d73a26d2f2087e840ddd6",
+      "B": "fefd6b4a84f41a4987849b5ae5c332daf1cdf5ad11fcceb8dd31dea90e7d5a92"
+    }
+  }
+}
