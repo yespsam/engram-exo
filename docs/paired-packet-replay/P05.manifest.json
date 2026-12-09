@@ -1,0 +1,9 @@
+{
+  "schema": "asend.session.v1",
+  "subject_id": "P05",
+  "session_id": "recording-regression-P05",
+  "model_version": "paired-agree4x2-v1",
+  "created_at": "2026-12-09T05:13:06Z",
+  "packets_bytes": 4640,
+  "packets_sha256": "fa5481f98cbcf8b2fc2b859557a0d1e21b551ab86fe4d50eb1fac4a6ef7c10cd"
+}

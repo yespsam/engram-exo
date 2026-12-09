@@ -57,7 +57,14 @@ python -m tools.paired_memory_score build/predictions.json data/key.json \
 
 评分端先验证两个预存摘要，再核对试次、方向、状态和对照。评分按冷读包中已交付的方向进行；评分输出可附原样校验过的盲包，不含评分键。日常无设备复现使用 `make paired-packet-demo`。该演示的 EXO1 仅保存同一合成场次第一道测试题的 P7 波形，合成时间固定以便重算摘要。
 
-复现 17 人真实脑电回放时，从原主动发送数据和盲预测目录运行以下命令。场次使用 recording-regression-Pxx，trial_id 为该人的原试次号。公开汇总记录两个读数及交付决定与封存账本一致的试次数，以及每份包文件的摘要。[公开回放摘要](paired-packet-replay.json)
+复现 17 人真实脑电回放时，从原主动发送数据和盲预测目录运行以下命令。场次使用 recording-regression-Pxx，trial_id 为该人的原试次号。公开汇总记录两个读数及交付决定与封存账本一致的试次数，以及每份包文件的摘要。[公开回放摘要](paired-packet-replay.json) · [17 个场次的包与清单](paired-packet-replay/)
+
+外部复核可直接在仓库根目录运行下列命令。第一条逐文件重算 34 个原始文件的 SHA-256。第二条把每份包的摘要与第二周公布的摘要比较，并重算场次清单及交付计数。
+
+```sh
+(cd docs/paired-packet-replay && shasum -a 256 -c SHA256SUMS)
+python3 -m unittest discover -s tests -p test_replay_files.py -v
+```
 
 ```sh
 python -m tools.paired_send_replay data/active-send data/active-send-audit build/week2-replay.json \
