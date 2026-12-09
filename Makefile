@@ -32,6 +32,12 @@ rtl: | build
 	$(VVP) build/replay.vvp
 
 .PHONY: source-task source-demo
+SITE_PORT ?= 8774
+.PHONY: site
+site:
+	$(PYTHON) -m tools.build_overview
+	$(PYTHON) -m http.server $(SITE_PORT) --bind 127.0.0.1 --directory site
+
 source-task:
 	$(PYTHON) -m http.server 8742 --bind 127.0.0.1 --directory source_memory/ui
 

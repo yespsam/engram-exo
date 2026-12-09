@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1012">
+  <meta name="description" content="ENGRAM//EXO 长期研究项目总览。查看软件归档链路、实验判定、可核对的证据与长期路线。">
+  <title>ENGRAM//EXO · 项目总览</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./overview.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="#top" aria-label="ENGRAM//EXO 首页"><i class="logo" aria-hidden="true"><b></b><b></b><b></b></i><span>ENGRAM<em>//</em>EXO</span></a>
+      <nav aria-label="项目导航"><a href="#pipeline">传输链路</a><a href="#progress">进展看板</a><a href="#roadmap">长期路线</a></nav>
+      <a class="repo" href="https://github.com/yespsam/engram-exo"><span class="branch-icon" aria-hidden="true">⑂</span> GitHub</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="project">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <span class="phase"><i aria-hidden="true"></i>软件阶段</span>
+          <h1 id="project">ENGRAM<em>//</em>EXO</h1>
+          <p class="question">重启之后，我还是我吗？</p>
+          <p class="intro">旧实例退出后，新实例能认领哪些经历？还能找回当时记录的感受吗？本阶段检验软件预编码记录的交接，不涉及生物意义上的脑到脑记忆转移。</p>
+          <div class="hero-actions"><a class="primary" href="#progress">查看研究进展</a><a class="secondary" href="https://github.com/yespsam/engram-exo/blob/2b49240ea415fb00966c9d4f97ab256630b1ad11/docs/SOFTWARE_STAGE_SUMMARY.md">阅读阶段总结</a></div>
+        </div>
+        <figure class="specimen">
+          <img src="./assets/archive-layers.jpg" width="1280" height="853" alt="归档分层概念图：薄荷色网格、透明记录层和深色存储层沿同一轴展开。">
+          <figcaption><i aria-hidden="true"></i>软件归档结构示意</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell section flow-section" id="pipeline" aria-labelledby="flow-title">
+      <div class="section-head"><h2 id="flow-title">传输链路</h2><span class="subhead" lang="en">SIGNAL PATH</span></div>
+      <ol class="flow">
+        <li><span class="node n-packet" aria-hidden="true"><i></i></span><strong>主动发送出包</strong><small>ASEND</small></li>
+        <li><span class="node n-stack" aria-hidden="true"><i></i></span><strong>EXO1 存档</strong><small>波形与旁路包</small></li>
+        <li><span class="node n-bus" aria-hidden="true"><i></i></span><strong>文件 SPI</strong><small>写入接口</small></li>
+        <li><span class="node n-chip" aria-hidden="true"><i></i></span><strong>软件 NOR</strong><small>持久化镜像</small></li>
+        <li><span class="node n-read" aria-hidden="true"><i></i></span><strong>断电或重开后冷读</strong><small>模拟断电 / 进程重开</small></li>
+        <li><span class="node n-out" aria-hidden="true"><i></i></span><strong>下游读包</strong><small>核验后使用</small></li>
+      </ol>
+    </section>
+
+    <section class="shell section board" id="progress" aria-labelledby="board-title">
+      <div class="section-head"><h2 id="board-title">进展看板</h2><span class="subhead" lang="en">RESEARCH STATUS</span></div>
+      <div class="board-tools"><p>按运行前门槛登记结论，逐项保留审查状态与证据。</p>
+        <div class="filters" role="group" aria-label="筛选研究进展" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="pass" aria-pressed="false">通过</button>
+          <button type="button" data-filter="fail" aria-pressed="false">未通过</button>
+          <button type="button" data-filter="wait" aria-pressed="false">待设备</button>
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" id="filter-status"></p>
+      <!-- evidence:begin -->
+      <section class="group" data-group="pass" aria-labelledby="group-pass">
+        <h3 id="group-pass">通过</h3><div>
+        <article class="record"><div class="record-head"><h4>软件冷归档恢复</h4><span class="review">待用户确认</span></div><div><p>写进程退出后，新进程从文件 SPI 恢复 <strong>6,117</strong> 个历史包和 <strong>12</strong> 个合成包，逐字段和整片字节均相符。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/80ce03a9b978b92c008b54a3c8595d69b7859910/docs/ACTIVE_SEND_ARCHIVE.md" aria-label="软件冷归档恢复 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/80ce03a9b978b92c008b54a3c8595d69b7859910/docs/active-send-archive-acceptance.json" aria-label="软件冷归档恢复 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910" aria-label="软件冷归档恢复 · 提交记录">提交记录</a></div></div></article>
+        <article class="record"><div class="record-head"><h4>归档中的经历认领</h4><span class="review">待用户确认</span></div><div><p>完整归档中自有事件认领数为初测 <strong>444/1,024</strong>、复验 <strong>446/1,024</strong>。互换档案后，回答随内容改变。撤去独立来源关联后，具名原主人不可判定。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/5349405b227675d0f46e7d47f2c0fcdfb86f141a/docs/ARCHIVE_OWNERSHIP_RESULTS.md" aria-label="归档中的经历认领 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/5349405b227675d0f46e7d47f2c0fcdfb86f141a/docs/archive-ownership/score.json" aria-label="归档中的经历认领 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/5349405b227675d0f46e7d47f2c0fcdfb86f141a" aria-label="归档中的经历认领 · 提交记录">提交记录</a></div></div></article>
+        <article class="record"><div class="record-head"><h4>模拟断电台架</h4><span class="review">待用户确认</span></div><div><p><strong>13</strong> 个场景符合预定条件。正常断电后整片相同，中途断电的残缺镜像被拒读。断电后数据保留是模型设定，不是对真实芯片的测量。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/SIMULATED_NOR_BENCH.md" aria-label="模拟断电台架 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json" aria-label="模拟断电台架 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/4e50173d303f9b6bc8e3437f8964dded97bd15ae" aria-label="模拟断电台架 · 提交记录">提交记录</a></div></div></article>
+        </div>
+      </section>
+      <section class="group" data-group="fail" aria-labelledby="group-fail">
+        <h3 id="group-fail">未通过</h3><div>
+        <article class="record"><div class="record-head"><h4>事件与感受绑定</h4><span class="review">待用户确认</span></div><div><p>打乱配对后，在事件答对且给出感受的访问中，感受相反的比例为初测 <strong>27/239（11.30%）</strong>、复验 <strong>23/225（10.22%）</strong>。两批均超过原定 <strong>10%</strong> 上限。逐条核对显示，通道已经传错本次访问的感受槽位。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/62bbb52ae2a5480a928ef1d411b58ddf4107ab50/docs/EVENT_AFFECT_BINDING_RESULTS.md" aria-label="事件与感受绑定 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/62bbb52ae2a5480a928ef1d411b58ddf4107ab50/docs/event-affect-binding/score.json" aria-label="事件与感受绑定 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/62bbb52ae2a5480a928ef1d411b58ddf4107ab50" aria-label="事件与感受绑定 · 提交记录">提交记录</a><a href="https://github.com/yespsam/engram-exo/blob/92bf659eaabead7e0b6c7c0f529ae6063f411cd7/docs/EVENT_AFFECT_BINDING_ATTRIBUTION.md" aria-label="事件与感受绑定 · 错绑归因">错绑归因</a></div></div></article>
+        <article class="record"><div class="record-head"><h4>归属与感受联合测试</h4><span class="review">待用户确认</span></div><div><p>原门槛要求打乱感受后认领逐题不变。发生变化的认领答案为初测 <strong>10/2,048</strong>、复验 <strong>17/2,048</strong>。感受与事件字段共用 <strong>64</strong> 次复测预算，这些变化都发生在事件字段的复测选择改变之处。初测缺失档保留位置的感受相反率为 <strong>25/207（12.08%）</strong>，超过原定 <strong>10%</strong> 保真上限。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4250e13beea4982d99aa64cdb4767a9cba0156fc/docs/JOINT_HANDOFF_RESULTS.md" aria-label="归属与感受联合测试 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/4250e13beea4982d99aa64cdb4767a9cba0156fc/docs/joint-handoff/score.json" aria-label="归属与感受联合测试 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/4250e13beea4982d99aa64cdb4767a9cba0156fc" aria-label="归属与感受联合测试 · 提交记录">提交记录</a></div></div></article>
+        </div>
+      </section>
+      <section class="group" data-group="wait" aria-labelledby="group-wait">
+        <h3 id="group-wait">待设备</h3><div>
+        <article class="record"><div class="record-head"><h4>实体 W25Q16JV 断电逐字节比对</h4><span class="review">待设备</span></div><div><p>待专用芯片、转接板和 SPI 主机到位，才能断开全部供电并逐字节比对。目前只有软件台架记录。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/NOR_BENCH.md" aria-label="实体 W25Q16JV 断电逐字节比对 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json" aria-label="实体 W25Q16JV 断电逐字节比对 · 模拟参照 JSON">模拟参照 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/4e50173d303f9b6bc8e3437f8964dded97bd15ae" aria-label="实体 W25Q16JV 断电逐字节比对 · 提交记录">提交记录</a></div></div></article>
+        <article class="record"><div class="record-head"><h4>同一人的隔日回忆与实时主动发送</h4><span class="review">待设备及实采条件</span></div><div><p>待同步采集设备及经授权的实采场次。现有 JSON 记录了公开通信数据的回放，尚无同一试次的隔日回忆实采结果。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/1dc35817d65c927a184d742211b02dc594780feb/docs/PAIRED_MEMORY.md" aria-label="同一人的隔日回忆与实时主动发送 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/1dc35817d65c927a184d742211b02dc594780feb/docs/paired-send-replay.json" aria-label="同一人的隔日回忆与实时主动发送 · 回放参照 JSON">回放参照 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/1dc35817d65c927a184d742211b02dc594780feb" aria-label="同一人的隔日回忆与实时主动发送 · 提交记录">提交记录</a></div></div></article>
+        </div>
+      </section>
+      <!-- evidence:end -->
+    </section>
+
+    <section class="shell section timeline" id="roadmap" aria-labelledby="road-title">
+      <div class="section-head"><h2 id="road-title">长期路线图</h2><span class="subhead" lang="en">ROADMAP</span></div>
+      <ol class="road">
+        <li class="reached"><span>软件已核验</span><h3>软件雏形</h3><p>闭合主动发送、归档和冷读链路。</p></li>
+        <li class="reached"><span>模型已核验</span><h3>模拟断电台架</h3><p>检查正常冷读和编程中断后的拒读。</p></li>
+        <li><span>待设备</span><h3>实体芯片</h3><p>切断实物全部供电，再做整片比对。</p></li>
+        <li><span>待实采条件</span><h3>真人采集</h3><p>同一参与者隔日回忆，实时主动发送。</p></li>
+        <li><span>长期问题</span><h3>第一人称身份</h3><p>换载体后，延续与副本能否区分？目前没有可判定的实验结果。</p></li>
+      </ol>
+      <a class="text-link" href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/IDENTITY_EVIDENCE.md">查看主体连续性的判据</a>
+    </section>
+    <section class="team" aria-labelledby="team-title"><div class="shell team-inner">
+      <div><div class="section-head"><h2 id="team-title">由 AI 完成</h2><span class="subhead" lang="en">WORKFLOW</span></div>
+      <p>Codex 负责实现，审查助手负责代码审查，用户确认每一道审查关口。</p></div>
+      <a class="secondary" href="https://github.com/yespsam/engram-exo">查看 GitHub 仓库</a>
+    </div></section>
+  </main>
+  <footer class="shell footer"><span class="wordmark">ENGRAM<em>//</em>EXO</span><a href="#top">回到顶部</a></footer>
+</body>
+</html>
