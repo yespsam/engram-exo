@@ -147,6 +147,18 @@ codebook: codebook-initial codebook-replication
 TABLETOP_RUN = build/tabletop-retrieval
 TABLETOP_REF = docs/tabletop-retrieval
 
+PHOTO_RUN = build/photo-tabletop
+PHOTO_REF = docs/photo-tabletop
+PHOTO_CACHE ?= build/photo-intake
+
+.PHONY: photo-tabletop photo-tabletop-initial photo-tabletop-replication
+photo-tabletop-initial photo-tabletop-replication: photo-tabletop-%: | build
+	$(PYTHON) -m tools.photo_tabletop predict $* $(PHOTO_CACHE) $(PHOTO_REF) $(PHOTO_RUN)/$*
+
+photo-tabletop: photo-tabletop-initial photo-tabletop-replication
+	$(PYTHON) -m tools.photo_tabletop_score $(PHOTO_RUN) $(PHOTO_REF) $(PHOTO_RUN)/score.json
+	cmp $(PHOTO_REF)/score.json $(PHOTO_RUN)/score.json
+
 .PHONY: tabletop-retrieval tabletop-retrieval-initial tabletop-retrieval-replication
 tabletop-retrieval-initial tabletop-retrieval-replication: tabletop-retrieval-%: | build
 	$(PYTHON) -m tools.tabletop_retrieval predict $* $(TABLETOP_RUN)/$*
