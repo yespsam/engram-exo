@@ -17,7 +17,10 @@ class SpiBank:
             raise ValueError("unexpected JEDEC ID; expected EF 40 15")
 
     def status(self):
-        return self.transfer([0x05, 0])[1]
+        response = self.transfer([0x05, 0])
+        if len(response) != 2:
+            raise OSError("incomplete NOR status transfer")
+        return response[1]
 
     def wait_idle(self):
         deadline = time.monotonic() + 2
@@ -31,11 +34,21 @@ class SpiBank:
         return [opcode, *address.to_bytes(3, "big")]
 
     def read(self, address, length):
-        return bytes(self.transfer(self.command(0x03, address) + [0]*length)[4:])
+        response = self.transfer(self.command(0x03, address) + [0]*length)
+        if len(response) != 4 + length:
+            raise OSError(f"incomplete NOR read at {address}")
+        return bytes(response[4:])
 
     def snapshot(self):
         # 2 KiB transfers also fit a common 4096-byte spidev transfer limit.
         return b"".join(self.read(i, 2048) for i in range(0, CAPACITY, 2048))
+
+    def check_blank(self):
+        image = self.snapshot()
+        blank = b"\xff" * PAGE
+        for address in range(0, CAPACITY, PAGE):
+            if image[address:address + PAGE] != blank:
+                raise ValueError(f"occupied page at {address}; use an erased, dedicated chip")
 
     def write_cartridge(self, image):
         if image.startswith(MAGIC):
@@ -141,25 +154,31 @@ def hardware_device(bus, cs):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["write", "read"])
-    parser.add_argument("path", type=Path, help="EXO1 or ASB0 input for write, full bank output for read")
+    parser.add_argument("action", choices=["write", "read", "check-blank"])
+    parser.add_argument("path", type=Path, nargs="?", help="input for write, output for read")
     parser.add_argument("--bus", type=int)
     parser.add_argument("--cs", type=int)
     parser.add_argument("--file-bank", type=Path, help="simulate the SPI device with a dedicated 2 MiB file")
     args = parser.parse_args()
+    if (args.path is None) != (args.action == "check-blank"):
+        parser.error("write/read require a path; check-blank takes no output path")
     if args.file_bank is None:
         if args.bus is None or args.cs is None:
             parser.error("specify --file-bank or both --bus and --cs")
         adapter = hardware_device(args.bus, args.cs)
     else:
-        if args.bus is not None or args.cs is not None or args.file_bank.resolve() == args.path.resolve():
+        same_path = args.path is not None and args.file_bank.resolve() == args.path.resolve()
+        if args.bus is not None or args.cs is not None or same_path:
             parser.error("file bank must be distinct from input/output and exclusive of --bus/--cs")
         adapter = file_device(args.file_bank, args.action == "write")
     try:
         image = args.path.read_bytes() if args.action == "write" else None
         with adapter as transfer:
             flash = SpiBank(transfer)
-            if image is None:
+            if args.action == "check-blank":
+                flash.check_blank()
+                print(f"Verified all {CAPACITY} bytes erased (0xFF).")
+            elif args.action == "read":
                 atomic_write(args.path, flash.snapshot())
             else:
                 count = flash.write_cartridge(image)
