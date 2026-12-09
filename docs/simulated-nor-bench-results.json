@@ -1,0 +1,342 @@
+{
+  "device": "W25Q16JV-IQ/JQ",
+  "capacity_bytes": 2097152,
+  "page_bytes": 256,
+  "spi_mode": 0,
+  "nominal_spi_hz": 1000000,
+  "bus_cs": "virtual 0.0",
+  "passed": true,
+  "scenarios": [
+    {
+      "scenario": "EXO1-normal",
+      "target_sha256": "360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29",
+      "image_sha256": "360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29",
+      "image_file": "images/360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 5002597625,
+      "cmp_exit": 0,
+      "reader": {
+        "exit": 0,
+        "stdout_bytes": 115,
+        "stderr": ""
+      },
+      "commit_page_erased": false,
+      "power": {
+        "off_ns": 5002597625,
+        "off_transfer_refused": true,
+        "power_on_status": 0,
+        "power_on_jedec": "EF 40 15"
+      },
+      "status_before_cut": 0,
+      "blank_exit": 0,
+      "write": {
+        "exit": 0,
+        "stdout_bytes": 43,
+        "stderr": ""
+      }
+    },
+    {
+      "scenario": "EXO1-bitflip",
+      "target_sha256": "360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29",
+      "image_sha256": "26f5e8d7061d08d7806307f7eb752e20c224a5bf3c934a0e6e246baee33f26a7",
+      "image_file": "images/26f5e8d7061d08d7806307f7eb752e20c224a5bf3c934a0e6e246baee33f26a7.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 5002597625,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "Cartridge rejected. No robot output emitted."
+      },
+      "commit_page_erased": false,
+      "flip_offset": 64,
+      "xor_mask": 1,
+      "off_inherited_from": "EXO1-normal"
+    },
+    {
+      "scenario": "EXO1-mid-program",
+      "target_sha256": "360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29",
+      "image_sha256": "4ab18989fb1ead61b8b52ee5d3a111ea4917e20dcf9dcc46ec381a875b9315c2",
+      "image_file": "images/4ab18989fb1ead61b8b52ee5d3a111ea4917e20dcf9dcc46ec381a875b9315c2.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 5000951333,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "Cartridge rejected. No robot output emitted."
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: simulated supply cut during Page Program"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 51,
+      "commit_command_sent": false,
+      "cut_address": 13056,
+      "bytes_completed_in_page": 128,
+      "earlier_pages_verified": 50,
+      "status_at_cut": 3,
+      "power_on_status": 0,
+      "power_on_jedec": "EF 40 15",
+      "off_transfer_refused": true
+    },
+    {
+      "scenario": "ASB0-normal",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_file": "images/ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 5005009333,
+      "cmp_exit": 0,
+      "reader": {
+        "exit": 0,
+        "stdout_bytes": 368,
+        "stderr": ""
+      },
+      "commit_page_erased": false,
+      "power": {
+        "off_ns": 5005009333,
+        "off_transfer_refused": true,
+        "power_on_status": 0,
+        "power_on_jedec": "EF 40 15"
+      },
+      "status_before_cut": 0,
+      "blank_exit": 0,
+      "write": {
+        "exit": 0,
+        "stdout_bytes": 43,
+        "stderr": ""
+      },
+      "before_packet_verify": {
+        "verified": true,
+        "layout": "ASB0",
+        "packet_count": 4,
+        "manifest_schema": "asend.bank.v0",
+        "manifest_sha256": "098a4867f53979bb6820f579e2bd6b612304c65a9c7fd7b76470980a73f45b65",
+        "waveform_sha256": "055f8e5436bf85e69d19c6c32d720baefba8a8a6852750a2fdf47e8403b00d2c",
+        "packets_sha256": "ca92be956b4531da70362224957f4bdb702bc8392163cf977844771ebb29429b"
+      },
+      "after_packet_verify": {
+        "verified": true,
+        "layout": "ASB0",
+        "packet_count": 4,
+        "manifest_schema": "asend.bank.v0",
+        "manifest_sha256": "098a4867f53979bb6820f579e2bd6b612304c65a9c7fd7b76470980a73f45b65",
+        "waveform_sha256": "055f8e5436bf85e69d19c6c32d720baefba8a8a6852750a2fdf47e8403b00d2c",
+        "packets_sha256": "ca92be956b4531da70362224957f4bdb702bc8392163cf977844771ebb29429b"
+      }
+    },
+    {
+      "scenario": "ASB0-bitflip",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "6d01ecc1e169876dd024ec5a0abc4a262efd5fd91c03eba6c079438afe867c87",
+      "image_file": "images/6d01ecc1e169876dd024ec5a0abc4a262efd5fd91c03eba6c079438afe867c87.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 5005009333,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: archive member or manifest checksum differs"
+      },
+      "commit_page_erased": false,
+      "flip_offset": 26802,
+      "xor_mask": 1,
+      "off_inherited_from": "ASB0-normal"
+    },
+    {
+      "scenario": "ASB0-mid-program",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "ca20de16be33ff1dff17aba64ecbf5287a21606ed974905ce3a44044643774a3",
+      "image_file": "images/ca20de16be33ff1dff17aba64ecbf5287a21606ed974905ce3a44044643774a3.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 5003717375,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: simulated supply cut during Page Program"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 54,
+      "commit_command_sent": false,
+      "cut_address": 13824,
+      "bytes_completed_in_page": 128,
+      "earlier_pages_verified": 53,
+      "status_at_cut": 3,
+      "power_on_status": 0,
+      "power_on_jedec": "EF 40 15",
+      "off_transfer_refused": true
+    },
+    {
+      "scenario": "wrong_jedec",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
+      "image_file": "images/4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5.nor",
+      "jedec": "EF 40 14",
+      "off_ns": 0,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: unexpected JEDEC ID; expected EF 40 15"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 0,
+      "commit_command_sent": false
+    },
+    {
+      "scenario": "stuck_busy",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "989d204a11d9176fe0e7d509ae11dd2b5a8528c9f37ac999749cb131d3612356",
+      "image_file": "images/989d204a11d9176fe0e7d509ae11dd2b5a8528c9f37ac999749cb131d3612356.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 0,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: NOR busy timeout"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 1,
+      "commit_command_sent": false
+    },
+    {
+      "scenario": "wel_clear",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
+      "image_file": "images/4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 0,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: write-enable latch is clear"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 0,
+      "commit_command_sent": false
+    },
+    {
+      "scenario": "occupied",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "647f7f26b69bb8c4d19429e94e7c25857cb3182145c3ec2c5150c5b92e5e420a",
+      "image_file": "images/647f7f26b69bb8c4d19429e94e7c25857cb3182145c3ec2c5150c5b92e5e420a.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 0,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: occupied page at 2096896; use an erased, dedicated chip"
+      },
+      "blank_exit": 2,
+      "programmed_pages": 0,
+      "commit_command_sent": false
+    },
+    {
+      "scenario": "short_read",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5",
+      "image_file": "images/4bda3a28f4ffe603c0ec1258c0034d65a1a0d35ab7bd523a834608adabf03cc5.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 0,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: incomplete NOR read at 0"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 0,
+      "commit_command_sent": false
+    },
+    {
+      "scenario": "page_verify",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "989d204a11d9176fe0e7d509ae11dd2b5a8528c9f37ac999749cb131d3612356",
+      "image_file": "images/989d204a11d9176fe0e7d509ae11dd2b5a8528c9f37ac999749cb131d3612356.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 0,
+      "cmp_exit": 1,
+      "reader": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "engram: unrecognized image magic"
+      },
+      "commit_page_erased": true,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: page readback failed at 256"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 1,
+      "commit_command_sent": false
+    },
+    {
+      "scenario": "final_compare",
+      "target_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_sha256": "ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046",
+      "image_file": "images/ddca2408984ed4412473d6038f31c3864a8e0486a7f5067dcf680267ef1ac046.nor",
+      "jedec": "EF 40 15",
+      "off_ns": 0,
+      "cmp_exit": 0,
+      "reader": {
+        "exit": 0,
+        "stdout_bytes": 368,
+        "stderr": ""
+      },
+      "commit_page_erased": false,
+      "write": {
+        "exit": 2,
+        "stdout_bytes": 0,
+        "stderr": "spi: bank readback failed"
+      },
+      "blank_exit": 0,
+      "programmed_pages": 108,
+      "commit_command_sent": true
+    }
+  ]
+}

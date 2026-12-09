@@ -1,3 +1,4 @@
+import io
 from pathlib import Path
 import subprocess
 import sys
@@ -5,15 +6,54 @@ import tempfile
 import unittest
 
 from engram.active_packet import decode_sidecar, encode_sidecar
-from engram.cartridge import PAGE
+from engram.cartridge import CAPACITY, PAGE
 from engram.packet_bank import fixture, program_archive, read_archive, session_manifest
-from chip.spi import file_device, SpiBank
+from chip.spi import FileSpi, file_device, SpiBank
 
 
 STAMP = "2026-12-09T00:00:00Z"
 
 
 class FileBankTests(unittest.TestCase):
+    def test_power_cut_before_and_during_program(self):
+        page = bytes(range(PAGE))
+        for polls, retained in ((0, 0), (1, PAGE//2), (2, PAGE)):
+            with self.subTest(polls=polls):
+                stream = io.BytesIO(b"\xff" * CAPACITY)
+                model = FileSpi(stream)
+                model.transfer([0x06])
+                model.transfer(SpiBank.command(0x02, PAGE) + list(page))
+                for status in (3, 0)[:polls]:
+                    self.assertEqual(model.transfer([0x05, 0])[1], status)
+                model.power_off()
+                with self.assertRaisesRegex(OSError, "power is off"):
+                    model.transfer([0x05, 0])
+                model.power_on()
+                self.assertEqual(SpiBank(model.transfer).status(), 0)
+                self.assertEqual(stream.getvalue()[PAGE:2*PAGE], page[:retained]+b"\xff"*(PAGE-retained))
+                with self.assertRaisesRegex(ValueError, "without write enable"):
+                    model.transfer(SpiBank.command(0x02, PAGE) + list(page))
+
+    def test_power_up_clears_unused_wel_and_requires_mode_zero(self):
+        stream = io.BytesIO(b"\xff" * CAPACITY)
+        with self.assertRaisesRegex(ValueError, "mode 0"):
+            FileSpi(stream, mode=3)
+        model = FileSpi(stream)
+        model.transfer([0x06])
+        self.assertEqual(model.transfer([0x05, 0])[1], 2)
+        model.power_off()
+        model.power_on()
+        self.assertEqual(model.transfer([0x05, 0])[1], 0)
+
+    def test_existing_commit_cannot_cover_incomplete_body_repair(self):
+        wave, ledger, _ = fixture()
+        image = program_archive(wave, ledger)
+        partial = image[:PAGE] + b"\xff" * (CAPACITY - PAGE)
+        stream = io.BytesIO(partial)
+        with self.assertRaisesRegex(ValueError, "occupied commit page"):
+            SpiBank(FileSpi(stream).transfer).write_cartridge(image)
+        self.assertEqual(stream.getvalue(), partial)
+
     def test_versioned_session_manifest_and_legacy_bank(self):
         wave, ledger, old_manifest = fixture()
         self.assertEqual(read_archive(program_archive(wave, ledger))[2], old_manifest)

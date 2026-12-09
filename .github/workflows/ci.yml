@@ -74,6 +74,14 @@ jobs:
         run: make PYTHON=python test
       - name: Run EXO1 and packet demos
         run: make PYTHON=python demo active-packet-demo
+      - name: Verify simulated supply cuts on the file SPI bench
+        run: python -m tools.simulated_nor_bench run build/simulated-nor-bench
+      - name: Save simulated NOR bench measurements and readbacks
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulated-nor-bench
+          path: build/simulated-nor-bench/
+          if-no-files-found: error
       - name: Verify cold archive actions, damage rejection and the simulated resend
         run: make PYTHON=python downstream-demo retry-simulation
       - name: Verify equal-budget stress tests and archive-only episode handoff

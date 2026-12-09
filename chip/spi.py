@@ -8,12 +8,16 @@ import time
 from engram.cartridge import CAPACITY, PAGE, NorBank, atomic_write, program_image
 from engram.packet_bank import MAGIC, read_archive
 
+JEDEC_ID = bytes.fromhex("ef4015")
+SPI_MODE = 0
+SPI_HZ = 1_000_000
+
 
 class SpiBank:
     def __init__(self, transfer):
         self.transfer = transfer
         self.wait_idle()
-        if bytes(transfer([0x9f, 0, 0, 0])[1:]) != bytes.fromhex("ef4015"):
+        if bytes(transfer([0x9f, 0, 0, 0])[1:]) != JEDEC_ID:
             raise ValueError("unexpected JEDEC ID; expected EF 40 15")
 
     def status(self):
@@ -67,6 +71,8 @@ class SpiBank:
             if old != blank:
                 raise ValueError(f"occupied page at {address}; use an erased, dedicated chip")
             pending.append((address, new))
+        if pending and current[:PAGE] != blank:
+            raise ValueError("occupied commit page on an incomplete bank; use an erased, dedicated chip")
         for address, page in pending:
             self.transfer([0x06])
             if not self.status() & 2:
@@ -81,23 +87,62 @@ class SpiBank:
 
 
 class FileSpi:
-    """The six commands used by SpiBank, with page writes persisted to an open file."""
-    def __init__(self, stream):
+    """File-backed array with volatile power, WEL and pending Page Program state."""
+    def __init__(self, stream, *, mode=SPI_MODE):
+        if mode != 0:
+            raise ValueError("file SPI bench requires mode 0")
         self.stream = stream
-        self.bank = NorBank()
-        stream.seek(0)
-        snapshot = stream.read(CAPACITY + 1)
+        self.powered = False
+        self.power_on()
+
+    def power_on(self):
+        if self.powered:
+            return
+        self.stream.seek(0)
+        snapshot = self.stream.read(CAPACITY + 1)
         if len(snapshot) != CAPACITY:
             raise ValueError("file bank must be exactly 2 MiB")
-        self.bank.data[:] = snapshot
+        # Validates the next page's NOR transitions. Only the file is persistent.
+        self._target = NorBank()
+        self._target.data[:] = snapshot
+        self.pending = None
         self.enabled = False
+        self.powered = True
+
+    def power_off(self):
+        self.stream.flush()
+        self.powered = False
+        self.pending = None
+        self.enabled = False
+        self._target = None
+
+    def _poll_program(self):
+        # Two simulated program steps. Return BUSY until the whole payload is durable
+        # in the modeled array. Neither power loss nor closing a handle finishes it.
+        address, page, written = self.pending
+        if written is None:
+            end = len(page) // 2
+            self.stream.seek(address)
+            self.stream.write(page[:end])
+            self.pending = (address, page, end)
+            return 3  # BUSY | WEL
+        self.stream.seek(address + written)
+        self.stream.write(page[written:])
+        self.pending = None
+        self.enabled = False
+        return 0
 
     def transfer(self, request):
+        if not self.powered:
+            raise OSError("file SPI power is off")
         op = request[0]
-        if op == 0x9f:
-            return [0, 0xef, 0x40, 0x15]
         if op == 0x05:
-            return [0, int(self.enabled) << 1]
+            status = self._poll_program() if self.pending is not None else int(self.enabled) << 1
+            return [0, status]
+        if self.pending is not None:
+            raise OSError("file SPI page program is busy")
+        if op == 0x9f:
+            return [0, *JEDEC_ID]
         if op == 0x06:
             self.enabled = True
             return [0]
@@ -107,16 +152,14 @@ class FileSpi:
             return [0] * 4 + list(self.stream.read(len(request) - 4))
         if op == 0x02 and self.enabled:
             page = bytes(request[4:])
-            self.bank.program(address, page)
-            self.stream.seek(address)
-            self.stream.write(page)
-            self.enabled = False
+            self._target.program(address, page)
+            self.pending = (address, page, None)
             return [0] * len(request)
         raise ValueError("unsupported command or page program without write enable")
 
 
 @contextmanager
-def file_device(path, writing):
+def file_chip(path, writing):
     import fcntl  # POSIX file-backed bench; physical spidev uses its own adapter.
     fresh = False
     if writing:
@@ -132,11 +175,17 @@ def file_device(path, writing):
         if fresh:
             stream.write(bytes([255]) * CAPACITY)
         try:
-            yield FileSpi(stream).transfer
+            yield FileSpi(stream)
         finally:
             if writing:
                 stream.flush()
                 os.fsync(stream.fileno())
+
+
+@contextmanager
+def file_device(path, writing):
+    with file_chip(path, writing) as model:
+        yield model.transfer
 
 
 @contextmanager
@@ -145,14 +194,14 @@ def hardware_device(bus, cs):
     device = spidev.SpiDev()
     try:
         device.open(bus, cs)
-        device.mode = 0
-        device.max_speed_hz = 1000000
+        device.mode = SPI_MODE
+        device.max_speed_hz = SPI_HZ
         yield device.xfer2
     finally:
         device.close()
 
 
-def main():
+def main(argv=None, *, file_adapter=file_device):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["write", "read", "check-blank"],
                         help="check-blank requires every byte to be 0xFF; a chip already holding "
@@ -161,7 +210,7 @@ def main():
     parser.add_argument("--bus", type=int)
     parser.add_argument("--cs", type=int)
     parser.add_argument("--file-bank", type=Path, help="simulate the SPI device with a dedicated 2 MiB file")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if (args.path is None) != (args.action == "check-blank"):
         parser.error("write/read require a path; check-blank takes no output path")
     if args.file_bank is None:
@@ -172,7 +221,7 @@ def main():
         same_path = args.path is not None and args.file_bank.resolve() == args.path.resolve()
         if args.bus is not None or args.cs is not None or same_path:
             parser.error("file bank must be distinct from input/output and exclusive of --bus/--cs")
-        adapter = file_device(args.file_bank, args.action == "write")
+        adapter = file_adapter(args.file_bank, args.action == "write")
     try:
         image = args.path.read_bytes() if args.action == "write" else None
         with adapter as transfer:

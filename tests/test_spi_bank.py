@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from chip.spi import FileSpi, SpiBank
+from tools.nor_faults import FaultTransfer
 from engram.cartridge import CAPACITY, PAGE
 from engram.packet_bank import fixture, program_archive, read_archive
 
@@ -32,22 +33,14 @@ class SpiFaultTests(unittest.TestCase):
         return self.model.transfer(request)
 
     def test_wrong_jedec_stops_before_write_enable(self):
-        def wrong_chip(request):
-            response = self.transfer(request)
-            if request[0] == 0x9f:
-                response[-1] ^= 1
-            return response
+        wrong_chip = FaultTransfer(self.transfer, "wrong_jedec")
         with self.assertRaisesRegex(ValueError, "JEDEC"):
             SpiBank(wrong_chip)
         self.assertEqual(self.opcodes, [0x05, 0x9f])
         self.assertEqual(self.stream.getvalue(), self.erased)
 
     def test_stuck_busy_after_first_body_program_never_commits_header(self):
-        def busy(request):
-            response = self.transfer(request)
-            if request[0] == 0x05 and self.programmed:
-                response[1] |= 1
-            return response
+        busy = FaultTransfer(self.transfer, "stuck_busy")
         flash = SpiBank(busy)
         with patch("chip.spi.time.monotonic", side_effect=[0, 0.1, 2.1]), patch("chip.spi.time.sleep"):
             with self.assertRaisesRegex(TimeoutError, "busy timeout"):
@@ -69,11 +62,7 @@ class SpiFaultTests(unittest.TestCase):
         self.assertEqual(self.stream.getvalue(), before)
 
     def test_write_enable_latch_must_set(self):
-        def latch_clear(request):
-            response = self.transfer(request)
-            if request[0] == 0x05:
-                response[1] &= ~2
-            return response
+        latch_clear = FaultTransfer(self.transfer, "wel_clear")
         with self.assertRaisesRegex(OSError, "latch"):
             SpiBank(latch_clear).write_cartridge(self.target)
         self.assertIn(0x06, self.opcodes)
@@ -81,20 +70,14 @@ class SpiFaultTests(unittest.TestCase):
         self.assertEqual(self.stream.getvalue(), self.erased)
 
     def test_bad_page_readback_prevents_commit(self):
-        def bad_echo(request):
-            response = self.transfer(request)
-            if self.programmed and request[0] == 0x03 and len(request) == PAGE + 4:
-                response[4] ^= 1
-            return response
+        bad_echo = FaultTransfer(self.transfer, "page_verify")
         with self.assertRaisesRegex(OSError, "page readback failed"):
             SpiBank(bad_echo).write_cartridge(self.target)
         self.assertEqual(self.programmed, [PAGE])
         self.assertEqual(self.stream.getvalue()[:PAGE], self.erased[:PAGE])
 
     def test_short_snapshot_stops_preflight_before_program(self):
-        def short_read(request):
-            response = self.transfer(request)
-            return response[:-1] if request[0] == 0x03 else response
+        short_read = FaultTransfer(self.transfer, "short_read")
         with self.assertRaisesRegex(OSError, "incomplete NOR read"):
             SpiBank(short_read).write_cartridge(self.target)
         self.assertNotIn(0x06, self.opcodes)
@@ -109,11 +92,7 @@ class SpiFaultTests(unittest.TestCase):
         self.assertEqual(self.opcodes, [0x05])
 
     def test_final_whole_bank_mismatch_is_reported_after_header_commit(self):
-        def bad_final_snapshot(request):
-            response = self.transfer(request)
-            if self.programmed and self.programmed[-1] == 0 and request[0] == 0x03 and len(request) > PAGE + 4:
-                response[-1] ^= 1
-            return response
+        bad_final_snapshot = FaultTransfer(self.transfer, "final_compare")
         with self.assertRaisesRegex(OSError, "bank readback failed"):
             SpiBank(bad_final_snapshot).write_cartridge(self.target)
         self.assertEqual(self.programmed[-1], 0)

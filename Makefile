@@ -20,6 +20,13 @@ demo: build/exo-robot
 test: build/exo-robot
 	$(PYTHON) -m unittest discover -s tests -v
 
+.PHONY: simulated-nor-bench
+simulated-nor-bench: demo active-packet-demo
+	$(PYTHON) -m unittest discover -s tests -p 'test_packet_bank.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_spi_bank.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_file_spi.py' -v
+	$(PYTHON) -m tools.simulated_nor_bench run build/simulated-nor-bench
+
 rtl: | build
 	$(IVERILOG) -g2012 -s tb_replay -o build/replay.vvp chip/exo_replay.sv chip/tb_replay.sv
 	$(VVP) build/replay.vvp
