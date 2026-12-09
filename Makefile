@@ -131,6 +131,25 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+OFFSET_RUN = build/receiver-offset
+OFFSET_REF = docs/receiver-offset
+OFFSET_PROFILE = $(OFFSET_RUN)/fit/profile.json $(OFFSET_REF)/fit/receipt.json
+
+.PHONY: receiver-offset receiver-offset-fit receiver-offset-initial receiver-offset-replication
+receiver-offset-fit: | build
+	$(PYTHON) -m tools.offset_experiment fit $(OFFSET_RUN)/fit
+	cmp $(OFFSET_REF)/fit/profile.json $(OFFSET_RUN)/fit/profile.json
+
+receiver-offset-initial: receiver-offset-fit
+	$(PYTHON) -m tools.offset_experiment predict initial $(OFFSET_RUN)/initial $(OFFSET_PROFILE)
+
+receiver-offset-replication: receiver-offset-fit
+	$(PYTHON) -m tools.offset_experiment predict replication $(OFFSET_RUN)/replication $(OFFSET_PROFILE)
+
+receiver-offset: receiver-offset-initial receiver-offset-replication
+	$(PYTHON) -m tools.offset_score $(OFFSET_RUN) $(OFFSET_REF) $(OFFSET_PROFILE) $(OFFSET_RUN)/score.json
+	cmp $(OFFSET_REF)/score.json $(OFFSET_RUN)/score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

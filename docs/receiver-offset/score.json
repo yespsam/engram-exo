@@ -1,0 +1,6003 @@
+{
+  "fit_sends": 512,
+  "thresholds": [
+    -14,
+    -62
+  ],
+  "profile_sha256": "b984bcf20662efecd2e07e6be1fb5cc98682dc5995bbabf93f8396780ae07bf4",
+  "batches": {
+    "initial": {
+      "known": {
+        "zero": {
+          "L": {
+            "correct": 167,
+            "wrong": 5,
+            "conflict": 75,
+            "missing": 9
+          },
+          "R": {
+            "correct": 112,
+            "wrong": 14,
+            "conflict": 118,
+            "missing": 12
+          }
+        },
+        "adjusted": {
+          "L": {
+            "correct": 136,
+            "wrong": 12,
+            "conflict": 99,
+            "missing": 9
+          },
+          "R": {
+            "correct": 147,
+            "wrong": 8,
+            "conflict": 89,
+            "missing": 12
+          }
+        }
+      },
+      "direction_checks": {
+        "gap_smaller": true,
+        "gap_within_5pp": true,
+        "weaker_side_preserved": true,
+        "correct_preserved": true,
+        "wrong_bounded": true
+      },
+      "episode_checks": {
+        "baseline_balanced/exact_preserved": true,
+        "baseline_left/exact_preserved": false,
+        "baseline_right/exact_preserved": true,
+        "bias_balanced/exact_preserved": true,
+        "bias_left/exact_preserved": false,
+        "bias_right/exact_preserved": true,
+        "normal_gain": false,
+        "normal_complete_wrong_bounded": true
+      },
+      "passed": false,
+      "totals": {
+        "baseline_balanced": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 388,
+                  "wrong": 42,
+                  "undelivered": 82
+                },
+                "first": {
+                  "correct": 369,
+                  "wrong": 39,
+                  "undelivered": 104
+                },
+                "last": {
+                  "correct": 372,
+                  "wrong": 38,
+                  "undelivered": 102
+                }
+              },
+              "episodes": {
+                "exact": 206,
+                "complete_wrong": 68,
+                "incomplete": 238
+              },
+              "order_on_moves": {
+                "correct": 127,
+                "reversed": 1,
+                "other_known": 34,
+                "unknown": 108
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 388,
+                  "wrong": 42,
+                  "undelivered": 82
+                },
+                "first": {
+                  "correct": 279,
+                  "wrong": 129,
+                  "undelivered": 104
+                },
+                "last": {
+                  "correct": 372,
+                  "wrong": 38,
+                  "undelivered": 102
+                }
+              },
+              "episodes": {
+                "exact": 161,
+                "complete_wrong": 113,
+                "incomplete": 238
+              },
+              "order_on_moves": {
+                "correct": 96,
+                "reversed": 4,
+                "other_known": 58,
+                "unknown": 98
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1033,
+              "inherited_old_error": 96,
+              "new_error": 113,
+              "cancelled_old_error": 6,
+              "missing_old_correct": 262,
+              "missing_old_wrong": 26
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 389,
+                  "wrong": 33,
+                  "undelivered": 90
+                },
+                "first": {
+                  "correct": 368,
+                  "wrong": 29,
+                  "undelivered": 115
+                },
+                "last": {
+                  "correct": 384,
+                  "wrong": 30,
+                  "undelivered": 98
+                }
+              },
+              "episodes": {
+                "exact": 210,
+                "complete_wrong": 54,
+                "incomplete": 248
+              },
+              "order_on_moves": {
+                "correct": 129,
+                "reversed": 1,
+                "other_known": 25,
+                "unknown": 115
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 389,
+                  "wrong": 33,
+                  "undelivered": 90
+                },
+                "first": {
+                  "correct": 270,
+                  "wrong": 127,
+                  "undelivered": 115
+                },
+                "last": {
+                  "correct": 384,
+                  "wrong": 30,
+                  "undelivered": 98
+                }
+              },
+              "episodes": {
+                "exact": 156,
+                "complete_wrong": 108,
+                "incomplete": 248
+              },
+              "order_on_moves": {
+                "correct": 96,
+                "reversed": 4,
+                "other_known": 57,
+                "unknown": 99
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1039,
+              "inherited_old_error": 102,
+              "new_error": 88,
+              "cancelled_old_error": 4,
+              "missing_old_correct": 281,
+              "missing_old_wrong": 22
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 394,
+                  "wrong": 41,
+                  "undelivered": 77
+                },
+                "first": {
+                  "correct": 375,
+                  "wrong": 38,
+                  "undelivered": 99
+                },
+                "last": {
+                  "correct": 386,
+                  "wrong": 39,
+                  "undelivered": 87
+                }
+              },
+              "episodes": {
+                "exact": 222,
+                "complete_wrong": 73,
+                "incomplete": 217
+              },
+              "order_on_moves": {
+                "correct": 147,
+                "reversed": 2,
+                "other_known": 31,
+                "unknown": 90
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 394,
+                  "wrong": 41,
+                  "undelivered": 77
+                },
+                "first": {
+                  "correct": 297,
+                  "wrong": 116,
+                  "undelivered": 99
+                },
+                "last": {
+                  "correct": 386,
+                  "wrong": 39,
+                  "undelivered": 87
+                }
+              },
+              "episodes": {
+                "exact": 183,
+                "complete_wrong": 112,
+                "incomplete": 217
+              },
+              "order_on_moves": {
+                "correct": 118,
+                "reversed": 7,
+                "other_known": 47,
+                "unknown": 84
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1066,
+              "inherited_old_error": 89,
+              "new_error": 107,
+              "cancelled_old_error": 11,
+              "missing_old_correct": 235,
+              "missing_old_wrong": 28
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 392,
+                  "wrong": 37,
+                  "undelivered": 83
+                },
+                "first": {
+                  "correct": 365,
+                  "wrong": 31,
+                  "undelivered": 116
+                },
+                "last": {
+                  "correct": 388,
+                  "wrong": 29,
+                  "undelivered": 95
+                }
+              },
+              "episodes": {
+                "exact": 220,
+                "complete_wrong": 54,
+                "incomplete": 238
+              },
+              "order_on_moves": {
+                "correct": 144,
+                "reversed": 1,
+                "other_known": 22,
+                "unknown": 103
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 392,
+                  "wrong": 37,
+                  "undelivered": 83
+                },
+                "first": {
+                  "correct": 282,
+                  "wrong": 114,
+                  "undelivered": 116
+                },
+                "last": {
+                  "correct": 388,
+                  "wrong": 29,
+                  "undelivered": 95
+                }
+              },
+              "episodes": {
+                "exact": 176,
+                "complete_wrong": 98,
+                "incomplete": 238
+              },
+              "order_on_moves": {
+                "correct": 114,
+                "reversed": 9,
+                "other_known": 44,
+                "unknown": 89
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1055,
+              "inherited_old_error": 90,
+              "new_error": 90,
+              "cancelled_old_error": 7,
+              "missing_old_correct": 263,
+              "missing_old_wrong": 31
+            }
+          }
+        },
+        "baseline_left": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 422,
+                  "wrong": 23,
+                  "undelivered": 67
+                },
+                "first": {
+                  "correct": 379,
+                  "wrong": 32,
+                  "undelivered": 101
+                },
+                "last": {
+                  "correct": 391,
+                  "wrong": 30,
+                  "undelivered": 91
+                }
+              },
+              "episodes": {
+                "exact": 238,
+                "complete_wrong": 54,
+                "incomplete": 220
+              },
+              "order_on_moves": {
+                "correct": 87,
+                "reversed": 1,
+                "other_known": 26,
+                "unknown": 78
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 422,
+                  "wrong": 23,
+                  "undelivered": 67
+                },
+                "first": {
+                  "correct": 297,
+                  "wrong": 114,
+                  "undelivered": 101
+                },
+                "last": {
+                  "correct": 391,
+                  "wrong": 30,
+                  "undelivered": 91
+                }
+              },
+              "episodes": {
+                "exact": 184,
+                "complete_wrong": 108,
+                "incomplete": 220
+              },
+              "order_on_moves": {
+                "correct": 74,
+                "reversed": 5,
+                "other_known": 73,
+                "unknown": 82
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1102,
+              "inherited_old_error": 90,
+              "new_error": 77,
+              "cancelled_old_error": 8,
+              "missing_old_correct": 229,
+              "missing_old_wrong": 30
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 404,
+                  "wrong": 31,
+                  "undelivered": 77
+                },
+                "first": {
+                  "correct": 341,
+                  "wrong": 38,
+                  "undelivered": 133
+                },
+                "last": {
+                  "correct": 360,
+                  "wrong": 39,
+                  "undelivered": 113
+                }
+              },
+              "episodes": {
+                "exact": 192,
+                "complete_wrong": 63,
+                "incomplete": 257
+              },
+              "order_on_moves": {
+                "correct": 87,
+                "reversed": 1,
+                "other_known": 19,
+                "unknown": 85
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 404,
+                  "wrong": 31,
+                  "undelivered": 77
+                },
+                "first": {
+                  "correct": 265,
+                  "wrong": 114,
+                  "undelivered": 133
+                },
+                "last": {
+                  "correct": 360,
+                  "wrong": 39,
+                  "undelivered": 113
+                }
+              },
+              "episodes": {
+                "exact": 149,
+                "complete_wrong": 106,
+                "incomplete": 257
+              },
+              "order_on_moves": {
+                "correct": 76,
+                "reversed": 4,
+                "other_known": 54,
+                "unknown": 100
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1021,
+              "inherited_old_error": 84,
+              "new_error": 100,
+              "cancelled_old_error": 8,
+              "missing_old_correct": 287,
+              "missing_old_wrong": 36
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 396,
+                  "wrong": 36,
+                  "undelivered": 80
+                },
+                "first": {
+                  "correct": 361,
+                  "wrong": 38,
+                  "undelivered": 113
+                },
+                "last": {
+                  "correct": 369,
+                  "wrong": 50,
+                  "undelivered": 93
+                }
+              },
+              "episodes": {
+                "exact": 197,
+                "complete_wrong": 77,
+                "incomplete": 238
+              },
+              "order_on_moves": {
+                "correct": 84,
+                "reversed": 2,
+                "other_known": 23,
+                "unknown": 83
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 396,
+                  "wrong": 36,
+                  "undelivered": 80
+                },
+                "first": {
+                  "correct": 288,
+                  "wrong": 111,
+                  "undelivered": 113
+                },
+                "last": {
+                  "correct": 369,
+                  "wrong": 50,
+                  "undelivered": 93
+                }
+              },
+              "episodes": {
+                "exact": 156,
+                "complete_wrong": 118,
+                "incomplete": 238
+              },
+              "order_on_moves": {
+                "correct": 75,
+                "reversed": 5,
+                "other_known": 65,
+                "unknown": 89
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1044,
+              "inherited_old_error": 82,
+              "new_error": 115,
+              "cancelled_old_error": 9,
+              "missing_old_correct": 249,
+              "missing_old_wrong": 37
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 398,
+                  "wrong": 26,
+                  "undelivered": 88
+                },
+                "first": {
+                  "correct": 347,
+                  "wrong": 40,
+                  "undelivered": 125
+                },
+                "last": {
+                  "correct": 380,
+                  "wrong": 38,
+                  "undelivered": 94
+                }
+              },
+              "episodes": {
+                "exact": 202,
+                "complete_wrong": 65,
+                "incomplete": 245
+              },
+              "order_on_moves": {
+                "correct": 80,
+                "reversed": 2,
+                "other_known": 26,
+                "unknown": 84
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 398,
+                  "wrong": 26,
+                  "undelivered": 88
+                },
+                "first": {
+                  "correct": 271,
+                  "wrong": 116,
+                  "undelivered": 125
+                },
+                "last": {
+                  "correct": 380,
+                  "wrong": 38,
+                  "undelivered": 94
+                }
+              },
+              "episodes": {
+                "exact": 159,
+                "complete_wrong": 108,
+                "incomplete": 245
+              },
+              "order_on_moves": {
+                "correct": 73,
+                "reversed": 4,
+                "other_known": 67,
+                "unknown": 90
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1040,
+              "inherited_old_error": 85,
+              "new_error": 95,
+              "cancelled_old_error": 9,
+              "missing_old_correct": 273,
+              "missing_old_wrong": 34
+            }
+          }
+        },
+        "baseline_right": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 350,
+                  "wrong": 57,
+                  "undelivered": 105
+                },
+                "first": {
+                  "correct": 361,
+                  "wrong": 37,
+                  "undelivered": 114
+                },
+                "last": {
+                  "correct": 353,
+                  "wrong": 54,
+                  "undelivered": 105
+                }
+              },
+              "episodes": {
+                "exact": 161,
+                "complete_wrong": 80,
+                "incomplete": 271
+              },
+              "order_on_moves": {
+                "correct": 91,
+                "reversed": 1,
+                "other_known": 23,
+                "unknown": 77
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 350,
+                  "wrong": 57,
+                  "undelivered": 105
+                },
+                "first": {
+                  "correct": 276,
+                  "wrong": 122,
+                  "undelivered": 114
+                },
+                "last": {
+                  "correct": 353,
+                  "wrong": 54,
+                  "undelivered": 105
+                }
+              },
+              "episodes": {
+                "exact": 125,
+                "complete_wrong": 116,
+                "incomplete": 271
+              },
+              "order_on_moves": {
+                "correct": 77,
+                "reversed": 4,
+                "other_known": 57,
+                "unknown": 96
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 972,
+              "inherited_old_error": 92,
+              "new_error": 141,
+              "cancelled_old_error": 7,
+              "missing_old_correct": 295,
+              "missing_old_wrong": 29
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 377,
+                  "wrong": 39,
+                  "undelivered": 96
+                },
+                "first": {
+                  "correct": 394,
+                  "wrong": 24,
+                  "undelivered": 94
+                },
+                "last": {
+                  "correct": 401,
+                  "wrong": 29,
+                  "undelivered": 82
+                }
+              },
+              "episodes": {
+                "exact": 225,
+                "complete_wrong": 54,
+                "incomplete": 233
+              },
+              "order_on_moves": {
+                "correct": 94,
+                "reversed": 1,
+                "other_known": 22,
+                "unknown": 75
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 377,
+                  "wrong": 39,
+                  "undelivered": 96
+                },
+                "first": {
+                  "correct": 299,
+                  "wrong": 119,
+                  "undelivered": 94
+                },
+                "last": {
+                  "correct": 401,
+                  "wrong": 29,
+                  "undelivered": 82
+                }
+              },
+              "episodes": {
+                "exact": 167,
+                "complete_wrong": 112,
+                "incomplete": 233
+              },
+              "order_on_moves": {
+                "correct": 78,
+                "reversed": 2,
+                "other_known": 70,
+                "unknown": 84
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1072,
+              "inherited_old_error": 100,
+              "new_error": 87,
+              "cancelled_old_error": 5,
+              "missing_old_correct": 249,
+              "missing_old_wrong": 23
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 382,
+                  "wrong": 46,
+                  "undelivered": 84
+                },
+                "first": {
+                  "correct": 386,
+                  "wrong": 32,
+                  "undelivered": 94
+                },
+                "last": {
+                  "correct": 374,
+                  "wrong": 33,
+                  "undelivered": 105
+                }
+              },
+              "episodes": {
+                "exact": 201,
+                "complete_wrong": 71,
+                "incomplete": 240
+              },
+              "order_on_moves": {
+                "correct": 98,
+                "reversed": 1,
+                "other_known": 18,
+                "unknown": 75
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 382,
+                  "wrong": 46,
+                  "undelivered": 84
+                },
+                "first": {
+                  "correct": 292,
+                  "wrong": 126,
+                  "undelivered": 94
+                },
+                "last": {
+                  "correct": 374,
+                  "wrong": 33,
+                  "undelivered": 105
+                }
+              },
+              "episodes": {
+                "exact": 152,
+                "complete_wrong": 120,
+                "incomplete": 240
+              },
+              "order_on_moves": {
+                "correct": 80,
+                "reversed": 5,
+                "other_known": 63,
+                "unknown": 86
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1042,
+              "inherited_old_error": 100,
+              "new_error": 105,
+              "cancelled_old_error": 6,
+              "missing_old_correct": 261,
+              "missing_old_wrong": 22
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 382,
+                  "wrong": 45,
+                  "undelivered": 85
+                },
+                "first": {
+                  "correct": 394,
+                  "wrong": 23,
+                  "undelivered": 95
+                },
+                "last": {
+                  "correct": 374,
+                  "wrong": 30,
+                  "undelivered": 108
+                }
+              },
+              "episodes": {
+                "exact": 215,
+                "complete_wrong": 56,
+                "incomplete": 241
+              },
+              "order_on_moves": {
+                "correct": 103,
+                "reversed": 0,
+                "other_known": 15,
+                "unknown": 74
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 382,
+                  "wrong": 45,
+                  "undelivered": 85
+                },
+                "first": {
+                  "correct": 294,
+                  "wrong": 123,
+                  "undelivered": 95
+                },
+                "last": {
+                  "correct": 374,
+                  "wrong": 30,
+                  "undelivered": 108
+                }
+              },
+              "episodes": {
+                "exact": 159,
+                "complete_wrong": 112,
+                "incomplete": 241
+              },
+              "order_on_moves": {
+                "correct": 82,
+                "reversed": 3,
+                "other_known": 61,
+                "unknown": 88
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1046,
+              "inherited_old_error": 104,
+              "new_error": 94,
+              "cancelled_old_error": 4,
+              "missing_old_correct": 268,
+              "missing_old_wrong": 20
+            }
+          }
+        },
+        "bias_balanced": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 273,
+                  "wrong": 183,
+                  "undelivered": 56
+                },
+                "first": {
+                  "correct": 266,
+                  "wrong": 174,
+                  "undelivered": 72
+                },
+                "last": {
+                  "correct": 274,
+                  "wrong": 177,
+                  "undelivered": 61
+                }
+              },
+              "episodes": {
+                "exact": 70,
+                "complete_wrong": 279,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 29,
+                "reversed": 0,
+                "other_known": 163,
+                "unknown": 78
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 273,
+                  "wrong": 183,
+                  "undelivered": 56
+                },
+                "first": {
+                  "correct": 241,
+                  "wrong": 199,
+                  "undelivered": 72
+                },
+                "last": {
+                  "correct": 274,
+                  "wrong": 177,
+                  "undelivered": 61
+                }
+              },
+              "episodes": {
+                "exact": 66,
+                "complete_wrong": 283,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 25,
+                "reversed": 4,
+                "other_known": 163,
+                "unknown": 64
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 747,
+              "inherited_old_error": 66,
+              "new_error": 493,
+              "cancelled_old_error": 41,
+              "missing_old_correct": 168,
+              "missing_old_wrong": 21
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 273,
+                  "wrong": 187,
+                  "undelivered": 52
+                },
+                "first": {
+                  "correct": 262,
+                  "wrong": 177,
+                  "undelivered": 73
+                },
+                "last": {
+                  "correct": 275,
+                  "wrong": 177,
+                  "undelivered": 60
+                }
+              },
+              "episodes": {
+                "exact": 72,
+                "complete_wrong": 278,
+                "incomplete": 162
+              },
+              "order_on_moves": {
+                "correct": 29,
+                "reversed": 0,
+                "other_known": 172,
+                "unknown": 69
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 273,
+                  "wrong": 187,
+                  "undelivered": 52
+                },
+                "first": {
+                  "correct": 242,
+                  "wrong": 197,
+                  "undelivered": 73
+                },
+                "last": {
+                  "correct": 275,
+                  "wrong": 177,
+                  "undelivered": 60
+                }
+              },
+              "episodes": {
+                "exact": 66,
+                "complete_wrong": 284,
+                "incomplete": 162
+              },
+              "order_on_moves": {
+                "correct": 24,
+                "reversed": 1,
+                "other_known": 167,
+                "unknown": 64
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 746,
+              "inherited_old_error": 64,
+              "new_error": 497,
+              "cancelled_old_error": 44,
+              "missing_old_correct": 165,
+              "missing_old_wrong": 20
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 262,
+                  "wrong": 192,
+                  "undelivered": 58
+                },
+                "first": {
+                  "correct": 242,
+                  "wrong": 197,
+                  "undelivered": 73
+                },
+                "last": {
+                  "correct": 269,
+                  "wrong": 174,
+                  "undelivered": 69
+                }
+              },
+              "episodes": {
+                "exact": 69,
+                "complete_wrong": 266,
+                "incomplete": 177
+              },
+              "order_on_moves": {
+                "correct": 66,
+                "reversed": 31,
+                "other_known": 93,
+                "unknown": 80
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 262,
+                  "wrong": 192,
+                  "undelivered": 58
+                },
+                "first": {
+                  "correct": 235,
+                  "wrong": 204,
+                  "undelivered": 73
+                },
+                "last": {
+                  "correct": 269,
+                  "wrong": 174,
+                  "undelivered": 69
+                }
+              },
+              "episodes": {
+                "exact": 68,
+                "complete_wrong": 267,
+                "incomplete": 177
+              },
+              "order_on_moves": {
+                "correct": 67,
+                "reversed": 33,
+                "other_known": 90,
+                "unknown": 66
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 716,
+              "inherited_old_error": 57,
+              "new_error": 513,
+              "cancelled_old_error": 50,
+              "missing_old_correct": 179,
+              "missing_old_wrong": 21
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 259,
+                  "wrong": 193,
+                  "undelivered": 60
+                },
+                "first": {
+                  "correct": 239,
+                  "wrong": 200,
+                  "undelivered": 73
+                },
+                "last": {
+                  "correct": 265,
+                  "wrong": 178,
+                  "undelivered": 69
+                }
+              },
+              "episodes": {
+                "exact": 66,
+                "complete_wrong": 275,
+                "incomplete": 171
+              },
+              "order_on_moves": {
+                "correct": 68,
+                "reversed": 36,
+                "other_known": 96,
+                "unknown": 70
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 259,
+                  "wrong": 193,
+                  "undelivered": 60
+                },
+                "first": {
+                  "correct": 238,
+                  "wrong": 201,
+                  "undelivered": 73
+                },
+                "last": {
+                  "correct": 265,
+                  "wrong": 178,
+                  "undelivered": 69
+                }
+              },
+              "episodes": {
+                "exact": 68,
+                "complete_wrong": 273,
+                "incomplete": 171
+              },
+              "order_on_moves": {
+                "correct": 68,
+                "reversed": 36,
+                "other_known": 87,
+                "unknown": 65
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 706,
+              "inherited_old_error": 57,
+              "new_error": 515,
+              "cancelled_old_error": 56,
+              "missing_old_correct": 187,
+              "missing_old_wrong": 15
+            }
+          }
+        },
+        "bias_left": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 289,
+                  "wrong": 166,
+                  "undelivered": 57
+                },
+                "first": {
+                  "correct": 269,
+                  "wrong": 169,
+                  "undelivered": 74
+                },
+                "last": {
+                  "correct": 281,
+                  "wrong": 161,
+                  "undelivered": 70
+                }
+              },
+              "episodes": {
+                "exact": 116,
+                "complete_wrong": 223,
+                "incomplete": 173
+              },
+              "order_on_moves": {
+                "correct": 21,
+                "reversed": 0,
+                "other_known": 116,
+                "unknown": 55
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 289,
+                  "wrong": 166,
+                  "undelivered": 57
+                },
+                "first": {
+                  "correct": 232,
+                  "wrong": 206,
+                  "undelivered": 74
+                },
+                "last": {
+                  "correct": 281,
+                  "wrong": 161,
+                  "undelivered": 70
+                }
+              },
+              "episodes": {
+                "exact": 86,
+                "complete_wrong": 253,
+                "incomplete": 173
+              },
+              "order_on_moves": {
+                "correct": 17,
+                "reversed": 2,
+                "other_known": 148,
+                "unknown": 67
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 767,
+              "inherited_old_error": 72,
+              "new_error": 461,
+              "cancelled_old_error": 35,
+              "missing_old_correct": 180,
+              "missing_old_wrong": 21
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 278,
+                  "wrong": 177,
+                  "undelivered": 57
+                },
+                "first": {
+                  "correct": 258,
+                  "wrong": 188,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 266,
+                  "wrong": 187,
+                  "undelivered": 59
+                }
+              },
+              "episodes": {
+                "exact": 112,
+                "complete_wrong": 237,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 18,
+                "reversed": 0,
+                "other_known": 118,
+                "unknown": 56
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 278,
+                  "wrong": 177,
+                  "undelivered": 57
+                },
+                "first": {
+                  "correct": 231,
+                  "wrong": 215,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 266,
+                  "wrong": 187,
+                  "undelivered": 59
+                }
+              },
+              "episodes": {
+                "exact": 82,
+                "complete_wrong": 267,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 12,
+                "reversed": 1,
+                "other_known": 162,
+                "unknown": 59
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 732,
+              "inherited_old_error": 70,
+              "new_error": 509,
+              "cancelled_old_error": 43,
+              "missing_old_correct": 167,
+              "missing_old_wrong": 15
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 262,
+                  "wrong": 186,
+                  "undelivered": 64
+                },
+                "first": {
+                  "correct": 262,
+                  "wrong": 186,
+                  "undelivered": 64
+                },
+                "last": {
+                  "correct": 266,
+                  "wrong": 178,
+                  "undelivered": 68
+                }
+              },
+              "episodes": {
+                "exact": 82,
+                "complete_wrong": 261,
+                "incomplete": 169
+              },
+              "order_on_moves": {
+                "correct": 60,
+                "reversed": 23,
+                "other_known": 65,
+                "unknown": 44
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 262,
+                  "wrong": 186,
+                  "undelivered": 64
+                },
+                "first": {
+                  "correct": 253,
+                  "wrong": 195,
+                  "undelivered": 64
+                },
+                "last": {
+                  "correct": 266,
+                  "wrong": 178,
+                  "undelivered": 68
+                }
+              },
+              "episodes": {
+                "exact": 74,
+                "complete_wrong": 269,
+                "incomplete": 169
+              },
+              "order_on_moves": {
+                "correct": 59,
+                "reversed": 29,
+                "other_known": 88,
+                "unknown": 58
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 731,
+              "inherited_old_error": 59,
+              "new_error": 500,
+              "cancelled_old_error": 50,
+              "missing_old_correct": 177,
+              "missing_old_wrong": 19
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 258,
+                  "wrong": 188,
+                  "undelivered": 66
+                },
+                "first": {
+                  "correct": 253,
+                  "wrong": 191,
+                  "undelivered": 68
+                },
+                "last": {
+                  "correct": 269,
+                  "wrong": 185,
+                  "undelivered": 58
+                }
+              },
+              "episodes": {
+                "exact": 75,
+                "complete_wrong": 272,
+                "incomplete": 165
+              },
+              "order_on_moves": {
+                "correct": 55,
+                "reversed": 21,
+                "other_known": 69,
+                "unknown": 47
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 258,
+                  "wrong": 188,
+                  "undelivered": 66
+                },
+                "first": {
+                  "correct": 249,
+                  "wrong": 195,
+                  "undelivered": 68
+                },
+                "last": {
+                  "correct": 269,
+                  "wrong": 185,
+                  "undelivered": 58
+                }
+              },
+              "episodes": {
+                "exact": 71,
+                "complete_wrong": 276,
+                "incomplete": 165
+              },
+              "order_on_moves": {
+                "correct": 60,
+                "reversed": 29,
+                "other_known": 89,
+                "unknown": 56
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 723,
+              "inherited_old_error": 57,
+              "new_error": 511,
+              "cancelled_old_error": 53,
+              "missing_old_correct": 174,
+              "missing_old_wrong": 18
+            }
+          }
+        },
+        "bias_right": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 264,
+                  "wrong": 192,
+                  "undelivered": 56
+                },
+                "first": {
+                  "correct": 263,
+                  "wrong": 186,
+                  "undelivered": 63
+                },
+                "last": {
+                  "correct": 268,
+                  "wrong": 188,
+                  "undelivered": 56
+                }
+              },
+              "episodes": {
+                "exact": 119,
+                "complete_wrong": 244,
+                "incomplete": 149
+              },
+              "order_on_moves": {
+                "correct": 23,
+                "reversed": 0,
+                "other_known": 119,
+                "unknown": 50
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 264,
+                  "wrong": 192,
+                  "undelivered": 56
+                },
+                "first": {
+                  "correct": 258,
+                  "wrong": 191,
+                  "undelivered": 63
+                },
+                "last": {
+                  "correct": 268,
+                  "wrong": 188,
+                  "undelivered": 56
+                }
+              },
+              "episodes": {
+                "exact": 97,
+                "complete_wrong": 266,
+                "incomplete": 149
+              },
+              "order_on_moves": {
+                "correct": 21,
+                "reversed": 4,
+                "other_known": 158,
+                "unknown": 51
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 739,
+              "inherited_old_error": 56,
+              "new_error": 515,
+              "cancelled_old_error": 51,
+              "missing_old_correct": 154,
+              "missing_old_wrong": 21
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 270,
+                  "wrong": 188,
+                  "undelivered": 54
+                },
+                "first": {
+                  "correct": 259,
+                  "wrong": 176,
+                  "undelivered": 77
+                },
+                "last": {
+                  "correct": 278,
+                  "wrong": 171,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 119,
+                "complete_wrong": 232,
+                "incomplete": 161
+              },
+              "order_on_moves": {
+                "correct": 20,
+                "reversed": 0,
+                "other_known": 117,
+                "unknown": 55
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 270,
+                  "wrong": 188,
+                  "undelivered": 54
+                },
+                "first": {
+                  "correct": 254,
+                  "wrong": 181,
+                  "undelivered": 77
+                },
+                "last": {
+                  "correct": 278,
+                  "wrong": 171,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 102,
+                "complete_wrong": 249,
+                "incomplete": 161
+              },
+              "order_on_moves": {
+                "correct": 22,
+                "reversed": 4,
+                "other_known": 147,
+                "unknown": 61
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 752,
+              "inherited_old_error": 55,
+              "new_error": 485,
+              "cancelled_old_error": 50,
+              "missing_old_correct": 171,
+              "missing_old_wrong": 23
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 288,
+                  "wrong": 172,
+                  "undelivered": 52
+                },
+                "first": {
+                  "correct": 268,
+                  "wrong": 168,
+                  "undelivered": 76
+                },
+                "last": {
+                  "correct": 283,
+                  "wrong": 173,
+                  "undelivered": 56
+                }
+              },
+              "episodes": {
+                "exact": 71,
+                "complete_wrong": 277,
+                "incomplete": 164
+              },
+              "order_on_moves": {
+                "correct": 47,
+                "reversed": 21,
+                "other_known": 64,
+                "unknown": 60
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 288,
+                  "wrong": 172,
+                  "undelivered": 52
+                },
+                "first": {
+                  "correct": 235,
+                  "wrong": 201,
+                  "undelivered": 76
+                },
+                "last": {
+                  "correct": 283,
+                  "wrong": 173,
+                  "undelivered": 56
+                }
+              },
+              "episodes": {
+                "exact": 66,
+                "complete_wrong": 282,
+                "incomplete": 164
+              },
+              "order_on_moves": {
+                "correct": 50,
+                "reversed": 37,
+                "other_known": 87,
+                "unknown": 60
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 770,
+              "inherited_old_error": 69,
+              "new_error": 477,
+              "cancelled_old_error": 36,
+              "missing_old_correct": 161,
+              "missing_old_wrong": 23
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 285,
+                  "wrong": 177,
+                  "undelivered": 50
+                },
+                "first": {
+                  "correct": 264,
+                  "wrong": 169,
+                  "undelivered": 79
+                },
+                "last": {
+                  "correct": 276,
+                  "wrong": 174,
+                  "undelivered": 62
+                }
+              },
+              "episodes": {
+                "exact": 66,
+                "complete_wrong": 280,
+                "incomplete": 166
+              },
+              "order_on_moves": {
+                "correct": 44,
+                "reversed": 20,
+                "other_known": 65,
+                "unknown": 63
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 285,
+                  "wrong": 177,
+                  "undelivered": 50
+                },
+                "first": {
+                  "correct": 235,
+                  "wrong": 198,
+                  "undelivered": 79
+                },
+                "last": {
+                  "correct": 276,
+                  "wrong": 174,
+                  "undelivered": 62
+                }
+              },
+              "episodes": {
+                "exact": 64,
+                "complete_wrong": 282,
+                "incomplete": 166
+              },
+              "order_on_moves": {
+                "correct": 47,
+                "reversed": 37,
+                "other_known": 86,
+                "unknown": 64
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 757,
+              "inherited_old_error": 68,
+              "new_error": 481,
+              "cancelled_old_error": 39,
+              "missing_old_correct": 170,
+              "missing_old_wrong": 21
+            }
+          }
+        }
+      },
+      "by_session": {
+        "u50101-e4dd836d8fc3": {
+          "seed": 50101,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 22,
+              "complete_wrong": 5,
+              "incomplete": 37
+            },
+            "A1": {
+              "exact": 23,
+              "complete_wrong": 2,
+              "incomplete": 39
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 7,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 5,
+              "incomplete": 34
+            }
+          }
+        },
+        "u50102-fbe35ade478f": {
+          "seed": 50102,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 8,
+              "incomplete": 28
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 7,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 27,
+              "complete_wrong": 11,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 23,
+              "complete_wrong": 8,
+              "incomplete": 33
+            }
+          }
+        },
+        "u50103-18331a444ec4": {
+          "seed": 50103,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 10,
+              "incomplete": 25
+            },
+            "A1": {
+              "exact": 30,
+              "complete_wrong": 5,
+              "incomplete": 29
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 10,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 26,
+              "complete_wrong": 3,
+              "incomplete": 35
+            }
+          }
+        },
+        "u50104-53c6a8315247": {
+          "seed": 50104,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 7,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 33,
+              "complete_wrong": 9,
+              "incomplete": 22
+            },
+            "M0": {
+              "exact": 29,
+              "complete_wrong": 6,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 31,
+              "complete_wrong": 6,
+              "incomplete": 27
+            }
+          }
+        },
+        "u50105-4f56a78a077d": {
+          "seed": 50105,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 19,
+              "complete_wrong": 15,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 23,
+              "complete_wrong": 11,
+              "incomplete": 30
+            },
+            "M0": {
+              "exact": 19,
+              "complete_wrong": 14,
+              "incomplete": 31
+            },
+            "M1": {
+              "exact": 24,
+              "complete_wrong": 10,
+              "incomplete": 30
+            }
+          }
+        },
+        "u50106-87e4d433ff9f": {
+          "seed": 50106,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 22,
+              "complete_wrong": 7,
+              "incomplete": 35
+            },
+            "A1": {
+              "exact": 20,
+              "complete_wrong": 7,
+              "incomplete": 37
+            },
+            "M0": {
+              "exact": 31,
+              "complete_wrong": 7,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 31,
+              "complete_wrong": 7,
+              "incomplete": 26
+            }
+          }
+        },
+        "u50107-1d60f77b764c": {
+          "seed": 50107,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 23,
+              "complete_wrong": 10,
+              "incomplete": 31
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 6,
+              "incomplete": 33
+            },
+            "M0": {
+              "exact": 27,
+              "complete_wrong": 10,
+              "incomplete": 27
+            },
+            "M1": {
+              "exact": 27,
+              "complete_wrong": 8,
+              "incomplete": 29
+            }
+          }
+        },
+        "u50108-5f6c9ec75b1c": {
+          "seed": 50108,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 36,
+              "complete_wrong": 6,
+              "incomplete": 22
+            },
+            "A1": {
+              "exact": 30,
+              "complete_wrong": 7,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 33,
+              "complete_wrong": 8,
+              "incomplete": 23
+            },
+            "M1": {
+              "exact": 33,
+              "complete_wrong": 7,
+              "incomplete": 24
+            }
+          }
+        },
+        "u50101-8461be95485c": {
+          "seed": 50101,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 31,
+              "complete_wrong": 3,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 22,
+              "complete_wrong": 4,
+              "incomplete": 38
+            },
+            "M0": {
+              "exact": 24,
+              "complete_wrong": 11,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 23,
+              "complete_wrong": 6,
+              "incomplete": 35
+            }
+          }
+        },
+        "u50102-5c61b528fce9": {
+          "seed": 50102,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 8,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 24,
+              "complete_wrong": 9,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 26,
+              "complete_wrong": 12,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 22,
+              "complete_wrong": 12,
+              "incomplete": 30
+            }
+          }
+        },
+        "u50103-86f4119159c2": {
+          "seed": 50103,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 8,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 19,
+              "complete_wrong": 10,
+              "incomplete": 35
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 12,
+              "incomplete": 24
+            },
+            "M1": {
+              "exact": 26,
+              "complete_wrong": 10,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50104-6de380418878": {
+          "seed": 50104,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 31,
+              "complete_wrong": 6,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 30,
+              "complete_wrong": 8,
+              "incomplete": 26
+            },
+            "M0": {
+              "exact": 18,
+              "complete_wrong": 8,
+              "incomplete": 38
+            },
+            "M1": {
+              "exact": 26,
+              "complete_wrong": 13,
+              "incomplete": 25
+            }
+          }
+        },
+        "u50105-3670f035f96e": {
+          "seed": 50105,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 9,
+              "incomplete": 26
+            },
+            "A1": {
+              "exact": 24,
+              "complete_wrong": 10,
+              "incomplete": 30
+            },
+            "M0": {
+              "exact": 16,
+              "complete_wrong": 14,
+              "incomplete": 34
+            },
+            "M1": {
+              "exact": 20,
+              "complete_wrong": 10,
+              "incomplete": 34
+            }
+          }
+        },
+        "u50106-0a69484387ce": {
+          "seed": 50106,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 7,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 21,
+              "complete_wrong": 10,
+              "incomplete": 33
+            },
+            "M0": {
+              "exact": 24,
+              "complete_wrong": 9,
+              "incomplete": 31
+            },
+            "M1": {
+              "exact": 31,
+              "complete_wrong": 8,
+              "incomplete": 25
+            }
+          }
+        },
+        "u50107-988f149af7db": {
+          "seed": 50107,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 5,
+              "incomplete": 34
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 6,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 23,
+              "complete_wrong": 3,
+              "incomplete": 38
+            }
+          }
+        },
+        "u50108-9a91ab1bbd9c": {
+          "seed": 50108,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 33,
+              "complete_wrong": 6,
+              "incomplete": 25
+            },
+            "A1": {
+              "exact": 27,
+              "complete_wrong": 7,
+              "incomplete": 30
+            },
+            "M0": {
+              "exact": 33,
+              "complete_wrong": 5,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 31,
+              "complete_wrong": 3,
+              "incomplete": 30
+            }
+          }
+        },
+        "u50101-aa76eea6bb56": {
+          "seed": 50101,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 15,
+              "complete_wrong": 16,
+              "incomplete": 33
+            },
+            "A1": {
+              "exact": 22,
+              "complete_wrong": 11,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 24,
+              "complete_wrong": 7,
+              "incomplete": 33
+            },
+            "M1": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50102-4c54c702bf6a": {
+          "seed": 50102,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 10,
+              "incomplete": 26
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 6,
+              "incomplete": 29
+            },
+            "M0": {
+              "exact": 30,
+              "complete_wrong": 7,
+              "incomplete": 27
+            },
+            "M1": {
+              "exact": 29,
+              "complete_wrong": 4,
+              "incomplete": 31
+            }
+          }
+        },
+        "u50103-6a557cd380b7": {
+          "seed": 50103,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 15,
+              "complete_wrong": 16,
+              "incomplete": 33
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 8,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 23,
+              "complete_wrong": 9,
+              "incomplete": 32
+            },
+            "M1": {
+              "exact": 21,
+              "complete_wrong": 7,
+              "incomplete": 36
+            }
+          }
+        },
+        "u50104-5ebf9debc1e7": {
+          "seed": 50104,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 17,
+              "complete_wrong": 5,
+              "incomplete": 42
+            },
+            "A1": {
+              "exact": 32,
+              "complete_wrong": 6,
+              "incomplete": 26
+            },
+            "M0": {
+              "exact": 31,
+              "complete_wrong": 5,
+              "incomplete": 28
+            },
+            "M1": {
+              "exact": 33,
+              "complete_wrong": 4,
+              "incomplete": 27
+            }
+          }
+        },
+        "u50105-4c8df6762979": {
+          "seed": 50105,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 15,
+              "complete_wrong": 13,
+              "incomplete": 36
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 9,
+              "incomplete": 29
+            },
+            "M0": {
+              "exact": 21,
+              "complete_wrong": 14,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 28,
+              "complete_wrong": 12,
+              "incomplete": 24
+            }
+          }
+        },
+        "u50106-cc81509229ad": {
+          "seed": 50106,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 23,
+              "complete_wrong": 9,
+              "incomplete": 32
+            },
+            "A1": {
+              "exact": 31,
+              "complete_wrong": 8,
+              "incomplete": 25
+            },
+            "M0": {
+              "exact": 26,
+              "complete_wrong": 8,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 6,
+              "incomplete": 33
+            }
+          }
+        },
+        "u50107-67c91165523a": {
+          "seed": 50107,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 24,
+              "complete_wrong": 5,
+              "incomplete": 35
+            },
+            "A1": {
+              "exact": 30,
+              "complete_wrong": 3,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 23,
+              "complete_wrong": 12,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 27,
+              "complete_wrong": 7,
+              "incomplete": 30
+            }
+          }
+        },
+        "u50108-df4ae345b4c9": {
+          "seed": 50108,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 24,
+              "complete_wrong": 6,
+              "incomplete": 34
+            },
+            "A1": {
+              "exact": 30,
+              "complete_wrong": 3,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 23,
+              "complete_wrong": 9,
+              "incomplete": 32
+            },
+            "M1": {
+              "exact": 23,
+              "complete_wrong": 9,
+              "incomplete": 32
+            }
+          }
+        },
+        "u50101-bcd2ba14abba": {
+          "seed": 50101,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 10,
+              "complete_wrong": 31,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 10,
+              "complete_wrong": 38,
+              "incomplete": 16
+            },
+            "M0": {
+              "exact": 4,
+              "complete_wrong": 31,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 3,
+              "complete_wrong": 44,
+              "incomplete": 17
+            }
+          }
+        },
+        "u50102-3a2f3073e660": {
+          "seed": 50102,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 6,
+              "complete_wrong": 44,
+              "incomplete": 14
+            },
+            "A1": {
+              "exact": 9,
+              "complete_wrong": 31,
+              "incomplete": 24
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 39,
+              "incomplete": 16
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 36,
+              "incomplete": 19
+            }
+          }
+        },
+        "u50103-86f0eb357212": {
+          "seed": 50103,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 11,
+              "complete_wrong": 31,
+              "incomplete": 22
+            },
+            "A1": {
+              "exact": 10,
+              "complete_wrong": 33,
+              "incomplete": 21
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 30,
+              "incomplete": 24
+            },
+            "M1": {
+              "exact": 6,
+              "complete_wrong": 36,
+              "incomplete": 22
+            }
+          }
+        },
+        "u50104-8ba14a0adfab": {
+          "seed": 50104,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 6,
+              "complete_wrong": 35,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 9,
+              "complete_wrong": 34,
+              "incomplete": 21
+            },
+            "M0": {
+              "exact": 11,
+              "complete_wrong": 32,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 11,
+              "complete_wrong": 32,
+              "incomplete": 21
+            }
+          }
+        },
+        "u50105-85fe48f7f512": {
+          "seed": 50105,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 9,
+              "complete_wrong": 25,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 7,
+              "complete_wrong": 37,
+              "incomplete": 20
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 26,
+              "incomplete": 28
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 34,
+              "incomplete": 20
+            }
+          }
+        },
+        "u50106-ce5a7543888e": {
+          "seed": 50106,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 8,
+              "complete_wrong": 41,
+              "incomplete": 15
+            },
+            "A1": {
+              "exact": 9,
+              "complete_wrong": 38,
+              "incomplete": 17
+            },
+            "M0": {
+              "exact": 6,
+              "complete_wrong": 42,
+              "incomplete": 16
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 35,
+              "incomplete": 21
+            }
+          }
+        },
+        "u50107-f8fa47aade8b": {
+          "seed": 50107,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 12,
+              "complete_wrong": 33,
+              "incomplete": 19
+            },
+            "A1": {
+              "exact": 10,
+              "complete_wrong": 34,
+              "incomplete": 20
+            },
+            "M0": {
+              "exact": 11,
+              "complete_wrong": 31,
+              "incomplete": 22
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 31,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50108-3dc4e5dd48d3": {
+          "seed": 50108,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 8,
+              "complete_wrong": 39,
+              "incomplete": 17
+            },
+            "A1": {
+              "exact": 8,
+              "complete_wrong": 33,
+              "incomplete": 23
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 35,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 27,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50101-e090c1274bae": {
+          "seed": 50101,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 34,
+              "incomplete": 28
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 41,
+              "incomplete": 21
+            },
+            "M0": {
+              "exact": 13,
+              "complete_wrong": 30,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 11,
+              "complete_wrong": 39,
+              "incomplete": 14
+            }
+          }
+        },
+        "u50102-2c7ef3d6ef1d": {
+          "seed": 50102,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 25,
+              "complete_wrong": 25,
+              "incomplete": 14
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 21,
+              "incomplete": 18
+            },
+            "M0": {
+              "exact": 12,
+              "complete_wrong": 36,
+              "incomplete": 16
+            },
+            "M1": {
+              "exact": 14,
+              "complete_wrong": 29,
+              "incomplete": 21
+            }
+          }
+        },
+        "u50103-aeb3aac83b51": {
+          "seed": 50103,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 4,
+              "complete_wrong": 32,
+              "incomplete": 28
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 39,
+              "incomplete": 23
+            },
+            "M0": {
+              "exact": 15,
+              "complete_wrong": 26,
+              "incomplete": 23
+            },
+            "M1": {
+              "exact": 13,
+              "complete_wrong": 34,
+              "incomplete": 17
+            }
+          }
+        },
+        "u50104-0196fa3a8975": {
+          "seed": 50104,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 22,
+              "incomplete": 14
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 22,
+              "incomplete": 14
+            },
+            "M0": {
+              "exact": 6,
+              "complete_wrong": 41,
+              "incomplete": 17
+            },
+            "M1": {
+              "exact": 7,
+              "complete_wrong": 37,
+              "incomplete": 20
+            }
+          }
+        },
+        "u50105-39a472ae9d3b": {
+          "seed": 50105,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 28,
+              "incomplete": 34
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 36,
+              "incomplete": 26
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 25,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 7,
+              "complete_wrong": 38,
+              "incomplete": 19
+            }
+          }
+        },
+        "u50106-828226dacfed": {
+          "seed": 50106,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 26,
+              "incomplete": 11
+            },
+            "A1": {
+              "exact": 27,
+              "complete_wrong": 21,
+              "incomplete": 16
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 34,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 31,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50107-913ed12db56b": {
+          "seed": 50107,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 4,
+              "complete_wrong": 30,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 35,
+              "incomplete": 28
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 33,
+              "incomplete": 22
+            },
+            "M1": {
+              "exact": 5,
+              "complete_wrong": 37,
+              "incomplete": 22
+            }
+          }
+        },
+        "u50108-aadb79a6e86f": {
+          "seed": 50108,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 24,
+              "complete_wrong": 26,
+              "incomplete": 14
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 22,
+              "incomplete": 17
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 36,
+              "incomplete": 20
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 27,
+              "incomplete": 29
+            }
+          }
+        },
+        "u50101-40a0cf9e320a": {
+          "seed": 50101,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 25,
+              "complete_wrong": 24,
+              "incomplete": 15
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 25,
+              "incomplete": 13
+            },
+            "M0": {
+              "exact": 5,
+              "complete_wrong": 35,
+              "incomplete": 24
+            },
+            "M1": {
+              "exact": 5,
+              "complete_wrong": 40,
+              "incomplete": 19
+            }
+          }
+        },
+        "u50102-695906bab022": {
+          "seed": 50102,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 1,
+              "complete_wrong": 43,
+              "incomplete": 20
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 36,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 38,
+              "incomplete": 18
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 30,
+              "incomplete": 24
+            }
+          }
+        },
+        "u50103-b07f535f94ef": {
+          "seed": 50103,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 31,
+              "complete_wrong": 18,
+              "incomplete": 15
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 23,
+              "incomplete": 13
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 33,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 35,
+              "incomplete": 20
+            }
+          }
+        },
+        "u50104-d7f332e4599f": {
+          "seed": 50104,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 1,
+              "complete_wrong": 39,
+              "incomplete": 24
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 39,
+              "incomplete": 24
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 33,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 11,
+              "complete_wrong": 35,
+              "incomplete": 18
+            }
+          }
+        },
+        "u50105-abdcfc5c1222": {
+          "seed": 50105,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 20,
+              "incomplete": 16
+            },
+            "A1": {
+              "exact": 27,
+              "complete_wrong": 24,
+              "incomplete": 13
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 28,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 4,
+              "complete_wrong": 38,
+              "incomplete": 22
+            }
+          }
+        },
+        "u50106-32ebead95b07": {
+          "seed": 50106,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 40,
+              "incomplete": 22
+            },
+            "A1": {
+              "exact": 4,
+              "complete_wrong": 34,
+              "incomplete": 26
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 41,
+              "incomplete": 13
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 36,
+              "incomplete": 18
+            }
+          }
+        },
+        "u50107-dc05d9b363f8": {
+          "seed": 50107,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 21,
+              "incomplete": 14
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 21,
+              "incomplete": 14
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 31,
+              "incomplete": 24
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 33,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50108-ec2aabb42040": {
+          "seed": 50108,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 39,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 3,
+              "complete_wrong": 30,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 38,
+              "incomplete": 17
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 33,
+              "incomplete": 22
+            }
+          }
+        }
+      },
+      "audit_sends": 512,
+      "episode_sends_per_arm_per_condition": 2048
+    },
+    "replication": {
+      "known": {
+        "zero": {
+          "L": {
+            "correct": 157,
+            "wrong": 5,
+            "conflict": 83,
+            "missing": 11
+          },
+          "R": {
+            "correct": 125,
+            "wrong": 15,
+            "conflict": 102,
+            "missing": 14
+          }
+        },
+        "adjusted": {
+          "L": {
+            "correct": 135,
+            "wrong": 13,
+            "conflict": 97,
+            "missing": 11
+          },
+          "R": {
+            "correct": 148,
+            "wrong": 7,
+            "conflict": 87,
+            "missing": 14
+          }
+        }
+      },
+      "direction_checks": {
+        "gap_smaller": true,
+        "gap_within_5pp": false,
+        "weaker_side_preserved": true,
+        "correct_preserved": true,
+        "wrong_bounded": true
+      },
+      "episode_checks": {
+        "baseline_balanced/exact_preserved": true,
+        "baseline_left/exact_preserved": false,
+        "baseline_right/exact_preserved": true,
+        "bias_balanced/exact_preserved": true,
+        "bias_left/exact_preserved": true,
+        "bias_right/exact_preserved": true,
+        "normal_gain": true,
+        "normal_complete_wrong_bounded": true
+      },
+      "passed": false,
+      "totals": {
+        "baseline_balanced": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 379,
+                  "wrong": 38,
+                  "undelivered": 95
+                },
+                "first": {
+                  "correct": 363,
+                  "wrong": 34,
+                  "undelivered": 115
+                },
+                "last": {
+                  "correct": 382,
+                  "wrong": 40,
+                  "undelivered": 90
+                }
+              },
+              "episodes": {
+                "exact": 204,
+                "complete_wrong": 63,
+                "incomplete": 245
+              },
+              "order_on_moves": {
+                "correct": 120,
+                "reversed": 1,
+                "other_known": 26,
+                "unknown": 99
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 379,
+                  "wrong": 38,
+                  "undelivered": 95
+                },
+                "first": {
+                  "correct": 285,
+                  "wrong": 112,
+                  "undelivered": 115
+                },
+                "last": {
+                  "correct": 382,
+                  "wrong": 40,
+                  "undelivered": 90
+                }
+              },
+              "episodes": {
+                "exact": 157,
+                "complete_wrong": 110,
+                "incomplete": 245
+              },
+              "order_on_moves": {
+                "correct": 98,
+                "reversed": 5,
+                "other_known": 56,
+                "unknown": 97
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1037,
+              "inherited_old_error": 87,
+              "new_error": 103,
+              "cancelled_old_error": 9,
+              "missing_old_correct": 268,
+              "missing_old_wrong": 32
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 392,
+                  "wrong": 27,
+                  "undelivered": 93
+                },
+                "first": {
+                  "correct": 376,
+                  "wrong": 27,
+                  "undelivered": 109
+                },
+                "last": {
+                  "correct": 387,
+                  "wrong": 36,
+                  "undelivered": 89
+                }
+              },
+              "episodes": {
+                "exact": 216,
+                "complete_wrong": 55,
+                "incomplete": 241
+              },
+              "order_on_moves": {
+                "correct": 129,
+                "reversed": 2,
+                "other_known": 23,
+                "unknown": 92
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 392,
+                  "wrong": 27,
+                  "undelivered": 93
+                },
+                "first": {
+                  "correct": 300,
+                  "wrong": 103,
+                  "undelivered": 109
+                },
+                "last": {
+                  "correct": 387,
+                  "wrong": 36,
+                  "undelivered": 89
+                }
+              },
+              "episodes": {
+                "exact": 176,
+                "complete_wrong": 95,
+                "incomplete": 241
+              },
+              "order_on_moves": {
+                "correct": 107,
+                "reversed": 7,
+                "other_known": 51,
+                "unknown": 91
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1069,
+              "inherited_old_error": 86,
+              "new_error": 80,
+              "cancelled_old_error": 10,
+              "missing_old_correct": 259,
+              "missing_old_wrong": 32
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 370,
+                  "wrong": 48,
+                  "undelivered": 94
+                },
+                "first": {
+                  "correct": 375,
+                  "wrong": 27,
+                  "undelivered": 110
+                },
+                "last": {
+                  "correct": 379,
+                  "wrong": 41,
+                  "undelivered": 92
+                }
+              },
+              "episodes": {
+                "exact": 201,
+                "complete_wrong": 57,
+                "incomplete": 254
+              },
+              "order_on_moves": {
+                "correct": 116,
+                "reversed": 2,
+                "other_known": 30,
+                "unknown": 98
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 370,
+                  "wrong": 48,
+                  "undelivered": 94
+                },
+                "first": {
+                  "correct": 291,
+                  "wrong": 111,
+                  "undelivered": 110
+                },
+                "last": {
+                  "correct": 379,
+                  "wrong": 41,
+                  "undelivered": 92
+                }
+              },
+              "episodes": {
+                "exact": 148,
+                "complete_wrong": 110,
+                "incomplete": 254
+              },
+              "order_on_moves": {
+                "correct": 89,
+                "reversed": 3,
+                "other_known": 68,
+                "unknown": 96
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1031,
+              "inherited_old_error": 93,
+              "new_error": 107,
+              "cancelled_old_error": 9,
+              "missing_old_correct": 270,
+              "missing_old_wrong": 26
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 374,
+                  "wrong": 43,
+                  "undelivered": 95
+                },
+                "first": {
+                  "correct": 384,
+                  "wrong": 25,
+                  "undelivered": 103
+                },
+                "last": {
+                  "correct": 393,
+                  "wrong": 34,
+                  "undelivered": 85
+                }
+              },
+              "episodes": {
+                "exact": 212,
+                "complete_wrong": 56,
+                "incomplete": 244
+              },
+              "order_on_moves": {
+                "correct": 133,
+                "reversed": 2,
+                "other_known": 20,
+                "unknown": 91
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 374,
+                  "wrong": 43,
+                  "undelivered": 95
+                },
+                "first": {
+                  "correct": 302,
+                  "wrong": 107,
+                  "undelivered": 103
+                },
+                "last": {
+                  "correct": 393,
+                  "wrong": 34,
+                  "undelivered": 85
+                }
+              },
+              "episodes": {
+                "exact": 162,
+                "complete_wrong": 106,
+                "incomplete": 244
+              },
+              "order_on_moves": {
+                "correct": 104,
+                "reversed": 4,
+                "other_known": 57,
+                "unknown": 91
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1058,
+              "inherited_old_error": 93,
+              "new_error": 91,
+              "cancelled_old_error": 11,
+              "missing_old_correct": 259,
+              "missing_old_wrong": 24
+            }
+          }
+        },
+        "baseline_left": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 408,
+                  "wrong": 28,
+                  "undelivered": 76
+                },
+                "first": {
+                  "correct": 383,
+                  "wrong": 34,
+                  "undelivered": 95
+                },
+                "last": {
+                  "correct": 413,
+                  "wrong": 23,
+                  "undelivered": 76
+                }
+              },
+              "episodes": {
+                "exact": 245,
+                "complete_wrong": 57,
+                "incomplete": 210
+              },
+              "order_on_moves": {
+                "correct": 106,
+                "reversed": 0,
+                "other_known": 19,
+                "unknown": 67
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 408,
+                  "wrong": 28,
+                  "undelivered": 76
+                },
+                "first": {
+                  "correct": 296,
+                  "wrong": 121,
+                  "undelivered": 95
+                },
+                "last": {
+                  "correct": 413,
+                  "wrong": 23,
+                  "undelivered": 76
+                }
+              },
+              "episodes": {
+                "exact": 191,
+                "complete_wrong": 111,
+                "incomplete": 210
+              },
+              "order_on_moves": {
+                "correct": 77,
+                "reversed": 3,
+                "other_known": 55,
+                "unknown": 67
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1108,
+              "inherited_old_error": 96,
+              "new_error": 76,
+              "cancelled_old_error": 9,
+              "missing_old_correct": 224,
+              "missing_old_wrong": 23
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 388,
+                  "wrong": 42,
+                  "undelivered": 82
+                },
+                "first": {
+                  "correct": 364,
+                  "wrong": 38,
+                  "undelivered": 110
+                },
+                "last": {
+                  "correct": 395,
+                  "wrong": 37,
+                  "undelivered": 80
+                }
+              },
+              "episodes": {
+                "exact": 210,
+                "complete_wrong": 73,
+                "incomplete": 229
+              },
+              "order_on_moves": {
+                "correct": 102,
+                "reversed": 1,
+                "other_known": 18,
+                "unknown": 71
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 388,
+                  "wrong": 42,
+                  "undelivered": 82
+                },
+                "first": {
+                  "correct": 290,
+                  "wrong": 112,
+                  "undelivered": 110
+                },
+                "last": {
+                  "correct": 395,
+                  "wrong": 37,
+                  "undelivered": 80
+                }
+              },
+              "episodes": {
+                "exact": 168,
+                "complete_wrong": 115,
+                "incomplete": 229
+              },
+              "order_on_moves": {
+                "correct": 74,
+                "reversed": 3,
+                "other_known": 46,
+                "unknown": 79
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1059,
+              "inherited_old_error": 88,
+              "new_error": 103,
+              "cancelled_old_error": 14,
+              "missing_old_correct": 246,
+              "missing_old_wrong": 26
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 369,
+                  "wrong": 45,
+                  "undelivered": 98
+                },
+                "first": {
+                  "correct": 368,
+                  "wrong": 31,
+                  "undelivered": 113
+                },
+                "last": {
+                  "correct": 374,
+                  "wrong": 46,
+                  "undelivered": 92
+                }
+              },
+              "episodes": {
+                "exact": 195,
+                "complete_wrong": 70,
+                "incomplete": 247
+              },
+              "order_on_moves": {
+                "correct": 98,
+                "reversed": 3,
+                "other_known": 24,
+                "unknown": 67
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 369,
+                  "wrong": 45,
+                  "undelivered": 98
+                },
+                "first": {
+                  "correct": 294,
+                  "wrong": 105,
+                  "undelivered": 113
+                },
+                "last": {
+                  "correct": 374,
+                  "wrong": 46,
+                  "undelivered": 92
+                }
+              },
+              "episodes": {
+                "exact": 156,
+                "complete_wrong": 109,
+                "incomplete": 247
+              },
+              "order_on_moves": {
+                "correct": 74,
+                "reversed": 5,
+                "other_known": 52,
+                "unknown": 71
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1026,
+              "inherited_old_error": 85,
+              "new_error": 111,
+              "cancelled_old_error": 11,
+              "missing_old_correct": 271,
+              "missing_old_wrong": 32
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 376,
+                  "wrong": 43,
+                  "undelivered": 93
+                },
+                "first": {
+                  "correct": 376,
+                  "wrong": 30,
+                  "undelivered": 106
+                },
+                "last": {
+                  "correct": 392,
+                  "wrong": 42,
+                  "undelivered": 78
+                }
+              },
+              "episodes": {
+                "exact": 213,
+                "complete_wrong": 71,
+                "incomplete": 228
+              },
+              "order_on_moves": {
+                "correct": 109,
+                "reversed": 3,
+                "other_known": 23,
+                "unknown": 57
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 376,
+                  "wrong": 43,
+                  "undelivered": 93
+                },
+                "first": {
+                  "correct": 306,
+                  "wrong": 100,
+                  "undelivered": 106
+                },
+                "last": {
+                  "correct": 392,
+                  "wrong": 42,
+                  "undelivered": 78
+                }
+              },
+              "episodes": {
+                "exact": 168,
+                "complete_wrong": 116,
+                "incomplete": 228
+              },
+              "order_on_moves": {
+                "correct": 79,
+                "reversed": 2,
+                "other_known": 51,
+                "unknown": 70
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1059,
+              "inherited_old_error": 85,
+              "new_error": 100,
+              "cancelled_old_error": 15,
+              "missing_old_correct": 249,
+              "missing_old_wrong": 28
+            }
+          }
+        },
+        "baseline_right": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 347,
+                  "wrong": 56,
+                  "undelivered": 109
+                },
+                "first": {
+                  "correct": 356,
+                  "wrong": 30,
+                  "undelivered": 126
+                },
+                "last": {
+                  "correct": 346,
+                  "wrong": 57,
+                  "undelivered": 109
+                }
+              },
+              "episodes": {
+                "exact": 163,
+                "complete_wrong": 74,
+                "incomplete": 275
+              },
+              "order_on_moves": {
+                "correct": 107,
+                "reversed": 2,
+                "other_known": 20,
+                "unknown": 63
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 347,
+                  "wrong": 56,
+                  "undelivered": 109
+                },
+                "first": {
+                  "correct": 280,
+                  "wrong": 106,
+                  "undelivered": 126
+                },
+                "last": {
+                  "correct": 346,
+                  "wrong": 57,
+                  "undelivered": 109
+                }
+              },
+              "episodes": {
+                "exact": 125,
+                "complete_wrong": 112,
+                "incomplete": 275
+              },
+              "order_on_moves": {
+                "correct": 81,
+                "reversed": 6,
+                "other_known": 43,
+                "unknown": 72
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 963,
+              "inherited_old_error": 86,
+              "new_error": 133,
+              "cancelled_old_error": 10,
+              "missing_old_correct": 312,
+              "missing_old_wrong": 32
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 382,
+                  "wrong": 30,
+                  "undelivered": 100
+                },
+                "first": {
+                  "correct": 403,
+                  "wrong": 18,
+                  "undelivered": 91
+                },
+                "last": {
+                  "correct": 396,
+                  "wrong": 35,
+                  "undelivered": 81
+                }
+              },
+              "episodes": {
+                "exact": 232,
+                "complete_wrong": 49,
+                "incomplete": 231
+              },
+              "order_on_moves": {
+                "correct": 121,
+                "reversed": 3,
+                "other_known": 16,
+                "unknown": 52
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 382,
+                  "wrong": 30,
+                  "undelivered": 100
+                },
+                "first": {
+                  "correct": 314,
+                  "wrong": 107,
+                  "undelivered": 91
+                },
+                "last": {
+                  "correct": 396,
+                  "wrong": 35,
+                  "undelivered": 81
+                }
+              },
+              "episodes": {
+                "exact": 181,
+                "complete_wrong": 100,
+                "incomplete": 231
+              },
+              "order_on_moves": {
+                "correct": 88,
+                "reversed": 5,
+                "other_known": 50,
+                "unknown": 59
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1085,
+              "inherited_old_error": 96,
+              "new_error": 76,
+              "cancelled_old_error": 7,
+              "missing_old_correct": 247,
+              "missing_old_wrong": 25
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 384,
+                  "wrong": 40,
+                  "undelivered": 88
+                },
+                "first": {
+                  "correct": 369,
+                  "wrong": 35,
+                  "undelivered": 108
+                },
+                "last": {
+                  "correct": 388,
+                  "wrong": 33,
+                  "undelivered": 91
+                }
+              },
+              "episodes": {
+                "exact": 214,
+                "complete_wrong": 63,
+                "incomplete": 235
+              },
+              "order_on_moves": {
+                "correct": 118,
+                "reversed": 0,
+                "other_known": 13,
+                "unknown": 61
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 384,
+                  "wrong": 40,
+                  "undelivered": 88
+                },
+                "first": {
+                  "correct": 282,
+                  "wrong": 122,
+                  "undelivered": 108
+                },
+                "last": {
+                  "correct": 388,
+                  "wrong": 33,
+                  "undelivered": 91
+                }
+              },
+              "episodes": {
+                "exact": 165,
+                "complete_wrong": 112,
+                "incomplete": 235
+              },
+              "order_on_moves": {
+                "correct": 86,
+                "reversed": 4,
+                "other_known": 47,
+                "unknown": 65
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1044,
+              "inherited_old_error": 97,
+              "new_error": 98,
+              "cancelled_old_error": 10,
+              "missing_old_correct": 266,
+              "missing_old_wrong": 21
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 392,
+                  "wrong": 28,
+                  "undelivered": 92
+                },
+                "first": {
+                  "correct": 385,
+                  "wrong": 28,
+                  "undelivered": 99
+                },
+                "last": {
+                  "correct": 398,
+                  "wrong": 29,
+                  "undelivered": 85
+                }
+              },
+              "episodes": {
+                "exact": 224,
+                "complete_wrong": 51,
+                "incomplete": 237
+              },
+              "order_on_moves": {
+                "correct": 113,
+                "reversed": 1,
+                "other_known": 13,
+                "unknown": 65
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 392,
+                  "wrong": 28,
+                  "undelivered": 92
+                },
+                "first": {
+                  "correct": 293,
+                  "wrong": 120,
+                  "undelivered": 99
+                },
+                "last": {
+                  "correct": 398,
+                  "wrong": 29,
+                  "undelivered": 85
+                }
+              },
+              "episodes": {
+                "exact": 170,
+                "complete_wrong": 105,
+                "incomplete": 237
+              },
+              "order_on_moves": {
+                "correct": 78,
+                "reversed": 4,
+                "other_known": 51,
+                "unknown": 69
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 1077,
+              "inherited_old_error": 98,
+              "new_error": 79,
+              "cancelled_old_error": 6,
+              "missing_old_correct": 252,
+              "missing_old_wrong": 24
+            }
+          }
+        },
+        "bias_balanced": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 281,
+                  "wrong": 169,
+                  "undelivered": 62
+                },
+                "first": {
+                  "correct": 273,
+                  "wrong": 173,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 266,
+                  "wrong": 184,
+                  "undelivered": 62
+                }
+              },
+              "episodes": {
+                "exact": 77,
+                "complete_wrong": 267,
+                "incomplete": 168
+              },
+              "order_on_moves": {
+                "correct": 23,
+                "reversed": 0,
+                "other_known": 161,
+                "unknown": 62
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 281,
+                  "wrong": 169,
+                  "undelivered": 62
+                },
+                "first": {
+                  "correct": 230,
+                  "wrong": 216,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 266,
+                  "wrong": 184,
+                  "undelivered": 62
+                }
+              },
+              "episodes": {
+                "exact": 60,
+                "complete_wrong": 284,
+                "incomplete": 168
+              },
+              "order_on_moves": {
+                "correct": 12,
+                "reversed": 3,
+                "other_known": 179,
+                "unknown": 62
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 742,
+              "inherited_old_error": 78,
+              "new_error": 491,
+              "cancelled_old_error": 35,
+              "missing_old_correct": 175,
+              "missing_old_wrong": 15
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 279,
+                  "wrong": 169,
+                  "undelivered": 64
+                },
+                "first": {
+                  "correct": 276,
+                  "wrong": 170,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 271,
+                  "wrong": 186,
+                  "undelivered": 55
+                }
+              },
+              "episodes": {
+                "exact": 79,
+                "complete_wrong": 267,
+                "incomplete": 166
+              },
+              "order_on_moves": {
+                "correct": 20,
+                "reversed": 0,
+                "other_known": 169,
+                "unknown": 57
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 279,
+                  "wrong": 169,
+                  "undelivered": 64
+                },
+                "first": {
+                  "correct": 234,
+                  "wrong": 212,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 271,
+                  "wrong": 186,
+                  "undelivered": 55
+                }
+              },
+              "episodes": {
+                "exact": 65,
+                "complete_wrong": 281,
+                "incomplete": 166
+              },
+              "order_on_moves": {
+                "correct": 13,
+                "reversed": 3,
+                "other_known": 176,
+                "unknown": 64
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 748,
+              "inherited_old_error": 78,
+              "new_error": 489,
+              "cancelled_old_error": 36,
+              "missing_old_correct": 171,
+              "missing_old_wrong": 14
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 268,
+                  "wrong": 176,
+                  "undelivered": 68
+                },
+                "first": {
+                  "correct": 273,
+                  "wrong": 162,
+                  "undelivered": 77
+                },
+                "last": {
+                  "correct": 289,
+                  "wrong": 167,
+                  "undelivered": 56
+                }
+              },
+              "episodes": {
+                "exact": 76,
+                "complete_wrong": 256,
+                "incomplete": 180
+              },
+              "order_on_moves": {
+                "correct": 68,
+                "reversed": 22,
+                "other_known": 89,
+                "unknown": 67
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 268,
+                  "wrong": 176,
+                  "undelivered": 68
+                },
+                "first": {
+                  "correct": 250,
+                  "wrong": 185,
+                  "undelivered": 77
+                },
+                "last": {
+                  "correct": 289,
+                  "wrong": 167,
+                  "undelivered": 56
+                }
+              },
+              "episodes": {
+                "exact": 78,
+                "complete_wrong": 254,
+                "incomplete": 180
+              },
+              "order_on_moves": {
+                "correct": 68,
+                "reversed": 35,
+                "other_known": 85,
+                "unknown": 68
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 764,
+              "inherited_old_error": 66,
+              "new_error": 462,
+              "cancelled_old_error": 43,
+              "missing_old_correct": 182,
+              "missing_old_wrong": 19
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 263,
+                  "wrong": 189,
+                  "undelivered": 60
+                },
+                "first": {
+                  "correct": 275,
+                  "wrong": 172,
+                  "undelivered": 65
+                },
+                "last": {
+                  "correct": 298,
+                  "wrong": 163,
+                  "undelivered": 51
+                }
+              },
+              "episodes": {
+                "exact": 75,
+                "complete_wrong": 274,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 68,
+                "reversed": 24,
+                "other_known": 99,
+                "unknown": 55
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 263,
+                  "wrong": 189,
+                  "undelivered": 60
+                },
+                "first": {
+                  "correct": 253,
+                  "wrong": 194,
+                  "undelivered": 65
+                },
+                "last": {
+                  "correct": 298,
+                  "wrong": 163,
+                  "undelivered": 51
+                }
+              },
+              "episodes": {
+                "exact": 78,
+                "complete_wrong": 271,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 69,
+                "reversed": 36,
+                "other_known": 90,
+                "unknown": 61
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 770,
+              "inherited_old_error": 66,
+              "new_error": 480,
+              "cancelled_old_error": 44,
+              "missing_old_correct": 158,
+              "missing_old_wrong": 18
+            }
+          }
+        },
+        "bias_left": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 287,
+                  "wrong": 158,
+                  "undelivered": 67
+                },
+                "first": {
+                  "correct": 267,
+                  "wrong": 169,
+                  "undelivered": 76
+                },
+                "last": {
+                  "correct": 278,
+                  "wrong": 171,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 113,
+                "complete_wrong": 226,
+                "incomplete": 173
+              },
+              "order_on_moves": {
+                "correct": 15,
+                "reversed": 0,
+                "other_known": 130,
+                "unknown": 47
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 287,
+                  "wrong": 158,
+                  "undelivered": 67
+                },
+                "first": {
+                  "correct": 240,
+                  "wrong": 196,
+                  "undelivered": 76
+                },
+                "last": {
+                  "correct": 278,
+                  "wrong": 171,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 101,
+                "complete_wrong": 238,
+                "incomplete": 173
+              },
+              "order_on_moves": {
+                "correct": 14,
+                "reversed": 5,
+                "other_known": 138,
+                "unknown": 45
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 762,
+              "inherited_old_error": 70,
+              "new_error": 455,
+              "cancelled_old_error": 43,
+              "missing_old_correct": 191,
+              "missing_old_wrong": 15
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 269,
+                  "wrong": 169,
+                  "undelivered": 74
+                },
+                "first": {
+                  "correct": 260,
+                  "wrong": 185,
+                  "undelivered": 67
+                },
+                "last": {
+                  "correct": 269,
+                  "wrong": 182,
+                  "undelivered": 61
+                }
+              },
+              "episodes": {
+                "exact": 118,
+                "complete_wrong": 219,
+                "incomplete": 175
+              },
+              "order_on_moves": {
+                "correct": 16,
+                "reversed": 0,
+                "other_known": 129,
+                "unknown": 47
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 269,
+                  "wrong": 169,
+                  "undelivered": 74
+                },
+                "first": {
+                  "correct": 240,
+                  "wrong": 205,
+                  "undelivered": 67
+                },
+                "last": {
+                  "correct": 269,
+                  "wrong": 182,
+                  "undelivered": 61
+                }
+              },
+              "episodes": {
+                "exact": 100,
+                "complete_wrong": 237,
+                "incomplete": 175
+              },
+              "order_on_moves": {
+                "correct": 11,
+                "reversed": 2,
+                "other_known": 137,
+                "unknown": 52
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 732,
+              "inherited_old_error": 66,
+              "new_error": 490,
+              "cancelled_old_error": 46,
+              "missing_old_correct": 186,
+              "missing_old_wrong": 16
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 262,
+                  "wrong": 189,
+                  "undelivered": 61
+                },
+                "first": {
+                  "correct": 268,
+                  "wrong": 170,
+                  "undelivered": 74
+                },
+                "last": {
+                  "correct": 258,
+                  "wrong": 191,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 74,
+                "complete_wrong": 266,
+                "incomplete": 172
+              },
+              "order_on_moves": {
+                "correct": 52,
+                "reversed": 23,
+                "other_known": 67,
+                "unknown": 50
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 262,
+                  "wrong": 189,
+                  "undelivered": 61
+                },
+                "first": {
+                  "correct": 226,
+                  "wrong": 212,
+                  "undelivered": 74
+                },
+                "last": {
+                  "correct": 258,
+                  "wrong": 191,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 56,
+                "complete_wrong": 284,
+                "incomplete": 172
+              },
+              "order_on_moves": {
+                "correct": 41,
+                "reversed": 29,
+                "other_known": 77,
+                "unknown": 55
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 711,
+              "inherited_old_error": 77,
+              "new_error": 515,
+              "cancelled_old_error": 35,
+              "missing_old_correct": 182,
+              "missing_old_wrong": 16
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 252,
+                  "wrong": 191,
+                  "undelivered": 69
+                },
+                "first": {
+                  "correct": 264,
+                  "wrong": 178,
+                  "undelivered": 70
+                },
+                "last": {
+                  "correct": 267,
+                  "wrong": 182,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 68,
+                "complete_wrong": 271,
+                "incomplete": 173
+              },
+              "order_on_moves": {
+                "correct": 57,
+                "reversed": 20,
+                "other_known": 68,
+                "unknown": 47
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 252,
+                  "wrong": 191,
+                  "undelivered": 69
+                },
+                "first": {
+                  "correct": 226,
+                  "wrong": 216,
+                  "undelivered": 70
+                },
+                "last": {
+                  "correct": 267,
+                  "wrong": 182,
+                  "undelivered": 63
+                }
+              },
+              "episodes": {
+                "exact": 54,
+                "complete_wrong": 285,
+                "incomplete": 173
+              },
+              "order_on_moves": {
+                "correct": 43,
+                "reversed": 27,
+                "other_known": 74,
+                "unknown": 58
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 709,
+              "inherited_old_error": 74,
+              "new_error": 515,
+              "cancelled_old_error": 36,
+              "missing_old_correct": 184,
+              "missing_old_wrong": 18
+            }
+          }
+        },
+        "bias_right": {
+          "A0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 263,
+                  "wrong": 191,
+                  "undelivered": 58
+                },
+                "first": {
+                  "correct": 264,
+                  "wrong": 185,
+                  "undelivered": 63
+                },
+                "last": {
+                  "correct": 261,
+                  "wrong": 198,
+                  "undelivered": 53
+                }
+              },
+              "episodes": {
+                "exact": 112,
+                "complete_wrong": 242,
+                "incomplete": 158
+              },
+              "order_on_moves": {
+                "correct": 17,
+                "reversed": 0,
+                "other_known": 128,
+                "unknown": 47
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 263,
+                  "wrong": 191,
+                  "undelivered": 58
+                },
+                "first": {
+                  "correct": 235,
+                  "wrong": 214,
+                  "undelivered": 63
+                },
+                "last": {
+                  "correct": 261,
+                  "wrong": 198,
+                  "undelivered": 53
+                }
+              },
+              "episodes": {
+                "exact": 93,
+                "complete_wrong": 261,
+                "incomplete": 158
+              },
+              "order_on_moves": {
+                "correct": 10,
+                "reversed": 0,
+                "other_known": 140,
+                "unknown": 52
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 718,
+              "inherited_old_error": 70,
+              "new_error": 533,
+              "cancelled_old_error": 41,
+              "missing_old_correct": 157,
+              "missing_old_wrong": 17
+            }
+          },
+          "A1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 270,
+                  "wrong": 185,
+                  "undelivered": 57
+                },
+                "first": {
+                  "correct": 271,
+                  "wrong": 174,
+                  "undelivered": 67
+                },
+                "last": {
+                  "correct": 276,
+                  "wrong": 186,
+                  "undelivered": 50
+                }
+              },
+              "episodes": {
+                "exact": 113,
+                "complete_wrong": 246,
+                "incomplete": 153
+              },
+              "order_on_moves": {
+                "correct": 24,
+                "reversed": 0,
+                "other_known": 128,
+                "unknown": 40
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 270,
+                  "wrong": 185,
+                  "undelivered": 57
+                },
+                "first": {
+                  "correct": 237,
+                  "wrong": 208,
+                  "undelivered": 67
+                },
+                "last": {
+                  "correct": 276,
+                  "wrong": 186,
+                  "undelivered": 50
+                }
+              },
+              "episodes": {
+                "exact": 93,
+                "complete_wrong": 266,
+                "incomplete": 153
+              },
+              "order_on_moves": {
+                "correct": 14,
+                "reversed": 2,
+                "other_known": 140,
+                "unknown": 46
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 745,
+              "inherited_old_error": 72,
+              "new_error": 507,
+              "cancelled_old_error": 38,
+              "missing_old_correct": 156,
+              "missing_old_wrong": 18
+            }
+          },
+          "M0": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 287,
+                  "wrong": 160,
+                  "undelivered": 65
+                },
+                "first": {
+                  "correct": 259,
+                  "wrong": 183,
+                  "undelivered": 70
+                },
+                "last": {
+                  "correct": 277,
+                  "wrong": 178,
+                  "undelivered": 57
+                }
+              },
+              "episodes": {
+                "exact": 73,
+                "complete_wrong": 276,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 59,
+                "reversed": 30,
+                "other_known": 63,
+                "unknown": 40
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 287,
+                  "wrong": 160,
+                  "undelivered": 65
+                },
+                "first": {
+                  "correct": 246,
+                  "wrong": 196,
+                  "undelivered": 70
+                },
+                "last": {
+                  "correct": 277,
+                  "wrong": 178,
+                  "undelivered": 57
+                }
+              },
+              "episodes": {
+                "exact": 72,
+                "complete_wrong": 277,
+                "incomplete": 163
+              },
+              "order_on_moves": {
+                "correct": 57,
+                "reversed": 31,
+                "other_known": 74,
+                "unknown": 40
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 761,
+              "inherited_old_error": 62,
+              "new_error": 472,
+              "cancelled_old_error": 49,
+              "missing_old_correct": 175,
+              "missing_old_wrong": 17
+            }
+          },
+          "M1": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 290,
+                  "wrong": 163,
+                  "undelivered": 59
+                },
+                "first": {
+                  "correct": 263,
+                  "wrong": 183,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 274,
+                  "wrong": 184,
+                  "undelivered": 54
+                }
+              },
+              "episodes": {
+                "exact": 78,
+                "complete_wrong": 276,
+                "incomplete": 158
+              },
+              "order_on_moves": {
+                "correct": 58,
+                "reversed": 35,
+                "other_known": 64,
+                "unknown": 35
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 290,
+                  "wrong": 163,
+                  "undelivered": 59
+                },
+                "first": {
+                  "correct": 248,
+                  "wrong": 198,
+                  "undelivered": 66
+                },
+                "last": {
+                  "correct": 274,
+                  "wrong": 184,
+                  "undelivered": 54
+                }
+              },
+              "episodes": {
+                "exact": 79,
+                "complete_wrong": 275,
+                "incomplete": 158
+              },
+              "order_on_moves": {
+                "correct": 56,
+                "reversed": 38,
+                "other_known": 70,
+                "unknown": 38
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 763,
+              "inherited_old_error": 64,
+              "new_error": 481,
+              "cancelled_old_error": 49,
+              "missing_old_correct": 164,
+              "missing_old_wrong": 15
+            }
+          }
+        }
+      },
+      "by_session": {
+        "u50201-bcb0fd936b6e": {
+          "seed": 50201,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 23,
+              "complete_wrong": 13,
+              "incomplete": 28
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 6,
+              "incomplete": 30
+            },
+            "M0": {
+              "exact": 22,
+              "complete_wrong": 10,
+              "incomplete": 32
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 7,
+              "incomplete": 32
+            }
+          }
+        },
+        "u50202-e18dbd022c64": {
+          "seed": 50202,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 21,
+              "complete_wrong": 11,
+              "incomplete": 32
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 9,
+              "incomplete": 30
+            },
+            "M0": {
+              "exact": 23,
+              "complete_wrong": 11,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 30,
+              "complete_wrong": 11,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50203-e118b6ae0e4d": {
+          "seed": 50203,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 31,
+              "complete_wrong": 10,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 10,
+              "incomplete": 25
+            },
+            "M0": {
+              "exact": 35,
+              "complete_wrong": 6,
+              "incomplete": 23
+            },
+            "M1": {
+              "exact": 28,
+              "complete_wrong": 7,
+              "incomplete": 29
+            }
+          }
+        },
+        "u50204-509a078654e0": {
+          "seed": 50204,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 33,
+              "complete_wrong": 2,
+              "incomplete": 29
+            },
+            "A1": {
+              "exact": 36,
+              "complete_wrong": 1,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 31,
+              "complete_wrong": 4,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 31,
+              "complete_wrong": 5,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50205-d9bf0d345d1e": {
+          "seed": 50205,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 7,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 27,
+              "complete_wrong": 4,
+              "incomplete": 33
+            },
+            "M0": {
+              "exact": 22,
+              "complete_wrong": 5,
+              "incomplete": 37
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 4,
+              "incomplete": 35
+            }
+          }
+        },
+        "u50206-43dfa725bb2e": {
+          "seed": 50206,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 31,
+              "complete_wrong": 6,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 32,
+              "complete_wrong": 4,
+              "incomplete": 28
+            },
+            "M0": {
+              "exact": 24,
+              "complete_wrong": 5,
+              "incomplete": 35
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 4,
+              "incomplete": 35
+            }
+          }
+        },
+        "u50207-1ae9043fcfea": {
+          "seed": 50207,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 17,
+              "complete_wrong": 9,
+              "incomplete": 38
+            },
+            "A1": {
+              "exact": 17,
+              "complete_wrong": 7,
+              "incomplete": 40
+            },
+            "M0": {
+              "exact": 21,
+              "complete_wrong": 9,
+              "incomplete": 34
+            },
+            "M1": {
+              "exact": 21,
+              "complete_wrong": 8,
+              "incomplete": 35
+            }
+          }
+        },
+        "u50208-3e275431e5c4": {
+          "seed": 50208,
+          "condition": "baseline_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 21,
+              "complete_wrong": 5,
+              "incomplete": 38
+            },
+            "A1": {
+              "exact": 22,
+              "complete_wrong": 14,
+              "incomplete": 28
+            },
+            "M0": {
+              "exact": 23,
+              "complete_wrong": 7,
+              "incomplete": 34
+            },
+            "M1": {
+              "exact": 27,
+              "complete_wrong": 10,
+              "incomplete": 27
+            }
+          }
+        },
+        "u50201-6c3cac3f7335": {
+          "seed": 50201,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 10,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 9,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 24,
+              "complete_wrong": 9,
+              "incomplete": 31
+            },
+            "M1": {
+              "exact": 27,
+              "complete_wrong": 7,
+              "incomplete": 30
+            }
+          }
+        },
+        "u50202-7ca7584164d5": {
+          "seed": 50202,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 32,
+              "complete_wrong": 9,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 10,
+              "incomplete": 26
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 10,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 30,
+              "complete_wrong": 11,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50203-47b0468af29a": {
+          "seed": 50203,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 8,
+              "incomplete": 29
+            },
+            "A1": {
+              "exact": 23,
+              "complete_wrong": 13,
+              "incomplete": 28
+            },
+            "M0": {
+              "exact": 29,
+              "complete_wrong": 12,
+              "incomplete": 23
+            },
+            "M1": {
+              "exact": 24,
+              "complete_wrong": 14,
+              "incomplete": 26
+            }
+          }
+        },
+        "u50204-e02d6ef2a5c2": {
+          "seed": 50204,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 34,
+              "complete_wrong": 3,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 7,
+              "incomplete": 32
+            },
+            "M0": {
+              "exact": 17,
+              "complete_wrong": 8,
+              "incomplete": 39
+            },
+            "M1": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50205-46fa7d910fb8": {
+          "seed": 50205,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 33,
+              "complete_wrong": 5,
+              "incomplete": 26
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 4,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 26,
+              "complete_wrong": 8,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 5,
+              "incomplete": 34
+            }
+          }
+        },
+        "u50206-e4586ae307a5": {
+          "seed": 50206,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 32,
+              "complete_wrong": 6,
+              "incomplete": 26
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 8,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 6,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50207-01cdac10a621": {
+          "seed": 50207,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 30,
+              "complete_wrong": 7,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 22,
+              "complete_wrong": 7,
+              "incomplete": 35
+            },
+            "M0": {
+              "exact": 28,
+              "complete_wrong": 10,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            }
+          }
+        },
+        "u50208-77276161bd7f": {
+          "seed": 50208,
+          "condition": "baseline_left",
+          "episodes": {
+            "A0": {
+              "exact": 30,
+              "complete_wrong": 9,
+              "incomplete": 25
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 15,
+              "incomplete": 23
+            },
+            "M0": {
+              "exact": 15,
+              "complete_wrong": 7,
+              "incomplete": 42
+            },
+            "M1": {
+              "exact": 20,
+              "complete_wrong": 13,
+              "incomplete": 31
+            }
+          }
+        },
+        "u50201-9231a803c625": {
+          "seed": 50201,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 21,
+              "complete_wrong": 12,
+              "incomplete": 31
+            },
+            "A1": {
+              "exact": 25,
+              "complete_wrong": 8,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 23,
+              "complete_wrong": 13,
+              "incomplete": 28
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 10,
+              "incomplete": 29
+            }
+          }
+        },
+        "u50202-21b0903cba9b": {
+          "seed": 50202,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 16,
+              "complete_wrong": 12,
+              "incomplete": 36
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 8,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 20,
+              "complete_wrong": 12,
+              "incomplete": 32
+            },
+            "M1": {
+              "exact": 25,
+              "complete_wrong": 8,
+              "incomplete": 31
+            }
+          }
+        },
+        "u50203-6ea9dbf371f6": {
+          "seed": 50203,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 29,
+              "complete_wrong": 12,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 34,
+              "complete_wrong": 5,
+              "incomplete": 25
+            },
+            "M0": {
+              "exact": 30,
+              "complete_wrong": 5,
+              "incomplete": 29
+            },
+            "M1": {
+              "exact": 26,
+              "complete_wrong": 9,
+              "incomplete": 29
+            }
+          }
+        },
+        "u50204-e9628285b56e": {
+          "seed": 50204,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 23,
+              "complete_wrong": 7,
+              "incomplete": 34
+            },
+            "A1": {
+              "exact": 32,
+              "complete_wrong": 8,
+              "incomplete": 24
+            },
+            "M0": {
+              "exact": 33,
+              "complete_wrong": 6,
+              "incomplete": 25
+            },
+            "M1": {
+              "exact": 35,
+              "complete_wrong": 4,
+              "incomplete": 25
+            }
+          }
+        },
+        "u50205-642ad2a812d7": {
+          "seed": 50205,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 23,
+              "complete_wrong": 6,
+              "incomplete": 35
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 4,
+              "incomplete": 32
+            },
+            "M0": {
+              "exact": 25,
+              "complete_wrong": 8,
+              "incomplete": 31
+            },
+            "M1": {
+              "exact": 34,
+              "complete_wrong": 3,
+              "incomplete": 27
+            }
+          }
+        },
+        "u50206-cab45c29666f": {
+          "seed": 50206,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 24,
+              "complete_wrong": 7,
+              "incomplete": 33
+            },
+            "A1": {
+              "exact": 30,
+              "complete_wrong": 5,
+              "incomplete": 29
+            },
+            "M0": {
+              "exact": 30,
+              "complete_wrong": 7,
+              "incomplete": 27
+            },
+            "M1": {
+              "exact": 28,
+              "complete_wrong": 5,
+              "incomplete": 31
+            }
+          }
+        },
+        "u50207-fa571b773cc9": {
+          "seed": 50207,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 12,
+              "complete_wrong": 8,
+              "incomplete": 44
+            },
+            "A1": {
+              "exact": 23,
+              "complete_wrong": 6,
+              "incomplete": 35
+            },
+            "M0": {
+              "exact": 19,
+              "complete_wrong": 6,
+              "incomplete": 39
+            },
+            "M1": {
+              "exact": 17,
+              "complete_wrong": 6,
+              "incomplete": 41
+            }
+          }
+        },
+        "u50208-e8df3ca9048d": {
+          "seed": 50208,
+          "condition": "baseline_right",
+          "episodes": {
+            "A0": {
+              "exact": 15,
+              "complete_wrong": 10,
+              "incomplete": 39
+            },
+            "A1": {
+              "exact": 31,
+              "complete_wrong": 5,
+              "incomplete": 28
+            },
+            "M0": {
+              "exact": 34,
+              "complete_wrong": 6,
+              "incomplete": 24
+            },
+            "M1": {
+              "exact": 34,
+              "complete_wrong": 6,
+              "incomplete": 24
+            }
+          }
+        },
+        "u50201-4d22412123dc": {
+          "seed": 50201,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 14,
+              "complete_wrong": 23,
+              "incomplete": 27
+            },
+            "A1": {
+              "exact": 11,
+              "complete_wrong": 29,
+              "incomplete": 24
+            },
+            "M0": {
+              "exact": 11,
+              "complete_wrong": 23,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 31,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50202-5de0308ad8fb": {
+          "seed": 50202,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 10,
+              "complete_wrong": 38,
+              "incomplete": 16
+            },
+            "A1": {
+              "exact": 11,
+              "complete_wrong": 33,
+              "incomplete": 20
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 36,
+              "incomplete": 20
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 34,
+              "incomplete": 21
+            }
+          }
+        },
+        "u50203-8de165855ac9": {
+          "seed": 50203,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 6,
+              "complete_wrong": 35,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 6,
+              "complete_wrong": 40,
+              "incomplete": 18
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 29,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 36,
+              "incomplete": 20
+            }
+          }
+        },
+        "u50204-e655c3d21bd1": {
+          "seed": 50204,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 6,
+              "complete_wrong": 45,
+              "incomplete": 13
+            },
+            "A1": {
+              "exact": 10,
+              "complete_wrong": 38,
+              "incomplete": 16
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 40,
+              "incomplete": 15
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 41,
+              "incomplete": 14
+            }
+          }
+        },
+        "u50205-c8dd1326a092": {
+          "seed": 50205,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 7,
+              "complete_wrong": 27,
+              "incomplete": 30
+            },
+            "A1": {
+              "exact": 6,
+              "complete_wrong": 33,
+              "incomplete": 25
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 29,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 35,
+              "incomplete": 21
+            }
+          }
+        },
+        "u50206-35e01fbe63c5": {
+          "seed": 50206,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 10,
+              "complete_wrong": 34,
+              "incomplete": 20
+            },
+            "A1": {
+              "exact": 11,
+              "complete_wrong": 29,
+              "incomplete": 24
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 40,
+              "incomplete": 15
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 31,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50207-ed8a6143801b": {
+          "seed": 50207,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 12,
+              "complete_wrong": 28,
+              "incomplete": 24
+            },
+            "A1": {
+              "exact": 11,
+              "complete_wrong": 35,
+              "incomplete": 18
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 25,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 33,
+              "incomplete": 22
+            }
+          }
+        },
+        "u50208-f38ea94620f5": {
+          "seed": 50208,
+          "condition": "bias_balanced",
+          "episodes": {
+            "A0": {
+              "exact": 12,
+              "complete_wrong": 37,
+              "incomplete": 15
+            },
+            "A1": {
+              "exact": 13,
+              "complete_wrong": 30,
+              "incomplete": 21
+            },
+            "M0": {
+              "exact": 12,
+              "complete_wrong": 34,
+              "incomplete": 18
+            },
+            "M1": {
+              "exact": 12,
+              "complete_wrong": 33,
+              "incomplete": 19
+            }
+          }
+        },
+        "u50201-c6c677f02821": {
+          "seed": 50201,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 29,
+              "incomplete": 33
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 34,
+              "incomplete": 29
+            },
+            "M0": {
+              "exact": 16,
+              "complete_wrong": 21,
+              "incomplete": 27
+            },
+            "M1": {
+              "exact": 15,
+              "complete_wrong": 26,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50202-280120ec9b46": {
+          "seed": 50202,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 25,
+              "incomplete": 11
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 21,
+              "incomplete": 14
+            },
+            "M0": {
+              "exact": 6,
+              "complete_wrong": 37,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 7,
+              "complete_wrong": 32,
+              "incomplete": 25
+            }
+          }
+        },
+        "u50203-a05338918c1b": {
+          "seed": 50203,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 37,
+              "incomplete": 25
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 36,
+              "incomplete": 26
+            },
+            "M0": {
+              "exact": 13,
+              "complete_wrong": 29,
+              "incomplete": 22
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 37,
+              "incomplete": 19
+            }
+          }
+        },
+        "u50204-ed4a6fb26e48": {
+          "seed": 50204,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 26,
+              "complete_wrong": 32,
+              "incomplete": 6
+            },
+            "A1": {
+              "exact": 29,
+              "complete_wrong": 28,
+              "incomplete": 7
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 44,
+              "incomplete": 12
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 40,
+              "incomplete": 14
+            }
+          }
+        },
+        "u50205-2dbc434b9503": {
+          "seed": 50205,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 29,
+              "incomplete": 33
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 30,
+              "incomplete": 33
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 27,
+              "incomplete": 27
+            },
+            "M1": {
+              "exact": 6,
+              "complete_wrong": 37,
+              "incomplete": 21
+            }
+          }
+        },
+        "u50206-fba8e45ea15a": {
+          "seed": 50206,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 25,
+              "complete_wrong": 25,
+              "incomplete": 14
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 19,
+              "incomplete": 19
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 38,
+              "incomplete": 18
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 32,
+              "incomplete": 23
+            }
+          }
+        },
+        "u50207-0f194e60ccc7": {
+          "seed": 50207,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 24,
+              "incomplete": 38
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 31,
+              "incomplete": 31
+            },
+            "M0": {
+              "exact": 6,
+              "complete_wrong": 28,
+              "incomplete": 30
+            },
+            "M1": {
+              "exact": 5,
+              "complete_wrong": 30,
+              "incomplete": 29
+            }
+          }
+        },
+        "u50208-7023f93d0251": {
+          "seed": 50208,
+          "condition": "bias_left",
+          "episodes": {
+            "A0": {
+              "exact": 26,
+              "complete_wrong": 25,
+              "incomplete": 13
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 20,
+              "incomplete": 16
+            },
+            "M0": {
+              "exact": 7,
+              "complete_wrong": 42,
+              "incomplete": 15
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 37,
+              "incomplete": 19
+            }
+          }
+        },
+        "u50201-9e12c0f8e83b": {
+          "seed": 50201,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 27,
+              "complete_wrong": 14,
+              "incomplete": 23
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 23,
+              "incomplete": 15
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 27,
+              "incomplete": 28
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 33,
+              "incomplete": 22
+            }
+          }
+        },
+        "u50202-f9fc8ca7bf68": {
+          "seed": 50202,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 1,
+              "complete_wrong": 39,
+              "incomplete": 24
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 36,
+              "incomplete": 27
+            },
+            "M0": {
+              "exact": 10,
+              "complete_wrong": 39,
+              "incomplete": 15
+            },
+            "M1": {
+              "exact": 13,
+              "complete_wrong": 33,
+              "incomplete": 18
+            }
+          }
+        },
+        "u50203-7db50b07d9b4": {
+          "seed": 50203,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 21,
+              "incomplete": 15
+            },
+            "A1": {
+              "exact": 28,
+              "complete_wrong": 25,
+              "incomplete": 11
+            },
+            "M0": {
+              "exact": 6,
+              "complete_wrong": 39,
+              "incomplete": 19
+            },
+            "M1": {
+              "exact": 6,
+              "complete_wrong": 40,
+              "incomplete": 18
+            }
+          }
+        },
+        "u50204-07f1372ca403": {
+          "seed": 50204,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 0,
+              "complete_wrong": 46,
+              "incomplete": 18
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 40,
+              "incomplete": 22
+            },
+            "M0": {
+              "exact": 8,
+              "complete_wrong": 42,
+              "incomplete": 14
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 39,
+              "incomplete": 15
+            }
+          }
+        },
+        "u50205-0e7db692f3d9": {
+          "seed": 50205,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 28,
+              "complete_wrong": 20,
+              "incomplete": 16
+            },
+            "A1": {
+              "exact": 27,
+              "complete_wrong": 25,
+              "incomplete": 12
+            },
+            "M0": {
+              "exact": 12,
+              "complete_wrong": 26,
+              "incomplete": 26
+            },
+            "M1": {
+              "exact": 9,
+              "complete_wrong": 30,
+              "incomplete": 25
+            }
+          }
+        },
+        "u50206-2945698e6f5f": {
+          "seed": 50206,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 2,
+              "complete_wrong": 37,
+              "incomplete": 25
+            },
+            "A1": {
+              "exact": 2,
+              "complete_wrong": 33,
+              "incomplete": 29
+            },
+            "M0": {
+              "exact": 6,
+              "complete_wrong": 37,
+              "incomplete": 21
+            },
+            "M1": {
+              "exact": 8,
+              "complete_wrong": 30,
+              "incomplete": 26
+            }
+          }
+        },
+        "u50207-f954590bd2e9": {
+          "seed": 50207,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 25,
+              "complete_wrong": 21,
+              "incomplete": 18
+            },
+            "A1": {
+              "exact": 26,
+              "complete_wrong": 23,
+              "incomplete": 15
+            },
+            "M0": {
+              "exact": 13,
+              "complete_wrong": 27,
+              "incomplete": 24
+            },
+            "M1": {
+              "exact": 13,
+              "complete_wrong": 35,
+              "incomplete": 16
+            }
+          }
+        },
+        "u50208-98f27aefaed3": {
+          "seed": 50208,
+          "condition": "bias_right",
+          "episodes": {
+            "A0": {
+              "exact": 1,
+              "complete_wrong": 44,
+              "incomplete": 19
+            },
+            "A1": {
+              "exact": 1,
+              "complete_wrong": 41,
+              "incomplete": 22
+            },
+            "M0": {
+              "exact": 9,
+              "complete_wrong": 39,
+              "incomplete": 16
+            },
+            "M1": {
+              "exact": 10,
+              "complete_wrong": 36,
+              "incomplete": 18
+            }
+          }
+        }
+      },
+      "audit_sends": 512,
+      "episode_sends_per_arm_per_condition": 2048
+    }
+  },
+  "advance": false
+}

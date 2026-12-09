@@ -6,6 +6,18 @@ permissions:
   contents: read
 
 jobs:
+  receiver-offset:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r tools/research-requirements.txt olefile==0.47
+      - run: make -j2 PYTHON=python receiver-offset
+
   paired-codebooks:
     runs-on: ubuntu-latest
     env:
