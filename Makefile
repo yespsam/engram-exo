@@ -77,6 +77,16 @@ budget-handoff: | build
 	$(PYTHON) -m tools.episode_score $(BUDGET_RUN)/episode $(BUDGET_REFERENCE)/episode/receipt.json $(BUDGET_RUN)/episode-score.json
 	cmp $(BUDGET_REFERENCE)/episode-score.json $(BUDGET_RUN)/episode-score.json
 
+RECODE_RUN = build/recode
+RECODE_REFERENCE = docs/recode
+
+.PHONY: recode-simulation
+recode-simulation: | build
+	$(PYTHON) -m tools.recode_simulation initial $(RECODE_RUN)/initial
+	$(PYTHON) -m tools.recode_simulation replication $(RECODE_RUN)/replication
+	$(PYTHON) -m tools.recode_score $(RECODE_RUN) $(RECODE_REFERENCE) $(RECODE_RUN)/score.json
+	cmp $(RECODE_REFERENCE)/score.json $(RECODE_RUN)/score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

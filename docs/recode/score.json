@@ -1,0 +1,2888 @@
+{
+  "batches": {
+    "initial": {
+      "originals_per_condition": 480,
+      "seeds": [
+        45101,
+        45102,
+        45103,
+        45104,
+        45105,
+        45106,
+        45107,
+        45108
+      ],
+      "totals": {
+        "baseline": {
+          "arms": {
+            "A": {
+              "correct": 364,
+              "wrong": 22,
+              "undelivered": 94,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 0,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 330,
+              "wrong": 18,
+              "undelivered": 132,
+              "withdrew_correct": 2,
+              "withdrew_wrong": 2,
+              "audit_withdrew_correct": 2,
+              "audit_withdrew_wrong": 2,
+              "sends": 640
+            },
+            "C": {
+              "correct": 320,
+              "wrong": 18,
+              "undelivered": 142,
+              "withdrew_correct": 2,
+              "withdrew_wrong": 3,
+              "audit_withdrew_correct": 2,
+              "audit_withdrew_wrong": 3,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 75.833,
+              "wrong": 4.583,
+              "undelivered": 19.583
+            },
+            "B": {
+              "correct": 68.75,
+              "wrong": 3.75,
+              "undelivered": 27.5
+            },
+            "C": {
+              "correct": 66.667,
+              "wrong": 3.75,
+              "undelivered": 29.583
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -7.083,
+              "wrong": -0.833,
+              "undelivered": 7.917
+            },
+            "B_to_C": {
+              "correct": -2.083,
+              "wrong": 0.0,
+              "undelivered": 2.083
+            },
+            "A_to_C": {
+              "correct": -9.167,
+              "wrong": -0.833,
+              "undelivered": 10.0
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "correct_to_correct": 330,
+              "wrong_to_wrong": 18,
+              "correct_to_undelivered": 34,
+              "undelivered_to_undelivered": 94,
+              "wrong_to_undelivered": 4
+            },
+            "B_to_C": {
+              "correct_to_correct": 302,
+              "correct_to_undelivered": 26,
+              "wrong_to_wrong": 15,
+              "undelivered_to_undelivered": 114,
+              "wrong_to_undelivered": 2,
+              "undelivered_to_correct": 17,
+              "correct_to_wrong": 2,
+              "wrong_to_correct": 1,
+              "undelivered_to_wrong": 1
+            },
+            "A_to_C": {
+              "correct_to_correct": 303,
+              "correct_to_undelivered": 59,
+              "wrong_to_wrong": 16,
+              "undelivered_to_undelivered": 78,
+              "wrong_to_undelivered": 5,
+              "undelivered_to_correct": 16,
+              "correct_to_wrong": 2,
+              "wrong_to_correct": 1
+            }
+          }
+        },
+        "bias": {
+          "arms": {
+            "A": {
+              "correct": 249,
+              "wrong": 175,
+              "undelivered": 56,
+              "withdrew_correct": 0,
+              "withdrew_wrong": 1,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 242,
+              "wrong": 166,
+              "undelivered": 72,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 2,
+              "audit_withdrew_correct": 1,
+              "audit_withdrew_wrong": 2,
+              "sends": 640
+            },
+            "C": {
+              "correct": 277,
+              "wrong": 108,
+              "undelivered": 95,
+              "withdrew_correct": 24,
+              "withdrew_wrong": 29,
+              "audit_withdrew_correct": 24,
+              "audit_withdrew_wrong": 29,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 51.875,
+              "wrong": 36.458,
+              "undelivered": 11.667
+            },
+            "B": {
+              "correct": 50.417,
+              "wrong": 34.583,
+              "undelivered": 15.0
+            },
+            "C": {
+              "correct": 57.708,
+              "wrong": 22.5,
+              "undelivered": 19.792
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -1.458,
+              "wrong": -1.875,
+              "undelivered": 3.333
+            },
+            "B_to_C": {
+              "correct": 7.292,
+              "wrong": -12.083,
+              "undelivered": 4.792
+            },
+            "A_to_C": {
+              "correct": 5.833,
+              "wrong": -13.958,
+              "undelivered": 8.125
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "undelivered_to_undelivered": 56,
+              "correct_to_correct": 242,
+              "wrong_to_wrong": 166,
+              "wrong_to_undelivered": 9,
+              "correct_to_undelivered": 7
+            },
+            "B_to_C": {
+              "undelivered_to_undelivered": 41,
+              "correct_to_correct": 210,
+              "wrong_to_wrong": 103,
+              "correct_to_wrong": 5,
+              "wrong_to_correct": 36,
+              "correct_to_undelivered": 27,
+              "wrong_to_undelivered": 27,
+              "undelivered_to_correct": 31
+            },
+            "A_to_C": {
+              "undelivered_to_undelivered": 26,
+              "correct_to_correct": 211,
+              "wrong_to_wrong": 103,
+              "correct_to_wrong": 5,
+              "wrong_to_correct": 36,
+              "correct_to_undelivered": 33,
+              "wrong_to_undelivered": 36,
+              "undelivered_to_correct": 30
+            }
+          }
+        },
+        "dropout_run": {
+          "arms": {
+            "A": {
+              "correct": 329,
+              "wrong": 20,
+              "undelivered": 131,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 0,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 302,
+              "wrong": 16,
+              "undelivered": 162,
+              "withdrew_correct": 2,
+              "withdrew_wrong": 2,
+              "audit_withdrew_correct": 2,
+              "audit_withdrew_wrong": 2,
+              "sends": 640
+            },
+            "C": {
+              "correct": 298,
+              "wrong": 17,
+              "undelivered": 165,
+              "withdrew_correct": 2,
+              "withdrew_wrong": 2,
+              "audit_withdrew_correct": 2,
+              "audit_withdrew_wrong": 2,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 68.542,
+              "wrong": 4.167,
+              "undelivered": 27.292
+            },
+            "B": {
+              "correct": 62.917,
+              "wrong": 3.333,
+              "undelivered": 33.75
+            },
+            "C": {
+              "correct": 62.083,
+              "wrong": 3.542,
+              "undelivered": 34.375
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -5.625,
+              "wrong": -0.833,
+              "undelivered": 6.458
+            },
+            "B_to_C": {
+              "correct": -0.833,
+              "wrong": 0.208,
+              "undelivered": 0.625
+            },
+            "A_to_C": {
+              "correct": -6.458,
+              "wrong": -0.625,
+              "undelivered": 7.083
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "correct_to_correct": 302,
+              "wrong_to_wrong": 16,
+              "undelivered_to_undelivered": 131,
+              "correct_to_undelivered": 27,
+              "wrong_to_undelivered": 4
+            },
+            "B_to_C": {
+              "correct_to_correct": 276,
+              "correct_to_undelivered": 24,
+              "wrong_to_wrong": 14,
+              "undelivered_to_undelivered": 140,
+              "wrong_to_undelivered": 1,
+              "undelivered_to_correct": 21,
+              "correct_to_wrong": 2,
+              "wrong_to_correct": 1,
+              "undelivered_to_wrong": 1
+            },
+            "A_to_C": {
+              "correct_to_correct": 277,
+              "correct_to_undelivered": 50,
+              "wrong_to_wrong": 15,
+              "undelivered_to_undelivered": 111,
+              "wrong_to_undelivered": 4,
+              "undelivered_to_correct": 20,
+              "correct_to_wrong": 2,
+              "wrong_to_correct": 1
+            }
+          }
+        },
+        "fade": {
+          "arms": {
+            "A": {
+              "correct": 357,
+              "wrong": 35,
+              "undelivered": 88,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 0,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 324,
+              "wrong": 30,
+              "undelivered": 126,
+              "withdrew_correct": 4,
+              "withdrew_wrong": 1,
+              "audit_withdrew_correct": 4,
+              "audit_withdrew_wrong": 1,
+              "sends": 640
+            },
+            "C": {
+              "correct": 329,
+              "wrong": 26,
+              "undelivered": 125,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 5,
+              "audit_withdrew_correct": 1,
+              "audit_withdrew_wrong": 5,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 74.375,
+              "wrong": 7.292,
+              "undelivered": 18.333
+            },
+            "B": {
+              "correct": 67.5,
+              "wrong": 6.25,
+              "undelivered": 26.25
+            },
+            "C": {
+              "correct": 68.542,
+              "wrong": 5.417,
+              "undelivered": 26.042
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -6.875,
+              "wrong": -1.042,
+              "undelivered": 7.917
+            },
+            "B_to_C": {
+              "correct": 1.042,
+              "wrong": -0.833,
+              "undelivered": -0.208
+            },
+            "A_to_C": {
+              "correct": -5.833,
+              "wrong": -1.875,
+              "undelivered": 7.708
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "correct_to_correct": 324,
+              "correct_to_undelivered": 33,
+              "wrong_to_undelivered": 5,
+              "undelivered_to_undelivered": 88,
+              "wrong_to_wrong": 30
+            },
+            "B_to_C": {
+              "correct_to_correct": 303,
+              "undelivered_to_undelivered": 104,
+              "wrong_to_wrong": 22,
+              "correct_to_wrong": 4,
+              "correct_to_undelivered": 17,
+              "undelivered_to_correct": 22,
+              "wrong_to_undelivered": 4,
+              "wrong_to_correct": 4
+            },
+            "A_to_C": {
+              "correct_to_correct": 306,
+              "correct_to_undelivered": 47,
+              "wrong_to_undelivered": 9,
+              "undelivered_to_undelivered": 69,
+              "wrong_to_wrong": 22,
+              "correct_to_wrong": 4,
+              "undelivered_to_correct": 19,
+              "wrong_to_correct": 4
+            }
+          }
+        }
+      },
+      "gate": {
+        "checks": {
+          "bias_fewer_wrong": true,
+          "bias_correct_preserved": true,
+          "baseline_wrong_bounded": true,
+          "bias_some_wrong_corrected": true
+        },
+        "passed": true
+      },
+      "by_seed": {
+        "baseline-45101": {
+          "A": {
+            "correct": 48,
+            "wrong": 3,
+            "undelivered": 9,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 41,
+            "wrong": 3,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 2,
+            "undelivered": 21,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "baseline-45102": {
+          "A": {
+            "correct": 44,
+            "wrong": 3,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 39,
+            "wrong": 2,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 39,
+            "wrong": 2,
+            "undelivered": 19,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          }
+        },
+        "baseline-45103": {
+          "A": {
+            "correct": 39,
+            "wrong": 4,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 35,
+            "wrong": 4,
+            "undelivered": 21,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 32,
+            "wrong": 4,
+            "undelivered": 24,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45104": {
+          "A": {
+            "correct": 48,
+            "wrong": 1,
+            "undelivered": 11,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 43,
+            "wrong": 1,
+            "undelivered": 16,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 43,
+            "wrong": 1,
+            "undelivered": 16,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45105": {
+          "A": {
+            "correct": 47,
+            "wrong": 1,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 42,
+            "wrong": 0,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 41,
+            "wrong": 0,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45106": {
+          "A": {
+            "correct": 44,
+            "wrong": 2,
+            "undelivered": 14,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 41,
+            "wrong": 2,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 39,
+            "wrong": 3,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45107": {
+          "A": {
+            "correct": 49,
+            "wrong": 3,
+            "undelivered": 8,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 47,
+            "wrong": 3,
+            "undelivered": 10,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 48,
+            "wrong": 2,
+            "undelivered": 10,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45108": {
+          "A": {
+            "correct": 45,
+            "wrong": 5,
+            "undelivered": 10,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 42,
+            "wrong": 3,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 41,
+            "wrong": 4,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "bias-45101": {
+          "A": {
+            "correct": 32,
+            "wrong": 21,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 31,
+            "wrong": 18,
+            "undelivered": 11,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 30,
+            "wrong": 14,
+            "undelivered": 16,
+            "withdrew_correct": 3,
+            "withdrew_wrong": 3,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 3,
+            "sends": 80
+          }
+        },
+        "bias-45102": {
+          "A": {
+            "correct": 30,
+            "wrong": 19,
+            "undelivered": 11,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 30,
+            "wrong": 18,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 10,
+            "undelivered": 12,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 4,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 4,
+            "sends": 80
+          }
+        },
+        "bias-45103": {
+          "A": {
+            "correct": 32,
+            "wrong": 22,
+            "undelivered": 6,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 31,
+            "wrong": 22,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 15,
+            "undelivered": 8,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 4,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 4,
+            "sends": 80
+          }
+        },
+        "bias-45104": {
+          "A": {
+            "correct": 34,
+            "wrong": 19,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 33,
+            "wrong": 19,
+            "undelivered": 8,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 12,
+            "undelivered": 10,
+            "withdrew_correct": 4,
+            "withdrew_wrong": 3,
+            "audit_withdrew_correct": 4,
+            "audit_withdrew_wrong": 3,
+            "sends": 80
+          }
+        },
+        "bias-45105": {
+          "A": {
+            "correct": 31,
+            "wrong": 19,
+            "undelivered": 10,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 30,
+            "wrong": 18,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 34,
+            "wrong": 14,
+            "undelivered": 12,
+            "withdrew_correct": 4,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 4,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          }
+        },
+        "bias-45106": {
+          "A": {
+            "correct": 30,
+            "wrong": 25,
+            "undelivered": 5,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 28,
+            "wrong": 23,
+            "undelivered": 9,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 31,
+            "wrong": 14,
+            "undelivered": 15,
+            "withdrew_correct": 5,
+            "withdrew_wrong": 4,
+            "audit_withdrew_correct": 5,
+            "audit_withdrew_wrong": 4,
+            "sends": 80
+          }
+        },
+        "bias-45107": {
+          "A": {
+            "correct": 31,
+            "wrong": 26,
+            "undelivered": 3,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 30,
+            "wrong": 25,
+            "undelivered": 5,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 14,
+            "undelivered": 11,
+            "withdrew_correct": 3,
+            "withdrew_wrong": 3,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 3,
+            "sends": 80
+          }
+        },
+        "bias-45108": {
+          "A": {
+            "correct": 29,
+            "wrong": 24,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 29,
+            "wrong": 23,
+            "undelivered": 8,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 34,
+            "wrong": 15,
+            "undelivered": 11,
+            "withdrew_correct": 3,
+            "withdrew_wrong": 6,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 6,
+            "sends": 80
+          }
+        },
+        "dropout_run-45101": {
+          "A": {
+            "correct": 45,
+            "wrong": 3,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 40,
+            "wrong": 3,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 2,
+            "undelivered": 23,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "dropout_run-45102": {
+          "A": {
+            "correct": 41,
+            "wrong": 2,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 37,
+            "wrong": 1,
+            "undelivered": 22,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 2,
+            "undelivered": 21,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "dropout_run-45103": {
+          "A": {
+            "correct": 36,
+            "wrong": 3,
+            "undelivered": 21,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 32,
+            "wrong": 3,
+            "undelivered": 25,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 29,
+            "wrong": 3,
+            "undelivered": 28,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45104": {
+          "A": {
+            "correct": 43,
+            "wrong": 1,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 38,
+            "wrong": 1,
+            "undelivered": 21,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 1,
+            "undelivered": 21,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45105": {
+          "A": {
+            "correct": 42,
+            "wrong": 1,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 37,
+            "wrong": 0,
+            "undelivered": 23,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 0,
+            "undelivered": 23,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45106": {
+          "A": {
+            "correct": 40,
+            "wrong": 2,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 39,
+            "wrong": 2,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 3,
+            "undelivered": 20,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45107": {
+          "A": {
+            "correct": 43,
+            "wrong": 3,
+            "undelivered": 14,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 42,
+            "wrong": 3,
+            "undelivered": 15,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 45,
+            "wrong": 2,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45108": {
+          "A": {
+            "correct": 39,
+            "wrong": 5,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 37,
+            "wrong": 3,
+            "undelivered": 20,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 4,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45101": {
+          "A": {
+            "correct": 44,
+            "wrong": 5,
+            "undelivered": 11,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 40,
+            "wrong": 4,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 5,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45102": {
+          "A": {
+            "correct": 44,
+            "wrong": 4,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 40,
+            "wrong": 4,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 39,
+            "wrong": 3,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          }
+        },
+        "fade-45103": {
+          "A": {
+            "correct": 41,
+            "wrong": 5,
+            "undelivered": 14,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 36,
+            "wrong": 5,
+            "undelivered": 19,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 5,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45104": {
+          "A": {
+            "correct": 50,
+            "wrong": 1,
+            "undelivered": 9,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 47,
+            "wrong": 1,
+            "undelivered": 12,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 46,
+            "wrong": 2,
+            "undelivered": 12,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45105": {
+          "A": {
+            "correct": 43,
+            "wrong": 1,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 38,
+            "wrong": 0,
+            "undelivered": 22,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 0,
+            "undelivered": 20,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45106": {
+          "A": {
+            "correct": 42,
+            "wrong": 5,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 40,
+            "wrong": 5,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 41,
+            "wrong": 4,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45107": {
+          "A": {
+            "correct": 50,
+            "wrong": 4,
+            "undelivered": 6,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 44,
+            "wrong": 3,
+            "undelivered": 13,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 45,
+            "wrong": 2,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45108": {
+          "A": {
+            "correct": 43,
+            "wrong": 10,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 39,
+            "wrong": 8,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 43,
+            "wrong": 5,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        }
+      }
+    },
+    "replication": {
+      "originals_per_condition": 480,
+      "seeds": [
+        45201,
+        45202,
+        45203,
+        45204,
+        45205,
+        45206,
+        45207,
+        45208
+      ],
+      "totals": {
+        "baseline": {
+          "arms": {
+            "A": {
+              "correct": 342,
+              "wrong": 42,
+              "undelivered": 96,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 0,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 295,
+              "wrong": 31,
+              "undelivered": 154,
+              "withdrew_correct": 3,
+              "withdrew_wrong": 4,
+              "audit_withdrew_correct": 3,
+              "audit_withdrew_wrong": 4,
+              "sends": 640
+            },
+            "C": {
+              "correct": 298,
+              "wrong": 34,
+              "undelivered": 148,
+              "withdrew_correct": 5,
+              "withdrew_wrong": 4,
+              "audit_withdrew_correct": 5,
+              "audit_withdrew_wrong": 4,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 71.25,
+              "wrong": 8.75,
+              "undelivered": 20.0
+            },
+            "B": {
+              "correct": 61.458,
+              "wrong": 6.458,
+              "undelivered": 32.083
+            },
+            "C": {
+              "correct": 62.083,
+              "wrong": 7.083,
+              "undelivered": 30.833
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -9.792,
+              "wrong": -2.292,
+              "undelivered": 12.083
+            },
+            "B_to_C": {
+              "correct": 0.625,
+              "wrong": 0.625,
+              "undelivered": -1.25
+            },
+            "A_to_C": {
+              "correct": -9.167,
+              "wrong": -1.667,
+              "undelivered": 10.833
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "wrong_to_wrong": 31,
+              "correct_to_correct": 295,
+              "undelivered_to_undelivered": 96,
+              "correct_to_undelivered": 47,
+              "wrong_to_undelivered": 11
+            },
+            "B_to_C": {
+              "wrong_to_wrong": 26,
+              "correct_to_correct": 269,
+              "undelivered_to_undelivered": 126,
+              "correct_to_undelivered": 20,
+              "undelivered_to_correct": 26,
+              "correct_to_wrong": 6,
+              "wrong_to_correct": 3,
+              "undelivered_to_wrong": 2,
+              "wrong_to_undelivered": 2
+            },
+            "A_to_C": {
+              "wrong_to_wrong": 28,
+              "correct_to_correct": 271,
+              "undelivered_to_undelivered": 72,
+              "correct_to_undelivered": 65,
+              "wrong_to_undelivered": 11,
+              "undelivered_to_correct": 24,
+              "correct_to_wrong": 6,
+              "wrong_to_correct": 3
+            }
+          }
+        },
+        "bias": {
+          "arms": {
+            "A": {
+              "correct": 248,
+              "wrong": 179,
+              "undelivered": 53,
+              "withdrew_correct": 0,
+              "withdrew_wrong": 1,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 240,
+              "wrong": 173,
+              "undelivered": 67,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 2,
+              "audit_withdrew_correct": 1,
+              "audit_withdrew_wrong": 2,
+              "sends": 640
+            },
+            "C": {
+              "correct": 271,
+              "wrong": 109,
+              "undelivered": 100,
+              "withdrew_correct": 27,
+              "withdrew_wrong": 30,
+              "audit_withdrew_correct": 22,
+              "audit_withdrew_wrong": 29,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 51.667,
+              "wrong": 37.292,
+              "undelivered": 11.042
+            },
+            "B": {
+              "correct": 50.0,
+              "wrong": 36.042,
+              "undelivered": 13.958
+            },
+            "C": {
+              "correct": 56.458,
+              "wrong": 22.708,
+              "undelivered": 20.833
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -1.667,
+              "wrong": -1.25,
+              "undelivered": 2.917
+            },
+            "B_to_C": {
+              "correct": 6.458,
+              "wrong": -13.333,
+              "undelivered": 6.875
+            },
+            "A_to_C": {
+              "correct": 4.792,
+              "wrong": -14.583,
+              "undelivered": 9.792
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "wrong_to_wrong": 173,
+              "correct_to_correct": 240,
+              "undelivered_to_undelivered": 53,
+              "correct_to_undelivered": 8,
+              "wrong_to_undelivered": 6
+            },
+            "B_to_C": {
+              "wrong_to_wrong": 107,
+              "correct_to_correct": 210,
+              "undelivered_to_correct": 24,
+              "undelivered_to_undelivered": 42,
+              "correct_to_undelivered": 29,
+              "wrong_to_correct": 37,
+              "wrong_to_undelivered": 29,
+              "undelivered_to_wrong": 1,
+              "correct_to_wrong": 1
+            },
+            "A_to_C": {
+              "wrong_to_wrong": 108,
+              "correct_to_correct": 211,
+              "undelivered_to_correct": 23,
+              "undelivered_to_undelivered": 30,
+              "correct_to_undelivered": 36,
+              "wrong_to_correct": 37,
+              "wrong_to_undelivered": 34,
+              "correct_to_wrong": 1
+            }
+          }
+        },
+        "dropout_run": {
+          "arms": {
+            "A": {
+              "correct": 308,
+              "wrong": 38,
+              "undelivered": 134,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 1,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 263,
+              "wrong": 30,
+              "undelivered": 187,
+              "withdrew_correct": 4,
+              "withdrew_wrong": 4,
+              "audit_withdrew_correct": 4,
+              "audit_withdrew_wrong": 4,
+              "sends": 640
+            },
+            "C": {
+              "correct": 267,
+              "wrong": 32,
+              "undelivered": 181,
+              "withdrew_correct": 6,
+              "withdrew_wrong": 4,
+              "audit_withdrew_correct": 6,
+              "audit_withdrew_wrong": 4,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 64.167,
+              "wrong": 7.917,
+              "undelivered": 27.917
+            },
+            "B": {
+              "correct": 54.792,
+              "wrong": 6.25,
+              "undelivered": 38.958
+            },
+            "C": {
+              "correct": 55.625,
+              "wrong": 6.667,
+              "undelivered": 37.708
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -9.375,
+              "wrong": -1.667,
+              "undelivered": 11.042
+            },
+            "B_to_C": {
+              "correct": 0.833,
+              "wrong": 0.417,
+              "undelivered": -1.25
+            },
+            "A_to_C": {
+              "correct": -8.542,
+              "wrong": -1.25,
+              "undelivered": 9.792
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "wrong_to_wrong": 30,
+              "correct_to_correct": 263,
+              "undelivered_to_undelivered": 134,
+              "correct_to_undelivered": 45,
+              "wrong_to_undelivered": 8
+            },
+            "B_to_C": {
+              "wrong_to_wrong": 24,
+              "correct_to_correct": 235,
+              "undelivered_to_undelivered": 157,
+              "correct_to_undelivered": 22,
+              "undelivered_to_correct": 28,
+              "correct_to_wrong": 6,
+              "wrong_to_correct": 4,
+              "undelivered_to_wrong": 2,
+              "wrong_to_undelivered": 2
+            },
+            "A_to_C": {
+              "wrong_to_wrong": 26,
+              "correct_to_correct": 238,
+              "undelivered_to_undelivered": 109,
+              "correct_to_undelivered": 64,
+              "wrong_to_undelivered": 8,
+              "undelivered_to_correct": 25,
+              "correct_to_wrong": 6,
+              "wrong_to_correct": 4
+            }
+          }
+        },
+        "fade": {
+          "arms": {
+            "A": {
+              "correct": 334,
+              "wrong": 41,
+              "undelivered": 105,
+              "withdrew_correct": 1,
+              "withdrew_wrong": 2,
+              "audit_withdrew_correct": 0,
+              "audit_withdrew_wrong": 0,
+              "sends": 640
+            },
+            "B": {
+              "correct": 299,
+              "wrong": 32,
+              "undelivered": 149,
+              "withdrew_correct": 3,
+              "withdrew_wrong": 5,
+              "audit_withdrew_correct": 3,
+              "audit_withdrew_wrong": 5,
+              "sends": 640
+            },
+            "C": {
+              "correct": 297,
+              "wrong": 30,
+              "undelivered": 153,
+              "withdrew_correct": 7,
+              "withdrew_wrong": 6,
+              "audit_withdrew_correct": 7,
+              "audit_withdrew_wrong": 6,
+              "sends": 640
+            }
+          },
+          "per_100": {
+            "A": {
+              "correct": 69.583,
+              "wrong": 8.542,
+              "undelivered": 21.875
+            },
+            "B": {
+              "correct": 62.292,
+              "wrong": 6.667,
+              "undelivered": 31.042
+            },
+            "C": {
+              "correct": 61.875,
+              "wrong": 6.25,
+              "undelivered": 31.875
+            }
+          },
+          "changes_per_100": {
+            "A_to_B": {
+              "correct": -7.292,
+              "wrong": -1.875,
+              "undelivered": 9.167
+            },
+            "B_to_C": {
+              "correct": -0.417,
+              "wrong": -0.417,
+              "undelivered": 0.833
+            },
+            "A_to_C": {
+              "correct": -7.708,
+              "wrong": -2.292,
+              "undelivered": 10.0
+            }
+          },
+          "transitions": {
+            "A_to_B": {
+              "correct_to_undelivered": 35,
+              "correct_to_correct": 299,
+              "undelivered_to_undelivered": 105,
+              "wrong_to_wrong": 32,
+              "wrong_to_undelivered": 9
+            },
+            "B_to_C": {
+              "undelivered_to_undelivered": 126,
+              "correct_to_correct": 271,
+              "wrong_to_wrong": 24,
+              "correct_to_undelivered": 24,
+              "undelivered_to_correct": 21,
+              "correct_to_wrong": 4,
+              "wrong_to_undelivered": 3,
+              "wrong_to_correct": 5,
+              "undelivered_to_wrong": 2
+            },
+            "A_to_C": {
+              "correct_to_undelivered": 57,
+              "correct_to_correct": 273,
+              "undelivered_to_undelivered": 85,
+              "wrong_to_wrong": 25,
+              "undelivered_to_correct": 19,
+              "wrong_to_undelivered": 11,
+              "correct_to_wrong": 4,
+              "wrong_to_correct": 5,
+              "undelivered_to_wrong": 1
+            }
+          }
+        }
+      },
+      "gate": {
+        "checks": {
+          "bias_fewer_wrong": true,
+          "bias_correct_preserved": true,
+          "baseline_wrong_bounded": true,
+          "bias_some_wrong_corrected": true
+        },
+        "passed": true
+      },
+      "by_seed": {
+        "baseline-45201": {
+          "A": {
+            "correct": 45,
+            "wrong": 3,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 40,
+            "wrong": 2,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 2,
+            "undelivered": 20,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45202": {
+          "A": {
+            "correct": 45,
+            "wrong": 3,
+            "undelivered": 12,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 42,
+            "wrong": 1,
+            "undelivered": 17,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 42,
+            "wrong": 3,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "baseline-45203": {
+          "A": {
+            "correct": 40,
+            "wrong": 7,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 32,
+            "wrong": 6,
+            "undelivered": 22,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 6,
+            "undelivered": 19,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45204": {
+          "A": {
+            "correct": 43,
+            "wrong": 7,
+            "undelivered": 10,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 41,
+            "wrong": 3,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 42,
+            "wrong": 4,
+            "undelivered": 14,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45205": {
+          "A": {
+            "correct": 46,
+            "wrong": 5,
+            "undelivered": 9,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 35,
+            "wrong": 5,
+            "undelivered": 20,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 5,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45206": {
+          "A": {
+            "correct": 42,
+            "wrong": 5,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 36,
+            "wrong": 4,
+            "undelivered": 20,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 32,
+            "wrong": 6,
+            "undelivered": 22,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "baseline-45207": {
+          "A": {
+            "correct": 36,
+            "wrong": 8,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 30,
+            "wrong": 6,
+            "undelivered": 24,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 34,
+            "wrong": 3,
+            "undelivered": 23,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          }
+        },
+        "baseline-45208": {
+          "A": {
+            "correct": 45,
+            "wrong": 4,
+            "undelivered": 11,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 39,
+            "wrong": 4,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 5,
+            "undelivered": 20,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "bias-45201": {
+          "A": {
+            "correct": 35,
+            "wrong": 16,
+            "undelivered": 9,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 33,
+            "wrong": 15,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 36,
+            "wrong": 9,
+            "undelivered": 15,
+            "withdrew_correct": 3,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          }
+        },
+        "bias-45202": {
+          "A": {
+            "correct": 29,
+            "wrong": 26,
+            "undelivered": 5,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 29,
+            "wrong": 26,
+            "undelivered": 5,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 36,
+            "wrong": 13,
+            "undelivered": 11,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 7,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 7,
+            "sends": 80
+          }
+        },
+        "bias-45203": {
+          "A": {
+            "correct": 35,
+            "wrong": 18,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 34,
+            "wrong": 17,
+            "undelivered": 9,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 9,
+            "undelivered": 11,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 5,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 5,
+            "sends": 80
+          }
+        },
+        "bias-45204": {
+          "A": {
+            "correct": 30,
+            "wrong": 26,
+            "undelivered": 4,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 28,
+            "wrong": 25,
+            "undelivered": 7,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 33,
+            "wrong": 17,
+            "undelivered": 10,
+            "withdrew_correct": 6,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 6,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "bias-45205": {
+          "A": {
+            "correct": 32,
+            "wrong": 23,
+            "undelivered": 5,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 31,
+            "wrong": 22,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 13,
+            "undelivered": 12,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 6,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 6,
+            "sends": 80
+          }
+        },
+        "bias-45206": {
+          "A": {
+            "correct": 30,
+            "wrong": 23,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 30,
+            "wrong": 23,
+            "undelivered": 7,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 30,
+            "wrong": 19,
+            "undelivered": 11,
+            "withdrew_correct": 6,
+            "withdrew_wrong": 4,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 3,
+            "sends": 80
+          }
+        },
+        "bias-45207": {
+          "A": {
+            "correct": 29,
+            "wrong": 21,
+            "undelivered": 10,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 27,
+            "wrong": 19,
+            "undelivered": 14,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 32,
+            "wrong": 12,
+            "undelivered": 16,
+            "withdrew_correct": 4,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 4,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "bias-45208": {
+          "A": {
+            "correct": 28,
+            "wrong": 26,
+            "undelivered": 6,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 28,
+            "wrong": 26,
+            "undelivered": 6,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 29,
+            "wrong": 17,
+            "undelivered": 14,
+            "withdrew_correct": 5,
+            "withdrew_wrong": 4,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 4,
+            "sends": 80
+          }
+        },
+        "dropout_run-45201": {
+          "A": {
+            "correct": 39,
+            "wrong": 3,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 35,
+            "wrong": 2,
+            "undelivered": 23,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 33,
+            "wrong": 2,
+            "undelivered": 25,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45202": {
+          "A": {
+            "correct": 40,
+            "wrong": 2,
+            "undelivered": 18,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 37,
+            "wrong": 1,
+            "undelivered": 22,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 3,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "dropout_run-45203": {
+          "A": {
+            "correct": 35,
+            "wrong": 7,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 26,
+            "wrong": 6,
+            "undelivered": 28,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 29,
+            "wrong": 6,
+            "undelivered": 25,
+            "withdrew_correct": 3,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 3,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45204": {
+          "A": {
+            "correct": 39,
+            "wrong": 6,
+            "undelivered": 15,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 37,
+            "wrong": 4,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 4,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45205": {
+          "A": {
+            "correct": 43,
+            "wrong": 5,
+            "undelivered": 12,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 33,
+            "wrong": 5,
+            "undelivered": 22,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 37,
+            "wrong": 5,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45206": {
+          "A": {
+            "correct": 38,
+            "wrong": 5,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 33,
+            "wrong": 4,
+            "undelivered": 23,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 29,
+            "wrong": 6,
+            "undelivered": 25,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "dropout_run-45207": {
+          "A": {
+            "correct": 33,
+            "wrong": 7,
+            "undelivered": 20,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 26,
+            "wrong": 5,
+            "undelivered": 29,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 31,
+            "wrong": 2,
+            "undelivered": 27,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          }
+        },
+        "dropout_run-45208": {
+          "A": {
+            "correct": 41,
+            "wrong": 3,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 36,
+            "wrong": 3,
+            "undelivered": 21,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 30,
+            "wrong": 4,
+            "undelivered": 26,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45201": {
+          "A": {
+            "correct": 41,
+            "wrong": 1,
+            "undelivered": 18,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 37,
+            "wrong": 1,
+            "undelivered": 22,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 1,
+            "undelivered": 24,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45202": {
+          "A": {
+            "correct": 44,
+            "wrong": 5,
+            "undelivered": 11,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 41,
+            "wrong": 4,
+            "undelivered": 15,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 4,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45203": {
+          "A": {
+            "correct": 37,
+            "wrong": 9,
+            "undelivered": 14,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 32,
+            "wrong": 7,
+            "undelivered": 21,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 33,
+            "wrong": 6,
+            "undelivered": 21,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45204": {
+          "A": {
+            "correct": 46,
+            "wrong": 6,
+            "undelivered": 8,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 43,
+            "wrong": 4,
+            "undelivered": 13,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 46,
+            "wrong": 3,
+            "undelivered": 11,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45205": {
+          "A": {
+            "correct": 45,
+            "wrong": 6,
+            "undelivered": 9,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 39,
+            "wrong": 5,
+            "undelivered": 16,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "C": {
+            "correct": 38,
+            "wrong": 5,
+            "undelivered": 17,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          }
+        },
+        "fade-45206": {
+          "A": {
+            "correct": 38,
+            "wrong": 3,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 32,
+            "wrong": 2,
+            "undelivered": 26,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 30,
+            "wrong": 3,
+            "undelivered": 27,
+            "withdrew_correct": 1,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 1,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45207": {
+          "A": {
+            "correct": 41,
+            "wrong": 6,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 0,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 36,
+            "wrong": 5,
+            "undelivered": 19,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          },
+          "C": {
+            "correct": 40,
+            "wrong": 3,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        },
+        "fade-45208": {
+          "A": {
+            "correct": 42,
+            "wrong": 5,
+            "undelivered": 13,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 0,
+            "sends": 80
+          },
+          "B": {
+            "correct": 39,
+            "wrong": 4,
+            "undelivered": 17,
+            "withdrew_correct": 0,
+            "withdrew_wrong": 2,
+            "audit_withdrew_correct": 0,
+            "audit_withdrew_wrong": 2,
+            "sends": 80
+          },
+          "C": {
+            "correct": 35,
+            "wrong": 5,
+            "undelivered": 20,
+            "withdrew_correct": 2,
+            "withdrew_wrong": 1,
+            "audit_withdrew_correct": 2,
+            "audit_withdrew_wrong": 1,
+            "sends": 80
+          }
+        }
+      }
+    }
+  },
+  "advance_to_episodes": true
+}

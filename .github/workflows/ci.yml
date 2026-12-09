@@ -25,6 +25,8 @@ jobs:
         run: make PYTHON=python downstream-demo retry-simulation
       - name: Verify equal-budget stress tests and archive-only episode handoff
         run: make PYTHON=python budget-handoff
+      - name: Reproduce both equal-budget physical recoding batches
+        run: make PYTHON=python recode-simulation
       - name: Save downstream verification results
         uses: actions/upload-artifact@v4
         with:
