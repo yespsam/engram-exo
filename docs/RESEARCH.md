@@ -1,6 +1,6 @@
 # 研究路线与实验记录
 
-在两批独立模拟中，正常均衡内容下，低把握交付仅占约 22%，却包含过半的传错字段。持续偏向时两组错率仍有差异，但多数错误落在标记之外。下一轮可用固定预算测试复核低把握字段能否减少齐全错答。[已交付字段的把握度](DELIVERY_CONFIDENCE_RESULTS.md) · [唯一缺项复测](SINGLE_GAP_RESULTS.md) · [四周研究计划](MEMORY_HANDOFF_ROADMAP.md)
+两批模拟在相同预算下比较了原冲突优先策略和预留 8 个名额复核低把握交付的策略。预留名额使齐全错答减少，同时损失完整正确经历，正常和持续偏向通道均未达到采用条件，默认保留冲突优先。[本轮配对结果](LOW_CONFIDENCE_RETEST_RESULTS.md) · [低把握标记的独立验证](DELIVERY_CONFIDENCE_RESULTS.md) · [四周研究计划](MEMORY_HANDOFF_ROADMAP.md)
 
 ## 优先验收重生后的记忆保留
 
