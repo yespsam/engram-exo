@@ -27,7 +27,6 @@ function mountBench() {
   const status = bench.querySelector(".stage-text");
   const clock = bench.querySelector(".clock");
   const steps = [...bench.querySelectorAll(".steps li")];
-  const [original, copy] = bench.querySelectorAll(".verdict");
   const offMs = Number(bench.dataset.offNs) / 1e6;
   // Write and power-on holds set the presentation pace. Only the off interval is timed in the bench record.
   const holds = [1450, offMs, 1250];
@@ -52,8 +51,6 @@ function mountBench() {
     status.textContent = messages[stage] + (paused ? "（已暂停）" : "");
     clock.textContent = stage >= 2 ? (offMs / 1000).toFixed(6) + " s" : "";
     updateClock();
-    original.textContent = stage === 3 ? original.dataset.final : ["写入镜像", "供电已断开", "冷读中"][stage];
-    copy.textContent = stage === 3 ? copy.dataset.final : "待原件冷读";
     controls.hidden = motionPreference.matches;
     toggle.disabled = stage === 3;
     toggle.textContent = stage === 3 ? "已完成" : paused ? "继续" : "暂停";
@@ -128,9 +125,10 @@ function mountFlow() {
     });
     // Hold at cold read (node 4), then deliver to the downstream reader.
     const frames = [[0,0,0], [0,.04,1], [1,.17,1], [2,.30,1], [3,.43,1],
-                    [4,.56,1], [4,.78,1], [5,.91,1], [5,1,0]];
-    animation = dot.animate(frames.map(([node,offset,opacity]) => ({
-      transform: positions[node], offset, opacity
+                    [4,.56,1], [4,.64,1,true], [4,.78,1], [5,.91,1], [5,1,0]];
+    animation = dot.animate(frames.map(([node,offset,opacity,highlight]) => ({
+      transform: positions[node], offset, opacity,
+      boxShadow: highlight ? "var(--cold-glow)" : "var(--moving-glow)"
     })), {duration: 7200, iterations: Infinity});
     animation.currentTime = position;
     if (paused) animation.pause();

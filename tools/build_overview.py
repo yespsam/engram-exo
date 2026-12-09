@@ -161,13 +161,12 @@ def digest_image(digest):
 
 def build_bench():
     report = data("simulated-nor-bench-results.json")
-    notes = (DOCS / "SIMULATED_NOR_BENCH.md").read_text(encoding="utf-8")
-    minimum = int(capture(r"计满至少 (\d+) 秒才重新上电", notes))
     cases = {item["scenario"]: item for item in report["scenarios"]}
     original, copy = cases["EXO1-normal"], cases["EXO1-bitflip"]
     if not (original["write"]["exit"] == original["blank_exit"] == original["cmp_exit"] == original["reader"]["exit"] == 0
             and original["target_sha256"] == original["image_sha256"] == copy["target_sha256"]
-            and original["off_ns"] >= minimum * 10**9 and original["power"]["off_transfer_refused"]
+            and original["off_ns"] == original["power"]["off_ns"] >= 5_000_000_000
+            and original["power"]["off_transfer_refused"]
             and original["power"]["power_on_jedec"] == original["jedec"]
             and copy["off_inherited_from"] == original["scenario"] and copy["xor_mask"] in (1, 2, 4, 8, 16, 32, 64, 128)
             and copy["image_sha256"] != original["image_sha256"] and copy["cmp_exit"] != 0
@@ -180,9 +179,11 @@ def build_bench():
         digest = item["image_sha256"]
         return f'''<div class="lane {kind}">
               <h3>{title}</h3>
-              <div class="chip-field" aria-hidden="true"><div class="die"><i style="--digest:url({digest_image(digest)})"></i></div></div>
-              <code class="hash" title="SHA-256 · {digest}">{digest[:12]}…</code>
-              <strong class="verdict" data-final="{result}">{result}</strong>
+              <div class="chip-field">
+                <div class="package" aria-hidden="true"><div class="die"><b>EXO1</b><i class="memory-array"></i></div></div>
+                <strong class="verdict">{result}</strong>
+              </div>
+              <code class="hash" title="SHA-256 · {digest}"><i aria-hidden="true" style="--digest:url({digest_image(digest)})"></i>{digest[:12]}…</code>
               <small class="readout">{detail}</small>
             </div>'''
 
@@ -197,12 +198,12 @@ def build_bench():
             <p class="plot-key">图案为 SHA-256 摘要位图 · 副本翻转字节偏移 {copy["flip_offset"]} 的一位</p>
           </div>
           <ol class="steps" aria-label="模拟台架回放步骤">
-            <li>写入镜像</li><li>断电 ≥ {minimum} s</li><li>重新上电</li><li>整片比对</li>
+            <li>写入镜像</li><li>断电 ≥ {original["off_ns"] // 10**9} s</li><li>重新上电</li><li>整片比对</li>
           </ol>
           <div class="playbar"><span class="stage-text" role="status">冷读完成 · 断电时长</span>
             <span class="clock" aria-label="记录的模拟断电时长">{seconds} s</span>
-            <div class="play-controls" hidden><button type="button" class="play-toggle">暂停</button><button type="button" class="replay">重播</button></div>
           </div>
+          <div class="play-controls" hidden><button type="button" class="play-toggle">暂停</button><button type="button" class="replay">重播</button></div>
           <p class="bench-note">这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。<a href="{base}simulated-nor-bench-results.json">逐场 JSON ↗</a></p>
         </section>'''
 

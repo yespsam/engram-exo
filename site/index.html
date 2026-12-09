@@ -38,15 +38,19 @@
             <div class="instrument-id"><span>FILE SPI / W25Q16JV</span><span>JEDEC EF 40 15</span></div>
             <div class="lanes"><div class="lane intact">
               <h3>原始冷读件</h3>
-              <div class="chip-field" aria-hidden="true"><div class="die"><i style="--digest:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQAAAAA3iMLMAAAAOUlEQVR4nGMw42NQK2AQ/cOww5hBejKDcylDri2DkTLDdiOG+w8Z/rsxyL5j0LvFsESDgXkeg48mACqMDR9uHRIuAAAAAElFTkSuQmCC)"></i></div></div>
-              <code class="hash" title="SHA-256 · 360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29">360e267015fc…</code>
-              <strong class="verdict" data-final="整片比对一致">整片比对一致</strong>
+              <div class="chip-field">
+                <div class="package" aria-hidden="true"><div class="die"><b>EXO1</b><i class="memory-array"></i></div></div>
+                <strong class="verdict">整片比对一致</strong>
+              </div>
+              <code class="hash" title="SHA-256 · 360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29"><i aria-hidden="true" style="--digest:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQAAAAA3iMLMAAAAOUlEQVR4nGMw42NQK2AQ/cOww5hBejKDcylDri2DkTLDdiOG+w8Z/rsxyL5j0LvFsESDgXkeg48mACqMDR9uHRIuAAAAAElFTkSuQmCC)"></i>360e267015fc…</code>
               <small class="readout">cmp = 0</small>
             </div><div class="lane flipped">
               <h3>翻位副本</h3>
-              <div class="chip-field" aria-hidden="true"><div class="die"><i style="--digest:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQAAAAA3iMLMAAAAOUlEQVR4nGNQ+8rw4joDmywDx3WGhmQG9u8Mr0sZ9BQYDqkwLN3PYDOZwYuPIU+FIXsdw2N7BrXlAGfCDneBY/y4AAAAAElFTkSuQmCC)"></i></div></div>
-              <code class="hash" title="SHA-256 · 26f5e8d7061d08d7806307f7eb752e20c224a5bf3c934a0e6e246baee33f26a7">26f5e8d7061d…</code>
-              <strong class="verdict" data-final="读端拒读 · 无输出">读端拒读 · 无输出</strong>
+              <div class="chip-field">
+                <div class="package" aria-hidden="true"><div class="die"><b>EXO1</b><i class="memory-array"></i></div></div>
+                <strong class="verdict">读端拒读 · 无输出</strong>
+              </div>
+              <code class="hash" title="SHA-256 · 26f5e8d7061d08d7806307f7eb752e20c224a5bf3c934a0e6e246baee33f26a7"><i aria-hidden="true" style="--digest:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQAAAAA3iMLMAAAAOUlEQVR4nGNQ+8rw4joDmywDx3WGhmQG9u8Mr0sZ9BQYDqkwLN3PYDOZwYuPIU+FIXsdw2N7BrXlAGfCDneBY/y4AAAAAElFTkSuQmCC)"></i>26f5e8d7061d…</code>
               <small class="readout">退出 1 / stdout 0 B</small>
             </div></div>
             <p class="plot-key">图案为 SHA-256 摘要位图 · 副本翻转字节偏移 64 的一位</p>
@@ -56,8 +60,8 @@
           </ol>
           <div class="playbar"><span class="stage-text" role="status">冷读完成 · 断电时长</span>
             <span class="clock" aria-label="记录的模拟断电时长">5.002598 s</span>
-            <div class="play-controls" hidden><button type="button" class="play-toggle">暂停</button><button type="button" class="replay">重播</button></div>
           </div>
+          <div class="play-controls" hidden><button type="button" class="play-toggle">暂停</button><button type="button" class="replay">重播</button></div>
           <p class="bench-note">这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。<a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json">逐场 JSON ↗</a></p>
         </section>
       <!-- bench:end -->
@@ -118,9 +122,10 @@
       <ol class="commits">
         <li><small>实现</small><h4>先写协议</h4><p>在校准前登记分组、对照和推进条件。</p><a href="https://github.com/yespsam/engram-exo/commit/c33a3502c8556107e626336207b5c536aa111d86">c33a350 ↗</a></li>
         <li><small>实现</small><h4>锁定代码</h4><p>固定把握度计算和盲评逻辑。</p><a href="https://github.com/yespsam/engram-exo/commit/3ab61792aeb1e69ef83091ddb0709f66179f842d">3ab6179 ↗</a></li>
+        <li><small>实现</small><h4>冻结风险阈值</h4><p>冻结校准后的左右风险阈值，再生成测试场次。</p><a href="https://github.com/yespsam/engram-exo/commit/37de6f05a9ffdc172525206823b8dd44e8e5f9ae">37de6f0 ↗</a></li>
         <li><small>实现</small><h4>封存</h4><p>两批盲读决策与独立参照分别封存。</p><a href="https://github.com/yespsam/engram-exo/commit/60b7f53b7baae34cd49ab3147df0816223d212b4">60b7f53 ↗</a></li>
         <li><small>实现</small><h4>评分</h4><p>开封后按登记门槛分别报告两批结果。</p><a href="https://github.com/yespsam/engram-exo/commit/853b4ce93f09478ad4597267588642274fe4a1dd">853b4ce ↗</a></li>
-        <li class="audit"><small>审查补充</small><h4>审查</h4><p>按审查意见让 CI 上传复算的评分文件，供外部核对。</p><a href="https://github.com/yespsam/engram-exo/commit/471ff16467cd021193fadba4c34deb01f433c5f7">471ff16 ↗</a></li>
+        <li class="audit"><small>审查补充</small><h4>审查</h4><p>这一提交让 CI 上传复算的评分文件，同时修改了接收端偏移结果的说明。</p><a href="https://github.com/yespsam/engram-exo/commit/471ff16467cd021193fadba4c34deb01f433c5f7">471ff16 ↗</a></li>
       </ol>
       <a class="text-link" href="https://github.com/yespsam/engram-exo">查看 GitHub 仓库 ↗</a>
     </section>
