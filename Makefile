@@ -53,6 +53,18 @@ active-send-archive-frozen: | build
 downstream-demo: active-send-archive active-send-archive-frozen
 	$(PYTHON) -m tools.downstream_demo build/active-send-archive.json $(FROZEN_DEMO)/active-send-archive.json build/downstream-results.json
 
+RETRY_RUN = build/retry-simulation
+RETRY_REFERENCE = docs/retry-simulation
+
+.PHONY: retry-simulation
+retry-simulation: active-send-archive
+	$(PYTHON) -m tools.retry_simulation pilot $(RETRY_RUN)/pilot --archive-report build/active-send-archive.json
+	$(PYTHON) -m tools.retry_score pilot $(RETRY_RUN)/pilot $(RETRY_REFERENCE)/pilot/receipt.json $(RETRY_RUN)/pilot-score.json
+	cmp $(RETRY_REFERENCE)/pilot-score.json $(RETRY_RUN)/pilot-score.json
+	$(PYTHON) -m tools.retry_simulation batch $(RETRY_RUN)/batch
+	$(PYTHON) -m tools.retry_score batch $(RETRY_RUN)/batch $(RETRY_REFERENCE)/batch/receipt.json $(RETRY_RUN)/batch-score.json
+	cmp $(RETRY_REFERENCE)/batch-score.json $(RETRY_RUN)/batch-score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

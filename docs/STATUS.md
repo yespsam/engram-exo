@@ -19,7 +19,7 @@
 
 ## 审查补充记录
 
-当前版本共 **354 项测试**。主研究环境通过 352 项，另 2 项在 FlyGym 环境通过。其中 6 项覆盖下游读包。第二周公开回放包和清单仍逐场核对哈希。[回放测试](../tests/test_replay_files.py)
+当前版本共 **358 项测试**。主研究环境通过 356 项，另 2 项在 FlyGym 环境通过。其中 6 项覆盖下游读包。第二周公开回放包和清单仍逐场核对哈希。[回放测试](../tests/test_replay_files.py)
 
 `make active-send-archive` 使用新增的合成场次 `…03ad`。第 10 题的两组模拟信号分别读为左和右。经文件 SPI 写入、冷读和盲评分，这题仍记录为 `retry`，方向为 `unknown`。12 题中有 10 题交付、1 题请求重发、1 题缺信号，9 题可完整评分。原场次 `…03ac` 由 `make active-send-archive-frozen` 复现，并与冻结时的报告逐字节核对。[含冲突的场次摘要](paired-packet-retry-fixture.json) · [复现命令](ACTIVE_SEND_ARCHIVE.md)
 
@@ -37,6 +37,21 @@
 主结果只计 `active_send_eeg` 和 `synthetic_fixture`。独立的 `eog_control`、`prestim_control` 和 `report_button` 包各自计数。包内附带的对照读数不产生动作。读端只使用上述三份文件，输出不含评分键。
 
 两个损坏副本均在最后一包的时间戳翻转一位。两次读端退出码均为 `2`，标准输出均为 0 字节，均未生成下游结果文件。本实验验证软件恢复的意图标签能按协议驱动下游动作。记忆转移仍未经验证。
+
+## 模拟重发 · 待用户确认
+
+`make retry-simulation` 从 `…03ad` 冷读归档开始。第 10 题首次读到左、右，产生重发请求。保持模拟发送者的原意图，另采样一段合成波形。三个独立分支中，清晰信号只产生一次向右动作，再次冲突和缺样均无动作。每个分支都重新打开 SQLite 动作账本，并用新进程重读同一份重发归档。三次重复投递的新增动作数均为零。[预先公布的方案](RETRY_SIMULATION.md) · [单题封存提交](https://github.com/yespsam/engram-exo/commit/2ded39380f1690d24727b7027d3d24cfbabd4201) · [单题计分](retry-simulation/pilot-score.json)
+
+独立批次共 200 道合成题。发送端生成新信号，接收端只用原场次的 48 题校准数据和当次波形判读。两个阶段均先公布逐题决定、参照和哈希，再运行评分。[200 题封存提交](https://github.com/yespsam/engram-exo/commit/117b50d43fb08a9599783aef00f5192b3ffd4b42) · [逐题决定、意图参照及哈希](retry-simulation/batch/)
+
+| 策略 | 传对 | 传错 | 未交付 | 发送次数 |
+| --- | ---: | ---: | ---: | ---: |
+| 仅首发 | 121 | 5 | 74 | 200 |
+| 请求后最多重发一次 | 157 | 7 | 36 | 272 |
+
+72 道请求重发的题中，第二次传对 36 道、传错 2 道，31 道仍冲突、3 道缺样。另有 2 道首发便缺样，按方案直接停止。每 100 道原题多发 36 次，多传对 18 道、多传错 1 道。这些数字来自固定幅度和独立噪声的模拟波形。真人重发效果仍需新采集的数据。[批次计分](retry-simulation/batch-score.json)
+
+本地结果为 `build/retry-simulation/pilot-score.json` 和 `build/retry-simulation/batch-score.json`。只复核公开账本时可运行 `python3 -m tools.retry_score batch docs/retry-simulation/batch docs/retry-simulation/batch/receipt.json build/retry-rescore.json`。每次发送的信号摘要覆盖八路后部电极的 float32 样本和两路刺激标记。每份归档另附该批第一条发送的 P8 波形用于存储核验。[模拟与封存](../tools/retry_simulation.py) · [评分](../tools/retry_score.py)
 
 ## 第 1 周 · 待用户确认
 

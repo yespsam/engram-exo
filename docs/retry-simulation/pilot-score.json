@@ -1,0 +1,17 @@
+{
+  "clear": {
+    "status": "delivered",
+    "action": "right",
+    "replayed_new_actions": 0
+  },
+  "conflict": {
+    "status": "retry",
+    "action": null,
+    "replayed_new_actions": 0
+  },
+  "missing": {
+    "status": "unknown",
+    "action": null,
+    "replayed_new_actions": 0
+  }
+}

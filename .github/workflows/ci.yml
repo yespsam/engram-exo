@@ -21,11 +21,17 @@ jobs:
         run: make PYTHON=python test
       - name: Run EXO1 and packet demos
         run: make PYTHON=python demo active-packet-demo
-      - name: Recover both archives and verify downstream actions and damage rejection
-        run: make PYTHON=python downstream-demo
+      - name: Verify cold archive actions, damage rejection and the simulated resend
+        run: make PYTHON=python downstream-demo retry-simulation
       - name: Save downstream verification results
         uses: actions/upload-artifact@v4
         with:
           name: downstream-results
           path: build/downstream-results.json
+          if-no-files-found: error
+      - name: Save reproducible resend scores
+        uses: actions/upload-artifact@v4
+        with:
+          name: retry-simulation
+          path: build/retry-simulation/*-score.json
           if-no-files-found: error
