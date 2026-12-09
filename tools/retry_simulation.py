@@ -73,12 +73,12 @@ def decode(calibration, waves):
     return rows
 
 
-def cold_events(directory, session, ids, waves, rows, attempt):
+def cold_events(directory, session, ids, waves, rows, attempt, *, model_version=MODELS["agreement"]):
     timestamp = STAMP if attempt == 1 else "2000-01-01T00:01:00Z"
     packets = []
     for trial, row in zip(ids, rows):
         label, status = readout(row, "agreement")
-        packets.append(dict(schema="asend.v0", source="synthetic_fixture", model_version=MODELS["agreement"],
+        packets.append(dict(schema="asend.v0", source="synthetic_fixture", model_version=model_version,
                             subject_id="synthetic", session_id=session, trial_id=trial, timestamp_utc=timestamp,
                             confidence=None, delivery_status=status, intent_label=label,
                             sample_rate_hz=250, window_ms=dict(start=120, end=360)))
