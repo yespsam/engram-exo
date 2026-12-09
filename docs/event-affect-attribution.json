@@ -1,0 +1,1791 @@
+{
+  "seal": "78166c48b33dbc508f9373c30a640c87ceada78b",
+  "sha256": {
+    "initial": {
+      "decisions.jsonl": "61e86bb6eb53ae7356c50ab93f26e405c8cfcb617480ccad9fa6db2a955f5ead",
+      "reports.jsonl": "6e28952e208ad8c4bf8c3d71562aaff69eeadff09919aba39d0dd0473868cd74",
+      "interventions.jsonl": "02528b9e447a4923820c5c89cd6fe842f96204e06cfa7e8be7111b8ff4a338f7",
+      "transmissions.jsonl": "24f997391fe1ee6616e3b73780ea5df066a3b6bba7f378080bfec57d27d27f53"
+    },
+    "replication": {
+      "decisions.jsonl": "f05cd2569c0b3b94e98afcee15eb6d742c0544ea7b53e82a1ba22d2106dd1124",
+      "reports.jsonl": "6c029c0e9a3509ead9a93e6f06152d6855218e23e991254af1baa18c36982aad",
+      "interventions.jsonl": "bb5d8c3b9d957d72e7042ae147b5eba932ac4129c08ccbeabb0e23ec27fa331d",
+      "transmissions.jsonl": "3702a788d100637ebd53bc7a14bedcfeadce5dd5c12d837961628e223a594014"
+    }
+  },
+  "batches": {
+    "initial": {
+      "by_condition": {
+        "intact": {
+          "changed": {
+            "visits": 256,
+            "eligible": 105,
+            "channel": 8,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          },
+          "unchanged": {
+            "visits": 256,
+            "eligible": 126,
+            "channel": 10,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          }
+        },
+        "shuffled": {
+          "changed": {
+            "visits": 256,
+            "eligible": 112,
+            "channel": 17,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          },
+          "unchanged": {
+            "visits": 256,
+            "eligible": 127,
+            "channel": 10,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          }
+        }
+      },
+      "own_slot_matches": {
+        "intact": {
+          "object": 512,
+          "position": 512,
+          "feeling": 512
+        },
+        "shuffled": {
+          "object": 512,
+          "position": 512,
+          "feeling": 512
+        }
+      },
+      "wrong_visits": [
+        {
+          "condition": "intact",
+          "seed": 55101,
+          "visit": 0,
+          "feeling_slot": 2,
+          "swap_site": false,
+          "paired_visit": 4,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55101,
+          "visit": 2,
+          "feeling_slot": 8,
+          "swap_site": true,
+          "paired_visit": 37,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55101,
+          "visit": 23,
+          "feeling_slot": 71,
+          "swap_site": false,
+          "paired_visit": 36,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55101,
+          "visit": 27,
+          "feeling_slot": 83,
+          "swap_site": true,
+          "paired_visit": 1,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55101,
+          "visit": 0,
+          "feeling_slot": 2,
+          "swap_site": false,
+          "paired_visit": 4,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55101,
+          "visit": 23,
+          "feeling_slot": 71,
+          "swap_site": false,
+          "paired_visit": 36,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55101,
+          "visit": 49,
+          "feeling_slot": 149,
+          "swap_site": true,
+          "paired_visit": 44,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55102,
+          "visit": 22,
+          "feeling_slot": 68,
+          "swap_site": true,
+          "paired_visit": 58,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55102,
+          "visit": 30,
+          "feeling_slot": 92,
+          "swap_site": false,
+          "paired_visit": 11,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55102,
+          "visit": 33,
+          "feeling_slot": 101,
+          "swap_site": true,
+          "paired_visit": 42,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55102,
+          "visit": 36,
+          "feeling_slot": 110,
+          "swap_site": false,
+          "paired_visit": 15,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55102,
+          "visit": 4,
+          "feeling_slot": 14,
+          "swap_site": true,
+          "paired_visit": 2,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55102,
+          "visit": 30,
+          "feeling_slot": 92,
+          "swap_site": false,
+          "paired_visit": 11,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55102,
+          "visit": 36,
+          "feeling_slot": 110,
+          "swap_site": false,
+          "paired_visit": 15,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55102,
+          "visit": 46,
+          "feeling_slot": 140,
+          "swap_site": true,
+          "paired_visit": 6,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55102,
+          "visit": 48,
+          "feeling_slot": 146,
+          "swap_site": true,
+          "paired_visit": 17,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55102,
+          "visit": 61,
+          "feeling_slot": 185,
+          "swap_site": true,
+          "paired_visit": 51,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55103,
+          "visit": 37,
+          "feeling_slot": 113,
+          "swap_site": true,
+          "paired_visit": 23,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55103,
+          "visit": 58,
+          "feeling_slot": 176,
+          "swap_site": true,
+          "paired_visit": 17,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55103,
+          "visit": 60,
+          "feeling_slot": 182,
+          "swap_site": true,
+          "paired_visit": 45,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55104,
+          "visit": 59,
+          "feeling_slot": 179,
+          "swap_site": false,
+          "paired_visit": 7,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55104,
+          "visit": 48,
+          "feeling_slot": 146,
+          "swap_site": true,
+          "paired_visit": 34,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55104,
+          "visit": 59,
+          "feeling_slot": 179,
+          "swap_site": false,
+          "paired_visit": 7,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55105,
+          "visit": 34,
+          "feeling_slot": 104,
+          "swap_site": false,
+          "paired_visit": 10,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55105,
+          "visit": 2,
+          "feeling_slot": 8,
+          "swap_site": true,
+          "paired_visit": 5,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55105,
+          "visit": 34,
+          "feeling_slot": 104,
+          "swap_site": false,
+          "paired_visit": 10,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55105,
+          "visit": 44,
+          "feeling_slot": 134,
+          "swap_site": true,
+          "paired_visit": 1,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55106,
+          "visit": 10,
+          "feeling_slot": 32,
+          "swap_site": true,
+          "paired_visit": 30,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55106,
+          "visit": 38,
+          "feeling_slot": 116,
+          "swap_site": true,
+          "paired_visit": 8,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55106,
+          "visit": 26,
+          "feeling_slot": 80,
+          "swap_site": true,
+          "paired_visit": 31,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55106,
+          "visit": 51,
+          "feeling_slot": 155,
+          "swap_site": true,
+          "paired_visit": 25,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55107,
+          "visit": 18,
+          "feeling_slot": 56,
+          "swap_site": false,
+          "paired_visit": 21,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55107,
+          "visit": 30,
+          "feeling_slot": 92,
+          "swap_site": true,
+          "paired_visit": 46,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55107,
+          "visit": 36,
+          "feeling_slot": 110,
+          "swap_site": false,
+          "paired_visit": 32,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55107,
+          "visit": 18,
+          "feeling_slot": 56,
+          "swap_site": false,
+          "paired_visit": 21,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55107,
+          "visit": 36,
+          "feeling_slot": 110,
+          "swap_site": false,
+          "paired_visit": 32,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55107,
+          "visit": 50,
+          "feeling_slot": 152,
+          "swap_site": true,
+          "paired_visit": 53,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55107,
+          "visit": 54,
+          "feeling_slot": 164,
+          "swap_site": true,
+          "paired_visit": 63,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55108,
+          "visit": 5,
+          "feeling_slot": 17,
+          "swap_site": true,
+          "paired_visit": 50,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55108,
+          "visit": 16,
+          "feeling_slot": 50,
+          "swap_site": false,
+          "paired_visit": 1,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55108,
+          "visit": 56,
+          "feeling_slot": 170,
+          "swap_site": false,
+          "paired_visit": 17,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55108,
+          "visit": 16,
+          "feeling_slot": 50,
+          "swap_site": false,
+          "paired_visit": 1,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55108,
+          "visit": 20,
+          "feeling_slot": 62,
+          "swap_site": true,
+          "paired_visit": 27,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55108,
+          "visit": 56,
+          "feeling_slot": 170,
+          "swap_site": false,
+          "paired_visit": 17,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55108,
+          "visit": 59,
+          "feeling_slot": 179,
+          "swap_site": true,
+          "paired_visit": 14,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        }
+      ]
+    },
+    "replication": {
+      "by_condition": {
+        "intact": {
+          "changed": {
+            "visits": 256,
+            "eligible": 113,
+            "channel": 10,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          },
+          "unchanged": {
+            "visits": 256,
+            "eligible": 111,
+            "channel": 10,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          }
+        },
+        "shuffled": {
+          "changed": {
+            "visits": 256,
+            "eligible": 115,
+            "channel": 11,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          },
+          "unchanged": {
+            "visits": 256,
+            "eligible": 110,
+            "channel": 12,
+            "reader_other_visit": 0,
+            "undetermined": 0
+          }
+        }
+      },
+      "own_slot_matches": {
+        "intact": {
+          "object": 512,
+          "position": 512,
+          "feeling": 512
+        },
+        "shuffled": {
+          "object": 512,
+          "position": 512,
+          "feeling": 512
+        }
+      },
+      "wrong_visits": [
+        {
+          "condition": "intact",
+          "seed": 55201,
+          "visit": 6,
+          "feeling_slot": 20,
+          "swap_site": false,
+          "paired_visit": 35,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "x",
+          "retest": "R",
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55201,
+          "visit": 17,
+          "feeling_slot": 53,
+          "swap_site": false,
+          "paired_visit": 8,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55201,
+          "visit": 26,
+          "feeling_slot": 80,
+          "swap_site": false,
+          "paired_visit": 51,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55201,
+          "visit": 6,
+          "feeling_slot": 20,
+          "swap_site": false,
+          "paired_visit": 35,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "x",
+          "retest": "R",
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55201,
+          "visit": 17,
+          "feeling_slot": 53,
+          "swap_site": false,
+          "paired_visit": 8,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55201,
+          "visit": 26,
+          "feeling_slot": 80,
+          "swap_site": false,
+          "paired_visit": 51,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55201,
+          "visit": 32,
+          "feeling_slot": 98,
+          "swap_site": true,
+          "paired_visit": 12,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55201,
+          "visit": 47,
+          "feeling_slot": 143,
+          "swap_site": true,
+          "paired_visit": 3,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55202,
+          "visit": 15,
+          "feeling_slot": 47,
+          "swap_site": true,
+          "paired_visit": 56,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55202,
+          "visit": 21,
+          "feeling_slot": 65,
+          "swap_site": false,
+          "paired_visit": 58,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55202,
+          "visit": 30,
+          "feeling_slot": 92,
+          "swap_site": false,
+          "paired_visit": 33,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55202,
+          "visit": 14,
+          "feeling_slot": 44,
+          "swap_site": false,
+          "paired_visit": 48,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "x",
+          "retest": "R",
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55202,
+          "visit": 21,
+          "feeling_slot": 65,
+          "swap_site": false,
+          "paired_visit": 58,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55202,
+          "visit": 22,
+          "feeling_slot": 68,
+          "swap_site": true,
+          "paired_visit": 5,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55202,
+          "visit": 30,
+          "feeling_slot": 92,
+          "swap_site": false,
+          "paired_visit": 33,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55203,
+          "visit": 18,
+          "feeling_slot": 56,
+          "swap_site": true,
+          "paired_visit": 10,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "x",
+          "retest": "R",
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55204,
+          "visit": 20,
+          "feeling_slot": 62,
+          "swap_site": true,
+          "paired_visit": 19,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55204,
+          "visit": 25,
+          "feeling_slot": 77,
+          "swap_site": true,
+          "paired_visit": 27,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55204,
+          "visit": 41,
+          "feeling_slot": 125,
+          "swap_site": false,
+          "paired_visit": 16,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55204,
+          "visit": 7,
+          "feeling_slot": 23,
+          "swap_site": true,
+          "paired_visit": 8,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55204,
+          "visit": 41,
+          "feeling_slot": 125,
+          "swap_site": false,
+          "paired_visit": 16,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55204,
+          "visit": 42,
+          "feeling_slot": 128,
+          "swap_site": true,
+          "paired_visit": 46,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55205,
+          "visit": 6,
+          "feeling_slot": 20,
+          "swap_site": false,
+          "paired_visit": 54,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55205,
+          "visit": 59,
+          "feeling_slot": 179,
+          "swap_site": false,
+          "paired_visit": 27,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55205,
+          "visit": 6,
+          "feeling_slot": 20,
+          "swap_site": false,
+          "paired_visit": 54,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55205,
+          "visit": 10,
+          "feeling_slot": 32,
+          "swap_site": true,
+          "paired_visit": 22,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55205,
+          "visit": 46,
+          "feeling_slot": 140,
+          "swap_site": true,
+          "paired_visit": 33,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55205,
+          "visit": 51,
+          "feeling_slot": 155,
+          "swap_site": false,
+          "paired_visit": 44,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "x",
+          "retest": "R",
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55205,
+          "visit": 59,
+          "feeling_slot": 179,
+          "swap_site": false,
+          "paired_visit": 27,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55205,
+          "visit": 60,
+          "feeling_slot": 182,
+          "swap_site": true,
+          "paired_visit": 0,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55206,
+          "visit": 26,
+          "feeling_slot": 80,
+          "swap_site": false,
+          "paired_visit": 46,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55206,
+          "visit": 53,
+          "feeling_slot": 161,
+          "swap_site": false,
+          "paired_visit": 36,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55206,
+          "visit": 26,
+          "feeling_slot": 80,
+          "swap_site": false,
+          "paired_visit": 46,
+          "event": [
+            "ball",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55206,
+          "visit": 39,
+          "feeling_slot": 119,
+          "swap_site": true,
+          "paired_visit": 58,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55206,
+          "visit": 53,
+          "feeling_slot": 161,
+          "swap_site": false,
+          "paired_visit": 36,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55207,
+          "visit": 12,
+          "feeling_slot": 38,
+          "swap_site": true,
+          "paired_visit": 8,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55207,
+          "visit": 17,
+          "feeling_slot": 53,
+          "swap_site": true,
+          "paired_visit": 40,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55207,
+          "visit": 31,
+          "feeling_slot": 95,
+          "swap_site": true,
+          "paired_visit": 30,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "x",
+          "retest": "R",
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55207,
+          "visit": 35,
+          "feeling_slot": 107,
+          "swap_site": true,
+          "paired_visit": 46,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55208,
+          "visit": 7,
+          "feeling_slot": 23,
+          "swap_site": true,
+          "paired_visit": 59,
+          "event": [
+            "cup",
+            "right"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "intact",
+          "seed": 55208,
+          "visit": 57,
+          "feeling_slot": 173,
+          "swap_site": true,
+          "paired_visit": 26,
+          "event": [
+            "ball",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "pleasant",
+          "first": "x",
+          "retest": "L",
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55208,
+          "visit": 22,
+          "feeling_slot": 68,
+          "swap_site": true,
+          "paired_visit": 56,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "unpleasant",
+          "intended_feeling": "pleasant",
+          "first": "L",
+          "retest": null,
+          "merged_feeling": "unpleasant",
+          "reader_feeling": "unpleasant",
+          "category": "channel"
+        },
+        {
+          "condition": "shuffled",
+          "seed": 55208,
+          "visit": 56,
+          "feeling_slot": 170,
+          "swap_site": true,
+          "paired_visit": 22,
+          "event": [
+            "cup",
+            "left"
+          ],
+          "old_feeling": "pleasant",
+          "intended_feeling": "unpleasant",
+          "first": "R",
+          "retest": null,
+          "merged_feeling": "pleasant",
+          "reader_feeling": "pleasant",
+          "category": "channel"
+        }
+      ]
+    }
+  }
+}
