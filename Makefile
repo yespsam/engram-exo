@@ -49,6 +49,10 @@ active-send-archive-frozen: | build
 	$(PYTHON) -m tools.active_send_archive $(FROZEN_DEMO)/paired/predictions.json $(FROZEN_DEMO)/paired/waveform.exo $(SYNTHETIC_SENDER) --receipt docs/paired-packet-fixture.json --output $(FROZEN_DEMO)/active-send-archive.json
 	cd $(FROZEN_DEMO) && echo 'bd75dccf8f6be062f922346d50e7c1889ae89d9054733a8d6fe1a169a56f90b8  active-send-archive.json' | shasum -a 256 -c -
 
+.PHONY: downstream-demo
+downstream-demo: active-send-archive active-send-archive-frozen
+	$(PYTHON) -m tools.downstream_demo build/active-send-archive.json $(FROZEN_DEMO)/active-send-archive.json build/downstream-results.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

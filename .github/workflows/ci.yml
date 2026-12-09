@@ -19,7 +19,13 @@ jobs:
         run: python -m pip install -r tools/research-requirements.txt olefile==0.47
       - name: Run unittest suite
         run: make PYTHON=python test
-      - name: Run EXO1, packet and active-send archive demos
-        run: make PYTHON=python demo active-packet-demo active-send-archive
-      - name: Reproduce the frozen 03ac report
-        run: make PYTHON=python active-send-archive-frozen
+      - name: Run EXO1 and packet demos
+        run: make PYTHON=python demo active-packet-demo
+      - name: Recover both archives and verify downstream actions and damage rejection
+        run: make PYTHON=python downstream-demo
+      - name: Save downstream verification results
+        uses: actions/upload-artifact@v4
+        with:
+          name: downstream-results
+          path: build/downstream-results.json
+          if-no-files-found: error

@@ -13,6 +13,12 @@ SOURCES = ("active_send_eeg", "eog_control", "prestim_control", "report_button",
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.:@+-]{0,127}")
 UTC = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?Z")
 
+# Audit notes may contain text, but must not embed scoring fields as JSON or assignments.
+SCORING_NOTE_FIELD = re.compile(
+    r"""(?<![a-z0-9])(?:studied|expected|key|intention|report|correct(?:ness)?|answer|ground[_ -]?truth)"""
+    r"""(?:["']?\s*[:=：]|\s+(?:yes|no|left|right)\b)""", re.IGNORECASE,
+)
+
 
 def _finite(value):
     return type(value) is int or (type(value) is float and math.isfinite(value))
@@ -57,6 +63,8 @@ def validate_packet(packet):
     notes = packet.get("notes")
     if notes is not None and not (isinstance(notes, str) and len(notes) <= 240 and notes.isprintable()):
         raise ValueError("notes must be short printable text")
+    if notes and SCORING_NOTE_FIELD.search(notes):
+        raise ValueError("scoring fields are not allowed in ASEND notes")
 
 
 def encode_packet(packet):
