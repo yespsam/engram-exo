@@ -131,6 +131,17 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+EVENT_AFFECT_RUN = build/event-affect-binding
+EVENT_AFFECT_REF = docs/event-affect-binding
+
+.PHONY: event-affect-binding event-affect-binding-initial event-affect-binding-replication
+event-affect-binding-initial event-affect-binding-replication: event-affect-binding-%: | build
+	$(PYTHON) -m tools.event_affect_experiment predict $* $(EVENT_AFFECT_RUN)/$*
+
+event-affect-binding: event-affect-binding-initial event-affect-binding-replication
+	$(PYTHON) -m tools.event_affect_score $(EVENT_AFFECT_RUN) $(EVENT_AFFECT_REF) $(EVENT_AFFECT_RUN)/score.json
+	cmp $(EVENT_AFFECT_REF)/score.json $(EVENT_AFFECT_RUN)/score.json
+
 OWNERSHIP_RUN = build/archive-ownership
 OWNERSHIP_REF = docs/archive-ownership
 
