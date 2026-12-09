@@ -1,6 +1,6 @@
 # 研究路线与实验记录
 
-两批模拟在相同预算下比较了原冲突优先策略和预留 8 个名额复核低把握交付的策略。预留名额使齐全错答减少，同时损失完整正确经历，正常和持续偏向通道均未达到采用条件，默认保留冲突优先。[本轮配对结果](LOW_CONFIDENCE_RETEST_RESULTS.md) · [低把握标记的独立验证](DELIVERY_CONFIDENCE_RESULTS.md) · [四周研究计划](MEMORY_HANDOFF_ROADMAP.md)
+归属实验的两批独立盲读均显示，互换后回答逐题跟随归档，删除访问反馈后相应命题答未知。完整归档认回约 43% 的自有命题，误认约 3%–4% 的对方独有命题。撤去独立来源关联后，原主人不可判定。[归属实验结果](ARCHIVE_OWNERSHIP_RESULTS.md) · [重复访问的来源混淆对照](REPEATED_MEMORY.md) · [四周研究计划](MEMORY_HANDOFF_ROADMAP.md)
 
 ## 优先验收重生后的记忆保留
 

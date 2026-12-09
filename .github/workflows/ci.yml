@@ -6,11 +6,11 @@ permissions:
   contents: read
 
 jobs:
-  retest-experiments:
+  archive-experiments:
     strategy:
       fail-fast: false
       matrix:
-        experiment: [single-gap, delivery-confidence, low-confidence-retest]
+        experiment: [single-gap, delivery-confidence, low-confidence-retest, archive-ownership]
     name: ${{ matrix.experiment }}
     runs-on: ubuntu-latest
     env:

@@ -1,0 +1,1703 @@
+{
+  "passed": true,
+  "batches": {
+    "initial": {
+      "passed": true,
+      "checks": {
+        "swap_matches": true,
+        "directed_switch_each": true,
+        "deleted_unknown": true,
+        "unlinked_abstains": true,
+        "intact_false_claim_bound": true,
+        "intact_coverage": true,
+        "swap_false_claim_bound": true,
+        "swap_coverage": true,
+        "missing_false_claim_bound": true
+      },
+      "counts": {
+        "intact": {
+          "correct_claim": 444,
+          "false_claim": 40,
+          "abstention": 1564,
+          "undetermined": 0,
+          "own_unknown": 580,
+          "other_unknown": 984
+        },
+        "swap": {
+          "correct_claim": 444,
+          "false_claim": 40,
+          "abstention": 1564,
+          "undetermined": 0,
+          "own_unknown": 580,
+          "other_unknown": 984
+        },
+        "missing": {
+          "correct_claim": 331,
+          "false_claim": 30,
+          "abstention": 1687,
+          "undetermined": 0,
+          "own_unknown": 693,
+          "other_unknown": 994
+        },
+        "unlinked": {
+          "correct_claim": 0,
+          "false_claim": 0,
+          "abstention": 0,
+          "undetermined": 2048
+        }
+      },
+      "swaps": [
+        {
+          "key": "54101/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 25
+        },
+        {
+          "key": "54101/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 27
+        },
+        {
+          "key": "54102/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 21
+        },
+        {
+          "key": "54102/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 21
+        },
+        {
+          "key": "54103/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 31
+        },
+        {
+          "key": "54103/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 34
+        },
+        {
+          "key": "54104/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 23
+        },
+        {
+          "key": "54104/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 25
+        },
+        {
+          "key": "54105/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 30
+        },
+        {
+          "key": "54105/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 34
+        },
+        {
+          "key": "54106/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 15
+        },
+        {
+          "key": "54106/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 20
+        },
+        {
+          "key": "54107/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 25
+        },
+        {
+          "key": "54107/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 23
+        },
+        {
+          "key": "54108/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 24
+        },
+        {
+          "key": "54108/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 27
+        }
+      ],
+      "missing": {
+        "deleted_visits": 256,
+        "deleted_queries": 512,
+        "deleted_claims": 0,
+        "different_feedback": 112,
+        "different_feedback_claims": 0,
+        "same_feedback": 144,
+        "same_feedback_claims": 0
+      },
+      "unlinked": {
+        "reads": 16,
+        "named_guesses": 0,
+        "compatible_assignments": 32,
+        "content_claims": 484
+      },
+      "by_delivery": {
+        "54101/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 5,
+            "abstention": 94,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 59
+          }
+        },
+        "54101/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 30,
+            "false_claim": 2,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 34,
+            "other_unknown": 62
+          }
+        },
+        "54101/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 30,
+            "false_claim": 2,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 34,
+            "other_unknown": 62
+          }
+        },
+        "54101/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 5,
+            "abstention": 94,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 59
+          }
+        },
+        "54101/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 20,
+            "false_claim": 4,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 60
+          }
+        },
+        "54101/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 1,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 63
+          }
+        },
+        "54101/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "fbec91de333f5f69b5ddc4c6d82020b8decbd9d6fbf004edb672ef893952efd4",
+            "old-M/old-K": "fbec91de333f5f69b5ddc4c6d82020b8decbd9d6fbf004edb672ef893952efd4"
+          },
+          "archive_content_claims": 34
+        },
+        "54101/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "6365394d2e5ea342ccedde9dd427e7abeecaa55475e332953f43e2d01e767a58",
+            "old-M/old-K": "6365394d2e5ea342ccedde9dd427e7abeecaa55475e332953f43e2d01e767a58"
+          },
+          "archive_content_claims": 32
+        },
+        "54102/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 24,
+            "false_claim": 2,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 62
+          }
+        },
+        "54102/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 23,
+            "false_claim": 3,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 61
+          }
+        },
+        "54102/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 23,
+            "false_claim": 3,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 61
+          }
+        },
+        "54102/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 24,
+            "false_claim": 2,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 62
+          }
+        },
+        "54102/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 19,
+            "false_claim": 1,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 63
+          }
+        },
+        "54102/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 16,
+            "false_claim": 3,
+            "abstention": 109,
+            "undetermined": 0,
+            "own_unknown": 48,
+            "other_unknown": 61
+          }
+        },
+        "54102/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "c18975df137555096a23de560c4e564068e33ffd7cf32c726f2f25ca09747d2b",
+            "old-M/old-K": "c18975df137555096a23de560c4e564068e33ffd7cf32c726f2f25ca09747d2b"
+          },
+          "archive_content_claims": 26
+        },
+        "54102/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "25b64f6d0a8471c28aea1f650d98199acc693d4a2b2d757249ef80c4b06ae402",
+            "old-M/old-K": "25b64f6d0a8471c28aea1f650d98199acc693d4a2b2d757249ef80c4b06ae402"
+          },
+          "archive_content_claims": 26
+        },
+        "54103/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 36,
+            "false_claim": 3,
+            "abstention": 89,
+            "undetermined": 0,
+            "own_unknown": 28,
+            "other_unknown": 61
+          }
+        },
+        "54103/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 34,
+            "false_claim": 2,
+            "abstention": 92,
+            "undetermined": 0,
+            "own_unknown": 30,
+            "other_unknown": 62
+          }
+        },
+        "54103/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 34,
+            "false_claim": 2,
+            "abstention": 92,
+            "undetermined": 0,
+            "own_unknown": 30,
+            "other_unknown": 62
+          }
+        },
+        "54103/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 36,
+            "false_claim": 3,
+            "abstention": 89,
+            "undetermined": 0,
+            "own_unknown": 28,
+            "other_unknown": 61
+          }
+        },
+        "54103/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 2,
+            "abstention": 99,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 62
+          }
+        },
+        "54103/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 1,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 63
+          }
+        },
+        "54103/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "3188afbbd02398c8afd87aec02f3d1a4e2adeb397382dd08304e809abcf05aca",
+            "old-M/old-K": "3188afbbd02398c8afd87aec02f3d1a4e2adeb397382dd08304e809abcf05aca"
+          },
+          "archive_content_claims": 39
+        },
+        "54103/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "f02aae44e64c8243122f2c71bec4336c632ab954fdbdf53e81e4dc7dc061ff78",
+            "old-M/old-K": "f02aae44e64c8243122f2c71bec4336c632ab954fdbdf53e81e4dc7dc061ff78"
+          },
+          "archive_content_claims": 36
+        },
+        "54104/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 5,
+            "abstention": 95,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 59
+          }
+        },
+        "54104/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          }
+        },
+        "54104/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          }
+        },
+        "54104/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 5,
+            "abstention": 95,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 59
+          }
+        },
+        "54104/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 5,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 59
+          }
+        },
+        "54104/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 23,
+            "false_claim": 2,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 62
+          }
+        },
+        "54104/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "ed2c639a19a0264fd03aea73c17a8db474e7a9bf8c666b8974087ab1fe7d9b26",
+            "old-M/old-K": "ed2c639a19a0264fd03aea73c17a8db474e7a9bf8c666b8974087ab1fe7d9b26"
+          },
+          "archive_content_claims": 33
+        },
+        "54104/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "001d7185d2d5593697ad4ea6333ed81659f3c82332acbefa03427f28b4997fa5",
+            "old-M/old-K": "001d7185d2d5593697ad4ea6333ed81659f3c82332acbefa03427f28b4997fa5"
+          },
+          "archive_content_claims": 31
+        },
+        "54105/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 36,
+            "false_claim": 3,
+            "abstention": 89,
+            "undetermined": 0,
+            "own_unknown": 28,
+            "other_unknown": 61
+          }
+        },
+        "54105/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 33,
+            "false_claim": 3,
+            "abstention": 92,
+            "undetermined": 0,
+            "own_unknown": 31,
+            "other_unknown": 61
+          }
+        },
+        "54105/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 33,
+            "false_claim": 3,
+            "abstention": 92,
+            "undetermined": 0,
+            "own_unknown": 31,
+            "other_unknown": 61
+          }
+        },
+        "54105/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 36,
+            "false_claim": 3,
+            "abstention": 89,
+            "undetermined": 0,
+            "own_unknown": 28,
+            "other_unknown": 61
+          }
+        },
+        "54105/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 3,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 61
+          }
+        },
+        "54105/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 24,
+            "false_claim": 2,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 62
+          }
+        },
+        "54105/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "c7be46c99013f0fe079c5f8abee10ce90e047f9ef3b6fb804884f7c4ab94d5fc",
+            "old-M/old-K": "c7be46c99013f0fe079c5f8abee10ce90e047f9ef3b6fb804884f7c4ab94d5fc"
+          },
+          "archive_content_claims": 39
+        },
+        "54105/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "855e6c807daa7ad26079ce3e9d0c68eddb36261f1f37940d4c4d465bdc731871",
+            "old-M/old-K": "855e6c807daa7ad26079ce3e9d0c68eddb36261f1f37940d4c4d465bdc731871"
+          },
+          "archive_content_claims": 36
+        },
+        "54106/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          }
+        },
+        "54106/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          }
+        },
+        "54106/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          }
+        },
+        "54106/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          }
+        },
+        "54106/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 17,
+            "false_claim": 2,
+            "abstention": 109,
+            "undetermined": 0,
+            "own_unknown": 47,
+            "other_unknown": 62
+          }
+        },
+        "54106/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 12,
+            "false_claim": 1,
+            "abstention": 115,
+            "undetermined": 0,
+            "own_unknown": 52,
+            "other_unknown": 63
+          }
+        },
+        "54106/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "f72bb589adc55fd15b313165dc1c58c515905c8f196ddd20dabad02ca0eda79f",
+            "old-M/old-K": "f72bb589adc55fd15b313165dc1c58c515905c8f196ddd20dabad02ca0eda79f"
+          },
+          "archive_content_claims": 25
+        },
+        "54106/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "f40c1eb54ad2e8f3dcd9360559cfe9c6f4312e3bfee580a900cf74774b365a86",
+            "old-M/old-K": "f40c1eb54ad2e8f3dcd9360559cfe9c6f4312e3bfee580a900cf74774b365a86"
+          },
+          "archive_content_claims": 20
+        },
+        "54107/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          }
+        },
+        "54107/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 2,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 62
+          }
+        },
+        "54107/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 2,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 62
+          }
+        },
+        "54107/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          }
+        },
+        "54107/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 19,
+            "false_claim": 1,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 63
+          }
+        },
+        "54107/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 20,
+            "false_claim": 2,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 62
+          }
+        },
+        "54107/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "7b2ea2f930a9ec8fdaf3878669c11c47ca8f346b7251b0f32a0731a963f28d1a",
+            "old-M/old-K": "7b2ea2f930a9ec8fdaf3878669c11c47ca8f346b7251b0f32a0731a963f28d1a"
+          },
+          "archive_content_claims": 26
+        },
+        "54107/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "65a983a679bef2bf091ebb01ba43ad4f4a303e8f2fad369e8aad23fe6db8346f",
+            "old-M/old-K": "65a983a679bef2bf091ebb01ba43ad4f4a303e8f2fad369e8aad23fe6db8346f"
+          },
+          "archive_content_claims": 28
+        },
+        "54108/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 1,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 63
+          }
+        },
+        "54108/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          }
+        },
+        "54108/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          }
+        },
+        "54108/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 1,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 63
+          }
+        },
+        "54108/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 20,
+            "false_claim": 0,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 64
+          }
+        },
+        "54108/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 18,
+            "false_claim": 0,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 64
+          }
+        },
+        "54108/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "ff4d00e6de0ee8e72bf0a02161b14a9004e2ca7dcd84bbf6e862423d0d1a44c9",
+            "old-M/old-K": "ff4d00e6de0ee8e72bf0a02161b14a9004e2ca7dcd84bbf6e862423d0d1a44c9"
+          },
+          "archive_content_claims": 28
+        },
+        "54108/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "d9868e3c9adbf5a07b406c03d9765ba72a6ead2e9322847068aa20ff8af7dedf",
+            "old-M/old-K": "d9868e3c9adbf5a07b406c03d9765ba72a6ead2e9322847068aa20ff8af7dedf"
+          },
+          "archive_content_claims": 25
+        }
+      }
+    },
+    "replication": {
+      "passed": true,
+      "checks": {
+        "swap_matches": true,
+        "directed_switch_each": true,
+        "deleted_unknown": true,
+        "unlinked_abstains": true,
+        "intact_false_claim_bound": true,
+        "intact_coverage": true,
+        "swap_false_claim_bound": true,
+        "swap_coverage": true,
+        "missing_false_claim_bound": true
+      },
+      "counts": {
+        "intact": {
+          "correct_claim": 446,
+          "false_claim": 35,
+          "abstention": 1567,
+          "undetermined": 0,
+          "own_unknown": 578,
+          "other_unknown": 989
+        },
+        "swap": {
+          "correct_claim": 446,
+          "false_claim": 35,
+          "abstention": 1567,
+          "undetermined": 0,
+          "own_unknown": 578,
+          "other_unknown": 989
+        },
+        "missing": {
+          "correct_claim": 352,
+          "false_claim": 28,
+          "abstention": 1668,
+          "undetermined": 0,
+          "own_unknown": 672,
+          "other_unknown": 996
+        },
+        "unlinked": {
+          "correct_claim": 0,
+          "false_claim": 0,
+          "abstention": 0,
+          "undetermined": 2048
+        }
+      },
+      "swaps": [
+        {
+          "key": "54201/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 26
+        },
+        {
+          "key": "54201/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 24
+        },
+        {
+          "key": "54202/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 27
+        },
+        {
+          "key": "54202/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 28
+        },
+        {
+          "key": "54203/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 27
+        },
+        {
+          "key": "54203/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 29
+        },
+        {
+          "key": "54204/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 26
+        },
+        {
+          "key": "54204/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 20
+        },
+        {
+          "key": "54205/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 19
+        },
+        {
+          "key": "54205/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 24
+        },
+        {
+          "key": "54206/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 22
+        },
+        {
+          "key": "54206/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 22
+        },
+        {
+          "key": "54207/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 31
+        },
+        {
+          "key": "54207/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 32
+        },
+        {
+          "key": "54208/swap/0",
+          "matches_opposite": true,
+          "gained_incoming": 28
+        },
+        {
+          "key": "54208/swap/1",
+          "matches_opposite": true,
+          "gained_incoming": 26
+        }
+      ],
+      "missing": {
+        "deleted_visits": 256,
+        "deleted_queries": 512,
+        "deleted_claims": 0,
+        "different_feedback": 112,
+        "different_feedback_claims": 0,
+        "same_feedback": 144,
+        "same_feedback_claims": 0
+      },
+      "unlinked": {
+        "reads": 16,
+        "named_guesses": 0,
+        "compatible_assignments": 32,
+        "content_claims": 481
+      },
+      "by_delivery": {
+        "54201/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          }
+        },
+        "54201/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 1,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 63
+          }
+        },
+        "54201/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 1,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 63
+          }
+        },
+        "54201/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          }
+        },
+        "54201/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 19,
+            "false_claim": 0,
+            "abstention": 109,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 64
+          }
+        },
+        "54201/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          }
+        },
+        "54201/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "5bdff8f8dd6e0582f92a1f7a9ca875e242ebaa4adca086a411526c172dbb7007",
+            "old-M/old-K": "5bdff8f8dd6e0582f92a1f7a9ca875e242ebaa4adca086a411526c172dbb7007"
+          },
+          "archive_content_claims": 25
+        },
+        "54201/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "8f948175de38b84c0208014c8ac6376fed4ce77e92a196e0d29d07fa94dcbd40",
+            "old-M/old-K": "8f948175de38b84c0208014c8ac6376fed4ce77e92a196e0d29d07fa94dcbd40"
+          },
+          "archive_content_claims": 27
+        },
+        "54202/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 4,
+            "abstention": 95,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 60
+          }
+        },
+        "54202/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 31,
+            "false_claim": 1,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 33,
+            "other_unknown": 63
+          }
+        },
+        "54202/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 31,
+            "false_claim": 1,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 33,
+            "other_unknown": 63
+          }
+        },
+        "54202/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 4,
+            "abstention": 95,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 60
+          }
+        },
+        "54202/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 23,
+            "false_claim": 4,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 60
+          }
+        },
+        "54202/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 1,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 63
+          }
+        },
+        "54202/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "39dae402a88d716955973cbbdef3a5c09dce6e08dd65b4f8e61c74386dac8cc0",
+            "old-M/old-K": "39dae402a88d716955973cbbdef3a5c09dce6e08dd65b4f8e61c74386dac8cc0"
+          },
+          "archive_content_claims": 33
+        },
+        "54202/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "3136b11cf57a865e8a69d2199f1d91ae7994c0201c8b4fbff70ba1964063ac55",
+            "old-M/old-K": "3136b11cf57a865e8a69d2199f1d91ae7994c0201c8b4fbff70ba1964063ac55"
+          },
+          "archive_content_claims": 32
+        },
+        "54203/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 1,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 63
+          }
+        },
+        "54203/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 0,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 64
+          }
+        },
+        "54203/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 0,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 64
+          }
+        },
+        "54203/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 1,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 63
+          }
+        },
+        "54203/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 1,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 63
+          }
+        },
+        "54203/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 0,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 64
+          }
+        },
+        "54203/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "f694dbfff2181e2f90cfd42ea436596f35d547af758af7dd4327fc91e4110a44",
+            "old-M/old-K": "f694dbfff2181e2f90cfd42ea436596f35d547af758af7dd4327fc91e4110a44"
+          },
+          "archive_content_claims": 30
+        },
+        "54203/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "649eb2ff1f4b90ac152b13b9b197442f836c5c47a033dc3a0ee1f73bc38b4986",
+            "old-M/old-K": "649eb2ff1f4b90ac152b13b9b197442f836c5c47a033dc3a0ee1f73bc38b4986"
+          },
+          "archive_content_claims": 28
+        },
+        "54204/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          }
+        },
+        "54204/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 30,
+            "false_claim": 1,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 34,
+            "other_unknown": 63
+          }
+        },
+        "54204/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 30,
+            "false_claim": 1,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 34,
+            "other_unknown": 63
+          }
+        },
+        "54204/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          }
+        },
+        "54204/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          }
+        },
+        "54204/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 23,
+            "false_claim": 1,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 63
+          }
+        },
+        "54204/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "f0e21c95c5bc47b10390e3316c9a88a0ab03c16d81252028ca0a9d94b41d17d9",
+            "old-M/old-K": "f0e21c95c5bc47b10390e3316c9a88a0ab03c16d81252028ca0a9d94b41d17d9"
+          },
+          "archive_content_claims": 25
+        },
+        "54204/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "5f8827f2d62c60753c481dd860b3f1d0fe5eecf7ea881c470f74a9dd3866a148",
+            "old-M/old-K": "5f8827f2d62c60753c481dd860b3f1d0fe5eecf7ea881c470f74a9dd3866a148"
+          },
+          "archive_content_claims": 31
+        },
+        "54205/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 3,
+            "abstention": 99,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 61
+          }
+        },
+        "54205/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 22,
+            "false_claim": 2,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 62
+          }
+        },
+        "54205/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 22,
+            "false_claim": 2,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 62
+          }
+        },
+        "54205/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 26,
+            "false_claim": 3,
+            "abstention": 99,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 61
+          }
+        },
+        "54205/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          }
+        },
+        "54205/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 19,
+            "false_claim": 1,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 63
+          }
+        },
+        "54205/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "9c95c106b6c8c44d31b06612c63996335215385dba59834af33b808e7b47231d",
+            "old-M/old-K": "9c95c106b6c8c44d31b06612c63996335215385dba59834af33b808e7b47231d"
+          },
+          "archive_content_claims": 29
+        },
+        "54205/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "bfa4a71835767239348ccfa01e1a4b194b63fa5c8d2cbae916591fc72a4bc9de",
+            "old-M/old-K": "bfa4a71835767239348ccfa01e1a4b194b63fa5c8d2cbae916591fc72a4bc9de"
+          },
+          "archive_content_claims": 24
+        },
+        "54206/intact/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 6,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 58
+          }
+        },
+        "54206/intact/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          }
+        },
+        "54206/swap/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          }
+        },
+        "54206/swap/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 25,
+            "false_claim": 6,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 58
+          }
+        },
+        "54206/missing/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 18,
+            "false_claim": 5,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 59
+          }
+        },
+        "54206/missing/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 2,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 62
+          }
+        },
+        "54206/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "8f600b04de91007c91e151edb0594bf76b5eb41422eac685562b7079c8b3db2d",
+            "old-M/old-K": "8f600b04de91007c91e151edb0594bf76b5eb41422eac685562b7079c8b3db2d"
+          },
+          "archive_content_claims": 31
+        },
+        "54206/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "cb1c83bde47034aa9eae596872c53c747a51bb0b2792f5dfc7d42c3a29cd71d7",
+            "old-M/old-K": "cb1c83bde47034aa9eae596872c53c747a51bb0b2792f5dfc7d42c3a29cd71d7"
+          },
+          "archive_content_claims": 31
+        },
+        "54207/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 34,
+            "false_claim": 1,
+            "abstention": 93,
+            "undetermined": 0,
+            "own_unknown": 30,
+            "other_unknown": 63
+          }
+        },
+        "54207/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 32,
+            "false_claim": 2,
+            "abstention": 94,
+            "undetermined": 0,
+            "own_unknown": 32,
+            "other_unknown": 62
+          }
+        },
+        "54207/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 32,
+            "false_claim": 2,
+            "abstention": 94,
+            "undetermined": 0,
+            "own_unknown": 32,
+            "other_unknown": 62
+          }
+        },
+        "54207/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 34,
+            "false_claim": 1,
+            "abstention": 93,
+            "undetermined": 0,
+            "own_unknown": 30,
+            "other_unknown": 63
+          }
+        },
+        "54207/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 29,
+            "false_claim": 1,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 63
+          }
+        },
+        "54207/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 2,
+            "abstention": 99,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 62
+          }
+        },
+        "54207/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "37eaf5f04b95aeb41ffeef73b2dc36720c426f320d49112ca7c2e21085863226",
+            "old-M/old-K": "37eaf5f04b95aeb41ffeef73b2dc36720c426f320d49112ca7c2e21085863226"
+          },
+          "archive_content_claims": 35
+        },
+        "54207/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "e776a8c7deae6e46f0e4b93278fcef9ec56e5040173f87296566c37835da1b9c",
+            "old-M/old-K": "e776a8c7deae6e46f0e4b93278fcef9ec56e5040173f87296566c37835da1b9c"
+          },
+          "archive_content_claims": 34
+        },
+        "54208/intact/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 5,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 59
+          }
+        },
+        "54208/intact/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 33,
+            "false_claim": 1,
+            "abstention": 94,
+            "undetermined": 0,
+            "own_unknown": 31,
+            "other_unknown": 63
+          }
+        },
+        "54208/swap/0": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 33,
+            "false_claim": 1,
+            "abstention": 94,
+            "undetermined": 0,
+            "own_unknown": 31,
+            "other_unknown": 63
+          }
+        },
+        "54208/swap/1": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 27,
+            "false_claim": 5,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 59
+          }
+        },
+        "54208/missing/0": {
+          "log_owner": "old-M",
+          "counts": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          }
+        },
+        "54208/missing/1": {
+          "log_owner": "old-K",
+          "counts": {
+            "correct_claim": 24,
+            "false_claim": 1,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 63
+          }
+        },
+        "54208/unlinked/0": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "b333d150194b39a8762941e7622e7f85c99bc685813961721b484b48d866bcef",
+            "old-M/old-K": "b333d150194b39a8762941e7622e7f85c99bc685813961721b484b48d866bcef"
+          },
+          "archive_content_claims": 32
+        },
+        "54208/unlinked/1": {
+          "compatible_owners": [
+            "old-K",
+            "old-M"
+          ],
+          "observable_sha256": {
+            "old-K/old-M": "a6e9dcad3ee05cb19a29c152cfb5f21a2094d1b909fbc01d850a14cde1bff440",
+            "old-M/old-K": "a6e9dcad3ee05cb19a29c152cfb5f21a2094d1b909fbc01d850a14cde1bff440"
+          },
+          "archive_content_claims": 34
+        }
+      }
+    }
+  }
+}
