@@ -36,6 +36,10 @@ source-demo: build/exo-robot
 optical-demo:
 	$(PYTHON) -m source_memory.optical demo build/optical-demo
 
+.PHONY: paired-packet-demo
+paired-packet-demo: | build
+	$(PYTHON) -m tools.paired_packet_demo build/paired-packet-demo
+
 .PHONY: active-packet-demo
 PACKET_DEMO = build/active-packet-demo
 active-packet-demo: | build

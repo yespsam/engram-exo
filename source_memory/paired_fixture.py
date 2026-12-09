@@ -62,7 +62,9 @@ def fixture():
 def main():
     cmd = argparse.ArgumentParser(description=__doc__)
     cmd.add_argument("output", type=Path)
-    directory = cmd.parse_args().output
+    cmd.add_argument("--inputs-only", action="store_true", help="leave prediction and scoring to separate processes")
+    args = cmd.parse_args()
+    directory = args.output
     directory.mkdir(exist_ok=True, parents=True)
     if any(directory.iterdir()):
         cmd.error("Choose an empty fixture directory")
@@ -70,6 +72,8 @@ def main():
     save(directory/"manifest.json", log)
     save(directory/"key.json", key)
     np.savez_compressed(directory/"capture.npz", **capture)
+    if args.inputs_only:
+        return
     with np.load(directory/"capture.npz", allow_pickle=False) as raw:
         predictions = blind_predict(log, raw)
     save(directory/"predictions.json", predictions)

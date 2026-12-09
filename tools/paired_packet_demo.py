@@ -1,0 +1,88 @@
+"""Exercise the synthetic paired-send archive and scorer across distinct processes."""
+import argparse
+from array import array
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+import numpy as np
+
+from engram.cartridge import Recording, atomic_write, encode
+from engram.packet_bank import FILES, write_members
+from source_memory.paired_send import CAL, groups
+from tools.active_send import save
+
+# Fixed logical time for a reproducible synthetic fixture.
+STAMP = "2000-01-01T00:00:00Z"
+CELLS = ("correct_recall_delivered", "correct_recall_misdelivered",
+         "wrong_recall_delivered", "wrong_recall_changed_to_studied")
+
+
+def command(module, *args):
+    return subprocess.check_output([sys.executable, "-m", module, *map(str, args)])
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def demo(scratch, out):
+    fixture = scratch / "fixture"
+    command("source_memory.paired_fixture", fixture, "--inputs-only")
+    pred, ledger, wave = (scratch / n for n in ("predictions.json", "packets.asend.jsonl", "waveform.exo"))
+    capture = fixture / "capture.npz"
+    prediction_hash = command("source_memory.paired_send", fixture / "manifest.json", pred,
+                              "--capture", capture, "--packets", ledger, "--policy", "agreement",
+                              "--subject-id", "synthetic", "--timestamp-utc", STAMP).decode().strip()
+    if prediction_hash != digest(pred):
+        raise ValueError("blind prediction digest differs")
+    receipt = scratch / "receipt.json"
+    save(receipt, dict(predictions_sha256=prediction_hash, packets_sha256=digest(ledger)))
+    with np.load(capture, allow_pickle=False) as recording:
+        events, end = groups(recording["green_left"], recording["green_right"])[CAL]
+        start = events[0][0] - 50
+        channel = recording["channels"].tolist().index("P7")
+        samples = array("f", recording["uv"][start:end, channel])
+        atomic_write(wave, encode(Recording(0, "paired-fixture:P7:t49", 250, samples, [])))
+    image, device, cold = (scratch / n for n in ("archive.nor", "spi.bin", "readback.nor"))
+    command("engram.packet_bank", "write", wave, ledger, image, "--created-at", STAMP)
+    command("chip.spi", "write", image, "--file-bank", device)
+    command("chip.spi", "read", cold, "--file-bank", device)
+    restored = scratch / "restored"
+    command("engram.packet_bank", "read", cold, restored)
+    if digest(image) != digest(cold) or (restored / FILES[0]).read_bytes() != wave.read_bytes():
+        raise ValueError("cold bank or waveform differs")
+    recorded = json.loads(receipt.read_bytes())
+    key = fixture / "key.json"
+    baseline = json.loads(command("tools.paired_memory_score", pred, key, "--prediction-sha256",
+                                  recorded["predictions_sha256"]))
+    checked = scratch / "scored.asend.jsonl"
+    scored = json.loads(command("tools.paired_memory_score", pred, key, "--prediction-sha256",
+                                recorded["predictions_sha256"], "--packets", restored / FILES[1],
+                                "--packets-sha256", recorded["packets_sha256"], "--export-packets", checked))
+    if (digest(checked) != recorded["packets_sha256"] or [baseline[c] for c in CELLS] != [3, 3, 2, 2]
+            or [scored[c] for c in CELLS] != [3, 3, 2, 2]
+            or scored["missing"] != {"report": 1, "decoded": 1}
+            or scored["packet_status"] != {"delivered": 11, "unknown": 1}):
+        raise ValueError("synthetic packet score differs from planted attempts")
+    summary = scratch / "summary.json"
+    save(summary, dict(origin="synthetic", session=scored["session"], attempts=scored["attempts"],
+                       model_version=scored["model_version"], packet_status=scored["packet_status"],
+                       complete=scored["complete"], missing=scored["missing"],
+                       error_cells={c: scored[c] for c in CELLS}, baseline_error_cells={c: baseline[c] for c in CELLS},
+                       **recorded, file_bank_sha256=digest(cold), waveform_scope="first test trial P7",
+                       manifest_sha256=digest(restored / FILES[2])))
+    paths = [*(restored / name for name in FILES), pred, receipt, cold, key, summary]
+    write_members(out, [p.read_bytes() for p in paths], names=[p.name for p in paths])
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("output", type=Path)
+    args = cli.parse_args()
+    with TemporaryDirectory() as tmp:
+        demo(Path(tmp), args.output)
+    print(args.output / "summary.json")
