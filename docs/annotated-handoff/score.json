@@ -1,0 +1,319 @@
+{
+  "batches": {
+    "initial": {
+      "cold_by_world": {
+        "A": {
+          "correct": 38,
+          "reversed": 6,
+          "unknown": 8
+        },
+        "B": {
+          "correct": 37,
+          "reversed": 7,
+          "unknown": 8
+        }
+      },
+      "poses": {
+        "near": {
+          "opportunities": 104,
+          "arms": {
+            "own": {
+              "retrieved": 62,
+              "wrong_tray": 13,
+              "missed_grip": 13,
+              "abstained": 16
+            },
+            "swap": {
+              "retrieved": 12,
+              "wrong_tray": 75,
+              "missed_grip": 1,
+              "abstained": 16
+            },
+            "empty": {
+              "retrieved": 45,
+              "wrong_tray": 52,
+              "missed_grip": 7,
+              "abstained": 0
+            }
+          },
+          "cold_vs_action": {
+            "correct": {
+              "retrieved": 62,
+              "wrong_tray": 0,
+              "missed_grip": 13,
+              "abstained": 0
+            },
+            "reversed": {
+              "retrieved": 0,
+              "wrong_tray": 13,
+              "missed_grip": 0,
+              "abstained": 0
+            },
+            "unknown": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 16
+            }
+          },
+          "direct_correct_side": {
+            "retrieved": 90,
+            "wrong_tray": 0,
+            "missed_grip": 14,
+            "abstained": 0
+          },
+          "forgone_retrievals": {
+            "correct": 0,
+            "reversed": 12,
+            "unknown": 16
+          },
+          "control_gain_counts": {
+            "empty": 17,
+            "swap": 50
+          },
+          "mapping_errors": 0,
+          "unknown_actions": 0,
+          "gates": {
+            "control_gain": true,
+            "wrong_tray": true,
+            "mapping": true,
+            "unknown_abstention": true
+          },
+          "previous_own_retrieved": {
+            "brightness": 35,
+            "locator": 37
+          }
+        },
+        "far": {
+          "opportunities": 104,
+          "arms": {
+            "own": {
+              "retrieved": 62,
+              "wrong_tray": 13,
+              "missed_grip": 13,
+              "abstained": 16
+            },
+            "swap": {
+              "retrieved": 12,
+              "wrong_tray": 75,
+              "missed_grip": 1,
+              "abstained": 16
+            },
+            "empty": {
+              "retrieved": 45,
+              "wrong_tray": 52,
+              "missed_grip": 7,
+              "abstained": 0
+            }
+          },
+          "cold_vs_action": {
+            "correct": {
+              "retrieved": 62,
+              "wrong_tray": 0,
+              "missed_grip": 13,
+              "abstained": 0
+            },
+            "reversed": {
+              "retrieved": 0,
+              "wrong_tray": 13,
+              "missed_grip": 0,
+              "abstained": 0
+            },
+            "unknown": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 16
+            }
+          },
+          "direct_correct_side": {
+            "retrieved": 90,
+            "wrong_tray": 0,
+            "missed_grip": 14,
+            "abstained": 0
+          },
+          "forgone_retrievals": {
+            "correct": 0,
+            "reversed": 12,
+            "unknown": 16
+          },
+          "control_gain_counts": {
+            "empty": 17,
+            "swap": 50
+          },
+          "mapping_errors": 0,
+          "unknown_actions": 0,
+          "gates": {
+            "control_gain": true,
+            "wrong_tray": true,
+            "mapping": true,
+            "unknown_abstention": true
+          },
+          "previous_own_retrieved": {
+            "brightness": 35,
+            "locator": 37
+          }
+        }
+      },
+      "passed": true
+    },
+    "replication": {
+      "cold_by_world": {
+        "A": {
+          "correct": 36,
+          "reversed": 3,
+          "unknown": 13
+        },
+        "B": {
+          "correct": 36,
+          "reversed": 3,
+          "unknown": 13
+        }
+      },
+      "poses": {
+        "near": {
+          "opportunities": 104,
+          "arms": {
+            "own": {
+              "retrieved": 63,
+              "wrong_tray": 6,
+              "missed_grip": 9,
+              "abstained": 26
+            },
+            "swap": {
+              "retrieved": 5,
+              "wrong_tray": 72,
+              "missed_grip": 1,
+              "abstained": 26
+            },
+            "empty": {
+              "retrieved": 46,
+              "wrong_tray": 52,
+              "missed_grip": 6,
+              "abstained": 0
+            }
+          },
+          "cold_vs_action": {
+            "correct": {
+              "retrieved": 63,
+              "wrong_tray": 0,
+              "missed_grip": 9,
+              "abstained": 0
+            },
+            "reversed": {
+              "retrieved": 0,
+              "wrong_tray": 6,
+              "missed_grip": 0,
+              "abstained": 0
+            },
+            "unknown": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 26
+            }
+          },
+          "direct_correct_side": {
+            "retrieved": 92,
+            "wrong_tray": 0,
+            "missed_grip": 12,
+            "abstained": 0
+          },
+          "forgone_retrievals": {
+            "correct": 0,
+            "reversed": 5,
+            "unknown": 24
+          },
+          "control_gain_counts": {
+            "empty": 17,
+            "swap": 58
+          },
+          "mapping_errors": 0,
+          "unknown_actions": 0,
+          "gates": {
+            "control_gain": true,
+            "wrong_tray": true,
+            "mapping": true,
+            "unknown_abstention": true
+          },
+          "previous_own_retrieved": {
+            "brightness": 32,
+            "locator": 28
+          }
+        },
+        "far": {
+          "opportunities": 104,
+          "arms": {
+            "own": {
+              "retrieved": 63,
+              "wrong_tray": 6,
+              "missed_grip": 9,
+              "abstained": 26
+            },
+            "swap": {
+              "retrieved": 5,
+              "wrong_tray": 72,
+              "missed_grip": 1,
+              "abstained": 26
+            },
+            "empty": {
+              "retrieved": 46,
+              "wrong_tray": 52,
+              "missed_grip": 6,
+              "abstained": 0
+            }
+          },
+          "cold_vs_action": {
+            "correct": {
+              "retrieved": 63,
+              "wrong_tray": 0,
+              "missed_grip": 9,
+              "abstained": 0
+            },
+            "reversed": {
+              "retrieved": 0,
+              "wrong_tray": 6,
+              "missed_grip": 0,
+              "abstained": 0
+            },
+            "unknown": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 26
+            }
+          },
+          "direct_correct_side": {
+            "retrieved": 92,
+            "wrong_tray": 0,
+            "missed_grip": 12,
+            "abstained": 0
+          },
+          "forgone_retrievals": {
+            "correct": 0,
+            "reversed": 5,
+            "unknown": 24
+          },
+          "control_gain_counts": {
+            "empty": 17,
+            "swap": 58
+          },
+          "mapping_errors": 0,
+          "unknown_actions": 0,
+          "gates": {
+            "control_gain": true,
+            "wrong_tray": true,
+            "mapping": true,
+            "unknown_abstention": true
+          },
+          "previous_own_retrieved": {
+            "brightness": 32,
+            "locator": 28
+          }
+        }
+      },
+      "passed": true
+    }
+  },
+  "passed": true
+}
