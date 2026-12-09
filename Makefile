@@ -151,6 +151,21 @@ PHOTO_RUN = build/photo-tabletop
 PHOTO_REF = docs/photo-tabletop
 PHOTO_CACHE ?= build/photo-intake
 
+CUP_REF = docs/cup-locator
+CUP_RUN = build/cup-locator
+
+.PHONY: cup-locator cup-locator-initial cup-locator-replication cup-locator-score
+cup-locator-initial cup-locator-replication: cup-locator-%: | build
+	$(PYTHON) -m tools.cup_locator_trial predict $* $(PHOTO_CACHE) $(CUP_REF) $(CUP_RUN)/$*
+
+cup-locator: cup-locator-initial cup-locator-replication
+	$(PYTHON) -m tools.cup_locator_score $(CUP_RUN) $(CUP_REF) $(CUP_RUN)/score.json
+	cmp $(CUP_REF)/score.json $(CUP_RUN)/score.json
+
+cup-locator-score: | build
+	$(PYTHON) -m tools.cup_locator_score $(CUP_REF) $(CUP_REF) $(CUP_RUN)/score.json
+	cmp $(CUP_REF)/score.json $(CUP_RUN)/score.json
+
 .PHONY: photo-tabletop photo-tabletop-initial photo-tabletop-replication
 photo-tabletop-initial photo-tabletop-replication: photo-tabletop-%: | build
 	$(PYTHON) -m tools.photo_tabletop predict $* $(PHOTO_CACHE) $(PHOTO_REF) $(PHOTO_RUN)/$*
