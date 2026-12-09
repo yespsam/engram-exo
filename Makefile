@@ -87,6 +87,16 @@ recode-simulation: | build
 	$(PYTHON) -m tools.recode_score $(RECODE_RUN) $(RECODE_REFERENCE) $(RECODE_RUN)/score.json
 	cmp $(RECODE_REFERENCE)/score.json $(RECODE_RUN)/score.json
 
+RECODE_EPISODES_RUN = build/recode-episodes
+RECODE_EPISODES_REFERENCE = docs/recode-episodes
+
+.PHONY: recode-episodes
+recode-episodes: | build
+	$(PYTHON) -m tools.recode_episodes predict initial $(RECODE_EPISODES_RUN)/initial
+	$(PYTHON) -m tools.recode_episodes predict replication $(RECODE_EPISODES_RUN)/replication
+	$(PYTHON) -m tools.recode_episode_score $(RECODE_EPISODES_RUN) $(RECODE_EPISODES_REFERENCE) $(RECODE_EPISODES_RUN)/score.json
+	cmp $(RECODE_EPISODES_REFERENCE)/score.json $(RECODE_EPISODES_RUN)/score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

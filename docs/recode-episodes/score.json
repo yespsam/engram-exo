@@ -1,0 +1,657 @@
+{
+  "batches": {
+    "initial": {
+      "episodes": 64,
+      "sends_per_arm_condition": 256,
+      "world_to_old": {
+        "fields": {
+          "object": {
+            "correct": 64,
+            "wrong": 0,
+            "undelivered": 0
+          },
+          "first": {
+            "correct": 48,
+            "wrong": 16,
+            "undelivered": 0
+          },
+          "last": {
+            "correct": 64,
+            "wrong": 0,
+            "undelivered": 0
+          }
+        },
+        "episodes": {
+          "exact": 48,
+          "complete_wrong": 16,
+          "incomplete": 0
+        },
+        "order_on_moves": {
+          "correct": 25,
+          "reversed": 0,
+          "other_known": 7,
+          "unknown": 0
+        }
+      },
+      "totals": {
+        "baseline": {
+          "A": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 43,
+                  "wrong": 5,
+                  "undelivered": 16
+                },
+                "first": {
+                  "correct": 51,
+                  "wrong": 5,
+                  "undelivered": 8
+                },
+                "last": {
+                  "correct": 49,
+                  "wrong": 4,
+                  "undelivered": 11
+                }
+              },
+              "episodes": {
+                "exact": 21,
+                "complete_wrong": 12,
+                "incomplete": 31
+              },
+              "order_on_moves": {
+                "correct": 21,
+                "reversed": 0,
+                "other_known": 7,
+                "unknown": 6
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 43,
+                  "wrong": 5,
+                  "undelivered": 16
+                },
+                "first": {
+                  "correct": 40,
+                  "wrong": 16,
+                  "undelivered": 8
+                },
+                "last": {
+                  "correct": 49,
+                  "wrong": 4,
+                  "undelivered": 11
+                }
+              },
+              "episodes": {
+                "exact": 17,
+                "complete_wrong": 16,
+                "incomplete": 31
+              },
+              "order_on_moves": {
+                "correct": 17,
+                "reversed": 0,
+                "other_known": 8,
+                "unknown": 7
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 131,
+              "inherited_old_error": 12,
+              "new_error": 13,
+              "cancelled_old_error": 1,
+              "missing_old_correct": 32,
+              "missing_old_wrong": 3
+            }
+          },
+          "C": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 41,
+                  "wrong": 5,
+                  "undelivered": 18
+                },
+                "first": {
+                  "correct": 43,
+                  "wrong": 5,
+                  "undelivered": 16
+                },
+                "last": {
+                  "correct": 47,
+                  "wrong": 3,
+                  "undelivered": 14
+                }
+              },
+              "episodes": {
+                "exact": 14,
+                "complete_wrong": 10,
+                "incomplete": 40
+              },
+              "order_on_moves": {
+                "correct": 12,
+                "reversed": 0,
+                "other_known": 6,
+                "unknown": 16
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 41,
+                  "wrong": 5,
+                  "undelivered": 18
+                },
+                "first": {
+                  "correct": 31,
+                  "wrong": 17,
+                  "undelivered": 16
+                },
+                "last": {
+                  "correct": 47,
+                  "wrong": 3,
+                  "undelivered": 14
+                }
+              },
+              "episodes": {
+                "exact": 9,
+                "complete_wrong": 15,
+                "incomplete": 40
+              },
+              "order_on_moves": {
+                "correct": 8,
+                "reversed": 0,
+                "other_known": 11,
+                "unknown": 13
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 118,
+              "inherited_old_error": 13,
+              "new_error": 12,
+              "cancelled_old_error": 1,
+              "missing_old_correct": 46,
+              "missing_old_wrong": 2
+            }
+          }
+        },
+        "bias": {
+          "A": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 35,
+                  "wrong": 19,
+                  "undelivered": 10
+                },
+                "first": {
+                  "correct": 35,
+                  "wrong": 19,
+                  "undelivered": 10
+                },
+                "last": {
+                  "correct": 38,
+                  "wrong": 16,
+                  "undelivered": 10
+                }
+              },
+              "episodes": {
+                "exact": 8,
+                "complete_wrong": 31,
+                "incomplete": 25
+              },
+              "order_on_moves": {
+                "correct": 5,
+                "reversed": 0,
+                "other_known": 20,
+                "unknown": 9
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 35,
+                  "wrong": 19,
+                  "undelivered": 10
+                },
+                "first": {
+                  "correct": 32,
+                  "wrong": 22,
+                  "undelivered": 10
+                },
+                "last": {
+                  "correct": 38,
+                  "wrong": 16,
+                  "undelivered": 10
+                }
+              },
+              "episodes": {
+                "exact": 8,
+                "complete_wrong": 31,
+                "incomplete": 25
+              },
+              "order_on_moves": {
+                "correct": 2,
+                "reversed": 0,
+                "other_known": 22,
+                "unknown": 8
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 100,
+              "inherited_old_error": 8,
+              "new_error": 49,
+              "cancelled_old_error": 5,
+              "missing_old_correct": 27,
+              "missing_old_wrong": 3
+            }
+          },
+          "C": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 38,
+                  "wrong": 11,
+                  "undelivered": 15
+                },
+                "first": {
+                  "correct": 39,
+                  "wrong": 8,
+                  "undelivered": 17
+                },
+                "last": {
+                  "correct": 37,
+                  "wrong": 10,
+                  "undelivered": 17
+                }
+              },
+              "episodes": {
+                "exact": 15,
+                "complete_wrong": 13,
+                "incomplete": 36
+              },
+              "order_on_moves": {
+                "correct": 11,
+                "reversed": 0,
+                "other_known": 9,
+                "unknown": 14
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 38,
+                  "wrong": 11,
+                  "undelivered": 15
+                },
+                "first": {
+                  "correct": 31,
+                  "wrong": 16,
+                  "undelivered": 17
+                },
+                "last": {
+                  "correct": 37,
+                  "wrong": 10,
+                  "undelivered": 17
+                }
+              },
+              "episodes": {
+                "exact": 11,
+                "complete_wrong": 17,
+                "incomplete": 36
+              },
+              "order_on_moves": {
+                "correct": 6,
+                "reversed": 1,
+                "other_known": 11,
+                "unknown": 14
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 106,
+              "inherited_old_error": 8,
+              "new_error": 29,
+              "cancelled_old_error": 0,
+              "missing_old_correct": 41,
+              "missing_old_wrong": 8
+            }
+          }
+        }
+      },
+      "checks": {
+        "bias_gain": true,
+        "bias_complete_wrong_bounded": true,
+        "baseline_exact_preserved": false
+      },
+      "passed": false
+    },
+    "replication": {
+      "episodes": 64,
+      "sends_per_arm_condition": 256,
+      "world_to_old": {
+        "fields": {
+          "object": {
+            "correct": 64,
+            "wrong": 0,
+            "undelivered": 0
+          },
+          "first": {
+            "correct": 48,
+            "wrong": 16,
+            "undelivered": 0
+          },
+          "last": {
+            "correct": 64,
+            "wrong": 0,
+            "undelivered": 0
+          }
+        },
+        "episodes": {
+          "exact": 48,
+          "complete_wrong": 16,
+          "incomplete": 0
+        },
+        "order_on_moves": {
+          "correct": 22,
+          "reversed": 0,
+          "other_known": 10,
+          "unknown": 0
+        }
+      },
+      "totals": {
+        "baseline": {
+          "A": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 50,
+                  "wrong": 7,
+                  "undelivered": 7
+                },
+                "first": {
+                  "correct": 42,
+                  "wrong": 6,
+                  "undelivered": 16
+                },
+                "last": {
+                  "correct": 48,
+                  "wrong": 3,
+                  "undelivered": 13
+                }
+              },
+              "episodes": {
+                "exact": 23,
+                "complete_wrong": 10,
+                "incomplete": 31
+              },
+              "order_on_moves": {
+                "correct": 12,
+                "reversed": 0,
+                "other_known": 4,
+                "unknown": 12
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 50,
+                  "wrong": 7,
+                  "undelivered": 7
+                },
+                "first": {
+                  "correct": 28,
+                  "wrong": 20,
+                  "undelivered": 16
+                },
+                "last": {
+                  "correct": 48,
+                  "wrong": 3,
+                  "undelivered": 13
+                }
+              },
+              "episodes": {
+                "exact": 15,
+                "complete_wrong": 18,
+                "incomplete": 31
+              },
+              "order_on_moves": {
+                "correct": 10,
+                "reversed": 0,
+                "other_known": 11,
+                "unknown": 11
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 126,
+              "inherited_old_error": 14,
+              "new_error": 16,
+              "cancelled_old_error": 0,
+              "missing_old_correct": 34,
+              "missing_old_wrong": 2
+            }
+          },
+          "C": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 49,
+                  "wrong": 4,
+                  "undelivered": 11
+                },
+                "first": {
+                  "correct": 39,
+                  "wrong": 5,
+                  "undelivered": 20
+                },
+                "last": {
+                  "correct": 49,
+                  "wrong": 1,
+                  "undelivered": 14
+                }
+              },
+              "episodes": {
+                "exact": 18,
+                "complete_wrong": 6,
+                "incomplete": 40
+              },
+              "order_on_moves": {
+                "correct": 13,
+                "reversed": 0,
+                "other_known": 2,
+                "unknown": 13
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 49,
+                  "wrong": 4,
+                  "undelivered": 11
+                },
+                "first": {
+                  "correct": 30,
+                  "wrong": 14,
+                  "undelivered": 20
+                },
+                "last": {
+                  "correct": 49,
+                  "wrong": 1,
+                  "undelivered": 14
+                }
+              },
+              "episodes": {
+                "exact": 13,
+                "complete_wrong": 11,
+                "incomplete": 40
+              },
+              "order_on_moves": {
+                "correct": 12,
+                "reversed": 0,
+                "other_known": 7,
+                "unknown": 13
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 128,
+              "inherited_old_error": 9,
+              "new_error": 10,
+              "cancelled_old_error": 0,
+              "missing_old_correct": 38,
+              "missing_old_wrong": 7
+            }
+          }
+        },
+        "bias": {
+          "A": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 32,
+                  "wrong": 26,
+                  "undelivered": 6
+                },
+                "first": {
+                  "correct": 32,
+                  "wrong": 28,
+                  "undelivered": 4
+                },
+                "last": {
+                  "correct": 31,
+                  "wrong": 27,
+                  "undelivered": 6
+                }
+              },
+              "episodes": {
+                "exact": 9,
+                "complete_wrong": 40,
+                "incomplete": 15
+              },
+              "order_on_moves": {
+                "correct": 1,
+                "reversed": 0,
+                "other_known": 23,
+                "unknown": 4
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 32,
+                  "wrong": 26,
+                  "undelivered": 6
+                },
+                "first": {
+                  "correct": 30,
+                  "wrong": 30,
+                  "undelivered": 4
+                },
+                "last": {
+                  "correct": 31,
+                  "wrong": 27,
+                  "undelivered": 6
+                }
+              },
+              "episodes": {
+                "exact": 7,
+                "complete_wrong": 42,
+                "incomplete": 15
+              },
+              "order_on_moves": {
+                "correct": 0,
+                "reversed": 0,
+                "other_known": 29,
+                "unknown": 3
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 86,
+              "inherited_old_error": 9,
+              "new_error": 74,
+              "cancelled_old_error": 7,
+              "missing_old_correct": 16,
+              "missing_old_wrong": 0
+            }
+          },
+          "C": {
+            "old_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 38,
+                  "wrong": 14,
+                  "undelivered": 12
+                },
+                "first": {
+                  "correct": 37,
+                  "wrong": 17,
+                  "undelivered": 10
+                },
+                "last": {
+                  "correct": 40,
+                  "wrong": 11,
+                  "undelivered": 13
+                }
+              },
+              "episodes": {
+                "exact": 16,
+                "complete_wrong": 22,
+                "incomplete": 26
+              },
+              "order_on_moves": {
+                "correct": 8,
+                "reversed": 0,
+                "other_known": 10,
+                "unknown": 10
+              }
+            },
+            "world_to_new": {
+              "fields": {
+                "object": {
+                  "correct": 38,
+                  "wrong": 14,
+                  "undelivered": 12
+                },
+                "first": {
+                  "correct": 30,
+                  "wrong": 24,
+                  "undelivered": 10
+                },
+                "last": {
+                  "correct": 40,
+                  "wrong": 11,
+                  "undelivered": 13
+                }
+              },
+              "episodes": {
+                "exact": 15,
+                "complete_wrong": 23,
+                "incomplete": 26
+              },
+              "order_on_moves": {
+                "correct": 8,
+                "reversed": 1,
+                "other_known": 14,
+                "unknown": 9
+              }
+            },
+            "field_origins": {
+              "faithful_correct": 104,
+              "inherited_old_error": 11,
+              "new_error": 38,
+              "cancelled_old_error": 4,
+              "missing_old_correct": 34,
+              "missing_old_wrong": 1
+            }
+          }
+        }
+      },
+      "checks": {
+        "bias_gain": true,
+        "bias_complete_wrong_bounded": true,
+        "baseline_exact_preserved": false
+      },
+      "passed": false
+    }
+  },
+  "adopt_c": false
+}
