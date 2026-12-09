@@ -19,7 +19,7 @@
 
 ## 审查补充记录
 
-当前版本共 **358 项测试**。主研究环境通过 356 项，另 2 项在 FlyGym 环境通过。其中 6 项覆盖下游读包。第二周公开回放包和清单仍逐场核对哈希。[回放测试](../tests/test_replay_files.py)
+当前版本共 **364 项测试**。主研究环境通过 362 项，另 2 项在 FlyGym 环境通过。其中 6 项覆盖下游读包。第二周公开回放包和清单仍逐场核对哈希。[回放测试](../tests/test_replay_files.py)
 
 `make active-send-archive` 使用新增的合成场次 `…03ad`。第 10 题的两组模拟信号分别读为左和右。经文件 SPI 写入、冷读和盲评分，这题仍记录为 `retry`，方向为 `unknown`。12 题中有 10 题交付、1 题请求重发、1 题缺信号，9 题可完整评分。原场次 `…03ac` 由 `make active-send-archive-frozen` 复现，并与冻结时的报告逐字节核对。[含冲突的场次摘要](paired-packet-retry-fixture.json) · [复现命令](ACTIVE_SEND_ARCHIVE.md)
 
@@ -52,6 +52,10 @@
 72 道请求重发的题中，第二次传对 36 道、传错 2 道，31 道仍冲突、3 道缺样。另有 2 道首发便缺样，按方案直接停止。每 100 道原题多发 36 次，多传对 18 道、多传错 1 道。这些数字来自固定幅度和独立噪声的模拟波形。真人重发效果仍需新采集的数据。[批次计分](retry-simulation/batch-score.json)
 
 本地结果为 `build/retry-simulation/pilot-score.json` 和 `build/retry-simulation/batch-score.json`。只复核公开账本时可运行 `python3 -m tools.retry_score batch docs/retry-simulation/batch docs/retry-simulation/batch/receipt.json build/retry-rescore.json`。每次发送的信号摘要覆盖八路后部电极的 float32 样本和两路刺激标记。每份归档另附该批第一条发送的 P8 波形用于存储核验。[模拟与封存](../tools/retry_simulation.py) · [评分](../tools/retry_score.py)
+
+## 等预算复测与经历交接 · 待用户确认
+
+`make budget-handoff` 复现四种信号条件及 32 段合成经历。持续同侧偏向时，冲突优先与随机复测各发送 320 次，分别传错 96/240 和 84/240 题。基准条件下，新实例仅凭冷读归档完整复现旧回忆 13/32 段，完整符合环境事实 11/32 段。持续偏右时分别为 4/32 和 6/32。运行前方案、两次独立封存、逐题哈希及评分已公开。[结果与原始账本](BUDGET_HANDOFF_RESULTS.md)
 
 ## 第 1 周 · 待用户确认
 

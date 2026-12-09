@@ -1,0 +1,158 @@
+{
+  "episodes": 32,
+  "sends_per_condition": 128,
+  "world_to_old": {
+    "fields": {
+      "object": {
+        "correct": 32,
+        "wrong": 0,
+        "undelivered": 0
+      },
+      "first": {
+        "correct": 24,
+        "wrong": 8,
+        "undelivered": 0
+      },
+      "last": {
+        "correct": 32,
+        "wrong": 0,
+        "undelivered": 0
+      }
+    },
+    "episodes": {
+      "exact": 24,
+      "complete_wrong": 8,
+      "incomplete": 0
+    },
+    "order_on_moves": {
+      "correct": 13,
+      "reversed": 0,
+      "other_known": 3,
+      "unknown": 0
+    }
+  },
+  "handoff-baseline": {
+    "old_to_new": {
+      "fields": {
+        "object": {
+          "correct": 24,
+          "wrong": 2,
+          "undelivered": 6
+        },
+        "first": {
+          "correct": 23,
+          "wrong": 6,
+          "undelivered": 3
+        },
+        "last": {
+          "correct": 25,
+          "wrong": 2,
+          "undelivered": 5
+        }
+      },
+      "episodes": {
+        "exact": 13,
+        "complete_wrong": 8,
+        "incomplete": 11
+      },
+      "order_on_moves": {
+        "correct": 9,
+        "reversed": 0,
+        "other_known": 4,
+        "unknown": 5
+      }
+    },
+    "world_to_new": {
+      "fields": {
+        "object": {
+          "correct": 24,
+          "wrong": 2,
+          "undelivered": 6
+        },
+        "first": {
+          "correct": 19,
+          "wrong": 10,
+          "undelivered": 3
+        },
+        "last": {
+          "correct": 25,
+          "wrong": 2,
+          "undelivered": 5
+        }
+      },
+      "episodes": {
+        "exact": 11,
+        "complete_wrong": 10,
+        "incomplete": 11
+      },
+      "order_on_moves": {
+        "correct": 6,
+        "reversed": 0,
+        "other_known": 4,
+        "unknown": 6
+      }
+    }
+  },
+  "handoff-bias": {
+    "old_to_new": {
+      "fields": {
+        "object": {
+          "correct": 15,
+          "wrong": 14,
+          "undelivered": 3
+        },
+        "first": {
+          "correct": 16,
+          "wrong": 13,
+          "undelivered": 3
+        },
+        "last": {
+          "correct": 20,
+          "wrong": 10,
+          "undelivered": 2
+        }
+      },
+      "episodes": {
+        "exact": 4,
+        "complete_wrong": 20,
+        "incomplete": 8
+      },
+      "order_on_moves": {
+        "correct": 2,
+        "reversed": 0,
+        "other_known": 12,
+        "unknown": 4
+      }
+    },
+    "world_to_new": {
+      "fields": {
+        "object": {
+          "correct": 15,
+          "wrong": 14,
+          "undelivered": 3
+        },
+        "first": {
+          "correct": 16,
+          "wrong": 13,
+          "undelivered": 3
+        },
+        "last": {
+          "correct": 20,
+          "wrong": 10,
+          "undelivered": 2
+        }
+      },
+      "episodes": {
+        "exact": 6,
+        "complete_wrong": 18,
+        "incomplete": 8
+      },
+      "order_on_moves": {
+        "correct": 2,
+        "reversed": 0,
+        "other_known": 10,
+        "unknown": 4
+      }
+    }
+  }
+}

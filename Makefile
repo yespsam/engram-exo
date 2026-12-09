@@ -65,6 +65,18 @@ retry-simulation: active-send-archive
 	$(PYTHON) -m tools.retry_score batch $(RETRY_RUN)/batch $(RETRY_REFERENCE)/batch/receipt.json $(RETRY_RUN)/batch-score.json
 	cmp $(RETRY_REFERENCE)/batch-score.json $(RETRY_RUN)/batch-score.json
 
+BUDGET_RUN = build/budget-handoff
+BUDGET_REFERENCE = docs/budget-handoff
+
+.PHONY: budget-handoff
+budget-handoff: | build
+	$(PYTHON) -m tools.budget_stress $(BUDGET_RUN)/stress
+	$(PYTHON) -m tools.budget_score $(BUDGET_RUN)/stress $(BUDGET_REFERENCE)/stress/receipt.json $(BUDGET_RUN)/stress-score.json
+	cmp $(BUDGET_REFERENCE)/stress-score.json $(BUDGET_RUN)/stress-score.json
+	$(PYTHON) -m tools.episode_handoff predict $(BUDGET_RUN)/episode
+	$(PYTHON) -m tools.episode_score $(BUDGET_RUN)/episode $(BUDGET_REFERENCE)/episode/receipt.json $(BUDGET_RUN)/episode-score.json
+	cmp $(BUDGET_REFERENCE)/episode-score.json $(BUDGET_RUN)/episode-score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

@@ -23,6 +23,8 @@ jobs:
         run: make PYTHON=python demo active-packet-demo
       - name: Verify cold archive actions, damage rejection and the simulated resend
         run: make PYTHON=python downstream-demo retry-simulation
+      - name: Verify equal-budget stress tests and archive-only episode handoff
+        run: make PYTHON=python budget-handoff
       - name: Save downstream verification results
         uses: actions/upload-artifact@v4
         with:
@@ -34,4 +36,10 @@ jobs:
         with:
           name: retry-simulation
           path: build/retry-simulation/*-score.json
+          if-no-files-found: error
+      - name: Save equal-budget and episode results
+        uses: actions/upload-artifact@v4
+        with:
+          name: budget-handoff
+          path: build/budget-handoff/*-score.json
           if-no-files-found: error
