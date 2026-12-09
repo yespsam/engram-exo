@@ -131,6 +131,22 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+CONFIDENCE_RUN = build/delivery-confidence
+CONFIDENCE_REF = docs/delivery-confidence
+CONFIDENCE_PROFILE = $(CONFIDENCE_RUN)/fit/profile.json $(CONFIDENCE_REF)/fit/receipt.json
+
+.PHONY: delivery-confidence delivery-confidence-fit delivery-confidence-initial delivery-confidence-replication
+delivery-confidence-fit: | build
+	$(PYTHON) -m tools.confidence_experiment fit $(CONFIDENCE_RUN)/fit
+	cmp $(CONFIDENCE_REF)/fit/profile.json $(CONFIDENCE_RUN)/fit/profile.json
+
+delivery-confidence-initial delivery-confidence-replication: delivery-confidence-%: delivery-confidence-fit
+	$(PYTHON) -m tools.confidence_experiment predict $* $(CONFIDENCE_RUN)/$* $(CONFIDENCE_PROFILE)
+
+delivery-confidence: delivery-confidence-initial delivery-confidence-replication
+	$(PYTHON) -m tools.confidence_score $(CONFIDENCE_RUN) $(CONFIDENCE_REF) $(CONFIDENCE_PROFILE) $(CONFIDENCE_RUN)/score.json
+	cmp $(CONFIDENCE_REF)/score.json $(CONFIDENCE_RUN)/score.json
+
 GAP_RUN = build/single-gap
 GAP_REF = docs/single-gap
 

@@ -6,7 +6,12 @@ permissions:
   contents: read
 
 jobs:
-  single-gap:
+  retest-experiments:
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [single-gap, delivery-confidence]
+    name: ${{ matrix.experiment }}
     runs-on: ubuntu-latest
     env:
       OPENBLAS_NUM_THREADS: "1"
@@ -16,7 +21,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -m pip install -r tools/research-requirements.txt olefile==0.47
-      - run: make -j2 PYTHON=python single-gap
+      - run: make -j2 PYTHON=python ${{ matrix.experiment }}
 
   receiver-offset:
     runs-on: ubuntu-latest

@@ -1,0 +1,5025 @@
+{
+  "profile_sha": "0b3e3600763f920b17aa1bdc4ab7fa2517be11cc349b775db65659b6762e1680",
+  "limits": {
+    "L": 45,
+    "R": 34
+  },
+  "calibration": {
+    "low": 158,
+    "low_wrong": 35,
+    "other": 471,
+    "other_wrong": 33
+  },
+  "batches": {
+    "initial": {
+      "totals": {
+        "baseline_balanced": {
+          "strata": {
+            "all": {
+              "low": 227,
+              "low_wrong": 60,
+              "other": 766,
+              "other_wrong": 51
+            },
+            "single_gap_siblings": {
+              "low": 97,
+              "low_wrong": 28,
+              "other": 325,
+              "other_wrong": 21
+            },
+            "L": {
+              "low": 153,
+              "low_wrong": 49,
+              "other": 475,
+              "other_wrong": 41
+            },
+            "R": {
+              "low": 74,
+              "low_wrong": 11,
+              "other": 291,
+              "other_wrong": 10
+            }
+          },
+          "first_statuses": {
+            "x": 466,
+            "R": 365,
+            "L": 628,
+            "-": 77
+          },
+          "winning_scenes": 7,
+          "old_final": {
+            "exact": 224,
+            "complete_wrong": 79,
+            "incomplete": 209
+          },
+          "world_final": {
+            "exact": 186,
+            "complete_wrong": 117,
+            "incomplete": 209
+          }
+        },
+        "baseline_left": {
+          "strata": {
+            "all": {
+              "low": 221,
+              "low_wrong": 45,
+              "other": 802,
+              "other_wrong": 31
+            },
+            "single_gap_siblings": {
+              "low": 106,
+              "low_wrong": 17,
+              "other": 336,
+              "other_wrong": 15
+            },
+            "L": {
+              "low": 166,
+              "low_wrong": 24,
+              "other": 641,
+              "other_wrong": 13
+            },
+            "R": {
+              "low": 55,
+              "low_wrong": 21,
+              "other": 161,
+              "other_wrong": 18
+            }
+          },
+          "first_statuses": {
+            "x": 436,
+            "L": 807,
+            "R": 216,
+            "-": 77
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 255,
+            "complete_wrong": 58,
+            "incomplete": 199
+          },
+          "world_final": {
+            "exact": 204,
+            "complete_wrong": 109,
+            "incomplete": 199
+          }
+        },
+        "baseline_right": {
+          "strata": {
+            "all": {
+              "low": 237,
+              "low_wrong": 67,
+              "other": 684,
+              "other_wrong": 54
+            },
+            "single_gap_siblings": {
+              "low": 108,
+              "low_wrong": 26,
+              "other": 314,
+              "other_wrong": 24
+            },
+            "L": {
+              "low": 122,
+              "low_wrong": 64,
+              "other": 265,
+              "other_wrong": 52
+            },
+            "R": {
+              "low": 115,
+              "low_wrong": 3,
+              "other": 419,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 534,
+            "x": 538,
+            "L": 387,
+            "-": 77
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 165,
+            "complete_wrong": 83,
+            "incomplete": 264
+          },
+          "world_final": {
+            "exact": 135,
+            "complete_wrong": 113,
+            "incomplete": 264
+          }
+        },
+        "bias_balanced": {
+          "strata": {
+            "all": {
+              "low": 160,
+              "low_wrong": 108,
+              "other": 998,
+              "other_wrong": 301
+            },
+            "single_gap_siblings": {
+              "low": 64,
+              "low_wrong": 40,
+              "other": 340,
+              "other_wrong": 90
+            },
+            "L": {
+              "low": 86,
+              "low_wrong": 54,
+              "other": 553,
+              "other_wrong": 179
+            },
+            "R": {
+              "low": 74,
+              "low_wrong": 54,
+              "other": 445,
+              "other_wrong": 122
+            }
+          },
+          "first_statuses": {
+            "R": 519,
+            "x": 301,
+            "-": 77,
+            "L": 639
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 72,
+            "complete_wrong": 266,
+            "incomplete": 174
+          },
+          "world_final": {
+            "exact": 63,
+            "complete_wrong": 275,
+            "incomplete": 174
+          }
+        },
+        "bias_left": {
+          "strata": {
+            "all": {
+              "low": 156,
+              "low_wrong": 91,
+              "other": 1004,
+              "other_wrong": 278
+            },
+            "single_gap_siblings": {
+              "low": 55,
+              "low_wrong": 37,
+              "other": 309,
+              "other_wrong": 101
+            },
+            "L": {
+              "low": 81,
+              "low_wrong": 26,
+              "other": 652,
+              "other_wrong": 95
+            },
+            "R": {
+              "low": 75,
+              "low_wrong": 65,
+              "other": 352,
+              "other_wrong": 183
+            }
+          },
+          "first_statuses": {
+            "R": 427,
+            "x": 299,
+            "L": 733,
+            "-": 77
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 109,
+            "complete_wrong": 232,
+            "incomplete": 171
+          },
+          "world_final": {
+            "exact": 96,
+            "complete_wrong": 245,
+            "incomplete": 171
+          }
+        },
+        "bias_right": {
+          "strata": {
+            "all": {
+              "low": 150,
+              "low_wrong": 105,
+              "other": 1036,
+              "other_wrong": 333
+            },
+            "single_gap_siblings": {
+              "low": 53,
+              "low_wrong": 41,
+              "other": 331,
+              "other_wrong": 110
+            },
+            "L": {
+              "low": 102,
+              "low_wrong": 84,
+              "other": 461,
+              "other_wrong": 270
+            },
+            "R": {
+              "low": 48,
+              "low_wrong": 21,
+              "other": 575,
+              "other_wrong": 63
+            }
+          },
+          "first_statuses": {
+            "R": 623,
+            "x": 273,
+            "L": 563,
+            "-": 77
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 118,
+            "complete_wrong": 237,
+            "incomplete": 157
+          },
+          "world_final": {
+            "exact": 89,
+            "complete_wrong": 266,
+            "incomplete": 157
+          }
+        }
+      },
+      "checks": {
+        "baseline": {
+          "both_groups_at_least_50": true,
+          "at_least_10_errors": true,
+          "coverage_10_to_40": true,
+          "gap_at_least_5pp": true,
+          "six_winning_scenes": true,
+          "higher_in_L": true,
+          "higher_in_R": true
+        },
+        "bias": {
+          "both_groups_at_least_50": true,
+          "at_least_10_errors": true,
+          "coverage_10_to_40": true,
+          "gap_at_least_5pp": true,
+          "six_winning_scenes": true,
+          "higher_in_L": true,
+          "higher_in_R": true
+        }
+      },
+      "by_session": {
+        "u52101-24bc69d1a04d": {
+          "seed": 52101,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 35,
+              "low_wrong": 10,
+              "other": 91,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 3,
+              "other": 34,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 27,
+              "low_wrong": 9,
+              "other": 58,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 1,
+              "other": 33,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "x": 53,
+            "R": 41,
+            "L": 85,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 30,
+            "complete_wrong": 15,
+            "incomplete": 19
+          },
+          "world_final": {
+            "exact": 25,
+            "complete_wrong": 20,
+            "incomplete": 19
+          }
+        },
+        "u52102-f72ba9888234": {
+          "seed": 52102,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 30,
+              "low_wrong": 6,
+              "other": 91,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 18,
+              "low_wrong": 4,
+              "other": 40,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 19,
+              "low_wrong": 5,
+              "other": 63,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 1,
+              "other": 28,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 63,
+            "R": 39,
+            "L": 82,
+            "-": 8
+          },
+          "old_final": {
+            "exact": 28,
+            "complete_wrong": 9,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 24,
+            "complete_wrong": 13,
+            "incomplete": 27
+          }
+        },
+        "u52103-16dfbe35fb2a": {
+          "seed": 52103,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 25,
+              "low_wrong": 10,
+              "other": 106,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 8,
+              "low_wrong": 2,
+              "other": 46,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 22,
+              "low_wrong": 9,
+              "other": 64,
+              "other_wrong": 4
+            },
+            "R": {
+              "low": 3,
+              "low_wrong": 1,
+              "other": 42,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 86,
+            "R": 45,
+            "x": 55,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 32,
+            "complete_wrong": 11,
+            "incomplete": 21
+          },
+          "world_final": {
+            "exact": 27,
+            "complete_wrong": 16,
+            "incomplete": 21
+          }
+        },
+        "u52104-2344d4ee59e6": {
+          "seed": 52104,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 31,
+              "low_wrong": 9,
+              "other": 100,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 6,
+              "other": 45,
+              "other_wrong": 4
+            },
+            "L": {
+              "low": 22,
+              "low_wrong": 7,
+              "other": 63,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 9,
+              "low_wrong": 2,
+              "other": 37,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 46,
+            "L": 85,
+            "-": 8,
+            "x": 53
+          },
+          "old_final": {
+            "exact": 29,
+            "complete_wrong": 11,
+            "incomplete": 24
+          },
+          "world_final": {
+            "exact": 24,
+            "complete_wrong": 16,
+            "incomplete": 24
+          }
+        },
+        "u52105-2b272c05aa27": {
+          "seed": 52105,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 22,
+              "low_wrong": 9,
+              "other": 105,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 5,
+              "other": 41,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 13,
+              "low_wrong": 7,
+              "other": 62,
+              "other_wrong": 5
+            },
+            "R": {
+              "low": 9,
+              "low_wrong": 2,
+              "other": 43,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 52,
+            "L": 75,
+            "-": 10,
+            "x": 55
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 10,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 24,
+            "complete_wrong": 13,
+            "incomplete": 27
+          }
+        },
+        "u52106-5bd8912e816c": {
+          "seed": 52106,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 25,
+              "low_wrong": 5,
+              "other": 96,
+              "other_wrong": 9
+            },
+            "single_gap_siblings": {
+              "low": 9,
+              "low_wrong": 2,
+              "other": 49,
+              "other_wrong": 4
+            },
+            "L": {
+              "low": 13,
+              "low_wrong": 4,
+              "other": 58,
+              "other_wrong": 8
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 1,
+              "other": 38,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "L": 71,
+            "x": 61,
+            "R": 50,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 10,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 17,
+            "incomplete": 27
+          }
+        },
+        "u52107-1d8aefbf731d": {
+          "seed": 52107,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 28,
+              "low_wrong": 1,
+              "other": 88,
+              "other_wrong": 5
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 0,
+              "other": 43,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 18,
+              "low_wrong": 1,
+              "other": 57,
+              "other_wrong": 3
+            },
+            "R": {
+              "low": 10,
+              "low_wrong": 0,
+              "other": 31,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 41,
+            "L": 75,
+            "x": 67,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 26,
+            "complete_wrong": 5,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 10,
+            "incomplete": 33
+          }
+        },
+        "u52108-66b4eedb42f1": {
+          "seed": 52108,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 31,
+              "low_wrong": 10,
+              "other": 89,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 6,
+              "other": 27,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 19,
+              "low_wrong": 7,
+              "other": 50,
+              "other_wrong": 3
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 3,
+              "other": 39,
+              "other_wrong": 3
+            }
+          },
+          "first_statuses": {
+            "R": 51,
+            "x": 59,
+            "L": 69,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 8,
+            "incomplete": 31
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 12,
+            "incomplete": 31
+          }
+        },
+        "u52101-342fe55fef14": {
+          "seed": 52101,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 38,
+              "low_wrong": 8,
+              "other": 101,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 21,
+              "low_wrong": 2,
+              "other": 57,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 28,
+              "low_wrong": 4,
+              "other": 83,
+              "other_wrong": 3
+            },
+            "R": {
+              "low": 10,
+              "low_wrong": 4,
+              "other": 18,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "x": 40,
+            "L": 111,
+            "R": 28,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 32,
+            "complete_wrong": 7,
+            "incomplete": 25
+          },
+          "world_final": {
+            "exact": 24,
+            "complete_wrong": 15,
+            "incomplete": 25
+          }
+        },
+        "u52102-3ccffb9e7602": {
+          "seed": 52102,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 28,
+              "low_wrong": 8,
+              "other": 89,
+              "other_wrong": 1
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 3,
+              "other": 31,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 20,
+              "low_wrong": 6,
+              "other": 77,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 2,
+              "other": 12,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "x": 67,
+            "L": 97,
+            "R": 20,
+            "-": 8
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 6,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 27,
+            "complete_wrong": 10,
+            "incomplete": 27
+          }
+        },
+        "u52103-7bb40b5f7a06": {
+          "seed": 52103,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 21,
+              "low_wrong": 7,
+              "other": 103,
+              "other_wrong": 1
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 4,
+              "other": 41,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 16,
+              "low_wrong": 4,
+              "other": 84,
+              "other_wrong": 1
+            },
+            "R": {
+              "low": 5,
+              "low_wrong": 3,
+              "other": 19,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 100,
+            "R": 24,
+            "x": 62,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 33,
+            "complete_wrong": 6,
+            "incomplete": 25
+          },
+          "world_final": {
+            "exact": 26,
+            "complete_wrong": 13,
+            "incomplete": 25
+          }
+        },
+        "u52104-727e48efb582": {
+          "seed": 52104,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 35,
+              "low_wrong": 7,
+              "other": 102,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 2,
+              "other": 42,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 27,
+              "low_wrong": 4,
+              "other": 78,
+              "other_wrong": 3
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 3,
+              "other": 24,
+              "other_wrong": 3
+            }
+          },
+          "first_statuses": {
+            "L": 105,
+            "x": 47,
+            "-": 8,
+            "R": 32
+          },
+          "old_final": {
+            "exact": 36,
+            "complete_wrong": 11,
+            "incomplete": 17
+          },
+          "world_final": {
+            "exact": 30,
+            "complete_wrong": 17,
+            "incomplete": 17
+          }
+        },
+        "u52105-78c5f2f35957": {
+          "seed": 52105,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 24,
+              "low_wrong": 5,
+              "other": 104,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 9,
+              "low_wrong": 1,
+              "other": 45,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 18,
+              "low_wrong": 3,
+              "other": 81,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 6,
+              "low_wrong": 2,
+              "other": 23,
+              "other_wrong": 5
+            }
+          },
+          "first_statuses": {
+            "R": 29,
+            "L": 99,
+            "-": 10,
+            "x": 54
+          },
+          "old_final": {
+            "exact": 33,
+            "complete_wrong": 7,
+            "incomplete": 24
+          },
+          "world_final": {
+            "exact": 23,
+            "complete_wrong": 17,
+            "incomplete": 24
+          }
+        },
+        "u52106-18f36457dae3": {
+          "seed": 52106,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 28,
+              "low_wrong": 3,
+              "other": 97,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 1,
+              "other": 42,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 20,
+              "low_wrong": 1,
+              "other": 81,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 2,
+              "other": 16,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "L": 101,
+            "x": 57,
+            "R": 24,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 6,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 27,
+            "complete_wrong": 10,
+            "incomplete": 27
+          }
+        },
+        "u52107-0d080eaaf191": {
+          "seed": 52107,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 21,
+              "low_wrong": 1,
+              "other": 109,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 9,
+              "low_wrong": 0,
+              "other": 31,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 17,
+              "low_wrong": 0,
+              "other": 84,
+              "other_wrong": 1
+            },
+            "R": {
+              "low": 4,
+              "low_wrong": 1,
+              "other": 25,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 29,
+            "L": 101,
+            "x": 53,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 35,
+            "complete_wrong": 8,
+            "incomplete": 21
+          },
+          "world_final": {
+            "exact": 28,
+            "complete_wrong": 15,
+            "incomplete": 21
+          }
+        },
+        "u52108-e83fbabf51b0": {
+          "seed": 52108,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 26,
+              "low_wrong": 6,
+              "other": 97,
+              "other_wrong": 5
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 4,
+              "other": 47,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 20,
+              "low_wrong": 2,
+              "other": 73,
+              "other_wrong": 1
+            },
+            "R": {
+              "low": 6,
+              "low_wrong": 4,
+              "other": 24,
+              "other_wrong": 4
+            }
+          },
+          "first_statuses": {
+            "R": 30,
+            "x": 56,
+            "L": 93,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 24,
+            "complete_wrong": 7,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 19,
+            "complete_wrong": 12,
+            "incomplete": 33
+          }
+        },
+        "u52101-2974a7425e51": {
+          "seed": 52101,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 30,
+              "low_wrong": 8,
+              "other": 87,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 2,
+              "other": 35,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 19,
+              "low_wrong": 8,
+              "other": 33,
+              "other_wrong": 5
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 0,
+              "other": 54,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 65,
+            "x": 62,
+            "L": 52,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 10,
+            "incomplete": 29
+          },
+          "world_final": {
+            "exact": 18,
+            "complete_wrong": 17,
+            "incomplete": 29
+          }
+        },
+        "u52102-967217847182": {
+          "seed": 52102,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 5,
+              "other": 82,
+              "other_wrong": 10
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 2,
+              "other": 32,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 5,
+              "other": 37,
+              "other_wrong": 10
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 0,
+              "other": 45,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 52,
+            "R": 57,
+            "x": 75,
+            "-": 8
+          },
+          "old_final": {
+            "exact": 15,
+            "complete_wrong": 11,
+            "incomplete": 38
+          },
+          "world_final": {
+            "exact": 13,
+            "complete_wrong": 13,
+            "incomplete": 38
+          }
+        },
+        "u52103-2888e20b0230": {
+          "seed": 52103,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 32,
+              "low_wrong": 9,
+              "other": 93,
+              "other_wrong": 5
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 2,
+              "other": 45,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 18,
+              "low_wrong": 9,
+              "other": 32,
+              "other_wrong": 5
+            },
+            "R": {
+              "low": 14,
+              "low_wrong": 0,
+              "other": 61,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 50,
+            "x": 61,
+            "R": 75,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 15,
+            "incomplete": 22
+          },
+          "world_final": {
+            "exact": 22,
+            "complete_wrong": 20,
+            "incomplete": 22
+          }
+        },
+        "u52104-d0cb7ae11ef4": {
+          "seed": 52104,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 24,
+              "low_wrong": 10,
+              "other": 98,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 5,
+              "other": 51,
+              "other_wrong": 4
+            },
+            "L": {
+              "low": 14,
+              "low_wrong": 10,
+              "other": 37,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 10,
+              "low_wrong": 0,
+              "other": 61,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 71,
+            "L": 51,
+            "-": 8,
+            "x": 62
+          },
+          "old_final": {
+            "exact": 22,
+            "complete_wrong": 10,
+            "incomplete": 32
+          },
+          "world_final": {
+            "exact": 16,
+            "complete_wrong": 16,
+            "incomplete": 32
+          }
+        },
+        "u52105-69f8eb467257": {
+          "seed": 52105,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 30,
+              "low_wrong": 11,
+              "other": 89,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 5,
+              "other": 41,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 10,
+              "other": 31,
+              "other_wrong": 7
+            },
+            "R": {
+              "low": 15,
+              "low_wrong": 1,
+              "other": 58,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 63,
+            "-": 10,
+            "R": 73,
+            "L": 46
+          },
+          "old_final": {
+            "exact": 22,
+            "complete_wrong": 8,
+            "incomplete": 34
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 9,
+            "incomplete": 34
+          }
+        },
+        "u52106-44899f45cd26": {
+          "seed": 52106,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 31,
+              "low_wrong": 10,
+              "other": 87,
+              "other_wrong": 9
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 3,
+              "other": 48,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 16,
+              "low_wrong": 10,
+              "other": 33,
+              "other_wrong": 9
+            },
+            "R": {
+              "low": 15,
+              "low_wrong": 0,
+              "other": 54,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "R": 69,
+            "L": 49,
+            "x": 64,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 23,
+            "complete_wrong": 15,
+            "incomplete": 26
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 18,
+            "incomplete": 26
+          }
+        },
+        "u52107-c9b78724512b": {
+          "seed": 52107,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 36,
+              "low_wrong": 6,
+              "other": 77,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 20,
+              "low_wrong": 2,
+              "other": 30,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 6,
+              "other": 34,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 21,
+              "low_wrong": 0,
+              "other": 43,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 49,
+            "x": 70,
+            "R": 64,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 18,
+            "complete_wrong": 11,
+            "incomplete": 35
+          },
+          "world_final": {
+            "exact": 14,
+            "complete_wrong": 15,
+            "incomplete": 35
+          }
+        },
+        "u52108-84ccbdaa312c": {
+          "seed": 52108,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 8,
+              "other": 71,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 5,
+              "other": 32,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 10,
+              "low_wrong": 6,
+              "other": 28,
+              "other_wrong": 4
+            },
+            "R": {
+              "low": 17,
+              "low_wrong": 2,
+              "other": 43,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 38,
+            "x": 81,
+            "-": 13,
+            "R": 60
+          },
+          "old_final": {
+            "exact": 13,
+            "complete_wrong": 3,
+            "incomplete": 48
+          },
+          "world_final": {
+            "exact": 11,
+            "complete_wrong": 5,
+            "incomplete": 48
+          }
+        },
+        "u52101-bcc468fb1cef": {
+          "seed": 52101,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 20,
+              "low_wrong": 12,
+              "other": 111,
+              "other_wrong": 32
+            },
+            "single_gap_siblings": {
+              "low": 7,
+              "low_wrong": 4,
+              "other": 51,
+              "other_wrong": 10
+            },
+            "L": {
+              "low": 4,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 16,
+              "low_wrong": 12,
+              "other": 108,
+              "other_wrong": 32
+            }
+          },
+          "first_statuses": {
+            "R": 124,
+            "x": 48,
+            "-": 13,
+            "L": 7
+          },
+          "old_final": {
+            "exact": 6,
+            "complete_wrong": 26,
+            "incomplete": 32
+          },
+          "world_final": {
+            "exact": 5,
+            "complete_wrong": 27,
+            "incomplete": 32
+          }
+        },
+        "u52102-8e133947e99d": {
+          "seed": 52102,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 17,
+              "low_wrong": 13,
+              "other": 137,
+              "other_wrong": 43
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 6,
+              "other": 32,
+              "other_wrong": 13
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 13,
+              "other": 136,
+              "other_wrong": 43
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 1,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 151,
+            "x": 30,
+            "-": 8,
+            "R": 3
+          },
+          "old_final": {
+            "exact": 11,
+            "complete_wrong": 36,
+            "incomplete": 17
+          },
+          "world_final": {
+            "exact": 9,
+            "complete_wrong": 38,
+            "incomplete": 17
+          }
+        },
+        "u52103-6707bf3e7003": {
+          "seed": 52103,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 16,
+              "other": 108,
+              "other_wrong": 31
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 7,
+              "other": 48,
+              "other_wrong": 9
+            },
+            "L": {
+              "low": 6,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 21,
+              "low_wrong": 16,
+              "other": 105,
+              "other_wrong": 31
+            }
+          },
+          "first_statuses": {
+            "x": 51,
+            "R": 126,
+            "L": 9,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 9,
+            "complete_wrong": 32,
+            "incomplete": 23
+          },
+          "world_final": {
+            "exact": 9,
+            "complete_wrong": 32,
+            "incomplete": 23
+          }
+        },
+        "u52104-6cef911f38e9": {
+          "seed": 52104,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 19,
+              "low_wrong": 16,
+              "other": 141,
+              "other_wrong": 43
+            },
+            "single_gap_siblings": {
+              "low": 5,
+              "low_wrong": 5,
+              "other": 43,
+              "other_wrong": 13
+            },
+            "L": {
+              "low": 18,
+              "low_wrong": 16,
+              "other": 137,
+              "other_wrong": 43
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 4,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 24,
+            "L": 155,
+            "-": 8,
+            "R": 5
+          },
+          "old_final": {
+            "exact": 10,
+            "complete_wrong": 43,
+            "incomplete": 11
+          },
+          "world_final": {
+            "exact": 9,
+            "complete_wrong": 44,
+            "incomplete": 11
+          }
+        },
+        "u52105-f45092a529c8": {
+          "seed": 52105,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 24,
+              "low_wrong": 15,
+              "other": 116,
+              "other_wrong": 27
+            },
+            "single_gap_siblings": {
+              "low": 10,
+              "low_wrong": 5,
+              "other": 36,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 6,
+              "low_wrong": 0,
+              "other": 6,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 18,
+              "low_wrong": 15,
+              "other": 110,
+              "other_wrong": 27
+            }
+          },
+          "first_statuses": {
+            "R": 128,
+            "x": 42,
+            "-": 10,
+            "L": 12
+          },
+          "old_final": {
+            "exact": 12,
+            "complete_wrong": 29,
+            "incomplete": 23
+          },
+          "world_final": {
+            "exact": 7,
+            "complete_wrong": 34,
+            "incomplete": 23
+          }
+        },
+        "u52106-2daea1a52280": {
+          "seed": 52106,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 13,
+              "low_wrong": 12,
+              "other": 136,
+              "other_wrong": 49
+            },
+            "single_gap_siblings": {
+              "low": 4,
+              "low_wrong": 4,
+              "other": 46,
+              "other_wrong": 13
+            },
+            "L": {
+              "low": 12,
+              "low_wrong": 12,
+              "other": 134,
+              "other_wrong": 49
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 2,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 146,
+            "x": 33,
+            "-": 10,
+            "R": 3
+          },
+          "old_final": {
+            "exact": 7,
+            "complete_wrong": 38,
+            "incomplete": 19
+          },
+          "world_final": {
+            "exact": 7,
+            "complete_wrong": 38,
+            "incomplete": 19
+          }
+        },
+        "u52107-ebd52170f127": {
+          "seed": 52107,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 25,
+              "low_wrong": 11,
+              "other": 116,
+              "other_wrong": 32
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 4,
+              "other": 42,
+              "other_wrong": 12
+            },
+            "L": {
+              "low": 10,
+              "low_wrong": 0,
+              "other": 5,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 15,
+              "low_wrong": 11,
+              "other": 111,
+              "other_wrong": 32
+            }
+          },
+          "first_statuses": {
+            "R": 126,
+            "L": 15,
+            "x": 42,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 9,
+            "complete_wrong": 31,
+            "incomplete": 24
+          },
+          "world_final": {
+            "exact": 9,
+            "complete_wrong": 31,
+            "incomplete": 24
+          }
+        },
+        "u52108-ac715568293b": {
+          "seed": 52108,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 15,
+              "low_wrong": 13,
+              "other": 133,
+              "other_wrong": 44
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 5,
+              "other": 42,
+              "other_wrong": 15
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 13,
+              "other": 129,
+              "other_wrong": 44
+            },
+            "R": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 4,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 144,
+            "x": 31,
+            "-": 13,
+            "R": 4
+          },
+          "old_final": {
+            "exact": 8,
+            "complete_wrong": 31,
+            "incomplete": 25
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 31,
+            "incomplete": 25
+          }
+        },
+        "u52101-04cc45233c22": {
+          "seed": 52101,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 15,
+              "other": 93,
+              "other_wrong": 46
+            },
+            "single_gap_siblings": {
+              "low": 10,
+              "low_wrong": 8,
+              "other": 40,
+              "other_wrong": 22
+            },
+            "L": {
+              "low": 11,
+              "low_wrong": 0,
+              "other": 6,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 16,
+              "low_wrong": 15,
+              "other": 87,
+              "other_wrong": 46
+            }
+          },
+          "first_statuses": {
+            "R": 103,
+            "x": 59,
+            "L": 17,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 4,
+            "complete_wrong": 29,
+            "incomplete": 31
+          },
+          "world_final": {
+            "exact": 5,
+            "complete_wrong": 28,
+            "incomplete": 31
+          }
+        },
+        "u52102-3492e96d4706": {
+          "seed": 52102,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 12,
+              "low_wrong": 10,
+              "other": 156,
+              "other_wrong": 23
+            },
+            "single_gap_siblings": {
+              "low": 5,
+              "low_wrong": 5,
+              "other": 31,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 12,
+              "low_wrong": 10,
+              "other": 156,
+              "other_wrong": 23
+            },
+            "R": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 168,
+            "x": 16,
+            "-": 8
+          },
+          "old_final": {
+            "exact": 24,
+            "complete_wrong": 28,
+            "incomplete": 12
+          },
+          "world_final": {
+            "exact": 23,
+            "complete_wrong": 29,
+            "incomplete": 12
+          }
+        },
+        "u52103-75660004ae17": {
+          "seed": 52103,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 32,
+              "low_wrong": 18,
+              "other": 99,
+              "other_wrong": 51
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 8,
+              "other": 45,
+              "other_wrong": 21
+            },
+            "L": {
+              "low": 11,
+              "low_wrong": 0,
+              "other": 6,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 21,
+              "low_wrong": 18,
+              "other": 93,
+              "other_wrong": 51
+            }
+          },
+          "first_statuses": {
+            "x": 55,
+            "R": 114,
+            "L": 17,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 1,
+            "complete_wrong": 39,
+            "incomplete": 24
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 38,
+            "incomplete": 24
+          }
+        },
+        "u52104-4459c3b6a09a": {
+          "seed": 52104,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 7,
+              "low_wrong": 3,
+              "other": 162,
+              "other_wrong": 29
+            },
+            "single_gap_siblings": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 38,
+              "other_wrong": 7
+            },
+            "L": {
+              "low": 7,
+              "low_wrong": 3,
+              "other": 161,
+              "other_wrong": 29
+            },
+            "R": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 1,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 168,
+            "-": 8,
+            "x": 15,
+            "R": 1
+          },
+          "old_final": {
+            "exact": 24,
+            "complete_wrong": 28,
+            "incomplete": 12
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 32,
+            "incomplete": 12
+          }
+        },
+        "u52105-c7ed95b29c85": {
+          "seed": 52105,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 30,
+              "low_wrong": 19,
+              "other": 97,
+              "other_wrong": 48
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 9,
+              "other": 47,
+              "other_wrong": 22
+            },
+            "L": {
+              "low": 10,
+              "low_wrong": 0,
+              "other": 9,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 20,
+              "low_wrong": 19,
+              "other": 88,
+              "other_wrong": 48
+            }
+          },
+          "first_statuses": {
+            "R": 108,
+            "x": 55,
+            "-": 10,
+            "L": 19
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 30,
+            "incomplete": 32
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 30,
+            "incomplete": 32
+          }
+        },
+        "u52106-da27ea0ec19b": {
+          "seed": 52106,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 7,
+              "low_wrong": 5,
+              "other": 157,
+              "other_wrong": 23
+            },
+            "single_gap_siblings": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 40,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 6,
+              "low_wrong": 5,
+              "other": 157,
+              "other_wrong": 23
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 163,
+            "x": 18,
+            "-": 10,
+            "R": 1
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 27,
+            "incomplete": 12
+          },
+          "world_final": {
+            "exact": 22,
+            "complete_wrong": 30,
+            "incomplete": 12
+          }
+        },
+        "u52107-8ffa121116d7": {
+          "seed": 52107,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 29,
+              "low_wrong": 13,
+              "other": 88,
+              "other_wrong": 38
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 4,
+              "other": 32,
+              "other_wrong": 16
+            },
+            "L": {
+              "low": 13,
+              "low_wrong": 0,
+              "other": 7,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 16,
+              "low_wrong": 13,
+              "other": 81,
+              "other_wrong": 38
+            }
+          },
+          "first_statuses": {
+            "R": 97,
+            "L": 20,
+            "x": 66,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 4,
+            "complete_wrong": 27,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 5,
+            "complete_wrong": 26,
+            "incomplete": 33
+          }
+        },
+        "u52108-0cc5b0e205fc": {
+          "seed": 52108,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 12,
+              "low_wrong": 8,
+              "other": 152,
+              "other_wrong": 20
+            },
+            "single_gap_siblings": {
+              "low": 4,
+              "low_wrong": 3,
+              "other": 36,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 11,
+              "low_wrong": 8,
+              "other": 150,
+              "other_wrong": 20
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 2,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 161,
+            "x": 15,
+            "-": 13,
+            "R": 3
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 24,
+            "incomplete": 15
+          },
+          "world_final": {
+            "exact": 17,
+            "complete_wrong": 32,
+            "incomplete": 15
+          }
+        },
+        "u52101-25042b28be5c": {
+          "seed": 52101,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 14,
+              "low_wrong": 7,
+              "other": 141,
+              "other_wrong": 12
+            },
+            "single_gap_siblings": {
+              "low": 5,
+              "low_wrong": 3,
+              "other": 57,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 5,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 7,
+              "other": 136,
+              "other_wrong": 12
+            }
+          },
+          "first_statuses": {
+            "R": 147,
+            "x": 24,
+            "L": 8,
+            "-": 13
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 19,
+            "incomplete": 20
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 24,
+            "incomplete": 20
+          }
+        },
+        "u52102-379c46fc1490": {
+          "seed": 52102,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 24,
+              "low_wrong": 20,
+              "other": 116,
+              "other_wrong": 68
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 5,
+              "other": 38,
+              "other_wrong": 23
+            },
+            "L": {
+              "low": 21,
+              "low_wrong": 20,
+              "other": 115,
+              "other_wrong": 68
+            },
+            "R": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 1,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 136,
+            "x": 44,
+            "-": 8,
+            "R": 4
+          },
+          "old_final": {
+            "exact": 3,
+            "complete_wrong": 42,
+            "incomplete": 19
+          },
+          "world_final": {
+            "exact": 3,
+            "complete_wrong": 42,
+            "incomplete": 19
+          }
+        },
+        "u52103-aa0930aedf73": {
+          "seed": 52103,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 15,
+              "low_wrong": 5,
+              "other": 141,
+              "other_wrong": 15
+            },
+            "single_gap_siblings": {
+              "low": 3,
+              "low_wrong": 1,
+              "other": 37,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 4,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 5,
+              "other": 138,
+              "other_wrong": 15
+            }
+          },
+          "first_statuses": {
+            "L": 7,
+            "R": 149,
+            "x": 30,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 20,
+            "incomplete": 13
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 30,
+            "incomplete": 13
+          }
+        },
+        "u52104-8eeca7c0f991": {
+          "seed": 52104,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 30,
+              "low_wrong": 26,
+              "other": 116,
+              "other_wrong": 66
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 11,
+              "other": 41,
+              "other_wrong": 22
+            },
+            "L": {
+              "low": 27,
+              "low_wrong": 26,
+              "other": 111,
+              "other_wrong": 66
+            },
+            "R": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 5,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 38,
+            "L": 138,
+            "-": 8,
+            "R": 8
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 45,
+            "incomplete": 17
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 45,
+            "incomplete": 17
+          }
+        },
+        "u52105-c9a2cff7ff93": {
+          "seed": 52105,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 15,
+              "low_wrong": 5,
+              "other": 142,
+              "other_wrong": 15
+            },
+            "single_gap_siblings": {
+              "low": 4,
+              "low_wrong": 3,
+              "other": 42,
+              "other_wrong": 4
+            },
+            "L": {
+              "low": 5,
+              "low_wrong": 0,
+              "other": 2,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 10,
+              "low_wrong": 5,
+              "other": 140,
+              "other_wrong": 15
+            }
+          },
+          "first_statuses": {
+            "R": 150,
+            "-": 10,
+            "x": 25,
+            "L": 7
+          },
+          "old_final": {
+            "exact": 29,
+            "complete_wrong": 18,
+            "incomplete": 17
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 26,
+            "incomplete": 17
+          }
+        },
+        "u52106-85536e2487dd": {
+          "seed": 52106,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 23,
+              "low_wrong": 21,
+              "other": 118,
+              "other_wrong": 70
+            },
+            "single_gap_siblings": {
+              "low": 8,
+              "low_wrong": 6,
+              "other": 30,
+              "other_wrong": 20
+            },
+            "L": {
+              "low": 21,
+              "low_wrong": 21,
+              "other": 115,
+              "other_wrong": 70
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 136,
+            "x": 41,
+            "R": 5,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 1,
+            "complete_wrong": 38,
+            "incomplete": 25
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 37,
+            "incomplete": 25
+          }
+        },
+        "u52107-37bd4b00e9a5": {
+          "seed": 52107,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 10,
+              "low_wrong": 4,
+              "other": 145,
+              "other_wrong": 21
+            },
+            "single_gap_siblings": {
+              "low": 4,
+              "low_wrong": 1,
+              "other": 40,
+              "other_wrong": 6
+            },
+            "L": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 1,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 4,
+              "other": 144,
+              "other_wrong": 21
+            }
+          },
+          "first_statuses": {
+            "R": 152,
+            "x": 28,
+            "-": 9,
+            "L": 3
+          },
+          "old_final": {
+            "exact": 26,
+            "complete_wrong": 24,
+            "incomplete": 14
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 30,
+            "incomplete": 14
+          }
+        },
+        "u52108-533799cafe4f": {
+          "seed": 52108,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 19,
+              "low_wrong": 17,
+              "other": 117,
+              "other_wrong": 66
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 11,
+              "other": 46,
+              "other_wrong": 25
+            },
+            "L": {
+              "low": 19,
+              "low_wrong": 17,
+              "other": 109,
+              "other_wrong": 66
+            },
+            "R": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 8,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 128,
+            "-": 13,
+            "x": 43,
+            "R": 8
+          },
+          "old_final": {
+            "exact": 1,
+            "complete_wrong": 31,
+            "incomplete": 32
+          },
+          "world_final": {
+            "exact": 0,
+            "complete_wrong": 32,
+            "incomplete": 32
+          }
+        }
+      },
+      "passed": true
+    },
+    "replication": {
+      "totals": {
+        "baseline_balanced": {
+          "strata": {
+            "all": {
+              "low": 204,
+              "low_wrong": 39,
+              "other": 742,
+              "other_wrong": 36
+            },
+            "single_gap_siblings": {
+              "low": 102,
+              "low_wrong": 14,
+              "other": 356,
+              "other_wrong": 21
+            },
+            "L": {
+              "low": 118,
+              "low_wrong": 29,
+              "other": 440,
+              "other_wrong": 26
+            },
+            "R": {
+              "low": 86,
+              "low_wrong": 10,
+              "other": 302,
+              "other_wrong": 10
+            }
+          },
+          "first_statuses": {
+            "x": 516,
+            "R": 388,
+            "L": 558,
+            "-": 74
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 209,
+            "complete_wrong": 63,
+            "incomplete": 240
+          },
+          "world_final": {
+            "exact": 155,
+            "complete_wrong": 117,
+            "incomplete": 240
+          }
+        },
+        "baseline_left": {
+          "strata": {
+            "all": {
+              "low": 226,
+              "low_wrong": 33,
+              "other": 770,
+              "other_wrong": 25
+            },
+            "single_gap_siblings": {
+              "low": 108,
+              "low_wrong": 18,
+              "other": 380,
+              "other_wrong": 11
+            },
+            "L": {
+              "low": 162,
+              "low_wrong": 17,
+              "other": 611,
+              "other_wrong": 11
+            },
+            "R": {
+              "low": 64,
+              "low_wrong": 16,
+              "other": 159,
+              "other_wrong": 14
+            }
+          },
+          "first_statuses": {
+            "L": 773,
+            "x": 466,
+            "-": 74,
+            "R": 223
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 257,
+            "complete_wrong": 48,
+            "incomplete": 207
+          },
+          "world_final": {
+            "exact": 193,
+            "complete_wrong": 112,
+            "incomplete": 207
+          }
+        },
+        "baseline_right": {
+          "strata": {
+            "all": {
+              "low": 226,
+              "low_wrong": 58,
+              "other": 721,
+              "other_wrong": 51
+            },
+            "single_gap_siblings": {
+              "low": 93,
+              "low_wrong": 22,
+              "other": 331,
+              "other_wrong": 23
+            },
+            "L": {
+              "low": 97,
+              "low_wrong": 51,
+              "other": 263,
+              "other_wrong": 45
+            },
+            "R": {
+              "low": 129,
+              "low_wrong": 7,
+              "other": 458,
+              "other_wrong": 6
+            }
+          },
+          "first_statuses": {
+            "x": 515,
+            "R": 587,
+            "L": 360,
+            "-": 74
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 181,
+            "complete_wrong": 81,
+            "incomplete": 250
+          },
+          "world_final": {
+            "exact": 137,
+            "complete_wrong": 125,
+            "incomplete": 250
+          }
+        },
+        "bias_balanced": {
+          "strata": {
+            "all": {
+              "low": 136,
+              "low_wrong": 96,
+              "other": 1053,
+              "other_wrong": 330
+            },
+            "single_gap_siblings": {
+              "low": 47,
+              "low_wrong": 35,
+              "other": 373,
+              "other_wrong": 123
+            },
+            "L": {
+              "low": 75,
+              "low_wrong": 50,
+              "other": 571,
+              "other_wrong": 189
+            },
+            "R": {
+              "low": 61,
+              "low_wrong": 46,
+              "other": 482,
+              "other_wrong": 141
+            }
+          },
+          "first_statuses": {
+            "R": 543,
+            "x": 273,
+            "-": 74,
+            "L": 646
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 71,
+            "complete_wrong": 284,
+            "incomplete": 157
+          },
+          "world_final": {
+            "exact": 66,
+            "complete_wrong": 289,
+            "incomplete": 157
+          }
+        },
+        "bias_left": {
+          "strata": {
+            "all": {
+              "low": 128,
+              "low_wrong": 82,
+              "other": 1062,
+              "other_wrong": 319
+            },
+            "single_gap_siblings": {
+              "low": 47,
+              "low_wrong": 27,
+              "other": 267,
+              "other_wrong": 90
+            },
+            "L": {
+              "low": 53,
+              "low_wrong": 18,
+              "other": 677,
+              "other_wrong": 110
+            },
+            "R": {
+              "low": 75,
+              "low_wrong": 64,
+              "other": 385,
+              "other_wrong": 209
+            }
+          },
+          "first_statuses": {
+            "x": 272,
+            "R": 460,
+            "-": 74,
+            "L": 730
+          },
+          "winning_scenes": 8,
+          "old_final": {
+            "exact": 112,
+            "complete_wrong": 239,
+            "incomplete": 161
+          },
+          "world_final": {
+            "exact": 90,
+            "complete_wrong": 261,
+            "incomplete": 161
+          }
+        },
+        "bias_right": {
+          "strata": {
+            "all": {
+              "low": 125,
+              "low_wrong": 88,
+              "other": 1045,
+              "other_wrong": 347
+            },
+            "single_gap_siblings": {
+              "low": 57,
+              "low_wrong": 42,
+              "other": 395,
+              "other_wrong": 162
+            },
+            "L": {
+              "low": 90,
+              "low_wrong": 76,
+              "other": 461,
+              "other_wrong": 274
+            },
+            "R": {
+              "low": 35,
+              "low_wrong": 12,
+              "other": 584,
+              "other_wrong": 73
+            }
+          },
+          "first_statuses": {
+            "R": 619,
+            "x": 292,
+            "-": 74,
+            "L": 551
+          },
+          "winning_scenes": 7,
+          "old_final": {
+            "exact": 110,
+            "complete_wrong": 247,
+            "incomplete": 155
+          },
+          "world_final": {
+            "exact": 93,
+            "complete_wrong": 264,
+            "incomplete": 155
+          }
+        }
+      },
+      "checks": {
+        "baseline": {
+          "both_groups_at_least_50": true,
+          "at_least_10_errors": true,
+          "coverage_10_to_40": true,
+          "gap_at_least_5pp": true,
+          "six_winning_scenes": true,
+          "higher_in_L": true,
+          "higher_in_R": true
+        },
+        "bias": {
+          "both_groups_at_least_50": true,
+          "at_least_10_errors": true,
+          "coverage_10_to_40": true,
+          "gap_at_least_5pp": true,
+          "six_winning_scenes": true,
+          "higher_in_L": true,
+          "higher_in_R": true
+        }
+      },
+      "by_session": {
+        "u52201-d1036b43a99b": {
+          "seed": 52201,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 26,
+              "low_wrong": 5,
+              "other": 90,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 2,
+              "other": 43,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 18,
+              "low_wrong": 5,
+              "other": 53,
+              "other_wrong": 5
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 0,
+              "other": 37,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "x": 62,
+            "R": 45,
+            "L": 71,
+            "-": 14
+          },
+          "old_final": {
+            "exact": 22,
+            "complete_wrong": 9,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 17,
+            "complete_wrong": 14,
+            "incomplete": 33
+          }
+        },
+        "u52202-ac13947690ea": {
+          "seed": 52202,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 25,
+              "low_wrong": 8,
+              "other": 94,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 2,
+              "other": 44,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 13,
+              "low_wrong": 7,
+              "other": 59,
+              "other_wrong": 4
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 1,
+              "other": 35,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 72,
+            "R": 47,
+            "-": 4,
+            "x": 69
+          },
+          "old_final": {
+            "exact": 26,
+            "complete_wrong": 8,
+            "incomplete": 30
+          },
+          "world_final": {
+            "exact": 22,
+            "complete_wrong": 12,
+            "incomplete": 30
+          }
+        },
+        "u52203-fab4eb53a487": {
+          "seed": 52203,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 23,
+              "low_wrong": 5,
+              "other": 93,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 9,
+              "low_wrong": 2,
+              "other": 49,
+              "other_wrong": 0
+            },
+            "L": {
+              "low": 16,
+              "low_wrong": 4,
+              "other": 58,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 7,
+              "low_wrong": 1,
+              "other": 35,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 42,
+            "L": 74,
+            "x": 66,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 6,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 15,
+            "complete_wrong": 16,
+            "incomplete": 33
+          }
+        },
+        "u52204-874e37f18721": {
+          "seed": 52204,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 29,
+              "low_wrong": 6,
+              "other": 88,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 17,
+              "low_wrong": 3,
+              "other": 47,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 13,
+              "low_wrong": 5,
+              "other": 58,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 16,
+              "low_wrong": 1,
+              "other": 30,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "L": 71,
+            "x": 69,
+            "R": 46,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 28,
+            "complete_wrong": 7,
+            "incomplete": 29
+          },
+          "world_final": {
+            "exact": 18,
+            "complete_wrong": 17,
+            "incomplete": 29
+          }
+        },
+        "u52205-78027e672315": {
+          "seed": 52205,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 19,
+              "low_wrong": 5,
+              "other": 104,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 3,
+              "other": 47,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 12,
+              "low_wrong": 3,
+              "other": 60,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 7,
+              "low_wrong": 2,
+              "other": 44,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "L": 72,
+            "R": 51,
+            "x": 62,
+            "-": 7
+          },
+          "old_final": {
+            "exact": 32,
+            "complete_wrong": 9,
+            "incomplete": 23
+          },
+          "world_final": {
+            "exact": 23,
+            "complete_wrong": 18,
+            "incomplete": 23
+          }
+        },
+        "u52206-79153e81950d": {
+          "seed": 52206,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 26,
+              "low_wrong": 2,
+              "other": 92,
+              "other_wrong": 2
+            },
+            "single_gap_siblings": {
+              "low": 8,
+              "low_wrong": 0,
+              "other": 44,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 12,
+              "low_wrong": 0,
+              "other": 53,
+              "other_wrong": 1
+            },
+            "R": {
+              "low": 14,
+              "low_wrong": 2,
+              "other": 39,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 53,
+            "x": 65,
+            "L": 65,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 4,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 10,
+            "incomplete": 33
+          }
+        },
+        "u52207-2491f248e7f6": {
+          "seed": 52207,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 34,
+              "low_wrong": 3,
+              "other": 88,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 18,
+              "low_wrong": 1,
+              "other": 30,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 19,
+              "low_wrong": 2,
+              "other": 41,
+              "other_wrong": 4
+            },
+            "R": {
+              "low": 15,
+              "low_wrong": 1,
+              "other": 47,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 62,
+            "L": 60,
+            "-": 14,
+            "x": 56
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 8,
+            "incomplete": 25
+          },
+          "world_final": {
+            "exact": 26,
+            "complete_wrong": 13,
+            "incomplete": 25
+          }
+        },
+        "u52208-7d39b46bfe21": {
+          "seed": 52208,
+          "condition": "baseline_balanced",
+          "strata": {
+            "all": {
+              "low": 22,
+              "low_wrong": 5,
+              "other": 93,
+              "other_wrong": 8
+            },
+            "single_gap_siblings": {
+              "low": 10,
+              "low_wrong": 1,
+              "other": 52,
+              "other_wrong": 7
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 3,
+              "other": 58,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 7,
+              "low_wrong": 2,
+              "other": 35,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 42,
+            "x": 67,
+            "L": 73,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 18,
+            "complete_wrong": 12,
+            "incomplete": 34
+          },
+          "world_final": {
+            "exact": 13,
+            "complete_wrong": 17,
+            "incomplete": 34
+          }
+        },
+        "u52201-676ed929d4f4": {
+          "seed": 52201,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 21,
+              "low_wrong": 3,
+              "other": 98,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 1,
+              "other": 42,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 18,
+              "low_wrong": 3,
+              "other": 80,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 18,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "L": 98,
+            "x": 59,
+            "-": 14,
+            "R": 21
+          },
+          "old_final": {
+            "exact": 28,
+            "complete_wrong": 4,
+            "incomplete": 32
+          },
+          "world_final": {
+            "exact": 18,
+            "complete_wrong": 14,
+            "incomplete": 32
+          }
+        },
+        "u52202-ce0c5e7270a7": {
+          "seed": 52202,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 35,
+              "low_wrong": 4,
+              "other": 99,
+              "other_wrong": 5
+            },
+            "single_gap_siblings": {
+              "low": 16,
+              "low_wrong": 1,
+              "other": 44,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 24,
+              "low_wrong": 4,
+              "other": 78,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 0,
+              "other": 21,
+              "other_wrong": 3
+            }
+          },
+          "first_statuses": {
+            "R": 32,
+            "L": 102,
+            "-": 4,
+            "x": 54
+          },
+          "old_final": {
+            "exact": 35,
+            "complete_wrong": 8,
+            "incomplete": 21
+          },
+          "world_final": {
+            "exact": 28,
+            "complete_wrong": 15,
+            "incomplete": 21
+          }
+        },
+        "u52203-9a7bfc7f0992": {
+          "seed": 52203,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 25,
+              "low_wrong": 5,
+              "other": 98,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 3,
+              "other": 40,
+              "other_wrong": 0
+            },
+            "L": {
+              "low": 20,
+              "low_wrong": 3,
+              "other": 75,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 5,
+              "low_wrong": 2,
+              "other": 23,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "L": 95,
+            "R": 28,
+            "x": 59,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 32,
+            "complete_wrong": 6,
+            "incomplete": 26
+          },
+          "world_final": {
+            "exact": 27,
+            "complete_wrong": 11,
+            "incomplete": 26
+          }
+        },
+        "u52204-043cd3d93fff": {
+          "seed": 52204,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 30,
+              "low_wrong": 4,
+              "other": 94,
+              "other_wrong": 1
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 3,
+              "other": 51,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 21,
+              "low_wrong": 2,
+              "other": 80,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 9,
+              "low_wrong": 2,
+              "other": 14,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "x": 62,
+            "R": 23,
+            "L": 101,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 38,
+            "complete_wrong": 5,
+            "incomplete": 21
+          },
+          "world_final": {
+            "exact": 27,
+            "complete_wrong": 16,
+            "incomplete": 21
+          }
+        },
+        "u52205-ff0fd6f93dcf": {
+          "seed": 52205,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 38,
+              "low_wrong": 7,
+              "other": 93,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 18,
+              "low_wrong": 3,
+              "other": 54,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 26,
+              "low_wrong": 3,
+              "other": 79,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 4,
+              "other": 14,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 26,
+            "x": 54,
+            "L": 105,
+            "-": 7
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 7,
+            "incomplete": 26
+          },
+          "world_final": {
+            "exact": 23,
+            "complete_wrong": 15,
+            "incomplete": 26
+          }
+        },
+        "u52206-d9859d0be6a9": {
+          "seed": 52206,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 6,
+              "other": 90,
+              "other_wrong": 2
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 3,
+              "other": 47,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 20,
+              "low_wrong": 2,
+              "other": 72,
+              "other_wrong": 1
+            },
+            "R": {
+              "low": 7,
+              "low_wrong": 4,
+              "other": 18,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "L": 92,
+            "x": 66,
+            "R": 25,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 7,
+            "incomplete": 30
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 14,
+            "incomplete": 30
+          }
+        },
+        "u52207-fb80930b0019": {
+          "seed": 52207,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 2,
+              "other": 97,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 2,
+              "other": 41,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 19,
+              "low_wrong": 0,
+              "other": 66,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 8,
+              "low_wrong": 2,
+              "other": 31,
+              "other_wrong": 3
+            }
+          },
+          "first_statuses": {
+            "R": 39,
+            "x": 54,
+            "L": 85,
+            "-": 14
+          },
+          "old_final": {
+            "exact": 35,
+            "complete_wrong": 5,
+            "incomplete": 24
+          },
+          "world_final": {
+            "exact": 25,
+            "complete_wrong": 15,
+            "incomplete": 24
+          }
+        },
+        "u52208-38890e1eeb4e": {
+          "seed": 52208,
+          "condition": "baseline_left",
+          "strata": {
+            "all": {
+              "low": 23,
+              "low_wrong": 2,
+              "other": 101,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 2,
+              "other": 61,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 14,
+              "low_wrong": 0,
+              "other": 81,
+              "other_wrong": 2
+            },
+            "R": {
+              "low": 9,
+              "low_wrong": 2,
+              "other": 20,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "R": 29,
+            "x": 58,
+            "L": 95,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 6,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 25,
+            "complete_wrong": 12,
+            "incomplete": 27
+          }
+        },
+        "u52201-c9b30ca74fd7": {
+          "seed": 52201,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 32,
+              "low_wrong": 6,
+              "other": 92,
+              "other_wrong": 10
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 3,
+              "other": 40,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 14,
+              "low_wrong": 6,
+              "other": 33,
+              "other_wrong": 8
+            },
+            "R": {
+              "low": 18,
+              "low_wrong": 0,
+              "other": 59,
+              "other_wrong": 2
+            }
+          },
+          "first_statuses": {
+            "x": 54,
+            "R": 77,
+            "L": 47,
+            "-": 14
+          },
+          "old_final": {
+            "exact": 24,
+            "complete_wrong": 14,
+            "incomplete": 26
+          },
+          "world_final": {
+            "exact": 17,
+            "complete_wrong": 21,
+            "incomplete": 26
+          }
+        },
+        "u52202-9a908bf8eed0": {
+          "seed": 52202,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 23,
+              "low_wrong": 8,
+              "other": 92,
+              "other_wrong": 5
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 2,
+              "other": 54,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 10,
+              "low_wrong": 7,
+              "other": 36,
+              "other_wrong": 5
+            },
+            "R": {
+              "low": 13,
+              "low_wrong": 1,
+              "other": 56,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 46,
+            "x": 73,
+            "R": 69,
+            "-": 4
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 7,
+            "incomplete": 30
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 13,
+            "incomplete": 30
+          }
+        },
+        "u52203-33e0c39d830d": {
+          "seed": 52203,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 9,
+              "other": 87,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 15,
+              "low_wrong": 6,
+              "other": 39,
+              "other_wrong": 3
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 8,
+              "other": 30,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 1,
+              "other": 57,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 69,
+            "L": 45,
+            "x": 68,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 16,
+            "complete_wrong": 10,
+            "incomplete": 38
+          },
+          "world_final": {
+            "exact": 13,
+            "complete_wrong": 13,
+            "incomplete": 38
+          }
+        },
+        "u52204-7b58782d4b2c": {
+          "seed": 52204,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 7,
+              "other": 90,
+              "other_wrong": 3
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 4,
+              "other": 50,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 8,
+              "low_wrong": 7,
+              "other": 37,
+              "other_wrong": 3
+            },
+            "R": {
+              "low": 19,
+              "low_wrong": 0,
+              "other": 53,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 45,
+            "x": 69,
+            "R": 72,
+            "-": 6
+          },
+          "old_final": {
+            "exact": 24,
+            "complete_wrong": 9,
+            "incomplete": 31
+          },
+          "world_final": {
+            "exact": 16,
+            "complete_wrong": 17,
+            "incomplete": 31
+          }
+        },
+        "u52205-4f0bf420ac3f": {
+          "seed": 52205,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 20,
+              "low_wrong": 5,
+              "other": 99,
+              "other_wrong": 4
+            },
+            "single_gap_siblings": {
+              "low": 10,
+              "low_wrong": 3,
+              "other": 42,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 7,
+              "low_wrong": 5,
+              "other": 33,
+              "other_wrong": 3
+            },
+            "R": {
+              "low": 13,
+              "low_wrong": 0,
+              "other": 66,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "L": 40,
+            "R": 79,
+            "x": 66,
+            "-": 7
+          },
+          "old_final": {
+            "exact": 28,
+            "complete_wrong": 9,
+            "incomplete": 27
+          },
+          "world_final": {
+            "exact": 22,
+            "complete_wrong": 15,
+            "incomplete": 27
+          }
+        },
+        "u52206-23a7037d8296": {
+          "seed": 52206,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 33,
+              "low_wrong": 6,
+              "other": 85,
+              "other_wrong": 7
+            },
+            "single_gap_siblings": {
+              "low": 7,
+              "low_wrong": 1,
+              "other": 27,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 10,
+              "low_wrong": 5,
+              "other": 35,
+              "other_wrong": 6
+            },
+            "R": {
+              "low": 23,
+              "low_wrong": 1,
+              "other": 50,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 73,
+            "x": 65,
+            "L": 45,
+            "-": 9
+          },
+          "old_final": {
+            "exact": 23,
+            "complete_wrong": 8,
+            "incomplete": 33
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 11,
+            "incomplete": 33
+          }
+        },
+        "u52207-60845f868ff6": {
+          "seed": 52207,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 37,
+              "low_wrong": 7,
+              "other": 90,
+              "other_wrong": 6
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 1,
+              "other": 33,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 16,
+              "low_wrong": 4,
+              "other": 27,
+              "other_wrong": 5
+            },
+            "R": {
+              "low": 21,
+              "low_wrong": 3,
+              "other": 63,
+              "other_wrong": 1
+            }
+          },
+          "first_statuses": {
+            "R": 84,
+            "L": 43,
+            "-": 14,
+            "x": 51
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 9,
+            "incomplete": 30
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 14,
+            "incomplete": 30
+          }
+        },
+        "u52208-1eb5ab031be2": {
+          "seed": 52208,
+          "condition": "baseline_right",
+          "strata": {
+            "all": {
+              "low": 27,
+              "low_wrong": 10,
+              "other": 86,
+              "other_wrong": 9
+            },
+            "single_gap_siblings": {
+              "low": 8,
+              "low_wrong": 2,
+              "other": 46,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 17,
+              "low_wrong": 9,
+              "other": 32,
+              "other_wrong": 9
+            },
+            "R": {
+              "low": 10,
+              "low_wrong": 1,
+              "other": 54,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 69,
+            "R": 64,
+            "L": 49,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 14,
+            "complete_wrong": 15,
+            "incomplete": 35
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 21,
+            "incomplete": 35
+          }
+        },
+        "u52201-8447b7a10a1b": {
+          "seed": 52201,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 15,
+              "low_wrong": 11,
+              "other": 122,
+              "other_wrong": 31
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 4,
+              "other": 56,
+              "other_wrong": 17
+            },
+            "L": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 7,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 12,
+              "low_wrong": 11,
+              "other": 115,
+              "other_wrong": 31
+            }
+          },
+          "first_statuses": {
+            "R": 127,
+            "x": 41,
+            "-": 14,
+            "L": 10
+          },
+          "old_final": {
+            "exact": 12,
+            "complete_wrong": 29,
+            "incomplete": 23
+          },
+          "world_final": {
+            "exact": 9,
+            "complete_wrong": 32,
+            "incomplete": 23
+          }
+        },
+        "u52202-ae4a944622ef": {
+          "seed": 52202,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 18,
+              "low_wrong": 16,
+              "other": 138,
+              "other_wrong": 45
+            },
+            "single_gap_siblings": {
+              "low": 8,
+              "low_wrong": 8,
+              "other": 48,
+              "other_wrong": 20
+            },
+            "L": {
+              "low": 16,
+              "low_wrong": 16,
+              "other": 135,
+              "other_wrong": 45
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 151,
+            "-": 4,
+            "x": 32,
+            "R": 5
+          },
+          "old_final": {
+            "exact": 6,
+            "complete_wrong": 41,
+            "incomplete": 17
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 39,
+            "incomplete": 17
+          }
+        },
+        "u52203-55f64a449c0f": {
+          "seed": 52203,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 16,
+              "low_wrong": 10,
+              "other": 123,
+              "other_wrong": 39
+            },
+            "single_gap_siblings": {
+              "low": 1,
+              "low_wrong": 1,
+              "other": 39,
+              "other_wrong": 7
+            },
+            "L": {
+              "low": 5,
+              "low_wrong": 0,
+              "other": 9,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 10,
+              "other": 114,
+              "other_wrong": 39
+            }
+          },
+          "first_statuses": {
+            "R": 125,
+            "L": 14,
+            "x": 43,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 8,
+            "complete_wrong": 32,
+            "incomplete": 24
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 32,
+            "incomplete": 24
+          }
+        },
+        "u52204-90689d7275db": {
+          "seed": 52204,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 17,
+              "low_wrong": 13,
+              "other": 142,
+              "other_wrong": 53
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 5,
+              "other": 40,
+              "other_wrong": 21
+            },
+            "L": {
+              "low": 14,
+              "low_wrong": 13,
+              "other": 142,
+              "other_wrong": 53
+            },
+            "R": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 156,
+            "x": 27,
+            "-": 6,
+            "R": 3
+          },
+          "old_final": {
+            "exact": 10,
+            "complete_wrong": 45,
+            "incomplete": 9
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 47,
+            "incomplete": 9
+          }
+        },
+        "u52205-92000b59535b": {
+          "seed": 52205,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 21,
+              "low_wrong": 13,
+              "other": 121,
+              "other_wrong": 30
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 6,
+              "other": 57,
+              "other_wrong": 12
+            },
+            "L": {
+              "low": 7,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 14,
+              "low_wrong": 13,
+              "other": 118,
+              "other_wrong": 30
+            }
+          },
+          "first_statuses": {
+            "R": 132,
+            "x": 43,
+            "L": 10,
+            "-": 7
+          },
+          "old_final": {
+            "exact": 8,
+            "complete_wrong": 25,
+            "incomplete": 31
+          },
+          "world_final": {
+            "exact": 7,
+            "complete_wrong": 26,
+            "incomplete": 31
+          }
+        },
+        "u52206-da89162bc94d": {
+          "seed": 52206,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 14,
+              "low_wrong": 9,
+              "other": 135,
+              "other_wrong": 44
+            },
+            "single_gap_siblings": {
+              "low": 6,
+              "low_wrong": 4,
+              "other": 52,
+              "other_wrong": 16
+            },
+            "L": {
+              "low": 12,
+              "low_wrong": 9,
+              "other": 132,
+              "other_wrong": 44
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 34,
+            "L": 144,
+            "-": 9,
+            "R": 5
+          },
+          "old_final": {
+            "exact": 7,
+            "complete_wrong": 43,
+            "incomplete": 14
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 42,
+            "incomplete": 14
+          }
+        },
+        "u52207-9523634e1a5b": {
+          "seed": 52207,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 18,
+              "low_wrong": 12,
+              "other": 131,
+              "other_wrong": 41
+            },
+            "single_gap_siblings": {
+              "low": 5,
+              "low_wrong": 4,
+              "other": 37,
+              "other_wrong": 13
+            },
+            "L": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 2,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 15,
+              "low_wrong": 12,
+              "other": 129,
+              "other_wrong": 41
+            }
+          },
+          "first_statuses": {
+            "R": 144,
+            "L": 5,
+            "-": 14,
+            "x": 29
+          },
+          "old_final": {
+            "exact": 10,
+            "complete_wrong": 34,
+            "incomplete": 20
+          },
+          "world_final": {
+            "exact": 8,
+            "complete_wrong": 36,
+            "incomplete": 20
+          }
+        },
+        "u52208-223b1d371ed6": {
+          "seed": 52208,
+          "condition": "bias_balanced",
+          "strata": {
+            "all": {
+              "low": 17,
+              "low_wrong": 12,
+              "other": 141,
+              "other_wrong": 47
+            },
+            "single_gap_siblings": {
+              "low": 4,
+              "low_wrong": 3,
+              "other": 44,
+              "other_wrong": 17
+            },
+            "L": {
+              "low": 15,
+              "low_wrong": 12,
+              "other": 141,
+              "other_wrong": 47
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 24,
+            "L": 156,
+            "-": 10,
+            "R": 2
+          },
+          "old_final": {
+            "exact": 10,
+            "complete_wrong": 35,
+            "incomplete": 19
+          },
+          "world_final": {
+            "exact": 10,
+            "complete_wrong": 35,
+            "incomplete": 19
+          }
+        },
+        "u52201-6501794a7510": {
+          "seed": 52201,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 26,
+              "low_wrong": 20,
+              "other": 99,
+              "other_wrong": 46
+            },
+            "single_gap_siblings": {
+              "low": 14,
+              "low_wrong": 11,
+              "other": 46,
+              "other_wrong": 20
+            },
+            "L": {
+              "low": 5,
+              "low_wrong": 0,
+              "other": 10,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 21,
+              "low_wrong": 20,
+              "other": 89,
+              "other_wrong": 46
+            }
+          },
+          "first_statuses": {
+            "x": 53,
+            "R": 110,
+            "-": 14,
+            "L": 15
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 31,
+            "incomplete": 31
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 31,
+            "incomplete": 31
+          }
+        },
+        "u52202-c79bf9d612ff": {
+          "seed": 52202,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 8,
+              "low_wrong": 5,
+              "other": 166,
+              "other_wrong": 28
+            },
+            "single_gap_siblings": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 15,
+              "other_wrong": 1
+            },
+            "L": {
+              "low": 6,
+              "low_wrong": 5,
+              "other": 166,
+              "other_wrong": 28
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 172,
+            "-": 4,
+            "x": 14,
+            "R": 2
+          },
+          "old_final": {
+            "exact": 26,
+            "complete_wrong": 31,
+            "incomplete": 7
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 36,
+            "incomplete": 7
+          }
+        },
+        "u52203-f57743c6b9e3": {
+          "seed": 52203,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 21,
+              "low_wrong": 11,
+              "other": 103,
+              "other_wrong": 51
+            },
+            "single_gap_siblings": {
+              "low": 11,
+              "low_wrong": 5,
+              "other": 37,
+              "other_wrong": 13
+            },
+            "L": {
+              "low": 10,
+              "low_wrong": 0,
+              "other": 7,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 11,
+              "low_wrong": 11,
+              "other": 96,
+              "other_wrong": 51
+            }
+          },
+          "first_statuses": {
+            "R": 107,
+            "L": 17,
+            "x": 58,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 3,
+            "complete_wrong": 30,
+            "incomplete": 31
+          },
+          "world_final": {
+            "exact": 3,
+            "complete_wrong": 30,
+            "incomplete": 31
+          }
+        },
+        "u52204-f4928c350376": {
+          "seed": 52204,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 5,
+              "low_wrong": 3,
+              "other": 169,
+              "other_wrong": 32
+            },
+            "single_gap_siblings": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 28,
+              "other_wrong": 7
+            },
+            "L": {
+              "low": 4,
+              "low_wrong": 3,
+              "other": 169,
+              "other_wrong": 32
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 173,
+            "x": 12,
+            "-": 6,
+            "R": 1
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 27,
+            "incomplete": 12
+          },
+          "world_final": {
+            "exact": 19,
+            "complete_wrong": 33,
+            "incomplete": 12
+          }
+        },
+        "u52205-c8ba2bc48af4": {
+          "seed": 52205,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 26,
+              "low_wrong": 15,
+              "other": 102,
+              "other_wrong": 58
+            },
+            "single_gap_siblings": {
+              "low": 13,
+              "low_wrong": 6,
+              "other": 39,
+              "other_wrong": 21
+            },
+            "L": {
+              "low": 8,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 18,
+              "low_wrong": 15,
+              "other": 99,
+              "other_wrong": 58
+            }
+          },
+          "first_statuses": {
+            "R": 117,
+            "x": 57,
+            "L": 11,
+            "-": 7
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 32,
+            "incomplete": 30
+          },
+          "world_final": {
+            "exact": 0,
+            "complete_wrong": 34,
+            "incomplete": 30
+          }
+        },
+        "u52206-cafbbeac9fe0": {
+          "seed": 52206,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 10,
+              "low_wrong": 3,
+              "other": 160,
+              "other_wrong": 28
+            },
+            "single_gap_siblings": {
+              "low": 0,
+              "low_wrong": 0,
+              "other": 28,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 8,
+              "low_wrong": 3,
+              "other": 159,
+              "other_wrong": 28
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 1,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 167,
+            "-": 9,
+            "x": 13,
+            "R": 3
+          },
+          "old_final": {
+            "exact": 27,
+            "complete_wrong": 30,
+            "incomplete": 7
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 37,
+            "incomplete": 7
+          }
+        },
+        "u52207-afedc2ae0042": {
+          "seed": 52207,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 21,
+              "low_wrong": 18,
+              "other": 107,
+              "other_wrong": 54
+            },
+            "single_gap_siblings": {
+              "low": 7,
+              "low_wrong": 5,
+              "other": 37,
+              "other_wrong": 20
+            },
+            "L": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 7,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 18,
+              "low_wrong": 18,
+              "other": 100,
+              "other_wrong": 54
+            }
+          },
+          "first_statuses": {
+            "R": 118,
+            "L": 10,
+            "-": 14,
+            "x": 50
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 33,
+            "incomplete": 29
+          },
+          "world_final": {
+            "exact": 4,
+            "complete_wrong": 31,
+            "incomplete": 29
+          }
+        },
+        "u52208-ff1b4e0b0fe0": {
+          "seed": 52208,
+          "condition": "bias_left",
+          "strata": {
+            "all": {
+              "low": 11,
+              "low_wrong": 7,
+              "other": 156,
+              "other_wrong": 22
+            },
+            "single_gap_siblings": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 37,
+              "other_wrong": 6
+            },
+            "L": {
+              "low": 9,
+              "low_wrong": 7,
+              "other": 156,
+              "other_wrong": 22
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 15,
+            "L": 165,
+            "-": 10,
+            "R": 2
+          },
+          "old_final": {
+            "exact": 25,
+            "complete_wrong": 25,
+            "incomplete": 14
+          },
+          "world_final": {
+            "exact": 21,
+            "complete_wrong": 29,
+            "incomplete": 14
+          }
+        },
+        "u52201-41716dcdf663": {
+          "seed": 52201,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 6,
+              "low_wrong": 1,
+              "other": 142,
+              "other_wrong": 15
+            },
+            "single_gap_siblings": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 49,
+              "other_wrong": 5
+            },
+            "L": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 4,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 5,
+              "low_wrong": 1,
+              "other": 138,
+              "other_wrong": 15
+            }
+          },
+          "first_statuses": {
+            "R": 143,
+            "x": 30,
+            "-": 14,
+            "L": 5
+          },
+          "old_final": {
+            "exact": 23,
+            "complete_wrong": 19,
+            "incomplete": 22
+          },
+          "world_final": {
+            "exact": 20,
+            "complete_wrong": 22,
+            "incomplete": 22
+          }
+        },
+        "u52202-8cfc97ab5218": {
+          "seed": 52202,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 23,
+              "low_wrong": 20,
+              "other": 112,
+              "other_wrong": 65
+            },
+            "single_gap_siblings": {
+              "low": 16,
+              "low_wrong": 14,
+              "other": 56,
+              "other_wrong": 34
+            },
+            "L": {
+              "low": 22,
+              "low_wrong": 20,
+              "other": 109,
+              "other_wrong": 65
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 131,
+            "-": 4,
+            "x": 53,
+            "R": 4
+          },
+          "old_final": {
+            "exact": 1,
+            "complete_wrong": 41,
+            "incomplete": 22
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 40,
+            "incomplete": 22
+          }
+        },
+        "u52203-3ff6cff9e741": {
+          "seed": 52203,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 9,
+              "low_wrong": 1,
+              "other": 145,
+              "other_wrong": 21
+            },
+            "single_gap_siblings": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 34,
+              "other_wrong": 2
+            },
+            "L": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 4,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 6,
+              "low_wrong": 1,
+              "other": 141,
+              "other_wrong": 21
+            }
+          },
+          "first_statuses": {
+            "R": 147,
+            "x": 28,
+            "-": 10,
+            "L": 7
+          },
+          "old_final": {
+            "exact": 28,
+            "complete_wrong": 20,
+            "incomplete": 16
+          },
+          "world_final": {
+            "exact": 22,
+            "complete_wrong": 26,
+            "incomplete": 16
+          }
+        },
+        "u52204-7398675e4861": {
+          "seed": 52204,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 29,
+              "low_wrong": 25,
+              "other": 117,
+              "other_wrong": 69
+            },
+            "single_gap_siblings": {
+              "low": 12,
+              "low_wrong": 10,
+              "other": 52,
+              "other_wrong": 35
+            },
+            "L": {
+              "low": 25,
+              "low_wrong": 25,
+              "other": 116,
+              "other_wrong": 69
+            },
+            "R": {
+              "low": 4,
+              "low_wrong": 0,
+              "other": 1,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 141,
+            "x": 40,
+            "-": 6,
+            "R": 5
+          },
+          "old_final": {
+            "exact": 1,
+            "complete_wrong": 49,
+            "incomplete": 14
+          },
+          "world_final": {
+            "exact": 2,
+            "complete_wrong": 48,
+            "incomplete": 14
+          }
+        },
+        "u52205-f8c77bdd0f89": {
+          "seed": 52205,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 9,
+              "low_wrong": 3,
+              "other": 148,
+              "other_wrong": 11
+            },
+            "single_gap_siblings": {
+              "low": 3,
+              "low_wrong": 1,
+              "other": 55,
+              "other_wrong": 6
+            },
+            "L": {
+              "low": 3,
+              "low_wrong": 0,
+              "other": 3,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 6,
+              "low_wrong": 3,
+              "other": 145,
+              "other_wrong": 11
+            }
+          },
+          "first_statuses": {
+            "R": 151,
+            "x": 28,
+            "-": 7,
+            "L": 6
+          },
+          "old_final": {
+            "exact": 31,
+            "complete_wrong": 13,
+            "incomplete": 20
+          },
+          "world_final": {
+            "exact": 24,
+            "complete_wrong": 20,
+            "incomplete": 20
+          }
+        },
+        "u52206-9142ba6c3808": {
+          "seed": 52206,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 19,
+              "low_wrong": 16,
+              "other": 111,
+              "other_wrong": 65
+            },
+            "single_gap_siblings": {
+              "low": 8,
+              "low_wrong": 7,
+              "other": 66,
+              "other_wrong": 38
+            },
+            "L": {
+              "low": 17,
+              "low_wrong": 16,
+              "other": 107,
+              "other_wrong": 65
+            },
+            "R": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 4,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "x": 53,
+            "L": 124,
+            "-": 9,
+            "R": 6
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 39,
+            "incomplete": 23
+          },
+          "world_final": {
+            "exact": 3,
+            "complete_wrong": 38,
+            "incomplete": 23
+          }
+        },
+        "u52207-d00d485080b7": {
+          "seed": 52207,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 12,
+              "low_wrong": 7,
+              "other": 148,
+              "other_wrong": 26
+            },
+            "single_gap_siblings": {
+              "low": 3,
+              "low_wrong": 1,
+              "other": 33,
+              "other_wrong": 7
+            },
+            "L": {
+              "low": 2,
+              "low_wrong": 0,
+              "other": 0,
+              "other_wrong": 0
+            },
+            "R": {
+              "low": 10,
+              "low_wrong": 7,
+              "other": 148,
+              "other_wrong": 26
+            }
+          },
+          "first_statuses": {
+            "R": 158,
+            "-": 14,
+            "x": 18,
+            "L": 2
+          },
+          "old_final": {
+            "exact": 22,
+            "complete_wrong": 27,
+            "incomplete": 15
+          },
+          "world_final": {
+            "exact": 19,
+            "complete_wrong": 30,
+            "incomplete": 15
+          }
+        },
+        "u52208-11b9b97fefdf": {
+          "seed": 52208,
+          "condition": "bias_right",
+          "strata": {
+            "all": {
+              "low": 18,
+              "low_wrong": 15,
+              "other": 122,
+              "other_wrong": 75
+            },
+            "single_gap_siblings": {
+              "low": 10,
+              "low_wrong": 9,
+              "other": 50,
+              "other_wrong": 35
+            },
+            "L": {
+              "low": 17,
+              "low_wrong": 15,
+              "other": 118,
+              "other_wrong": 75
+            },
+            "R": {
+              "low": 1,
+              "low_wrong": 0,
+              "other": 4,
+              "other_wrong": 0
+            }
+          },
+          "first_statuses": {
+            "L": 135,
+            "x": 42,
+            "R": 5,
+            "-": 10
+          },
+          "old_final": {
+            "exact": 2,
+            "complete_wrong": 39,
+            "incomplete": 23
+          },
+          "world_final": {
+            "exact": 1,
+            "complete_wrong": 40,
+            "incomplete": 23
+          }
+        }
+      },
+      "passed": true
+    }
+  },
+  "advance": true
+}
