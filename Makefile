@@ -131,6 +131,17 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+JOINT_RUN = build/joint-handoff
+JOINT_REF = docs/joint-handoff
+
+.PHONY: joint-handoff joint-handoff-initial joint-handoff-replication
+joint-handoff-initial joint-handoff-replication: joint-handoff-%: | build
+	$(PYTHON) -m tools.joint_handoff predict $* $(JOINT_RUN)/$*
+
+joint-handoff: joint-handoff-initial joint-handoff-replication
+	$(PYTHON) -m tools.joint_score $(JOINT_RUN) $(JOINT_REF) $(JOINT_RUN)/score.json
+	cmp $(JOINT_REF)/score.json $(JOINT_RUN)/score.json
+
 EVENT_AFFECT_RUN = build/event-affect-binding
 EVENT_AFFECT_REF = docs/event-affect-binding
 
