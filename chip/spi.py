@@ -1,9 +1,12 @@
 """Bench-only adapter for a dedicated W25Q16JV-IQ SPI NOR cartridge."""
 import argparse
+from contextlib import contextmanager
+import os
 from pathlib import Path
 import time
 
-from engram.cartridge import CAPACITY, PAGE, atomic_write, program_image
+from engram.cartridge import CAPACITY, PAGE, NorBank, atomic_write, program_image
+from engram.packet_bank import MAGIC, read_archive
 
 
 class SpiBank:
@@ -35,7 +38,11 @@ class SpiBank:
         return b"".join(self.read(i, 2048) for i in range(0, CAPACITY, 2048))
 
     def write_cartridge(self, image):
-        target = program_image(image)
+        if image.startswith(MAGIC):
+            read_archive(image)
+            target = image
+        else:
+            target = program_image(image)
         current = self.snapshot()
         pending = []
         blank = b"\xff" * PAGE
@@ -60,30 +67,107 @@ class SpiBank:
         return len(pending)
 
 
+class FileSpi:
+    """The six commands used by SpiBank, with page writes persisted to an open file."""
+    def __init__(self, stream):
+        self.stream = stream
+        self.bank = NorBank()
+        stream.seek(0)
+        snapshot = stream.read(CAPACITY + 1)
+        if len(snapshot) != CAPACITY:
+            raise ValueError("file bank must be exactly 2 MiB")
+        self.bank.data[:] = snapshot
+        self.enabled = False
+
+    def transfer(self, request):
+        op = request[0]
+        if op == 0x9f:
+            return [0, 0xef, 0x40, 0x15]
+        if op == 0x05:
+            return [0, int(self.enabled) << 1]
+        if op == 0x06:
+            self.enabled = True
+            return [0]
+        address = int.from_bytes(request[1:4], "big")
+        if op == 0x03:
+            self.stream.seek(address)
+            return [0] * 4 + list(self.stream.read(len(request) - 4))
+        if op == 0x02 and self.enabled:
+            page = bytes(request[4:])
+            self.bank.program(address, page)
+            self.stream.seek(address)
+            self.stream.write(page)
+            self.enabled = False
+            return [0] * len(request)
+        raise ValueError("unsupported command or page program without write enable")
+
+
+@contextmanager
+def file_device(path, writing):
+    import fcntl  # POSIX file-backed bench; physical spidev uses its own adapter.
+    fresh = False
+    if writing:
+        try:
+            handle = path.open("x+b")
+            fresh = True
+        except FileExistsError:
+            handle = path.open("r+b")
+    else:
+        handle = path.open("rb")
+    with handle as stream:
+        fcntl.flock(stream, fcntl.LOCK_EX if writing else fcntl.LOCK_SH)
+        if fresh:
+            stream.write(bytes([255]) * CAPACITY)
+        try:
+            yield FileSpi(stream).transfer
+        finally:
+            if writing:
+                stream.flush()
+                os.fsync(stream.fileno())
+
+
+@contextmanager
+def hardware_device(bus, cs):
+    import spidev
+    device = spidev.SpiDev()
+    try:
+        device.open(bus, cs)
+        device.mode = 0
+        device.max_speed_hz = 1000000
+        yield device.xfer2
+    finally:
+        device.close()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["write", "read"])
-    parser.add_argument("path", type=Path, help="EXO1 input for write, full NOR output for read")
-    parser.add_argument("--bus", type=int, required=True)
-    parser.add_argument("--cs", type=int, required=True)
+    parser.add_argument("path", type=Path, help="EXO1 or ASB0 input for write, full bank output for read")
+    parser.add_argument("--bus", type=int)
+    parser.add_argument("--cs", type=int)
+    parser.add_argument("--file-bank", type=Path, help="simulate the SPI device with a dedicated 2 MiB file")
     args = parser.parse_args()
+    if args.file_bank is None:
+        if args.bus is None or args.cs is None:
+            parser.error("specify --file-bank or both --bus and --cs")
+        adapter = hardware_device(args.bus, args.cs)
+    else:
+        if args.bus is not None or args.cs is not None or args.file_bank.resolve() == args.path.resolve():
+            parser.error("file bank must be distinct from input/output and exclusive of --bus/--cs")
+        adapter = file_device(args.file_bank, args.action == "write")
     try:
-        import spidev
+        image = args.path.read_bytes() if args.action == "write" else None
+        with adapter as transfer:
+            flash = SpiBank(transfer)
+            if image is None:
+                atomic_write(args.path, flash.snapshot())
+            else:
+                count = flash.write_cartridge(image)
+                print(f"Verified whole bank; programmed {count} pages.")
     except ImportError:
-        parser.exit(2, "Linux bench adapter requires the spidev package.\n")
-    device = spidev.SpiDev()
-    try:
-        device.open(args.bus, args.cs)
-        device.mode = 0
-        device.max_speed_hz = 1000000
-        flash = SpiBank(device.xfer2)
-        if args.action == "read":
-            atomic_write(args.path, flash.snapshot())
-        else:
-            count = flash.write_cartridge(args.path.read_bytes())
-            print(f"Verified whole chip; programmed {count} pages.")
-    finally:
-        device.close()
+        parser.exit(2, "Physical Linux adapter requires spidev.\n")
+    except (OSError, ValueError) as exc:
+        parser.exit(2, f"spi: {exc}\n")
 
 
 if __name__ == "__main__":

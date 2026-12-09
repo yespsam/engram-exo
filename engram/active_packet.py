@@ -18,6 +18,12 @@ def _finite(value):
     return type(value) is int or (type(value) is float and math.isfinite(value))
 
 
+def validate_timestamp(stamp):
+    if not isinstance(stamp, str) or not UTC.fullmatch(stamp):
+        raise ValueError("expected ISO UTC timestamp ending in Z")
+    datetime.fromisoformat(stamp[:-1])
+
+
 def validate_packet(packet):
     if not isinstance(packet, dict) or not REQUIRED <= packet.keys() <= REQUIRED | OPTIONAL:
         raise ValueError("unexpected or missing ASEND fields")
@@ -31,10 +37,7 @@ def validate_packet(packet):
     for key in ("subject_id", "session_id", "trial_id", "model_version"):
         if not isinstance(packet[key], str) or not ID.fullmatch(packet[key]):
             raise ValueError(f"invalid {key}")
-    stamp = packet["timestamp_utc"]
-    if not isinstance(stamp, str) or not UTC.fullmatch(stamp):
-        raise ValueError("expected ISO UTC timestamp ending in Z")
-    datetime.fromisoformat(stamp[:-1])
+    validate_timestamp(packet["timestamp_utc"])
     confidence = packet["confidence"]
     if confidence is not None and not (_finite(confidence) and 0 <= confidence <= 1):
         raise ValueError("confidence outside [0,1]")

@@ -7,7 +7,7 @@ from pathlib import Path
 import struct
 from tempfile import TemporaryDirectory
 
-from .active_packet import decode_sidecar, encode_sidecar
+from .active_packet import decode_sidecar, encode_sidecar, validate_timestamp
 from .cartridge import CAPACITY, PAGE, NorBank, atomic_write, decode, encode
 from .experiment import synthetic
 
@@ -18,15 +18,32 @@ MAGIC = b"ASB0"
 FILES = ("waveform.exo", "packets.asend.jsonl", "archive.manifest.json")
 
 
-def manifest_bytes(wave, ledger):
+def session_manifest(ledger, created_at, wave=None):
+    """Bind a single subject/session/model to exact packet bytes and an optional waveform."""
+    validate_timestamp(created_at)
+    packets = decode_sidecar(ledger)
+    identities = {(p["subject_id"], p["session_id"], p["model_version"]) for p in packets}
+    if len(identities) != 1:
+        raise ValueError("session manifest requires one subject, session and model")
+    subject, session, model = identities.pop()
+    meta = dict(schema="asend.session.v1", subject_id=subject, session_id=session, model_version=model,
+                created_at=created_at, packets_bytes=len(ledger), packets_sha256=hashlib.sha256(ledger).hexdigest())
+    if wave is not None:
+        meta.update(waveform_bytes=len(wave), waveform_sha256=hashlib.sha256(wave).hexdigest())
+    return meta
+
+
+def manifest_bytes(wave, ledger, created_at=None):
     manifest = dict(schema="asend.bank.v0", waveform_bytes=len(wave), packets_bytes=len(ledger),
                     waveform_sha256=hashlib.sha256(wave).hexdigest(),
                     packets_sha256=hashlib.sha256(ledger).hexdigest())
+    if created_at is not None:
+        manifest = session_manifest(ledger, created_at, wave)
     return (json.dumps(manifest, sort_keys=True, separators=(",", ":")) + "\n").encode("ascii")
 
 
-def program_archive(wave, ledger):
-    manifest = manifest_bytes(wave, ledger)
+def program_archive(wave, ledger, *, created_at=None):
+    manifest = manifest_bytes(wave, ledger, created_at)
     if PAGE + len(manifest) + len(wave) + len(ledger) > CAPACITY:
         raise ValueError("ASEND archive exceeds one 2 MiB bank")
     decode(wave)
@@ -54,7 +71,7 @@ def read_archive(image):
     if hashlib.sha256(manifest).digest() != digest:
         raise ValueError("manifest checksum differs")
     meta = json.loads(manifest)
-    if not isinstance(meta, dict) or meta.get("schema") != "asend.bank.v0":
+    if not isinstance(meta, dict) or meta.get("schema") not in ("asend.bank.v0", "asend.session.v1"):
         raise ValueError("invalid ASEND manifest")
     wave_len, ledger_len = meta.get("waveform_bytes"), meta.get("packets_bytes")
     if not all(type(n) is int and n > 0 for n in (wave_len, ledger_len)):
@@ -64,28 +81,35 @@ def read_archive(image):
     if end > CAPACITY or image[end:] != b"\xff" * (CAPACITY - end):
         raise ValueError("invalid ASEND occupied extent or erased tail")
     wave, ledger = image[start:split], image[split:end]
-    if manifest_bytes(wave, ledger) != manifest:
+    created_at = None
+    if meta["schema"] == "asend.session.v1":
+        created_at = meta.get("created_at")
+        validate_timestamp(created_at)
+    if manifest_bytes(wave, ledger, created_at) != manifest:
         raise ValueError("archive member or manifest checksum differs")
     decode(wave)
     decode_sidecar(ledger)
     return wave, ledger, manifest
 
 
-def write_members(destination, members):
-    """Publish all three files by renaming one directory; identical retries may share it."""
+def write_members(destination, members, *, names=FILES):
+    """Publish a complete set by renaming one directory; identical retries may share it."""
+    if (len(members) != len(names) or len(names) != len(set(names))
+            or any(not name or name in (".", "..") or Path(name).name != name for name in names)):
+        raise ValueError("invalid archive member count or names")
     destination.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=destination.parent) as tmp:
         staged = Path(tmp) / "archive"
         staged.mkdir()
-        for name, data in zip(FILES, members):
+        for name, data in zip(names, members):
             atomic_write(staged / name, data)
         try:
             staged.rename(destination)
         except OSError as exc:
             if exc.errno not in (errno.EEXIST, errno.ENOTEMPTY):
                 raise
-            if (set(p.name for p in destination.iterdir()) != set(FILES)
-                    or any((destination / name).read_bytes() != data for name, data in zip(FILES, members))):
+            if (set(p.name for p in destination.iterdir()) != set(names)
+                    or any((destination / name).read_bytes() != data for name, data in zip(names, members))):
                 raise ValueError("destination already contains a different archive") from exc
 
 
@@ -109,6 +133,7 @@ def main():
     writer.add_argument("waveform", type=Path)
     writer.add_argument("sidecar", type=Path)
     writer.add_argument("out", type=Path)
+    writer.add_argument("--created-at", help="use a session manifest timestamp in UTC")
     reader = cmds.add_parser("read", help="extract a verified bank to a new or identical directory")
     reader.add_argument("image", type=Path)
     reader.add_argument("out", type=Path)
@@ -117,7 +142,7 @@ def main():
         if args.action == "write":
             if args.out.resolve() in (args.waveform.resolve(), args.sidecar.resolve()):
                 raise ValueError("choose a separate bank output")
-            image = program_archive(args.waveform.read_bytes(), args.sidecar.read_bytes())
+            image = program_archive(args.waveform.read_bytes(), args.sidecar.read_bytes(), created_at=args.created_at)
             atomic_write(args.out, image)
         else:
             if args.action == "fixture":
