@@ -1,0 +1,351 @@
+{
+  "batches": {
+    "initial": {
+      "perception": {
+        "A": {
+          "n": 52,
+          "brightness": 24,
+          "locator": 26,
+          "gained": 12,
+          "lost": 10,
+          "net": 2
+        },
+        "B": {
+          "n": 52,
+          "brightness": 24,
+          "locator": 29,
+          "gained": 15,
+          "lost": 10,
+          "net": 5
+        }
+      },
+      "poses": {
+        "near": {
+          "counts": {
+            "brightness": {
+              "own": {
+                "retrieved": 35,
+                "wrong_tray": 50,
+                "missed_grip": 3,
+                "abstained": 16
+              },
+              "swap": {
+                "retrieved": 39,
+                "wrong_tray": 38,
+                "missed_grip": 11,
+                "abstained": 16
+              },
+              "empty": {
+                "retrieved": 45,
+                "wrong_tray": 52,
+                "missed_grip": 7,
+                "abstained": 0
+              }
+            },
+            "locator": {
+              "own": {
+                "retrieved": 37,
+                "wrong_tray": 41,
+                "missed_grip": 9,
+                "abstained": 17
+              },
+              "swap": {
+                "retrieved": 36,
+                "wrong_tray": 46,
+                "missed_grip": 5,
+                "abstained": 17
+              },
+              "empty": {
+                "retrieved": 45,
+                "wrong_tray": 52,
+                "missed_grip": 7,
+                "abstained": 0
+              }
+            }
+          },
+          "paired_own": {
+            "n": 104,
+            "brightness": 35,
+            "locator": 37,
+            "gained": 10,
+            "lost": 8,
+            "net": 2
+          },
+          "control_gains": {
+            "empty": -8,
+            "swap": 1
+          },
+          "gates": {
+            "more_retrieved": true,
+            "control_gain": false,
+            "wrong_tray": false,
+            "mapping": true
+          }
+        },
+        "far": {
+          "counts": {
+            "brightness": {
+              "own": {
+                "retrieved": 35,
+                "wrong_tray": 50,
+                "missed_grip": 3,
+                "abstained": 16
+              },
+              "swap": {
+                "retrieved": 39,
+                "wrong_tray": 38,
+                "missed_grip": 11,
+                "abstained": 16
+              },
+              "empty": {
+                "retrieved": 45,
+                "wrong_tray": 52,
+                "missed_grip": 7,
+                "abstained": 0
+              }
+            },
+            "locator": {
+              "own": {
+                "retrieved": 37,
+                "wrong_tray": 41,
+                "missed_grip": 9,
+                "abstained": 17
+              },
+              "swap": {
+                "retrieved": 36,
+                "wrong_tray": 46,
+                "missed_grip": 5,
+                "abstained": 17
+              },
+              "empty": {
+                "retrieved": 45,
+                "wrong_tray": 52,
+                "missed_grip": 7,
+                "abstained": 0
+              }
+            }
+          },
+          "paired_own": {
+            "n": 104,
+            "brightness": 35,
+            "locator": 37,
+            "gained": 10,
+            "lost": 8,
+            "net": 2
+          },
+          "control_gains": {
+            "empty": -8,
+            "swap": 1
+          },
+          "gates": {
+            "more_retrieved": true,
+            "control_gain": false,
+            "wrong_tray": false,
+            "mapping": true
+          }
+        }
+      },
+      "wrong_tray_sources": {
+        "brightness": {
+          "A": {
+            "old_wrong_preserved": 21,
+            "correct_reversed": 4,
+            "unknown": 7
+          },
+          "B": {
+            "old_wrong_preserved": 21,
+            "correct_reversed": 4,
+            "unknown": 9
+          }
+        },
+        "locator": {
+          "A": {
+            "old_wrong_preserved": 20,
+            "correct_reversed": 2,
+            "unknown": 8
+          },
+          "B": {
+            "old_wrong_preserved": 15,
+            "correct_reversed": 4,
+            "unknown": 9
+          }
+        }
+      },
+      "passed": false
+    },
+    "replication": {
+      "perception": {
+        "A": {
+          "n": 52,
+          "brightness": 25,
+          "locator": 25,
+          "gained": 16,
+          "lost": 16,
+          "net": 0
+        },
+        "B": {
+          "n": 52,
+          "brightness": 26,
+          "locator": 23,
+          "gained": 14,
+          "lost": 17,
+          "net": -3
+        }
+      },
+      "poses": {
+        "near": {
+          "counts": {
+            "brightness": {
+              "own": {
+                "retrieved": 32,
+                "wrong_tray": 43,
+                "missed_grip": 3,
+                "abstained": 26
+              },
+              "swap": {
+                "retrieved": 36,
+                "wrong_tray": 35,
+                "missed_grip": 7,
+                "abstained": 26
+              },
+              "empty": {
+                "retrieved": 46,
+                "wrong_tray": 52,
+                "missed_grip": 6,
+                "abstained": 0
+              }
+            },
+            "locator": {
+              "own": {
+                "retrieved": 28,
+                "wrong_tray": 43,
+                "missed_grip": 6,
+                "abstained": 27
+              },
+              "swap": {
+                "retrieved": 39,
+                "wrong_tray": 34,
+                "missed_grip": 4,
+                "abstained": 27
+              },
+              "empty": {
+                "retrieved": 46,
+                "wrong_tray": 52,
+                "missed_grip": 6,
+                "abstained": 0
+              }
+            }
+          },
+          "paired_own": {
+            "n": 104,
+            "brightness": 32,
+            "locator": 28,
+            "gained": 16,
+            "lost": 20,
+            "net": -4
+          },
+          "control_gains": {
+            "empty": -18,
+            "swap": -11
+          },
+          "gates": {
+            "more_retrieved": false,
+            "control_gain": false,
+            "wrong_tray": false,
+            "mapping": true
+          }
+        },
+        "far": {
+          "counts": {
+            "brightness": {
+              "own": {
+                "retrieved": 32,
+                "wrong_tray": 43,
+                "missed_grip": 3,
+                "abstained": 26
+              },
+              "swap": {
+                "retrieved": 36,
+                "wrong_tray": 35,
+                "missed_grip": 7,
+                "abstained": 26
+              },
+              "empty": {
+                "retrieved": 46,
+                "wrong_tray": 52,
+                "missed_grip": 6,
+                "abstained": 0
+              }
+            },
+            "locator": {
+              "own": {
+                "retrieved": 28,
+                "wrong_tray": 43,
+                "missed_grip": 6,
+                "abstained": 27
+              },
+              "swap": {
+                "retrieved": 39,
+                "wrong_tray": 34,
+                "missed_grip": 4,
+                "abstained": 27
+              },
+              "empty": {
+                "retrieved": 46,
+                "wrong_tray": 52,
+                "missed_grip": 6,
+                "abstained": 0
+              }
+            }
+          },
+          "paired_own": {
+            "n": 104,
+            "brightness": 32,
+            "locator": 28,
+            "gained": 16,
+            "lost": 20,
+            "net": -4
+          },
+          "control_gains": {
+            "empty": -18,
+            "swap": -11
+          },
+          "gates": {
+            "more_retrieved": false,
+            "control_gain": false,
+            "wrong_tray": false,
+            "mapping": true
+          }
+        }
+      },
+      "wrong_tray_sources": {
+        "brightness": {
+          "A": {
+            "old_wrong_preserved": 20,
+            "correct_reversed": 1,
+            "unknown": 15
+          },
+          "B": {
+            "old_wrong_preserved": 19,
+            "correct_reversed": 3,
+            "unknown": 11
+          }
+        },
+        "locator": {
+          "A": {
+            "old_wrong_preserved": 20,
+            "correct_reversed": 3,
+            "unknown": 13
+          },
+          "B": {
+            "old_wrong_preserved": 19,
+            "correct_reversed": 1,
+            "unknown": 14
+          }
+        }
+      },
+      "passed": false
+    }
+  },
+  "passed": false
+}
