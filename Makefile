@@ -131,6 +131,17 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+OWNERSHIP_RUN = build/archive-ownership
+OWNERSHIP_REF = docs/archive-ownership
+
+.PHONY: archive-ownership archive-ownership-initial archive-ownership-replication
+archive-ownership-initial archive-ownership-replication: archive-ownership-%: | build
+	$(PYTHON) -m tools.archive_ownership predict $* $(OWNERSHIP_RUN)/$*
+
+archive-ownership: archive-ownership-initial archive-ownership-replication
+	$(PYTHON) -m tools.ownership_score $(OWNERSHIP_RUN) $(OWNERSHIP_REF) $(OWNERSHIP_RUN)/score.json
+	cmp $(OWNERSHIP_REF)/score.json $(OWNERSHIP_RUN)/score.json
+
 LOW_RETEST_RUN = build/low-confidence-retest
 LOW_RETEST_REF = docs/low-confidence-retest
 LOW_RETEST_PROFILE = docs/delivery-confidence/fit/profile.json docs/delivery-confidence/fit/receipt.json
