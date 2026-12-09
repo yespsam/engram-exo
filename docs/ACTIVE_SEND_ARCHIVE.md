@@ -10,4 +10,61 @@
 | 故障对照 | 在已校验的镜像副本内，只翻转第一包 UTC 时间秒个位的一位。变化后的时间仍合法。独立核验与提取都须因成员哈希不符退出 2，标准输出为空，损坏副本不得产生提取目录 |
 | 本轮冻结范围 | 软件工程。实体 W25Q16JV 断电 cmp 取决于台架到位；本轮沿用已有预测，归档不使用评分键 |
 
+## 复现一次完整验收
+
+在仓库根目录、已有 NumPy 和 SciPy 的项目环境中执行以下命令。文件 SPI 使用 POSIX 文件锁，支持 Linux 和 macOS。若已激活研究环境，可省略 `PYTHON=.venv/bin/python`。
+
+```sh
+make PYTHON=.venv/bin/python active-send-archive
+```
+
+命令先用第二周的合成任务生成盲预测和 P7 样本，再从这两个文件启动通用归档程序。报告为 `build/active-send-archive.json`；其中 `archive_directory` 是相对于报告目录的恢复文件夹，含全片 `archive.nor`、`waveform.exo`、`packets.asend.jsonl` 和 `archive.manifest.json`。相同输入可重复运行。程序逐项校验后才发布报告。针对同一报告路径处理其他输入时，新报告指向按镜像 SHA-256 命名的目录，旧镜像仍可按原摘要查找。
+
+用自己的已生成盲预测运行时：
+
+```sh
+python -m tools.active_send_archive data/paired-predictions.json data/waveform.exo \
+    --subject-id "$SUBJECT_ID" --timestamp-utc "$PACKET_UTC" --output build/session-archive.json
+```
+
+paired 的场次号取自输入，默认采用双读数一致规则；只有十次预测的旧格式须显式指定 `--policy ten`。active-send 的输入带 trials 和三组 predictions，须给出 `--session-id`。传入 `--receipt` 会同时核对预先记录的预测文件哈希和包文件哈希；报告记录该参照文件的 SHA-256。复算既有包时使用当次导出的时间，UTC 时间也是包内容的一部分。
+
+### 复算 17 份历史文件
+
+先按[原主动发送实验](ACTIVE_SEND.md#复核)准备历史盲预测。下列命令沿用第一周的合成波形对照与导出时间。物理传感器波形和评分键都不参与此次重新出包。
+
+```sh
+set -e
+make active-packet-demo
+for n in 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18; do
+    subject=P$n
+    python -m tools.active_send_archive "data/active-send-audit/$subject/predictions.json" \
+        build/active-packet-demo/input/waveform.exo --subject-id "$subject" \
+        --session-id "reichert-2020-$subject" --timestamp-utc 2026-12-08T17:37:47Z \
+        --receipt docs/active-packet-export.json --output "build/month-freeze/$subject.json"
+done
+```
+
+可从每份报告取 `bank_sha256`、`manifest_sha256`、`packets_sha256` 和 `predictions_sha256` 与[冻结验收记录](active-send-archive-acceptance.json)逐项对照。以下命令复核随代码可重建的合成报告以及上述历史报告。
+
+```sh
+python3 - <<'PY'
+import json
+from pathlib import Path
+
+def load(path):
+    return json.loads(Path(path).read_bytes())
+
+expected = load("docs/active-send-archive-acceptance.json")
+if load("build/active-send-archive.json") != expected["paired_synthetic"]:
+    raise SystemExit("paired summary differs")
+for session in expected["historical"]["by_session"]:
+    subject = session["subject_id"]
+    actual = load(f"build/month-freeze/{subject}.json")
+    if any(actual[key] != value for key, value in session.items()):
+        raise SystemExit(f"historical summary differs: {subject}")
+print("Matched the paired fixture and all 17 historical sessions")
+PY
+```
+
 公开参照为[第一周逐场摘要](active-packet-export.json)与[第二周合成场次摘要](paired-packet-fixture.json)。JSON Lines 的 SHA-256 覆盖原文件全部字节，含最终 LF，写入场次清单的 `packets_sha256`。清单保存 EXO1 的原始字节哈希。ASB0 提交页再保存清单字节哈希。判断原预测能否正确传达本人意图，仍须使用独立行为参照。

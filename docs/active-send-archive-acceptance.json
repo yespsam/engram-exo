@@ -1,0 +1,341 @@
+{
+  "damaged_copies_rejected_by_both_readers": 18,
+  "historical": {
+    "by_session": [
+      {
+        "bank_sha256": "9528c174fcdef0804c264c103f74a30302ff541e0677d5b011d6222b291baa9f",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "58f2c2e9566e903199fcccd8c499ff1839587e212d1fbf3b6112b675d3b650c3",
+        "packets": 360,
+        "packets_sha256": "9375193c5db007b74065e400858a4181033a1edc735bd4a79e8ed3941e3cd562",
+        "predictions_sha256": "55254d87c7fc9ffb8e4fc807415841011b5c46acb593b7f14bb860a09f45a4d5",
+        "subject_id": "P02",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "0927a0d64ecd771de00f7278668c9d6a6cdb27dafcc5d0b23c84044306ca1bd7",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "68756a825b2995020098fc9fee9ce8cadf61e4d0dc08804eda4bcd0ade0ba694",
+        "packets": 360,
+        "packets_sha256": "0109a25dd1cdbb14bee7be5c8dd1da7f7734b2d8425e0732fbb57c8125ec9b0b",
+        "predictions_sha256": "788372aa7051da70f90369905a35124c6771f2cf2daf9d122d55a7e91cdbed49",
+        "subject_id": "P03",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "cbedfc6ad1acda5a8055f9b47786f211300e72d5b72c2ac4f755a82d1b9e6b6e",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "0e64a5a59abf8c6e2fee3c6bb20c883e1a1206a586873bb7854443cb210af7fe",
+        "packets": 360,
+        "packets_sha256": "2d40874f8d4ef041ccae49ac300470882d95182e200aba64e8f1f6019305e4e8",
+        "predictions_sha256": "0f8843c07a67b303cb5f65f3d18df9afa9da08a0ffdf70297731b13f6b4888b2",
+        "subject_id": "P04",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "5111258d96ad72cdf1218e990caeb1e250cb2d01d7b4217fffacc7d219c5c89d",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "23e84cdc0f13a568338c4a8bbc05e388e9541c00bb82d2790dd2f9e5a19ccf23",
+        "packets": 360,
+        "packets_sha256": "0ff05d19bfc61bc87f9989d6dc9888b246e10ca65698dccfc915f674f7a2625c",
+        "predictions_sha256": "5e076d11be46d436306a71a2952b78bf48884146af6d34882086036b5e342af7",
+        "subject_id": "P05",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "3f6c7a3c2cda2e51ef9f876f1148b07b26a5cbc28d36dde419f06f4dedb45eb9",
+        "damage_check": {
+          "byte_offset": 27016,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "8c3d20e15d8d70024b971335bc82b6be20f2914c1f0b94f3c1083f8167552b7e",
+        "packets": 360,
+        "packets_sha256": "f7e3e162245469f5c75c989afa56975d65a29c279f20e60907c2210a76e70a4a",
+        "predictions_sha256": "87a5d185ecd528ccf083fce619b10be617e14bd1dcfc4983d78dfadc8ab2ccec",
+        "subject_id": "P06",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "12790fa0dc50f86e25a2df04fc63e1055bbf8364026c0c21e2ad50d82ff8aa94",
+        "damage_check": {
+          "byte_offset": 27016,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "fc50e4daeffd76405772f78f6c0c7aff99fd5f2e017852e6402514fc431dcd29",
+        "packets": 360,
+        "packets_sha256": "a2cf47a0e95f09a9ea725039125ef79bc228f641de0a7aada94e8982b196863b",
+        "predictions_sha256": "879155684d79918f18c4adf792a29b2eaa40c9d5d573d02e0dd8e523379a734b",
+        "subject_id": "P07",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "6279aad3039d234296d196339af896d39d0e26af683d69f69ee81700e5f20489",
+        "damage_check": {
+          "byte_offset": 27016,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "2c2fb1dd52754610c5f003ab8bc06257aaf1dc3bcc186dcbc8ce20ca0fe51f65",
+        "packets": 360,
+        "packets_sha256": "02a67ef3b50dbd838a55125384ad9fcc9db99b17ce42bc54e12c1e01dfedda84",
+        "predictions_sha256": "90736bb25659905114d36f3c1f1be39eb75b86d449884c3a38d26ee849b49dc9",
+        "subject_id": "P08",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "5d89e2c9e15eed336bfb526f99964243dee7981ee1b000e598a7ea16c3559f26",
+        "damage_check": {
+          "byte_offset": 27016,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "231edcb60164e1e2e860429ce29476c090743657805387615b9c002142d49942",
+        "packets": 360,
+        "packets_sha256": "6c46440b444a3c0633a74ab338c64bcc71034c66efa315ae10c8b61f8ff5718d",
+        "predictions_sha256": "9c865e69a5eb742eb02c75a3f4c46b910335688ab72f14519d5c1b6b6db13f37",
+        "subject_id": "P09",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "532cc74194f48989e32fee1b5cb3dcb1b3d4317130907194fd8bb56225f257a3",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "69d4c86d57188a7f2f0ba94ee1dc12874195f9897ba6c999775cc2053c759c25",
+        "packets": 360,
+        "packets_sha256": "d7e09d5682efb6f5b301739175a0c0aac7ab010710bca144a1de5d7e5f89fdef",
+        "predictions_sha256": "03bd258b4e35118926c9a5d633f350574d844fe720821408f07b70b6e03fdef4",
+        "subject_id": "P10",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "28aeee8245dc8a7cf426da9702a939278573c09e056ef089e63186b8d63d33db",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "97c13f2fe1258f880b1e57a539a289bcbfe384661f66a92bcabe8b325bf5a59b",
+        "packets": 360,
+        "packets_sha256": "aa56b40df6245cb592c0d4f290ff06a0960e96cf8dd2d1ed0ab91b23c9e63784",
+        "predictions_sha256": "137a3cf6bce644a5f40410e3761051bd610762eb5dfe60d264c1bb4176729e84",
+        "subject_id": "P11",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "927782b2c52c8d82eb84299eb378a5494d0460693aae97cf5e6735390d641525",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "fd1d3b65309e865ea1b5f4c0781df94f1842e648dc5097e1bbf1ab566bdb88dc",
+        "packets": 360,
+        "packets_sha256": "1c5d4bcedb3b52382f8f59cb75e17ccf00fd0f2760874a8a1c58452436499bc5",
+        "predictions_sha256": "6e10a8f4ce360b6a094fab2d0f2dbaa84498f134b8ca167d6de698c15f0abf8e",
+        "subject_id": "P12",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "2280eabe85c758062d3b12b48c2372b29c7b979c4c65b60cf6b69dc0e39ba389",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "e744fa453d0c6c95cf1c23a80239191c0be5efc2b46e43105c831ba290ae68bf",
+        "packets": 357,
+        "packets_sha256": "c51685b4105ed9ab9d8ca4c2ab0cf9233fa9798a50af4df96d411dc7d85cf472",
+        "predictions_sha256": "e89ddde5b530bbc2014969680615758a66b04ddb65aa00a9cae547528e90ce10",
+        "subject_id": "P13",
+        "trials": 119
+      },
+      {
+        "bank_sha256": "7f8b55e547797a85ea2197b4c31ea47bca12bbe110538da1190f7aa5c08dc102",
+        "damage_check": {
+          "byte_offset": 27016,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "cb7f07f6123f1b60e979d3c7ddeb930e0327d56150da573cb8e1a2cb43257b8d",
+        "packets": 360,
+        "packets_sha256": "6d798c635bce74dd288f3aa4d43fcf8e6cf2dbb7315fe41c12d5603bb2da6d4a",
+        "predictions_sha256": "873bb7a149e27f2b226b11c743eb8bc558972514a5f9a941e94863ee77529216",
+        "subject_id": "P14",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "831193f82c747f064df2e9c544958ad754085b3c8bf219e76b3b4bba9b0e855d",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "8ff24938879bf0e9b81bfe71a63fb53866651e3c13400543737f62b18b36261d",
+        "packets": 360,
+        "packets_sha256": "39a06b076ad48d293cc9e5d4e3220362461b35b1e6de80b141ba59d2150eacc3",
+        "predictions_sha256": "cab32727cdf760ef4d098c7a67c02e9c1f58f11e72b0b9e84df12a92b324c7ed",
+        "subject_id": "P15",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "0a812be70ba1afc1612517b42867d1d541814a9787fdf276ca5424feccbb9aac",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "43e9926676bd710cf0e8ab949a692786cc534d6cf374b6b0ed80662765085681",
+        "packets": 360,
+        "packets_sha256": "9928dcd7bceee4b96e4a126e22fed520dc858e74646861339a56f44b6d5dd650",
+        "predictions_sha256": "5291cc515432dfc2b567c4da79eec5c8ffa9e7e2d53725752ae0b0434567bc06",
+        "subject_id": "P16",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "5ccadcceb11861f2ff70006e29a354ae3a5f1db65fcfcbed355a061a8981b33e",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "642dce255d405cd9553b5dcf99629c658fb454d15e153f2bf05f719546393d22",
+        "packets": 360,
+        "packets_sha256": "e9d2821aeb26f7fd76d3e6637dd169402524e60bee1bf1bcb0b8479f6c3d561a",
+        "predictions_sha256": "4237974ad8b42c6e2aa6d9e03542a6cd03b13d5b4a787e6396f7a33a4d193c27",
+        "subject_id": "P17",
+        "trials": 120
+      },
+      {
+        "bank_sha256": "1f7f7f592301f1b5efe19ce15408e9d259ee82ddb4729792d0017893139f6b1f",
+        "damage_check": {
+          "byte_offset": 27015,
+          "extract_exit": 2,
+          "extraction_created": false,
+          "stdout_bytes": 0,
+          "verify_exit": 2,
+          "xor_mask": 1
+        },
+        "manifest_sha256": "6586ef66f71907091ed3b65f57ee16f1e1205fa6c69eaba0c84624876ac482f0",
+        "packets": 360,
+        "packets_sha256": "2b6f24c905b63baae257402633bf1df1e320cde83dca4295e50dc60e9decb6e6",
+        "predictions_sha256": "bf381b9fda8bc7644f0a2fd873d472d8a8b007b82fed8f381f3fefc4db5c2d33",
+        "subject_id": "P18",
+        "trials": 120
+      }
+    ],
+    "packets_by_source": {
+      "active_send_eeg": 2039,
+      "eog_control": 2039,
+      "prestim_control": 2039
+    },
+    "sessions": 17,
+    "trials": 2039,
+    "waveform_scope": "shared synthetic EXO1 storage control"
+  },
+  "medium": "file-backed SPI NOR",
+  "paired_synthetic": {
+    "all_member_bytes_match": true,
+    "all_packet_fields_match": true,
+    "archive_directory": "active-send-archive.json.files/f7c7694d157769ea34286d9645f3524a5ee87b94bccb63a489d99bc97d9a409f",
+    "bank_sha256": "f7c7694d157769ea34286d9645f3524a5ee87b94bccb63a489d99bc97d9a409f",
+    "damage_check": {
+      "byte_offset": 9863,
+      "extract_exit": 2,
+      "extraction_created": false,
+      "stdout_bytes": 0,
+      "verify_exit": 2,
+      "xor_mask": 1
+    },
+    "input_kind": "paired",
+    "manifest_sha256": "73e2f2f0631fbf184ba513b806b96aef5b1843167f4dd33714238a0ab10b2721",
+    "model_version": "paired-agree4x2-v1",
+    "packets": 12,
+    "packets_by_source": {
+      "synthetic_fixture": 12
+    },
+    "packets_sha256": "4253af6e07e59a70308f21d1d74ac97426665497448af6b1dc37b0aafe085f6f",
+    "predictions_sha256": "556b6082597b383b2fd5dee2a104680f827d1be93b7be6a978a7ac3f6fff8c47",
+    "receipt_sha256": "e3e9e511e7beedbc49b17270de995d31070542983073f5a4a9a1e07d39ea9995",
+    "schema": "asend.archive-check.v1",
+    "session_id": "00000000-0000-0000-0000-0000000003ac",
+    "software_cold_read": true,
+    "subject_id": "synthetic",
+    "timestamp_utc": "2000-01-01T00:00:00Z",
+    "trials": 12,
+    "waveform_label": "paired-fixture:P7:t49",
+    "waveform_sha256": "3b18a56dc58cacedc5195b0357ef136823fcd4a5863bdbe2005e711bb3567b53",
+    "waveform_source": "synthetic"
+  },
+  "physical_power_cycle_measured": false,
+  "protocol": "active-send-archive-acceptance.v1",
+  "verified_banks": 18
+}
