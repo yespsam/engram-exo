@@ -144,6 +144,17 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+TABLETOP_RUN = build/tabletop-retrieval
+TABLETOP_REF = docs/tabletop-retrieval
+
+.PHONY: tabletop-retrieval tabletop-retrieval-initial tabletop-retrieval-replication
+tabletop-retrieval-initial tabletop-retrieval-replication: tabletop-retrieval-%: | build
+	$(PYTHON) -m tools.tabletop_retrieval predict $* $(TABLETOP_RUN)/$*
+
+tabletop-retrieval: tabletop-retrieval-initial tabletop-retrieval-replication
+	$(PYTHON) -m tools.tabletop_score $(TABLETOP_RUN) $(TABLETOP_REF) $(TABLETOP_RUN)/score.json
+	cmp $(TABLETOP_REF)/score.json $(TABLETOP_RUN)/score.json
+
 JOINT_RUN = build/joint-handoff
 JOINT_REF = docs/joint-handoff
 
