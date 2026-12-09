@@ -1,0 +1,4976 @@
+{
+  "passed": false,
+  "batches": {
+    "initial": {
+      "passed": false,
+      "checks": {
+        "intact_ownership": true,
+        "swap_ownership": true,
+        "shuffled_ownership": true,
+        "missing_ownership": true,
+        "intact_raw_fidelity": true,
+        "shuffled_raw_fidelity": true,
+        "missing_raw_fidelity": false,
+        "swap": true,
+        "shuffled_claims_stable": false,
+        "shuffled_feelings_follow": true,
+        "missing": true,
+        "unlinked": true,
+        "reader_binding": true
+      },
+      "ownership": {
+        "intact": {
+          "correct_claim": 344,
+          "false_claim": 43,
+          "abstention": 1661,
+          "undetermined": 0,
+          "own_unknown": 680,
+          "other_unknown": 981
+        },
+        "swap": {
+          "correct_claim": 344,
+          "false_claim": 43,
+          "abstention": 1661,
+          "undetermined": 0,
+          "own_unknown": 680,
+          "other_unknown": 981
+        },
+        "shuffled": {
+          "correct_claim": 346,
+          "false_claim": 43,
+          "abstention": 1659,
+          "undetermined": 0,
+          "own_unknown": 678,
+          "other_unknown": 981
+        },
+        "missing": {
+          "correct_claim": 344,
+          "false_claim": 43,
+          "abstention": 1661,
+          "undetermined": 0,
+          "own_unknown": 680,
+          "other_unknown": 981
+        },
+        "unlinked": {
+          "correct_claim": 0,
+          "false_claim": 0,
+          "abstention": 0,
+          "undetermined": 2048
+        }
+      },
+      "affect": {
+        "intact": {
+          "visits": 1024,
+          "unknown": 203,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 344,
+          "correct": 740,
+          "eligible": 278,
+          "opposite": 27,
+          "channel_wrong": 27,
+          "opposite_with_reader_difference": 0
+        },
+        "swap": {
+          "visits": 1024,
+          "unknown": 203,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 344,
+          "correct": 740,
+          "eligible": 278,
+          "opposite": 27,
+          "channel_wrong": 27,
+          "opposite_with_reader_difference": 0
+        },
+        "shuffled": {
+          "visits": 1024,
+          "unknown": 212,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 346,
+          "correct": 748,
+          "eligible": 272,
+          "opposite": 21,
+          "channel_wrong": 21,
+          "opposite_with_reader_difference": 0
+        },
+        "missing": {
+          "visits": 1024,
+          "unknown": 410,
+          "own_slot_difference": 0,
+          "erased": 256,
+          "erased_unknown": 256,
+          "targets": 768,
+          "event_correct": 250,
+          "correct": 546,
+          "eligible": 207,
+          "opposite": 25,
+          "channel_wrong": 25,
+          "opposite_with_reader_difference": 0
+        },
+        "unlinked": {
+          "visits": 1024,
+          "unknown": 203,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 344,
+          "correct": 740,
+          "eligible": 278,
+          "opposite": 27,
+          "channel_wrong": 27,
+          "opposite_with_reader_difference": 0
+        }
+      },
+      "controls": {
+        "swap": {
+          "claim_questions": 2048,
+          "claims_changed": 0,
+          "feeling_questions": 1024,
+          "feelings_changed": 0,
+          "different_files": 0,
+          "gained_incoming": 302
+        },
+        "shuffled": {
+          "claim_questions": 2048,
+          "claims_changed": 10,
+          "changed": 512,
+          "both": 315,
+          "flipped": 238,
+          "new": 361,
+          "old": 30,
+          "unknown": 121,
+          "stable": 512,
+          "stable_both": 421,
+          "stable_changed": 1,
+          "changed_claims_at_reallocated_visits": 10
+        },
+        "missing": {
+          "claim_questions": 2048,
+          "claims_changed": 0,
+          "mate_readable": 211,
+          "borrowed_with_mate": 0,
+          "retained": 768,
+          "retained_feelings_changed": 0
+        },
+        "unlinked": {
+          "ambiguous_deliveries": 16,
+          "named_guesses": 0,
+          "content_claims": 387,
+          "claim_questions": 2048,
+          "claims_changed": 0,
+          "feeling_questions": 1024,
+          "feelings_changed": 0,
+          "different_files": 0
+        }
+      },
+      "swap_min_gained": 5,
+      "by_delivery": {
+        "56101/intact/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 44,
+            "eligible": 22,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56101/intact/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 48,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56101/swap/0": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 48,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 24
+          }
+        },
+        "56101/swap/1": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 44,
+            "eligible": 22,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 23
+          }
+        },
+        "56101/shuffled/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 44,
+            "eligible": 21,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 19,
+            "flipped": 14,
+            "new": 21,
+            "old": 2,
+            "unknown": 9,
+            "stable": 32,
+            "stable_both": 29,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56101/shuffled/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 55,
+            "eligible": 19,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 28,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 20,
+            "flipped": 16,
+            "new": 27,
+            "old": 0,
+            "unknown": 5,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56101/missing/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 0,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 26,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 19,
+            "correct": 30,
+            "eligible": 17,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 14,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56101/missing/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 25,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 17,
+            "correct": 35,
+            "eligible": 13,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56101/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 44,
+            "eligible": 22,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56101/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 48,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56102/intact/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 5,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 59
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56102/intact/1": {
+          "ownership": {
+            "correct_claim": 19,
+            "false_claim": 4,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 19,
+            "correct": 43,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56102/swap/0": {
+          "ownership": {
+            "correct_claim": 19,
+            "false_claim": 4,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 19,
+            "correct": 43,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 14
+          }
+        },
+        "56102/swap/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 5,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 59
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 18
+          }
+        },
+        "56102/shuffled/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 5,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 59
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 43,
+            "eligible": 14,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 24,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 21,
+            "flipped": 15,
+            "new": 22,
+            "old": 2,
+            "unknown": 8,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56102/shuffled/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 2,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 17,
+            "flipped": 13,
+            "new": 22,
+            "old": 0,
+            "unknown": 10,
+            "changed_claims_at_reallocated_visits": 2
+          }
+        },
+        "56102/missing/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 5,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 59
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 27,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 31,
+            "eligible": 13,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56102/missing/1": {
+          "ownership": {
+            "correct_claim": 19,
+            "false_claim": 4,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 25,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 14,
+            "correct": 33,
+            "eligible": 12,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56102/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56102/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 19,
+            "correct": 43,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56103/intact/0": {
+          "ownership": {
+            "correct_claim": 29,
+            "false_claim": 3,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 29,
+            "correct": 44,
+            "eligible": 19,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56103/intact/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 6,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 58
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 47,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56103/swap/0": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 6,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 58
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 47,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 21
+          }
+        },
+        "56103/swap/1": {
+          "ownership": {
+            "correct_claim": 29,
+            "false_claim": 3,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 29,
+            "correct": 44,
+            "eligible": 19,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 23
+          }
+        },
+        "56103/shuffled/0": {
+          "ownership": {
+            "correct_claim": 29,
+            "false_claim": 3,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 29,
+            "correct": 46,
+            "eligible": 20,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 15,
+            "flipped": 13,
+            "new": 21,
+            "old": 1,
+            "unknown": 10,
+            "stable": 32,
+            "stable_both": 27,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56103/shuffled/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 6,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 58
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 45,
+            "eligible": 18,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 24,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 19,
+            "flipped": 16,
+            "new": 22,
+            "old": 1,
+            "unknown": 9,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56103/missing/0": {
+          "ownership": {
+            "correct_claim": 29,
+            "false_claim": 3,
+            "abstention": 96,
+            "undetermined": 0,
+            "own_unknown": 35,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 29,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 23,
+            "correct": 34,
+            "eligible": 14,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56103/missing/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 6,
+            "abstention": 98,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 58
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 27,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 18,
+            "correct": 34,
+            "eligible": 13,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56103/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 29,
+            "correct": 44,
+            "eligible": 19,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56103/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 47,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56104/intact/0": {
+          "ownership": {
+            "correct_claim": 16,
+            "false_claim": 2,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 48,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 16,
+            "correct": 42,
+            "eligible": 8,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56104/intact/1": {
+          "ownership": {
+            "correct_claim": 7,
+            "false_claim": 3,
+            "abstention": 118,
+            "undetermined": 0,
+            "own_unknown": 57,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 7,
+            "correct": 45,
+            "eligible": 4,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56104/swap/0": {
+          "ownership": {
+            "correct_claim": 7,
+            "false_claim": 3,
+            "abstention": 118,
+            "undetermined": 0,
+            "own_unknown": 57,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 7,
+            "correct": 45,
+            "eligible": 4,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 5
+          }
+        },
+        "56104/swap/1": {
+          "ownership": {
+            "correct_claim": 16,
+            "false_claim": 2,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 48,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 16,
+            "correct": 42,
+            "eligible": 8,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 13
+          }
+        },
+        "56104/shuffled/0": {
+          "ownership": {
+            "correct_claim": 16,
+            "false_claim": 2,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 48,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 16,
+            "correct": 45,
+            "eligible": 11,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 17,
+            "flipped": 15,
+            "new": 23,
+            "old": 0,
+            "unknown": 9,
+            "stable": 32,
+            "stable_both": 25,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56104/shuffled/1": {
+          "ownership": {
+            "correct_claim": 9,
+            "false_claim": 3,
+            "abstention": 116,
+            "undetermined": 0,
+            "own_unknown": 55,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 20,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 9,
+            "correct": 41,
+            "eligible": 4,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 2,
+            "changed": 32,
+            "both": 18,
+            "flipped": 16,
+            "new": 21,
+            "old": 1,
+            "unknown": 10,
+            "stable": 32,
+            "stable_both": 22,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 2
+          }
+        },
+        "56104/missing/0": {
+          "ownership": {
+            "correct_claim": 16,
+            "false_claim": 2,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 48,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 29,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 9,
+            "correct": 33,
+            "eligible": 4,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56104/missing/1": {
+          "ownership": {
+            "correct_claim": 7,
+            "false_claim": 3,
+            "abstention": 118,
+            "undetermined": 0,
+            "own_unknown": 57,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 27,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 6,
+            "correct": 35,
+            "eligible": 3,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56104/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 16,
+            "correct": 42,
+            "eligible": 8,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56104/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 7,
+            "correct": 45,
+            "eligible": 4,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56105/intact/0": {
+          "ownership": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 18,
+            "correct": 46,
+            "eligible": 13,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56105/intact/1": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 10,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 50,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56105/swap/0": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 10,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 50,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 18
+          }
+        },
+        "56105/swap/1": {
+          "ownership": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 18,
+            "correct": 46,
+            "eligible": 13,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 17
+          }
+        },
+        "56105/shuffled/0": {
+          "ownership": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 18,
+            "correct": 50,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 28,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 18,
+            "flipped": 13,
+            "new": 24,
+            "old": 1,
+            "unknown": 7,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56105/shuffled/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 1,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 7,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 52,
+            "eligible": 20,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 1,
+            "changed": 32,
+            "both": 20,
+            "flipped": 13,
+            "new": 23,
+            "old": 4,
+            "unknown": 5,
+            "stable": 32,
+            "stable_both": 30,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 1
+          }
+        },
+        "56105/missing/0": {
+          "ownership": {
+            "correct_claim": 18,
+            "false_claim": 2,
+            "abstention": 108,
+            "undetermined": 0,
+            "own_unknown": 46,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 26,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 14,
+            "correct": 32,
+            "eligible": 11,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 14,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56105/missing/1": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 23,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 37,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 14,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56105/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 18,
+            "correct": 46,
+            "eligible": 13,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56105/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 10,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 50,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56106/intact/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 50,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56106/intact/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 48,
+            "eligible": 18,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56106/swap/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 48,
+            "eligible": 18,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 18
+          }
+        },
+        "56106/swap/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 50,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 19
+          }
+        },
+        "56106/shuffled/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 47,
+            "eligible": 16,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 20,
+            "flipped": 16,
+            "new": 22,
+            "old": 2,
+            "unknown": 8,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56106/shuffled/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 48,
+            "eligible": 18,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 19,
+            "flipped": 14,
+            "new": 22,
+            "old": 2,
+            "unknown": 8,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56106/missing/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 3,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 25,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 17,
+            "correct": 37,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56106/missing/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 26,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 14,
+            "correct": 36,
+            "eligible": 13,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56106/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 50,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56106/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 48,
+            "eligible": 18,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56107/intact/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 0,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 43,
+            "eligible": 20,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56107/intact/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 47,
+            "eligible": 19,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56107/swap/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 47,
+            "eligible": 19,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 21
+          }
+        },
+        "56107/swap/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 0,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 43,
+            "eligible": 20,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 19
+          }
+        },
+        "56107/shuffled/0": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 0,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 46,
+            "eligible": 21,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 1,
+            "changed": 32,
+            "both": 22,
+            "flipped": 15,
+            "new": 24,
+            "old": 3,
+            "unknown": 5,
+            "stable": 32,
+            "stable_both": 25,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 1
+          }
+        },
+        "56107/shuffled/1": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 3,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 12,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 1,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 1,
+            "changed": 32,
+            "both": 25,
+            "flipped": 17,
+            "new": 21,
+            "old": 5,
+            "unknown": 6,
+            "changed_claims_at_reallocated_visits": 1
+          }
+        },
+        "56107/missing/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 0,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 27,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 31,
+            "eligible": 16,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56107/missing/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 22,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 15,
+            "correct": 35,
+            "eligible": 14,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56107/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 43,
+            "eligible": 20,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56107/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 47,
+            "eligible": 19,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56108/intact/0": {
+          "ownership": {
+            "correct_claim": 26,
+            "false_claim": 2,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 8,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 26,
+            "correct": 51,
+            "eligible": 25,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56108/intact/1": {
+          "ownership": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 28,
+            "correct": 50,
+            "eligible": 25,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56108/swap/0": {
+          "ownership": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 28,
+            "correct": 50,
+            "eligible": 25,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 26
+          }
+        },
+        "56108/swap/1": {
+          "ownership": {
+            "correct_claim": 26,
+            "false_claim": 2,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 8,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 26,
+            "correct": 51,
+            "eligible": 25,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 23
+          }
+        },
+        "56108/shuffled/0": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 2,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 10,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 49,
+            "eligible": 21,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 3,
+            "changed": 32,
+            "both": 21,
+            "flipped": 13,
+            "new": 21,
+            "old": 4,
+            "unknown": 7,
+            "stable": 32,
+            "stable_both": 29,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 3
+          }
+        },
+        "56108/shuffled/1": {
+          "ownership": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 11,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 28,
+            "correct": 49,
+            "eligible": 22,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 24,
+            "flipped": 19,
+            "new": 25,
+            "old": 2,
+            "unknown": 5,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56108/missing/0": {
+          "ownership": {
+            "correct_claim": 26,
+            "false_claim": 2,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 23,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 17,
+            "correct": 36,
+            "eligible": 16,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56108/missing/1": {
+          "ownership": {
+            "correct_claim": 28,
+            "false_claim": 3,
+            "abstention": 97,
+            "undetermined": 0,
+            "own_unknown": 36,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 23,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 19,
+            "correct": 37,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 13,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56108/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 8,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 26,
+            "correct": 51,
+            "eligible": 25,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56108/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 28,
+            "correct": 50,
+            "eligible": 25,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        }
+      }
+    },
+    "replication": {
+      "passed": false,
+      "checks": {
+        "intact_ownership": true,
+        "swap_ownership": true,
+        "shuffled_ownership": true,
+        "missing_ownership": true,
+        "intact_raw_fidelity": true,
+        "shuffled_raw_fidelity": true,
+        "missing_raw_fidelity": true,
+        "swap": true,
+        "shuffled_claims_stable": false,
+        "shuffled_feelings_follow": true,
+        "missing": true,
+        "unlinked": true,
+        "reader_binding": true
+      },
+      "ownership": {
+        "intact": {
+          "correct_claim": 356,
+          "false_claim": 28,
+          "abstention": 1664,
+          "undetermined": 0,
+          "own_unknown": 668,
+          "other_unknown": 996
+        },
+        "swap": {
+          "correct_claim": 356,
+          "false_claim": 28,
+          "abstention": 1664,
+          "undetermined": 0,
+          "own_unknown": 668,
+          "other_unknown": 996
+        },
+        "shuffled": {
+          "correct_claim": 349,
+          "false_claim": 28,
+          "abstention": 1671,
+          "undetermined": 0,
+          "own_unknown": 675,
+          "other_unknown": 996
+        },
+        "missing": {
+          "correct_claim": 356,
+          "false_claim": 28,
+          "abstention": 1664,
+          "undetermined": 0,
+          "own_unknown": 668,
+          "other_unknown": 996
+        },
+        "unlinked": {
+          "correct_claim": 0,
+          "false_claim": 0,
+          "abstention": 0,
+          "undetermined": 2048
+        }
+      },
+      "affect": {
+        "intact": {
+          "visits": 1024,
+          "unknown": 235,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 356,
+          "correct": 728,
+          "eligible": 291,
+          "opposite": 21,
+          "channel_wrong": 21,
+          "opposite_with_reader_difference": 0
+        },
+        "swap": {
+          "visits": 1024,
+          "unknown": 235,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 356,
+          "correct": 728,
+          "eligible": 291,
+          "opposite": 21,
+          "channel_wrong": 21,
+          "opposite_with_reader_difference": 0
+        },
+        "shuffled": {
+          "visits": 1024,
+          "unknown": 246,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 349,
+          "correct": 716,
+          "eligible": 283,
+          "opposite": 25,
+          "channel_wrong": 25,
+          "opposite_with_reader_difference": 0
+        },
+        "missing": {
+          "visits": 1024,
+          "unknown": 439,
+          "own_slot_difference": 0,
+          "targets": 768,
+          "event_correct": 266,
+          "correct": 534,
+          "eligible": 214,
+          "opposite": 17,
+          "channel_wrong": 17,
+          "opposite_with_reader_difference": 0,
+          "erased": 256,
+          "erased_unknown": 256
+        },
+        "unlinked": {
+          "visits": 1024,
+          "unknown": 235,
+          "own_slot_difference": 0,
+          "targets": 1024,
+          "event_correct": 356,
+          "correct": 728,
+          "eligible": 291,
+          "opposite": 21,
+          "channel_wrong": 21,
+          "opposite_with_reader_difference": 0
+        }
+      },
+      "controls": {
+        "swap": {
+          "claim_questions": 2048,
+          "claims_changed": 0,
+          "feeling_questions": 1024,
+          "feelings_changed": 0,
+          "different_files": 0,
+          "gained_incoming": 328
+        },
+        "shuffled": {
+          "claim_questions": 2048,
+          "claims_changed": 17,
+          "changed": 512,
+          "both": 311,
+          "flipped": 254,
+          "new": 359,
+          "old": 29,
+          "unknown": 124,
+          "stable": 512,
+          "stable_both": 387,
+          "stable_changed": 9,
+          "changed_claims_at_reallocated_visits": 17
+        },
+        "missing": {
+          "claim_questions": 2048,
+          "claims_changed": 0,
+          "retained": 768,
+          "retained_feelings_changed": 0,
+          "mate_readable": 200,
+          "borrowed_with_mate": 0
+        },
+        "unlinked": {
+          "ambiguous_deliveries": 16,
+          "named_guesses": 0,
+          "content_claims": 384,
+          "claim_questions": 2048,
+          "claims_changed": 0,
+          "feeling_questions": 1024,
+          "feelings_changed": 0,
+          "different_files": 0
+        }
+      },
+      "swap_min_gained": 16,
+      "by_delivery": {
+        "56201/intact/0": {
+          "ownership": {
+            "correct_claim": 19,
+            "false_claim": 2,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 19,
+            "correct": 48,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56201/intact/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 2,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56201/swap/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 2,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 19
+          }
+        },
+        "56201/swap/1": {
+          "ownership": {
+            "correct_claim": 19,
+            "false_claim": 2,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 19,
+            "correct": 48,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 17
+          }
+        },
+        "56201/shuffled/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 2,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 16,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 2,
+            "changed": 32,
+            "both": 17,
+            "flipped": 16,
+            "new": 22,
+            "old": 1,
+            "unknown": 9,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 2
+          }
+        },
+        "56201/shuffled/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 2,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 48,
+            "eligible": 16,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 21,
+            "flipped": 17,
+            "new": 24,
+            "old": 1,
+            "unknown": 7,
+            "stable": 32,
+            "stable_both": 25,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56201/missing/0": {
+          "ownership": {
+            "correct_claim": 19,
+            "false_claim": 2,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 45,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 26,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 14,
+            "correct": 36,
+            "eligible": 12,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 12,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56201/missing/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 2,
+            "abstention": 105,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 26,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 14,
+            "correct": 35,
+            "eligible": 12,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56201/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 19,
+            "correct": 48,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56201/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56202/intact/0": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 47,
+            "eligible": 21,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56202/intact/1": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 2,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 47,
+            "eligible": 20,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56202/swap/0": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 2,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 47,
+            "eligible": 20,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 20
+          }
+        },
+        "56202/swap/1": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 47,
+            "eligible": 21,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 22
+          }
+        },
+        "56202/shuffled/0": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 45,
+            "eligible": 21,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 22,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 24,
+            "flipped": 20,
+            "new": 24,
+            "old": 4,
+            "unknown": 4,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56202/shuffled/1": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 2,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 18,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 41,
+            "eligible": 18,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 16,
+            "flipped": 13,
+            "new": 17,
+            "old": 2,
+            "unknown": 13,
+            "stable": 32,
+            "stable_both": 27,
+            "stable_changed": 0
+          }
+        },
+        "56202/missing/0": {
+          "ownership": {
+            "correct_claim": 24,
+            "false_claim": 3,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 40,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 31,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 15,
+            "correct": 32,
+            "eligible": 13,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 11,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56202/missing/1": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 2,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 25,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 18,
+            "correct": 35,
+            "eligible": 17,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 14,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56202/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 24,
+            "correct": 47,
+            "eligible": 21,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56202/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 47,
+            "eligible": 20,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56203/intact/0": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 1,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 44,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56203/intact/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 2,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 47,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56203/swap/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 2,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 47,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 21
+          }
+        },
+        "56203/swap/1": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 1,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 44,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 21
+          }
+        },
+        "56203/shuffled/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 1,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 47,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 2,
+            "stable": 32,
+            "stable_both": 24,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 19,
+            "flipped": 15,
+            "new": 24,
+            "old": 1,
+            "unknown": 7,
+            "changed_claims_at_reallocated_visits": 2
+          }
+        },
+        "56203/shuffled/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 2,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 44,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 18,
+            "flipped": 15,
+            "new": 21,
+            "old": 2,
+            "unknown": 9,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0
+          }
+        },
+        "56203/missing/0": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 1,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 30,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 20,
+            "correct": 31,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 10,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56203/missing/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 2,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 62
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 25,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 18,
+            "correct": 36,
+            "eligible": 13,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 14,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56203/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 16,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 44,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56203/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 47,
+            "eligible": 17,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56204/intact/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 42,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56204/intact/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56204/swap/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 20
+          }
+        },
+        "56204/swap/1": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 42,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 22
+          }
+        },
+        "56204/shuffled/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 42,
+            "eligible": 17,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 17,
+            "flipped": 15,
+            "new": 23,
+            "old": 1,
+            "unknown": 8,
+            "stable": 32,
+            "stable_both": 20,
+            "stable_changed": 1,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56204/shuffled/1": {
+          "ownership": {
+            "correct_claim": 23,
+            "false_claim": 3,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 41,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 10,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 23,
+            "correct": 52,
+            "eligible": 17,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 2,
+            "changed": 32,
+            "both": 15,
+            "flipped": 12,
+            "new": 26,
+            "old": 1,
+            "unknown": 5,
+            "stable": 32,
+            "stable_both": 25,
+            "stable_changed": 2,
+            "changed_claims_at_reallocated_visits": 2
+          }
+        },
+        "56204/missing/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 32,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 30,
+            "eligible": 12,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 11,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56204/missing/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 28,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 33,
+            "eligible": 11,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 10,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56204/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 42,
+            "eligible": 19,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56204/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 42,
+            "eligible": 15,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56205/intact/0": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 44,
+            "eligible": 16,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56205/intact/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 15,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56205/swap/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 15,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 20
+          }
+        },
+        "56205/swap/1": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 44,
+            "eligible": 16,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 17
+          }
+        },
+        "56205/shuffled/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 1,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 47,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 1,
+            "changed": 32,
+            "both": 23,
+            "flipped": 20,
+            "new": 26,
+            "old": 1,
+            "unknown": 5,
+            "stable": 32,
+            "stable_both": 24,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 1
+          }
+        },
+        "56205/shuffled/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 45,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "stable": 32,
+            "stable_both": 26,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 20,
+            "flipped": 17,
+            "new": 22,
+            "old": 2,
+            "unknown": 8
+          }
+        },
+        "56205/missing/0": {
+          "ownership": {
+            "correct_claim": 20,
+            "false_claim": 1,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 44,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 25,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 35,
+            "eligible": 13,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56205/missing/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 3,
+            "abstention": 104,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 61
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 26,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 35,
+            "eligible": 12,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 13,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56205/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 15,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 20,
+            "correct": 44,
+            "eligible": 16,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56205/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 46,
+            "eligible": 15,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56206/intact/0": {
+          "ownership": {
+            "correct_claim": 27,
+            "false_claim": 1,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 27,
+            "correct": 50,
+            "eligible": 26,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56206/intact/1": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 7,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 50,
+            "eligible": 23,
+            "opposite": 5,
+            "channel_wrong": 5,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56206/swap/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 7,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 50,
+            "eligible": 23,
+            "opposite": 5,
+            "channel_wrong": 5,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 24
+          }
+        },
+        "56206/swap/1": {
+          "ownership": {
+            "correct_claim": 27,
+            "false_claim": 1,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 27,
+            "correct": 50,
+            "eligible": 26,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 26
+          }
+        },
+        "56206/shuffled/0": {
+          "ownership": {
+            "correct_claim": 26,
+            "false_claim": 1,
+            "abstention": 101,
+            "undetermined": 0,
+            "own_unknown": 38,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 26,
+            "correct": 44,
+            "eligible": 24,
+            "opposite": 4,
+            "channel_wrong": 4,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 1,
+            "stable": 32,
+            "stable_both": 25,
+            "stable_changed": 0,
+            "changed": 32,
+            "both": 24,
+            "flipped": 18,
+            "new": 22,
+            "old": 4,
+            "unknown": 6,
+            "changed_claims_at_reallocated_visits": 1
+          }
+        },
+        "56206/shuffled/1": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 10,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 47,
+            "eligible": 21,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 23,
+            "flipped": 15,
+            "new": 21,
+            "old": 4,
+            "unknown": 7,
+            "stable": 32,
+            "stable_both": 29,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56206/missing/0": {
+          "ownership": {
+            "correct_claim": 27,
+            "false_claim": 1,
+            "abstention": 100,
+            "undetermined": 0,
+            "own_unknown": 37,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 23,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 23,
+            "correct": 37,
+            "eligible": 22,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 13,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56206/missing/1": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 21,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 16,
+            "correct": 36,
+            "eligible": 15,
+            "opposite": 5,
+            "channel_wrong": 5,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 15,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56206/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 9,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 27,
+            "correct": 50,
+            "eligible": 26,
+            "opposite": 3,
+            "channel_wrong": 3,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56206/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 7,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 50,
+            "eligible": 23,
+            "opposite": 5,
+            "channel_wrong": 5,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56207/intact/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 0,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 20,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 41,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56207/intact/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 41,
+            "eligible": 17,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56207/swap/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 41,
+            "eligible": 17,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 21
+          }
+        },
+        "56207/swap/1": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 0,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 20,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 41,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 18
+          }
+        },
+        "56207/shuffled/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 0,
+            "abstention": 107,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 17,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 44,
+            "eligible": 17,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 1,
+            "changed": 32,
+            "both": 19,
+            "flipped": 15,
+            "new": 23,
+            "old": 2,
+            "unknown": 7,
+            "stable": 32,
+            "stable_both": 22,
+            "stable_changed": 0,
+            "changed_claims_at_reallocated_visits": 1
+          }
+        },
+        "56207/shuffled/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 18,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 41,
+            "eligible": 18,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "changed": 32,
+            "both": 15,
+            "flipped": 12,
+            "new": 21,
+            "old": 2,
+            "unknown": 9,
+            "stable": 32,
+            "stable_both": 23,
+            "stable_changed": 1,
+            "changed_claims_at_reallocated_visits": 0
+          }
+        },
+        "56207/missing/0": {
+          "ownership": {
+            "correct_claim": 22,
+            "false_claim": 0,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 42,
+            "other_unknown": 64
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 33,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 17,
+            "correct": 29,
+            "eligible": 11,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 9,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56207/missing/1": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 4,
+            "abstention": 103,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 60
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 32,
+            "own_slot_difference": 0,
+            "targets": 48,
+            "event_correct": 15,
+            "correct": 28,
+            "eligible": 12,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0,
+            "mate_readable": 11,
+            "borrowed_with_mate": 0
+          }
+        },
+        "56207/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 20,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 22,
+            "correct": 41,
+            "eligible": 16,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56207/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 19,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 41,
+            "eligible": 17,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56208/intact/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 48,
+            "eligible": 20,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56208/intact/1": {
+          "ownership": {
+            "correct_claim": 17,
+            "false_claim": 1,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 47,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 17,
+            "correct": 45,
+            "eligible": 14,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {}
+        },
+        "56208/swap/0": {
+          "ownership": {
+            "correct_claim": 17,
+            "false_claim": 1,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 47,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 17,
+            "correct": 45,
+            "eligible": 14,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 16
+          }
+        },
+        "56208/swap/1": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 48,
+            "eligible": 20,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0,
+            "gained_incoming": 24
+          }
+        },
+        "56208/shuffled/0": {
+          "ownership": {
+            "correct_claim": 21,
+            "false_claim": 1,
+            "abstention": 106,
+            "undetermined": 0,
+            "own_unknown": 43,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 20,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 21,
+            "correct": 42,
+            "eligible": 18,
+            "opposite": 1,
+            "channel_wrong": 1,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 4,
+            "stable": 32,
+            "stable_both": 23,
+            "stable_changed": 2,
+            "changed": 32,
+            "both": 19,
+            "flipped": 16,
+            "new": 20,
+            "old": 1,
+            "unknown": 11,
+            "changed_claims_at_reallocated_visits": 4
+          }
+        },
+        "56208/shuffled/1": {
+          "ownership": {
+            "correct_claim": 13,
+            "false_claim": 1,
+            "abstention": 114,
+            "undetermined": 0,
+            "own_unknown": 51,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 21,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 13,
+            "correct": 41,
+            "eligible": 13,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 4,
+            "stable": 32,
+            "stable_both": 20,
+            "stable_changed": 3,
+            "changed": 32,
+            "both": 21,
+            "flipped": 18,
+            "new": 23,
+            "old": 0,
+            "unknown": 9,
+            "changed_claims_at_reallocated_visits": 4
+          }
+        },
+        "56208/missing/0": {
+          "ownership": {
+            "correct_claim": 25,
+            "false_claim": 1,
+            "abstention": 102,
+            "undetermined": 0,
+            "own_unknown": 39,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 28,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 20,
+            "correct": 35,
+            "eligible": 15,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 14,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56208/missing/1": {
+          "ownership": {
+            "correct_claim": 17,
+            "false_claim": 1,
+            "abstention": 110,
+            "undetermined": 0,
+            "own_unknown": 47,
+            "other_unknown": 63
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 28,
+            "own_slot_difference": 0,
+            "erased": 16,
+            "erased_unknown": 16,
+            "targets": 48,
+            "event_correct": 12,
+            "correct": 31,
+            "eligible": 9,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "mate_readable": 13,
+            "borrowed_with_mate": 0,
+            "retained": 48,
+            "retained_feelings_changed": 0
+          }
+        },
+        "56208/unlinked/0": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 13,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 25,
+            "correct": 48,
+            "eligible": 20,
+            "opposite": 0,
+            "channel_wrong": 0,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        },
+        "56208/unlinked/1": {
+          "ownership": {
+            "undetermined": 128
+          },
+          "feelings": {
+            "visits": 64,
+            "unknown": 14,
+            "own_slot_difference": 0,
+            "targets": 64,
+            "event_correct": 17,
+            "correct": 45,
+            "eligible": 14,
+            "opposite": 2,
+            "channel_wrong": 2,
+            "opposite_with_reader_difference": 0
+          },
+          "paired": {
+            "claim_questions": 128,
+            "claims_changed": 0,
+            "feeling_questions": 64,
+            "feelings_changed": 0,
+            "different_files": 0
+          }
+        }
+      }
+    }
+  }
+}
