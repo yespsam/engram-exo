@@ -12,7 +12,7 @@
 | timestamp_utc | 必填。包生成时间，YYYY-MM-DDTHH:MM:SS[.小数]Z，可带 1–6 位小数。历史回放填导出时间 |
 | sample_rate_hz、window_ms | 可省略或填 null。采样率为正有限数。半开时间窗只有 start、end 两个有限数，单位毫秒，start < end |
 | controls | 可省略或填 null。对象只允许 eog_control、prestim_control，值为上述五种标签之一 |
-| notes | 可省略或填 null。最多 240 个可打印字符，仅写非识别性审计备注 |
+| notes | 可省略或填 null。最多 240 个可打印字符，仅写非识别性审计备注。编码和解码都会拒绝评分词、评分字段赋值和直接写明的作答结果，如 `score=1`、`reported_side: left`、`答案是左` |
 
 评分方持有的 studied、key、expected、intention、事后确认与正确性不得进入包或备注。报告按钮须独立标明来源。历史留出预测的归档属于格式转换；既有主动发送结果与已开封 PEERS 结论沿用原报告。
 

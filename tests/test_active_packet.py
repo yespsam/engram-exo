@@ -1,3 +1,4 @@
+import json
 import unittest
 
 from engram.active_packet import decode_packet, decode_sidecar, encode_packet, encode_sidecar
@@ -34,6 +35,30 @@ class ActivePacketTests(unittest.TestCase):
         for invalid in (b'{"schema":"other",' + raw[1:], b'\xff', raw[:-1]):
             with self.assertRaises(ValueError):
                 decode_packet(invalid)
+
+    def test_scoring_notes_rejected_by_writer_and_reader(self):
+        for note in (
+            "score=1", "SCORED: true", "scoring complete", "accuracy: 0.75", "result: incorrect",
+            '{"objective":true,"online":0}', "feedback_ms=125", "report_ms=96", "studied_at=12",
+            '“groundTruth”：右', "expectedLabel was right", "reported_side: left", "is_correct = 0",
+            "target_label=no", "true label: yes", "truth=left", "answer key was 1", "isCorrect=false",
+            "the answer is no", "trial was incorrect, replayed", "actual_side=right", "key", "miss",
+            "确认答案是左", "答案是yes", "正确：1", "评分：1", "答错", "ＳＣＯＲＥ＝１", '{"expected":"yes"}',
+        ):
+            with self.subTest(note=note):
+                packet = sample(notes=note)
+                with self.assertRaisesRegex(ValueError, "scoring"):
+                    encode_packet(packet)
+                with self.assertRaisesRegex(ValueError, "scoring"):
+                    decode_packet(json.dumps(packet, ensure_ascii=False).encode())
+
+    def test_audit_notes_roundtrip_verbatim(self):
+        for note in (None, "keyboard checked", "ground electrode replaced", "report generated",
+                     "no feedback shown", "cache miss", "online acquisition", "trigger arrived as expected",
+                     "clock corrected", "underscored channel name", "错误：连接超时", "合成台架：已核对电极"):
+            with self.subTest(note=note):
+                packet = sample(notes=note)
+                self.assertEqual(decode_packet(encode_packet(packet)), packet)
 
     def test_invalid_values_are_rejected(self):
         for values in (dict(schema="asend.v1"), dict(confidence=False), dict(confidence=1.01),

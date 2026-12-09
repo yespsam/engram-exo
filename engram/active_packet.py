@@ -3,6 +3,7 @@ from datetime import datetime
 import json
 import math
 import re
+import unicodedata
 
 
 REQUIRED = frozenset("schema intent_label delivery_status confidence source model_version "
@@ -13,11 +14,24 @@ SOURCES = ("active_send_eeg", "eog_control", "prestim_control", "report_button",
 ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.:@+-]{0,127}")
 UTC = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?Z")
 
-# Audit notes may contain text, but must not embed scoring fields as JSON or assignments.
-SCORING_NOTE_FIELD = re.compile(
-    r"""(?<![a-z0-9])(?:studied|expected|key|intention|report|correct(?:ness)?|answer|ground[_ -]?truth)"""
-    r"""(?:["']?\s*[:=：]|\s+(?:yes|no|left|right)\b)""", re.IGNORECASE,
-)
+# Unambiguous scoring terms can occur in prose. Words such as "report" and
+# "expected" also occur in audit notes, so check how they are used.
+SCORING_NOTE = re.compile(r"""
+    (?<![a-z0-9])(?:scor(?:e[sd]?|ing)|accuracy|correctness|ground[\s_-]?truth|
+                    answer[\s_-]?key|gold[\s_-]?(?:label|standard))(?![a-z0-9])
+  | (?<![a-z0-9])(?:studied|expected|key|intention|intended|report(?:ed)?|feedback|
+                    confirm(?:ed|ation)?|objective|online|answer|truth|true|actual|gold|target|
+                    (?:is[\s_-]?)?correct|incorrect|wrong|hits?|miss(?:es)?|result|outcome|response|label)
+        (?:[\s_-]?(?:side|direction|label|answer|value|button|ms|at))?
+        (?:["'”’]?\s*[:=]|\s+(?:(?:is|was)\s+)?["'“‘]?
+           (?:yes|no|left|right|true|false|unknown|correct|incorrect|wrong|hit|miss|[+-]?\d+)\b)
+  | ^\s*(?:studied|expected|key|intention|answer|truth|correct|incorrect|wrong|hit|miss)\s*[.!]?\s*$
+  | \b(?:trial|answer|response)\s+(?:(?:is|was)\s+)?(?:correct|incorrect|wrong|hit|miss)\b
+  | 评分|得分|正确率|正确性|答对|答错|真值|真实标签|标准答案|正确答案|事后确认
+  | (?:答案|报告|预期|反馈|确认|对错)\s*["'”’]?\s*[:=]
+  | (?:答案|报告|预期|反馈|确认|对错|作答|正确|错误|命中)\s*(?:为|是|[:=])\s*
+        (?:[左右是否对错01]|yes\b|no\b|left\b|right\b|true\b|false\b)
+""", re.IGNORECASE | re.VERBOSE)
 
 
 def _finite(value):
@@ -63,7 +77,7 @@ def validate_packet(packet):
     notes = packet.get("notes")
     if notes is not None and not (isinstance(notes, str) and len(notes) <= 240 and notes.isprintable()):
         raise ValueError("notes must be short printable text")
-    if notes and SCORING_NOTE_FIELD.search(notes):
+    if notes and SCORING_NOTE.search(unicodedata.normalize("NFKC", notes)):
         raise ValueError("scoring fields are not allowed in ASEND notes")
 
 

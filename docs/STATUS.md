@@ -19,7 +19,7 @@
 
 ## 审查补充记录
 
-当前版本共 **351 项测试**。主研究环境通过 349 项，另 2 项在 FlyGym 环境通过。其中 5 项覆盖下游读包。第二周公开回放包和清单仍逐场核对哈希。[回放测试](../tests/test_replay_files.py)
+当前版本共 **354 项测试**。主研究环境通过 352 项，另 2 项在 FlyGym 环境通过。其中 6 项覆盖下游读包。第二周公开回放包和清单仍逐场核对哈希。[回放测试](../tests/test_replay_files.py)
 
 `make active-send-archive` 使用新增的合成场次 `…03ad`。第 10 题的两组模拟信号分别读为左和右。经文件 SPI 写入、冷读和盲评分，这题仍记录为 `retry`，方向为 `unknown`。12 题中有 10 题交付、1 题请求重发、1 题缺信号，9 题可完整评分。原场次 `…03ac` 由 `make active-send-archive-frozen` 复现，并与冻结时的报告逐字节核对。[含冲突的场次摘要](paired-packet-retry-fixture.json) · [复现命令](ACTIVE_SEND_ARCHIVE.md)
 
@@ -32,7 +32,7 @@
 | 重发样例 `…03ad` | 10 | 1 | 1 |
 | 冻结原场次 `…03ac` | 11 | 0 | 1 |
 
-单独运行 `python3 -m engram.downstream <恢复目录>` 可在标准输出查看 JSON。加 `--output <目录外的文件>` 可同时保存。读端核验 `archive.nor` 的提交页、清单、波形、包和擦除区，并将 `packets.asend.jsonl` 与 `archive.manifest.json` 逐字节比对镜像内成员。全部通过后才输出。`…03ad` 第 10 题的状态为 `retry`，事件没有 `action` 字段。缺失题同样没有动作字段。
+单独运行 `python3 -m engram.downstream <恢复目录>` 可在标准输出查看 JSON。加 `--output <目录外的文件>` 可同时保存。读端核验 `archive.nor` 的提交页、清单、波形、包和擦除区，并将 `packets.asend.jsonl` 与 `archive.manifest.json` 逐字节比对镜像内成员。读端不读取或比对恢复目录中单独的 `waveform.exo`，波形完整性检查覆盖 `archive.nor` 内嵌的 EXO1 波形。上述检查全部通过后才输出。`…03ad` 第 10 题的状态为 `retry`，事件没有 `action` 字段。缺失题同样没有动作字段。
 
 主结果只计 `active_send_eeg` 和 `synthetic_fixture`。独立的 `eog_control`、`prestim_control` 和 `report_button` 包各自计数。包内附带的对照读数不产生动作。读端只使用上述三份文件，输出不含评分键。
 

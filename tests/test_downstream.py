@@ -61,6 +61,18 @@ class DownstreamTests(unittest.TestCase):
         self.write_bundle(controls)
         self.assertEqual(consume(self.directory)["events"], [])
 
+    def test_only_the_embedded_waveform_is_verified(self):
+        self.write_bundle(self.rows)
+        first = consume(self.directory)
+        (self.directory / "waveform.exo").write_bytes(b"different detached waveform")
+        self.assertEqual(consume(self.directory), first)
+        bank = self.directory / "archive.nor"
+        image = bytearray(bank.read_bytes())
+        image[image.index(self.wave) + len(self.wave) - 1] ^= 1
+        bank.write_bytes(image)
+        with self.assertRaises(ValueError):
+            consume(self.directory)
+
     def test_single_byte_damage_in_each_input_has_no_output(self):
         self.write_bundle(self.rows)
         output = self.root / "results" / "actions.json"

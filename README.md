@@ -4,6 +4,8 @@
 
 30 天清单的软件基线冻结于 `80ce03a`，之后有审查补充改动。该基线的 17 份历史主动发送存档和 1 份合成存档均从文件 NOR 完整恢复，18 份单字节损坏副本均被拒读。当前代码可分别复现原合成场次与后加的重发样例。实体芯片断电比对待设备到位。[冻结提交](https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910) · [工程核验记录（待用户确认）](docs/STATUS.md) · [两种场次的复现命令](docs/ACTIVE_SEND_ARCHIVE.md)
 
+用 `python3 -m engram.downstream <恢复目录>` 读取冷启动归档并输出逐题动作，或运行 `make downstream-demo` 复现两个场次。[下游读包](docs/STATUS.md#下游读包)
+
 已开封的 PEERS 46 题、116 题及主动发送客观题都公开逐题预测、答案和原始字节哈希。46 题此后任何调参只作探索。[公开账本与核验命令](docs/open-ledgers/README.md)
 
 主动发送的 1,631 次客观题回放中，两组读数一致才交付时传对 **732/933**，其余 **698 次需重发**。同一批 933 题用完整十次呈现可传对 **739 次**。[主动发送的交付与误传](docs/ACTIVE_SEND_AGREEMENT.md)
