@@ -107,6 +107,16 @@ probe-episodes: | build
 	$(PYTHON) -m tools.probe_score $(PROBE_RUN) $(PROBE_REFERENCE) $(PROBE_RUN)/score.json
 	cmp $(PROBE_REFERENCE)/score.json $(PROBE_RUN)/score.json
 
+SCREEN_RUN = build/screen-probe
+SCREEN_REFERENCE = docs/screen-probe
+
+.PHONY: screen-probe
+screen-probe: | build
+	$(PYTHON) -m tools.screen_episodes predict initial $(SCREEN_RUN)/initial
+	$(PYTHON) -m tools.screen_episodes predict replication $(SCREEN_RUN)/replication
+	$(PYTHON) -m tools.screen_score $(SCREEN_RUN) $(SCREEN_REFERENCE) $(SCREEN_RUN)/score.json
+	cmp $(SCREEN_REFERENCE)/score.json $(SCREEN_RUN)/score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)

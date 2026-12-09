@@ -31,6 +31,8 @@ jobs:
         run: make PYTHON=python recode-episodes
       - name: Reproduce the paid-probe decision and cold episode recovery
         run: make PYTHON=python probe-episodes
+      - name: Reproduce selective probes and mirror-content controls
+        run: make PYTHON=python screen-probe
       - name: Save downstream verification results
         uses: actions/upload-artifact@v4
         with:
