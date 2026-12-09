@@ -131,6 +131,18 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+LOW_RETEST_RUN = build/low-confidence-retest
+LOW_RETEST_REF = docs/low-confidence-retest
+LOW_RETEST_PROFILE = docs/delivery-confidence/fit/profile.json docs/delivery-confidence/fit/receipt.json
+
+.PHONY: low-confidence-retest low-confidence-retest-initial low-confidence-retest-replication
+low-confidence-retest-initial low-confidence-retest-replication: low-confidence-retest-%: | build
+	$(PYTHON) -m tools.low_confidence_retest predict $* $(LOW_RETEST_RUN)/$* $(LOW_RETEST_PROFILE)
+
+low-confidence-retest: low-confidence-retest-initial low-confidence-retest-replication
+	$(PYTHON) -m tools.low_confidence_score $(LOW_RETEST_RUN) $(LOW_RETEST_REF) $(LOW_RETEST_PROFILE) $(LOW_RETEST_RUN)/score.json
+	cmp $(LOW_RETEST_REF)/score.json $(LOW_RETEST_RUN)/score.json
+
 CONFIDENCE_RUN = build/delivery-confidence
 CONFIDENCE_REF = docs/delivery-confidence
 CONFIDENCE_PROFILE = $(CONFIDENCE_RUN)/fit/profile.json $(CONFIDENCE_REF)/fit/receipt.json
