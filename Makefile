@@ -117,6 +117,20 @@ screen-probe: | build
 	$(PYTHON) -m tools.screen_score $(SCREEN_RUN) $(SCREEN_REFERENCE) $(SCREEN_RUN)/score.json
 	cmp $(SCREEN_REFERENCE)/score.json $(SCREEN_RUN)/score.json
 
+CODEBOOK_RUN = build/codebook
+CODEBOOK_REF = docs/codebook
+
+.PHONY: codebook codebook-initial codebook-replication
+codebook-initial: | build
+	$(PYTHON) -m tools.codebook_episodes predict initial $(CODEBOOK_RUN)/initial
+
+codebook-replication: | build
+	$(PYTHON) -m tools.codebook_episodes predict replication $(CODEBOOK_RUN)/replication
+
+codebook: codebook-initial codebook-replication
+	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
+	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)
