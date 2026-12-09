@@ -65,7 +65,7 @@ def encode_packet(packet):
                       sort_keys=True, separators=(",", ":")).encode("utf-8")
 
 
-def _unique_fields(pairs):
+def unique_json_fields(pairs):
     obj = dict(pairs)
     if len(obj) != len(pairs):
         raise ValueError("duplicate JSON field")
@@ -73,7 +73,7 @@ def _unique_fields(pairs):
 
 
 def decode_packet(data):
-    packet = json.loads(data.decode("utf-8"), object_pairs_hook=_unique_fields)
+    packet = json.loads(data.decode("utf-8"), object_pairs_hook=unique_json_fields)
     validate_packet(packet)
     return packet
 

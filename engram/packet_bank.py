@@ -7,8 +7,8 @@ from pathlib import Path
 import struct
 from tempfile import TemporaryDirectory
 
-from .active_packet import decode_sidecar, encode_sidecar, validate_timestamp
-from .cartridge import CAPACITY, PAGE, NorBank, atomic_write, decode, encode
+from .active_packet import decode_sidecar, encode_sidecar, unique_json_fields, validate_timestamp
+from .cartridge import CAPACITY, HEADER as EXO_HEADER, PAGE, NorBank, atomic_write, decode, encode
 from .experiment import synthetic
 
 
@@ -90,6 +90,47 @@ def read_archive(image):
     decode(wave)
     decode_sidecar(ledger)
     return wave, ledger, manifest
+
+
+def verify_packets(image, *, sidecar=None, manifest=None):
+    """Verify a packed bank or an EXO1 recording and its detached companions."""
+    if image.startswith(MAGIC):
+        wave, ledger, committed = read_archive(image)
+        if sidecar is not None and sidecar != ledger:
+            raise ValueError("supplied sidecar differs from the bank")
+        if manifest is not None and manifest != committed:
+            raise ValueError("supplied manifest differs from the bank")
+        manifest = committed
+        meta = json.loads(manifest)
+        layout = "ASB0"
+    elif image.startswith(b"EXO1"):
+        if sidecar is None or manifest is None:
+            raise ValueError("EXO1 packet verification requires both --sidecar and --manifest")
+        wave = image
+        if len(image) == CAPACITY:
+            payload_bytes = EXO_HEADER.unpack_from(image)[7]
+            end = EXO_HEADER.size + payload_bytes
+            if end > CAPACITY or image[end:] != b"\xff" * (CAPACITY - end):
+                raise ValueError("invalid EXO1 extent or erased tail")
+            wave = image[:end]
+        decode(wave)
+        ledger = sidecar
+        meta = json.loads(manifest.decode("utf-8"), object_pairs_hook=unique_json_fields)
+        if not isinstance(meta, dict) or meta.get("schema") not in ("asend.bank.v0", "asend.session.v1"):
+            raise ValueError("invalid detached manifest schema")
+        stamp = None
+        if meta["schema"] == "asend.session.v1":
+            stamp = meta.get("created_at")
+            validate_timestamp(stamp)
+        canonical = (json.dumps(meta, sort_keys=True, separators=(",", ":")) + "\n").encode("ascii")
+        if manifest_bytes(wave, ledger, stamp) != canonical:
+            raise ValueError("detached manifest fields or member hashes differ")
+        layout = "EXO1"
+    else:
+        raise ValueError("unrecognized image magic")
+    return dict(verified=True, layout=layout, packet_count=len(decode_sidecar(ledger)),
+                manifest_schema=meta["schema"], manifest_sha256=hashlib.sha256(manifest).hexdigest(),
+                waveform_sha256=meta["waveform_sha256"], packets_sha256=meta["packets_sha256"])
 
 
 def write_members(destination, members, *, names=FILES):

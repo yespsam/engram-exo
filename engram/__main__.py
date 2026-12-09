@@ -6,6 +6,7 @@ import sys
 
 from .cartridge import CAPACITY, SOURCES, atomic_write, decode, encode, program_image
 from .experiment import from_csv, measure, synthetic
+from .packet_bank import verify_packets
 
 
 def read_image(path):
@@ -28,10 +29,22 @@ def main():
         sub.add_argument("image", type=Path)
         if name == "program":
             sub.add_argument("out", type=Path, help="output file for a simulated NOR bank")
+    verifier = cmds.add_parser("packet-verify", help="verify a NOR archive or an EXO1 plus its sidecar and manifest")
+    verifier.add_argument("image", type=Path)
+    verifier.add_argument("--sidecar", type=Path, help="ASEND JSON Lines ledger")
+    verifier.add_argument("--manifest", type=Path, help="JSON manifest for the ledger and waveform")
     args = parser.parse_args()
     try:
         if args.cmd == "demo":
             atomic_write(args.out, encode(synthetic()))
+        elif args.cmd == "packet-verify":
+            image = read_image(args.image)
+            if args.image.suffix.lower() == ".nor" and len(image) != CAPACITY:
+                raise ValueError("expected a complete 2 MiB .nor image")
+            result = verify_packets(image,
+                                    sidecar=args.sidecar.read_bytes() if args.sidecar else None,
+                                    manifest=args.manifest.read_bytes() if args.manifest else None)
+            print(json.dumps(result, indent=2))
         elif args.cmd == "capture":
             source = 0 if args.source == "synthetic" else 1
             stream = nullcontext(sys.stdin) if args.input == "-" else open(args.input, newline="", encoding="utf-8")
