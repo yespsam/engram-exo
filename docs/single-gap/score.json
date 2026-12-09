@@ -1,0 +1,4699 @@
+{
+  "batches": {
+    "initial": {
+      "episodes_per_condition": 512,
+      "sends_per_arm_per_condition": 2048,
+      "totals": {
+        "baseline_balanced": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 378,
+                    "wrong": 29,
+                    "undelivered": 105
+                  },
+                  "first": {
+                    "correct": 373,
+                    "wrong": 35,
+                    "undelivered": 104
+                  },
+                  "last": {
+                    "correct": 364,
+                    "wrong": 40,
+                    "undelivered": 108
+                  }
+                },
+                "episodes": {
+                  "exact": 196,
+                  "complete_wrong": 62,
+                  "incomplete": 254
+                },
+                "order_on_moves": {
+                  "correct": 145,
+                  "reversed": 4,
+                  "other_known": 17,
+                  "unknown": 90
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 378,
+                    "wrong": 29,
+                    "undelivered": 105
+                  },
+                  "first": {
+                    "correct": 290,
+                    "wrong": 118,
+                    "undelivered": 104
+                  },
+                  "last": {
+                    "correct": 364,
+                    "wrong": 40,
+                    "undelivered": 108
+                  }
+                },
+                "episodes": {
+                  "exact": 150,
+                  "complete_wrong": 108,
+                  "incomplete": 254
+                },
+                "order_on_moves": {
+                  "correct": 110,
+                  "reversed": 7,
+                  "other_known": 46,
+                  "unknown": 93
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1022,
+                "inherited_old_error": 93,
+                "new_error": 94,
+                "cancelled_old_error": 10,
+                "missing_old_correct": 292,
+                "missing_old_wrong": 25
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 378,
+                    "wrong": 27,
+                    "undelivered": 107
+                  },
+                  "first": {
+                    "correct": 376,
+                    "wrong": 36,
+                    "undelivered": 100
+                  },
+                  "last": {
+                    "correct": 366,
+                    "wrong": 39,
+                    "undelivered": 107
+                  }
+                },
+                "episodes": {
+                  "exact": 206,
+                  "complete_wrong": 66,
+                  "incomplete": 240
+                },
+                "order_on_moves": {
+                  "correct": 148,
+                  "reversed": 4,
+                  "other_known": 18,
+                  "unknown": 86
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 378,
+                    "wrong": 27,
+                    "undelivered": 107
+                  },
+                  "first": {
+                    "correct": 294,
+                    "wrong": 118,
+                    "undelivered": 100
+                  },
+                  "last": {
+                    "correct": 366,
+                    "wrong": 39,
+                    "undelivered": 107
+                  }
+                },
+                "episodes": {
+                  "exact": 157,
+                  "complete_wrong": 115,
+                  "incomplete": 240
+                },
+                "order_on_moves": {
+                  "correct": 111,
+                  "reversed": 8,
+                  "other_known": 48,
+                  "unknown": 89
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1028,
+                "inherited_old_error": 92,
+                "new_error": 92,
+                "cancelled_old_error": 10,
+                "missing_old_correct": 288,
+                "missing_old_wrong": 26
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 223,
+            "shared_retests": 475,
+            "original_sole_retests": 186,
+            "candidate_sole_retests": 223
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 229,
+            "exact_to_exact": 187,
+            "complete_wrong_to_complete_wrong": 60,
+            "incomplete_to_complete_wrong": 6,
+            "incomplete_to_exact": 19,
+            "complete_wrong_to_incomplete": 2,
+            "exact_to_incomplete": 9
+          }
+        },
+        "baseline_left": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 407,
+                    "wrong": 26,
+                    "undelivered": 79
+                  },
+                  "first": {
+                    "correct": 423,
+                    "wrong": 23,
+                    "undelivered": 66
+                  },
+                  "last": {
+                    "correct": 401,
+                    "wrong": 27,
+                    "undelivered": 84
+                  }
+                },
+                "episodes": {
+                  "exact": 258,
+                  "complete_wrong": 55,
+                  "incomplete": 199
+                },
+                "order_on_moves": {
+                  "correct": 114,
+                  "reversed": 1,
+                  "other_known": 17,
+                  "unknown": 60
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 407,
+                    "wrong": 26,
+                    "undelivered": 79
+                  },
+                  "first": {
+                    "correct": 321,
+                    "wrong": 125,
+                    "undelivered": 66
+                  },
+                  "last": {
+                    "correct": 401,
+                    "wrong": 27,
+                    "undelivered": 84
+                  }
+                },
+                "episodes": {
+                  "exact": 202,
+                  "complete_wrong": 111,
+                  "incomplete": 199
+                },
+                "order_on_moves": {
+                  "correct": 91,
+                  "reversed": 7,
+                  "other_known": 67,
+                  "unknown": 61
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1122,
+                "inherited_old_error": 109,
+                "new_error": 69,
+                "cancelled_old_error": 7,
+                "missing_old_correct": 217,
+                "missing_old_wrong": 12
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 411,
+                    "wrong": 26,
+                    "undelivered": 75
+                  },
+                  "first": {
+                    "correct": 433,
+                    "wrong": 23,
+                    "undelivered": 56
+                  },
+                  "last": {
+                    "correct": 407,
+                    "wrong": 28,
+                    "undelivered": 77
+                  }
+                },
+                "episodes": {
+                  "exact": 277,
+                  "complete_wrong": 57,
+                  "incomplete": 178
+                },
+                "order_on_moves": {
+                  "correct": 118,
+                  "reversed": 1,
+                  "other_known": 18,
+                  "unknown": 55
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 411,
+                    "wrong": 26,
+                    "undelivered": 75
+                  },
+                  "first": {
+                    "correct": 330,
+                    "wrong": 126,
+                    "undelivered": 56
+                  },
+                  "last": {
+                    "correct": 407,
+                    "wrong": 28,
+                    "undelivered": 77
+                  }
+                },
+                "episodes": {
+                  "exact": 216,
+                  "complete_wrong": 118,
+                  "incomplete": 178
+                },
+                "order_on_moves": {
+                  "correct": 94,
+                  "reversed": 7,
+                  "other_known": 72,
+                  "unknown": 53
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1141,
+                "inherited_old_error": 110,
+                "new_error": 70,
+                "cancelled_old_error": 7,
+                "missing_old_correct": 197,
+                "missing_old_wrong": 11
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 236,
+            "shared_retests": 480,
+            "original_sole_retests": 204,
+            "candidate_sole_retests": 236
+          },
+          "transitions": {
+            "exact_to_exact": 257,
+            "complete_wrong_to_complete_wrong": 55,
+            "incomplete_to_incomplete": 177,
+            "incomplete_to_exact": 20,
+            "exact_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 2
+          }
+        },
+        "baseline_right": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 355,
+                    "wrong": 35,
+                    "undelivered": 122
+                  },
+                  "first": {
+                    "correct": 337,
+                    "wrong": 57,
+                    "undelivered": 118
+                  },
+                  "last": {
+                    "correct": 343,
+                    "wrong": 40,
+                    "undelivered": 129
+                  }
+                },
+                "episodes": {
+                  "exact": 160,
+                  "complete_wrong": 66,
+                  "incomplete": 286
+                },
+                "order_on_moves": {
+                  "correct": 86,
+                  "reversed": 1,
+                  "other_known": 18,
+                  "unknown": 87
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 355,
+                    "wrong": 35,
+                    "undelivered": 122
+                  },
+                  "first": {
+                    "correct": 266,
+                    "wrong": 128,
+                    "undelivered": 118
+                  },
+                  "last": {
+                    "correct": 343,
+                    "wrong": 40,
+                    "undelivered": 129
+                  }
+                },
+                "episodes": {
+                  "exact": 121,
+                  "complete_wrong": 105,
+                  "incomplete": 286
+                },
+                "order_on_moves": {
+                  "correct": 63,
+                  "reversed": 3,
+                  "other_known": 58,
+                  "unknown": 102
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 951,
+                "inherited_old_error": 84,
+                "new_error": 119,
+                "cancelled_old_error": 13,
+                "missing_old_correct": 338,
+                "missing_old_wrong": 31
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 360,
+                    "wrong": 36,
+                    "undelivered": 116
+                  },
+                  "first": {
+                    "correct": 331,
+                    "wrong": 55,
+                    "undelivered": 126
+                  },
+                  "last": {
+                    "correct": 340,
+                    "wrong": 40,
+                    "undelivered": 132
+                  }
+                },
+                "episodes": {
+                  "exact": 166,
+                  "complete_wrong": 74,
+                  "incomplete": 272
+                },
+                "order_on_moves": {
+                  "correct": 86,
+                  "reversed": 1,
+                  "other_known": 19,
+                  "unknown": 86
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 360,
+                    "wrong": 36,
+                    "undelivered": 116
+                  },
+                  "first": {
+                    "correct": 259,
+                    "wrong": 127,
+                    "undelivered": 126
+                  },
+                  "last": {
+                    "correct": 340,
+                    "wrong": 40,
+                    "undelivered": 132
+                  }
+                },
+                "episodes": {
+                  "exact": 123,
+                  "complete_wrong": 117,
+                  "incomplete": 272
+                },
+                "order_on_moves": {
+                  "correct": 61,
+                  "reversed": 3,
+                  "other_known": 58,
+                  "unknown": 104
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 949,
+                "inherited_old_error": 82,
+                "new_error": 121,
+                "cancelled_old_error": 10,
+                "missing_old_correct": 338,
+                "missing_old_wrong": 36
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 195,
+            "shared_retests": 470,
+            "original_sole_retests": 153,
+            "candidate_sole_retests": 195
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 265,
+            "complete_wrong_to_complete_wrong": 65,
+            "exact_to_exact": 154,
+            "incomplete_to_complete_wrong": 9,
+            "incomplete_to_exact": 12,
+            "exact_to_incomplete": 6,
+            "complete_wrong_to_incomplete": 1
+          }
+        },
+        "bias_balanced": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 268,
+                    "wrong": 185,
+                    "undelivered": 59
+                  },
+                  "first": {
+                    "correct": 269,
+                    "wrong": 182,
+                    "undelivered": 61
+                  },
+                  "last": {
+                    "correct": 272,
+                    "wrong": 172,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 75,
+                  "complete_wrong": 275,
+                  "incomplete": 162
+                },
+                "order_on_moves": {
+                  "correct": 24,
+                  "reversed": 0,
+                  "other_known": 172,
+                  "unknown": 60
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 268,
+                    "wrong": 185,
+                    "undelivered": 59
+                  },
+                  "first": {
+                    "correct": 241,
+                    "wrong": 210,
+                    "undelivered": 61
+                  },
+                  "last": {
+                    "correct": 272,
+                    "wrong": 172,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 68,
+                  "complete_wrong": 282,
+                  "incomplete": 162
+                },
+                "order_on_moves": {
+                  "correct": 18,
+                  "reversed": 1,
+                  "other_known": 174,
+                  "unknown": 63
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 737,
+                "inherited_old_error": 72,
+                "new_error": 495,
+                "cancelled_old_error": 44,
+                "missing_old_correct": 176,
+                "missing_old_wrong": 12
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 271,
+                    "wrong": 188,
+                    "undelivered": 53
+                  },
+                  "first": {
+                    "correct": 273,
+                    "wrong": 187,
+                    "undelivered": 52
+                  },
+                  "last": {
+                    "correct": 279,
+                    "wrong": 178,
+                    "undelivered": 55
+                  }
+                },
+                "episodes": {
+                  "exact": 84,
+                  "complete_wrong": 294,
+                  "incomplete": 134
+                },
+                "order_on_moves": {
+                  "correct": 25,
+                  "reversed": 0,
+                  "other_known": 179,
+                  "unknown": 52
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 271,
+                    "wrong": 188,
+                    "undelivered": 53
+                  },
+                  "first": {
+                    "correct": 247,
+                    "wrong": 213,
+                    "undelivered": 52
+                  },
+                  "last": {
+                    "correct": 279,
+                    "wrong": 178,
+                    "undelivered": 55
+                  }
+                },
+                "episodes": {
+                  "exact": 75,
+                  "complete_wrong": 303,
+                  "incomplete": 134
+                },
+                "order_on_moves": {
+                  "correct": 19,
+                  "reversed": 2,
+                  "other_known": 182,
+                  "unknown": 53
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 751,
+                "inherited_old_error": 72,
+                "new_error": 507,
+                "cancelled_old_error": 46,
+                "missing_old_correct": 150,
+                "missing_old_wrong": 10
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 204,
+            "shared_retests": 478,
+            "original_sole_retests": 170,
+            "candidate_sole_retests": 204
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 274,
+            "incomplete_to_incomplete": 133,
+            "exact_to_exact": 75,
+            "incomplete_to_exact": 9,
+            "incomplete_to_complete_wrong": 20,
+            "complete_wrong_to_incomplete": 1
+          }
+        },
+        "bias_left": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 268,
+                    "wrong": 161,
+                    "undelivered": 83
+                  },
+                  "first": {
+                    "correct": 283,
+                    "wrong": 158,
+                    "undelivered": 71
+                  },
+                  "last": {
+                    "correct": 286,
+                    "wrong": 158,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 120,
+                  "complete_wrong": 207,
+                  "incomplete": 185
+                },
+                "order_on_moves": {
+                  "correct": 20,
+                  "reversed": 0,
+                  "other_known": 118,
+                  "unknown": 54
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 268,
+                    "wrong": 161,
+                    "undelivered": 83
+                  },
+                  "first": {
+                    "correct": 253,
+                    "wrong": 188,
+                    "undelivered": 71
+                  },
+                  "last": {
+                    "correct": 286,
+                    "wrong": 158,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 98,
+                  "complete_wrong": 229,
+                  "incomplete": 185
+                },
+                "order_on_moves": {
+                  "correct": 20,
+                  "reversed": 5,
+                  "other_known": 141,
+                  "unknown": 60
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 766,
+                "inherited_old_error": 71,
+                "new_error": 436,
+                "cancelled_old_error": 41,
+                "missing_old_correct": 206,
+                "missing_old_wrong": 16
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 276,
+                    "wrong": 160,
+                    "undelivered": 76
+                  },
+                  "first": {
+                    "correct": 286,
+                    "wrong": 162,
+                    "undelivered": 64
+                  },
+                  "last": {
+                    "correct": 292,
+                    "wrong": 158,
+                    "undelivered": 62
+                  }
+                },
+                "episodes": {
+                  "exact": 126,
+                  "complete_wrong": 228,
+                  "incomplete": 158
+                },
+                "order_on_moves": {
+                  "correct": 21,
+                  "reversed": 0,
+                  "other_known": 125,
+                  "unknown": 46
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 276,
+                    "wrong": 160,
+                    "undelivered": 76
+                  },
+                  "first": {
+                    "correct": 257,
+                    "wrong": 191,
+                    "undelivered": 64
+                  },
+                  "last": {
+                    "correct": 292,
+                    "wrong": 158,
+                    "undelivered": 62
+                  }
+                },
+                "episodes": {
+                  "exact": 103,
+                  "complete_wrong": 251,
+                  "incomplete": 158
+                },
+                "order_on_moves": {
+                  "correct": 21,
+                  "reversed": 6,
+                  "other_known": 148,
+                  "unknown": 51
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 783,
+                "inherited_old_error": 71,
+                "new_error": 438,
+                "cancelled_old_error": 42,
+                "missing_old_correct": 187,
+                "missing_old_wrong": 15
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 195,
+            "shared_retests": 475,
+            "original_sole_retests": 158,
+            "candidate_sole_retests": 195
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 155,
+            "complete_wrong_to_complete_wrong": 204,
+            "exact_to_exact": 120,
+            "incomplete_to_complete_wrong": 24,
+            "complete_wrong_to_incomplete": 3,
+            "incomplete_to_exact": 6
+          }
+        },
+        "bias_right": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 265,
+                    "wrong": 194,
+                    "undelivered": 53
+                  },
+                  "first": {
+                    "correct": 256,
+                    "wrong": 206,
+                    "undelivered": 50
+                  },
+                  "last": {
+                    "correct": 254,
+                    "wrong": 190,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 106,
+                  "complete_wrong": 254,
+                  "incomplete": 152
+                },
+                "order_on_moves": {
+                  "correct": 14,
+                  "reversed": 0,
+                  "other_known": 137,
+                  "unknown": 41
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 265,
+                    "wrong": 194,
+                    "undelivered": 53
+                  },
+                  "first": {
+                    "correct": 242,
+                    "wrong": 220,
+                    "undelivered": 50
+                  },
+                  "last": {
+                    "correct": 254,
+                    "wrong": 190,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 84,
+                  "complete_wrong": 276,
+                  "incomplete": 152
+                },
+                "order_on_moves": {
+                  "correct": 13,
+                  "reversed": 0,
+                  "other_known": 166,
+                  "unknown": 47
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 709,
+                "inherited_old_error": 66,
+                "new_error": 538,
+                "cancelled_old_error": 52,
+                "missing_old_correct": 161,
+                "missing_old_wrong": 10
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 271,
+                    "wrong": 196,
+                    "undelivered": 45
+                  },
+                  "first": {
+                    "correct": 264,
+                    "wrong": 209,
+                    "undelivered": 39
+                  },
+                  "last": {
+                    "correct": 265,
+                    "wrong": 193,
+                    "undelivered": 54
+                  }
+                },
+                "episodes": {
+                  "exact": 121,
+                  "complete_wrong": 272,
+                  "incomplete": 119
+                },
+                "order_on_moves": {
+                  "correct": 15,
+                  "reversed": 0,
+                  "other_known": 144,
+                  "unknown": 33
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 271,
+                    "wrong": 196,
+                    "undelivered": 45
+                  },
+                  "first": {
+                    "correct": 251,
+                    "wrong": 222,
+                    "undelivered": 39
+                  },
+                  "last": {
+                    "correct": 265,
+                    "wrong": 193,
+                    "undelivered": 54
+                  }
+                },
+                "episodes": {
+                  "exact": 99,
+                  "complete_wrong": 294,
+                  "incomplete": 119
+                },
+                "order_on_moves": {
+                  "correct": 14,
+                  "reversed": 0,
+                  "other_known": 172,
+                  "unknown": 40
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 734,
+                "inherited_old_error": 66,
+                "new_error": 545,
+                "cancelled_old_error": 53,
+                "missing_old_correct": 129,
+                "missing_old_wrong": 9
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 203,
+            "shared_retests": 472,
+            "original_sole_retests": 163,
+            "candidate_sole_retests": 203
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 254,
+            "exact_to_exact": 106,
+            "incomplete_to_incomplete": 119,
+            "incomplete_to_exact": 15,
+            "incomplete_to_complete_wrong": 18
+          }
+        }
+      },
+      "by_session": {
+        "u51101-64f64d644f3b": {
+          "seed": 51101,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 31,
+            "shared_retests": 60,
+            "original_sole_retests": 27,
+            "candidate_sole_retests": 31
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 25,
+            "exact_to_exact": 26,
+            "complete_wrong_to_complete_wrong": 8,
+            "incomplete_to_complete_wrong": 1,
+            "incomplete_to_exact": 2,
+            "complete_wrong_to_incomplete": 1,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 27,
+              "complete_wrong": 9,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 9,
+              "incomplete": 27
+            }
+          }
+        },
+        "u51102-a9fdf36e371c": {
+          "seed": 51102,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 62,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "exact_to_exact": 28,
+            "incomplete_to_incomplete": 27,
+            "complete_wrong_to_complete_wrong": 7,
+            "incomplete_to_exact": 1,
+            "complete_wrong_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 28,
+              "complete_wrong": 8,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            }
+          }
+        },
+        "u51103-b1deb541105d": {
+          "seed": 51103,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 59,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "exact_to_exact": 23,
+            "incomplete_to_incomplete": 24,
+            "complete_wrong_to_complete_wrong": 11,
+            "incomplete_to_exact": 3,
+            "exact_to_incomplete": 2,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 11,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 26,
+              "complete_wrong": 12,
+              "incomplete": 26
+            }
+          }
+        },
+        "u51104-209efab3cc51": {
+          "seed": 51104,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 31,
+            "shared_retests": 57,
+            "original_sole_retests": 24,
+            "candidate_sole_retests": 31
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 31,
+            "exact_to_exact": 24,
+            "complete_wrong_to_complete_wrong": 5,
+            "incomplete_to_exact": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 24,
+              "complete_wrong": 5,
+              "incomplete": 35
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 5,
+              "incomplete": 31
+            }
+          }
+        },
+        "u51105-e43e792557fb": {
+          "seed": 51105,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 56,
+            "original_sole_retests": 22,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 33,
+            "exact_to_exact": 18,
+            "complete_wrong_to_complete_wrong": 4,
+            "incomplete_to_exact": 6,
+            "incomplete_to_complete_wrong": 2,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 19,
+              "complete_wrong": 4,
+              "incomplete": 41
+            },
+            "single-gap": {
+              "exact": 24,
+              "complete_wrong": 6,
+              "incomplete": 34
+            }
+          }
+        },
+        "u51106-379893c01cc4": {
+          "seed": 51106,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 58,
+            "original_sole_retests": 19,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "exact_to_exact": 16,
+            "incomplete_to_incomplete": 34,
+            "complete_wrong_to_complete_wrong": 9,
+            "exact_to_incomplete": 2,
+            "incomplete_to_complete_wrong": 1,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 18,
+              "complete_wrong": 9,
+              "incomplete": 37
+            },
+            "single-gap": {
+              "exact": 18,
+              "complete_wrong": 10,
+              "incomplete": 36
+            }
+          }
+        },
+        "u51107-45c5fff41782": {
+          "seed": 51107,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 27,
+            "shared_retests": 63,
+            "original_sole_retests": 26,
+            "candidate_sole_retests": 27
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 29,
+            "exact_to_exact": 25,
+            "complete_wrong_to_complete_wrong": 9,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 9,
+              "incomplete": 30
+            },
+            "single-gap": {
+              "exact": 26,
+              "complete_wrong": 9,
+              "incomplete": 29
+            }
+          }
+        },
+        "u51108-d2cca4703e08": {
+          "seed": 51108,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 60,
+            "original_sole_retests": 24,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 26,
+            "exact_to_exact": 27,
+            "complete_wrong_to_complete_wrong": 7,
+            "exact_to_incomplete": 3,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 30,
+              "complete_wrong": 7,
+              "incomplete": 27
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 8,
+              "incomplete": 29
+            }
+          }
+        },
+        "u51101-4621bbbe6be1": {
+          "seed": 51101,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 62,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "exact_to_exact": 38,
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_incomplete": 19,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 38,
+              "complete_wrong": 6,
+              "incomplete": 20
+            },
+            "single-gap": {
+              "exact": 39,
+              "complete_wrong": 6,
+              "incomplete": 19
+            }
+          }
+        },
+        "u51102-8c2bce3dfb72": {
+          "seed": 51102,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 27,
+            "shared_retests": 61,
+            "original_sole_retests": 24,
+            "candidate_sole_retests": 27
+          },
+          "transitions": {
+            "exact_to_exact": 32,
+            "incomplete_to_incomplete": 22,
+            "complete_wrong_to_complete_wrong": 7,
+            "incomplete_to_exact": 2,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 33,
+              "complete_wrong": 7,
+              "incomplete": 24
+            },
+            "single-gap": {
+              "exact": 34,
+              "complete_wrong": 7,
+              "incomplete": 23
+            }
+          }
+        },
+        "u51103-1e3c4afce778": {
+          "seed": 51103,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 61,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_incomplete": 21,
+            "exact_to_exact": 36,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 36,
+              "complete_wrong": 6,
+              "incomplete": 22
+            },
+            "single-gap": {
+              "exact": 37,
+              "complete_wrong": 6,
+              "incomplete": 21
+            }
+          }
+        },
+        "u51104-616cb037f7de": {
+          "seed": 51104,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 64,
+            "original_sole_retests": 29,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "exact_to_exact": 39,
+            "incomplete_to_incomplete": 18,
+            "complete_wrong_to_complete_wrong": 7
+          },
+          "episodes": {
+            "A": {
+              "exact": 39,
+              "complete_wrong": 7,
+              "incomplete": 18
+            },
+            "single-gap": {
+              "exact": 39,
+              "complete_wrong": 7,
+              "incomplete": 18
+            }
+          }
+        },
+        "u51105-c5acb0ea68ef": {
+          "seed": 51105,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 39,
+            "shared_retests": 50,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 39
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 26,
+            "exact_to_exact": 26,
+            "incomplete_to_exact": 9,
+            "incomplete_to_complete_wrong": 2,
+            "complete_wrong_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 1,
+              "incomplete": 37
+            },
+            "single-gap": {
+              "exact": 35,
+              "complete_wrong": 3,
+              "incomplete": 26
+            }
+          }
+        },
+        "u51106-18c3c4cc6e5d": {
+          "seed": 51106,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 32,
+            "shared_retests": 61,
+            "original_sole_retests": 29,
+            "candidate_sole_retests": 32
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 7,
+            "incomplete_to_incomplete": 26,
+            "exact_to_exact": 29,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 29,
+              "complete_wrong": 7,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 31,
+              "complete_wrong": 7,
+              "incomplete": 26
+            }
+          }
+        },
+        "u51107-7048b757ad17": {
+          "seed": 51107,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 60,
+            "original_sole_retests": 26,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 23,
+            "exact_to_exact": 24,
+            "complete_wrong_to_complete_wrong": 13,
+            "incomplete_to_exact": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 24,
+              "complete_wrong": 13,
+              "incomplete": 27
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 13,
+              "incomplete": 23
+            }
+          }
+        },
+        "u51108-d6668de9c1fb": {
+          "seed": 51108,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 61,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "exact_to_exact": 33,
+            "incomplete_to_incomplete": 22,
+            "complete_wrong_to_complete_wrong": 8,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 33,
+              "complete_wrong": 8,
+              "incomplete": 23
+            },
+            "single-gap": {
+              "exact": 34,
+              "complete_wrong": 8,
+              "incomplete": 22
+            }
+          }
+        },
+        "u51101-cddb82d5fc9e": {
+          "seed": 51101,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 60,
+            "original_sole_retests": 26,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 36,
+            "complete_wrong_to_complete_wrong": 6,
+            "exact_to_exact": 20,
+            "incomplete_to_complete_wrong": 1,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 20,
+              "complete_wrong": 6,
+              "incomplete": 38
+            },
+            "single-gap": {
+              "exact": 21,
+              "complete_wrong": 7,
+              "incomplete": 36
+            }
+          }
+        },
+        "u51102-cf1ad677b4bd": {
+          "seed": 51102,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 19,
+            "shared_retests": 63,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 19
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 28,
+            "exact_to_exact": 24,
+            "complete_wrong_to_complete_wrong": 12
+          },
+          "episodes": {
+            "A": {
+              "exact": 24,
+              "complete_wrong": 12,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 24,
+              "complete_wrong": 12,
+              "incomplete": 28
+            }
+          }
+        },
+        "u51103-6441bd2f9388": {
+          "seed": 51103,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 19,
+            "shared_retests": 57,
+            "original_sole_retests": 12,
+            "candidate_sole_retests": 19
+          },
+          "transitions": {
+            "exact_to_exact": 13,
+            "incomplete_to_incomplete": 32,
+            "exact_to_incomplete": 1,
+            "complete_wrong_to_complete_wrong": 11,
+            "incomplete_to_exact": 4,
+            "complete_wrong_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 14,
+              "complete_wrong": 12,
+              "incomplete": 38
+            },
+            "single-gap": {
+              "exact": 17,
+              "complete_wrong": 13,
+              "incomplete": 34
+            }
+          }
+        },
+        "u51104-72f335e84f01": {
+          "seed": 51104,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 56,
+            "original_sole_retests": 15,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 36,
+            "exact_to_exact": 19,
+            "complete_wrong_to_complete_wrong": 4,
+            "incomplete_to_exact": 3,
+            "incomplete_to_complete_wrong": 1,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 20,
+              "complete_wrong": 4,
+              "incomplete": 40
+            },
+            "single-gap": {
+              "exact": 22,
+              "complete_wrong": 5,
+              "incomplete": 37
+            }
+          }
+        },
+        "u51105-2a2d6f3dbe0f": {
+          "seed": 51105,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 56,
+            "original_sole_retests": 20,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 42,
+            "exact_to_exact": 11,
+            "complete_wrong_to_complete_wrong": 8,
+            "incomplete_to_complete_wrong": 2,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 11,
+              "complete_wrong": 8,
+              "incomplete": 45
+            },
+            "single-gap": {
+              "exact": 12,
+              "complete_wrong": 10,
+              "incomplete": 42
+            }
+          }
+        },
+        "u51106-696b195333a1": {
+          "seed": 51106,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 56,
+            "original_sole_retests": 17,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 10,
+            "exact_to_exact": 15,
+            "incomplete_to_incomplete": 34,
+            "incomplete_to_complete_wrong": 2,
+            "incomplete_to_exact": 1,
+            "exact_to_incomplete": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 17,
+              "complete_wrong": 10,
+              "incomplete": 37
+            },
+            "single-gap": {
+              "exact": 16,
+              "complete_wrong": 12,
+              "incomplete": 36
+            }
+          }
+        },
+        "u51107-11bc535bf765": {
+          "seed": 51107,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 62,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 25,
+            "exact_to_exact": 31,
+            "incomplete_to_complete_wrong": 1,
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 31,
+              "complete_wrong": 6,
+              "incomplete": 27
+            },
+            "single-gap": {
+              "exact": 32,
+              "complete_wrong": 7,
+              "incomplete": 25
+            }
+          }
+        },
+        "u51108-4ebabdc379ff": {
+          "seed": 51108,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 60,
+            "original_sole_retests": 22,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 32,
+            "exact_to_incomplete": 2,
+            "exact_to_exact": 21,
+            "complete_wrong_to_complete_wrong": 8,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 23,
+              "complete_wrong": 8,
+              "incomplete": 33
+            },
+            "single-gap": {
+              "exact": 22,
+              "complete_wrong": 8,
+              "incomplete": 34
+            }
+          }
+        },
+        "u51101-bd8d6ed69956": {
+          "seed": 51101,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 24,
+            "shared_retests": 62,
+            "original_sole_retests": 22,
+            "candidate_sole_retests": 24
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 29,
+            "incomplete_to_incomplete": 22,
+            "exact_to_exact": 12,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 12,
+              "complete_wrong": 29,
+              "incomplete": 23
+            },
+            "single-gap": {
+              "exact": 13,
+              "complete_wrong": 29,
+              "incomplete": 22
+            }
+          }
+        },
+        "u51102-2c4284e4622b": {
+          "seed": 51102,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 20,
+            "shared_retests": 58,
+            "original_sole_retests": 14,
+            "candidate_sole_retests": 20
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 37,
+            "incomplete_to_incomplete": 12,
+            "exact_to_exact": 9,
+            "incomplete_to_complete_wrong": 5,
+            "complete_wrong_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 9,
+              "complete_wrong": 38,
+              "incomplete": 17
+            },
+            "single-gap": {
+              "exact": 9,
+              "complete_wrong": 42,
+              "incomplete": 13
+            }
+          }
+        },
+        "u51103-f7d04a1f9e07": {
+          "seed": 51103,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 31,
+            "shared_retests": 62,
+            "original_sole_retests": 29,
+            "candidate_sole_retests": 31
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 33,
+            "incomplete_to_incomplete": 20,
+            "incomplete_to_exact": 2,
+            "exact_to_exact": 9
+          },
+          "episodes": {
+            "A": {
+              "exact": 9,
+              "complete_wrong": 33,
+              "incomplete": 22
+            },
+            "single-gap": {
+              "exact": 11,
+              "complete_wrong": 33,
+              "incomplete": 20
+            }
+          }
+        },
+        "u51104-5b53c1c8fa96": {
+          "seed": 51104,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 62,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 43,
+            "incomplete_to_incomplete": 11,
+            "exact_to_exact": 9,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 9,
+              "complete_wrong": 43,
+              "incomplete": 12
+            },
+            "single-gap": {
+              "exact": 10,
+              "complete_wrong": 43,
+              "incomplete": 11
+            }
+          }
+        },
+        "u51105-cf8900844d83": {
+          "seed": 51105,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 56,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 27,
+            "exact_to_exact": 7,
+            "complete_wrong_to_complete_wrong": 21,
+            "incomplete_to_complete_wrong": 7,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 7,
+              "complete_wrong": 21,
+              "incomplete": 36
+            },
+            "single-gap": {
+              "exact": 9,
+              "complete_wrong": 28,
+              "incomplete": 27
+            }
+          }
+        },
+        "u51106-b71d0cc1eda0": {
+          "seed": 51106,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 61,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 38,
+            "exact_to_exact": 11,
+            "incomplete_to_incomplete": 13,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 11,
+              "complete_wrong": 38,
+              "incomplete": 15
+            },
+            "single-gap": {
+              "exact": 11,
+              "complete_wrong": 40,
+              "incomplete": 13
+            }
+          }
+        },
+        "u51107-0032bb5fef02": {
+          "seed": 51107,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 57,
+            "original_sole_retests": 19,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 17,
+            "complete_wrong_to_complete_wrong": 32,
+            "exact_to_exact": 9,
+            "incomplete_to_complete_wrong": 5,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 9,
+              "complete_wrong": 32,
+              "incomplete": 23
+            },
+            "single-gap": {
+              "exact": 10,
+              "complete_wrong": 37,
+              "incomplete": 17
+            }
+          }
+        },
+        "u51108-24decc316957": {
+          "seed": 51108,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 60,
+            "original_sole_retests": 19,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 41,
+            "incomplete_to_incomplete": 11,
+            "exact_to_exact": 9,
+            "incomplete_to_complete_wrong": 1,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 9,
+              "complete_wrong": 41,
+              "incomplete": 14
+            },
+            "single-gap": {
+              "exact": 11,
+              "complete_wrong": 42,
+              "incomplete": 11
+            }
+          }
+        },
+        "u51101-ee4f12f9fa37": {
+          "seed": 51101,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 35,
+            "shared_retests": 59,
+            "original_sole_retests": 30,
+            "candidate_sole_retests": 35
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 31,
+            "complete_wrong_to_complete_wrong": 26,
+            "exact_to_exact": 4,
+            "incomplete_to_complete_wrong": 1,
+            "complete_wrong_to_incomplete": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 4,
+              "complete_wrong": 28,
+              "incomplete": 32
+            },
+            "single-gap": {
+              "exact": 4,
+              "complete_wrong": 27,
+              "incomplete": 33
+            }
+          }
+        },
+        "u51102-58f70e356553": {
+          "seed": 51102,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 22,
+            "shared_retests": 58,
+            "original_sole_retests": 16,
+            "candidate_sole_retests": 22
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 24,
+            "incomplete_to_incomplete": 9,
+            "exact_to_exact": 25,
+            "incomplete_to_exact": 3,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 24,
+              "incomplete": 15
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 27,
+              "incomplete": 9
+            }
+          }
+        },
+        "u51103-57dd8b3f0c31": {
+          "seed": 51103,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 22,
+            "shared_retests": 60,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 22
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 26,
+            "incomplete_to_incomplete": 28,
+            "incomplete_to_complete_wrong": 4,
+            "exact_to_exact": 5,
+            "complete_wrong_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 5,
+              "complete_wrong": 27,
+              "incomplete": 32
+            },
+            "single-gap": {
+              "exact": 5,
+              "complete_wrong": 30,
+              "incomplete": 29
+            }
+          }
+        },
+        "u51104-2dc9c94f224f": {
+          "seed": 51104,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 18,
+            "shared_retests": 62,
+            "original_sole_retests": 16,
+            "candidate_sole_retests": 18
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 27,
+            "exact_to_exact": 26,
+            "incomplete_to_incomplete": 10,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 27,
+              "incomplete": 11
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 27,
+              "incomplete": 10
+            }
+          }
+        },
+        "u51105-edec15bee4d5": {
+          "seed": 51105,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 57,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 35,
+            "complete_wrong_to_complete_wrong": 18,
+            "incomplete_to_complete_wrong": 7,
+            "exact_to_exact": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 4,
+              "complete_wrong": 18,
+              "incomplete": 42
+            },
+            "single-gap": {
+              "exact": 4,
+              "complete_wrong": 25,
+              "incomplete": 35
+            }
+          }
+        },
+        "u51106-09dd1d41665c": {
+          "seed": 51106,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 19,
+            "shared_retests": 59,
+            "original_sole_retests": 14,
+            "candidate_sole_retests": 19
+          },
+          "transitions": {
+            "exact_to_exact": 29,
+            "incomplete_to_incomplete": 8,
+            "complete_wrong_to_complete_wrong": 22,
+            "incomplete_to_complete_wrong": 3,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 29,
+              "complete_wrong": 22,
+              "incomplete": 13
+            },
+            "single-gap": {
+              "exact": 31,
+              "complete_wrong": 25,
+              "incomplete": 8
+            }
+          }
+        },
+        "u51107-13c28f3659b4": {
+          "seed": 51107,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 60,
+            "original_sole_retests": 26,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 24,
+            "complete_wrong_to_complete_wrong": 35,
+            "incomplete_to_complete_wrong": 4,
+            "exact_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 1,
+              "complete_wrong": 35,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 1,
+              "complete_wrong": 39,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51108-6b1b932a35f6": {
+          "seed": 51108,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 19,
+            "shared_retests": 60,
+            "original_sole_retests": 15,
+            "candidate_sole_retests": 19
+          },
+          "transitions": {
+            "exact_to_exact": 26,
+            "complete_wrong_to_complete_wrong": 26,
+            "incomplete_to_incomplete": 10,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 26,
+              "incomplete": 12
+            },
+            "single-gap": {
+              "exact": 26,
+              "complete_wrong": 28,
+              "incomplete": 10
+            }
+          }
+        },
+        "u51101-6a39a4b31d0d": {
+          "seed": 51101,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 21,
+            "shared_retests": 61,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 21
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 25,
+            "exact_to_exact": 25,
+            "incomplete_to_incomplete": 12,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 25,
+              "incomplete": 14
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 25,
+              "incomplete": 12
+            }
+          }
+        },
+        "u51102-9e65c5dce83e": {
+          "seed": 51102,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 59,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 40,
+            "exact_to_exact": 3,
+            "incomplete_to_incomplete": 18,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 3,
+              "complete_wrong": 40,
+              "incomplete": 21
+            },
+            "single-gap": {
+              "exact": 3,
+              "complete_wrong": 43,
+              "incomplete": 18
+            }
+          }
+        },
+        "u51103-059d0ea797f0": {
+          "seed": 51103,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 20,
+            "shared_retests": 61,
+            "original_sole_retests": 17,
+            "candidate_sole_retests": 20
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 27,
+            "exact_to_exact": 26,
+            "incomplete_to_exact": 3,
+            "incomplete_to_incomplete": 8
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 27,
+              "incomplete": 11
+            },
+            "single-gap": {
+              "exact": 29,
+              "complete_wrong": 27,
+              "incomplete": 8
+            }
+          }
+        },
+        "u51104-627fcdc7b359": {
+          "seed": 51104,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 62,
+            "original_sole_retests": 27,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 47,
+            "incomplete_to_incomplete": 14,
+            "incomplete_to_complete_wrong": 2,
+            "exact_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 1,
+              "complete_wrong": 47,
+              "incomplete": 16
+            },
+            "single-gap": {
+              "exact": 1,
+              "complete_wrong": 49,
+              "incomplete": 14
+            }
+          }
+        },
+        "u51105-0b6e1d75887c": {
+          "seed": 51105,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 27,
+            "shared_retests": 51,
+            "original_sole_retests": 14,
+            "candidate_sole_retests": 27
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 16,
+            "complete_wrong_to_complete_wrong": 16,
+            "incomplete_to_exact": 5,
+            "incomplete_to_complete_wrong": 7,
+            "exact_to_exact": 20
+          },
+          "episodes": {
+            "A": {
+              "exact": 20,
+              "complete_wrong": 16,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 25,
+              "complete_wrong": 23,
+              "incomplete": 16
+            }
+          }
+        },
+        "u51106-1091a439cfe7": {
+          "seed": 51106,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 61,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 38,
+            "incomplete_to_incomplete": 24,
+            "incomplete_to_complete_wrong": 1,
+            "exact_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 1,
+              "complete_wrong": 38,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 1,
+              "complete_wrong": 39,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51107-ea30da67cf87": {
+          "seed": 51107,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 57,
+            "original_sole_retests": 16,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "exact_to_exact": 29,
+            "complete_wrong_to_complete_wrong": 19,
+            "incomplete_to_incomplete": 9,
+            "incomplete_to_exact": 4,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 29,
+              "complete_wrong": 19,
+              "incomplete": 16
+            },
+            "single-gap": {
+              "exact": 33,
+              "complete_wrong": 22,
+              "incomplete": 9
+            }
+          }
+        },
+        "u51108-36d6cd408aeb": {
+          "seed": 51108,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 60,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 42,
+            "incomplete_to_incomplete": 18,
+            "incomplete_to_complete_wrong": 2,
+            "incomplete_to_exact": 1,
+            "exact_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 1,
+              "complete_wrong": 42,
+              "incomplete": 21
+            },
+            "single-gap": {
+              "exact": 2,
+              "complete_wrong": 44,
+              "incomplete": 18
+            }
+          }
+        }
+      },
+      "checks": {
+        "baseline_balanced/exact_preserved": true,
+        "baseline_left/exact_preserved": true,
+        "baseline_right/exact_preserved": true,
+        "bias_balanced/exact_preserved": true,
+        "bias_left/exact_preserved": true,
+        "bias_right/exact_preserved": true,
+        "normal_gain_at_least_32": true,
+        "baseline/complete_wrong_bounded": false,
+        "bias/complete_wrong_bounded": false
+      },
+      "passed": false
+    },
+    "replication": {
+      "episodes_per_condition": 512,
+      "sends_per_arm_per_condition": 2048,
+      "totals": {
+        "baseline_balanced": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 376,
+                    "wrong": 37,
+                    "undelivered": 99
+                  },
+                  "first": {
+                    "correct": 387,
+                    "wrong": 36,
+                    "undelivered": 89
+                  },
+                  "last": {
+                    "correct": 389,
+                    "wrong": 32,
+                    "undelivered": 91
+                  }
+                },
+                "episodes": {
+                  "exact": 207,
+                  "complete_wrong": 69,
+                  "incomplete": 236
+                },
+                "order_on_moves": {
+                  "correct": 143,
+                  "reversed": 2,
+                  "other_known": 29,
+                  "unknown": 84
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 376,
+                    "wrong": 37,
+                    "undelivered": 99
+                  },
+                  "first": {
+                    "correct": 301,
+                    "wrong": 122,
+                    "undelivered": 89
+                  },
+                  "last": {
+                    "correct": 389,
+                    "wrong": 32,
+                    "undelivered": 91
+                  }
+                },
+                "episodes": {
+                  "exact": 156,
+                  "complete_wrong": 120,
+                  "incomplete": 236
+                },
+                "order_on_moves": {
+                  "correct": 110,
+                  "reversed": 5,
+                  "other_known": 60,
+                  "unknown": 81
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1059,
+                "inherited_old_error": 93,
+                "new_error": 98,
+                "cancelled_old_error": 7,
+                "missing_old_correct": 251,
+                "missing_old_wrong": 28
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 379,
+                    "wrong": 39,
+                    "undelivered": 94
+                  },
+                  "first": {
+                    "correct": 385,
+                    "wrong": 36,
+                    "undelivered": 91
+                  },
+                  "last": {
+                    "correct": 393,
+                    "wrong": 33,
+                    "undelivered": 86
+                  }
+                },
+                "episodes": {
+                  "exact": 213,
+                  "complete_wrong": 77,
+                  "incomplete": 222
+                },
+                "order_on_moves": {
+                  "correct": 145,
+                  "reversed": 2,
+                  "other_known": 30,
+                  "unknown": 81
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 379,
+                    "wrong": 39,
+                    "undelivered": 94
+                  },
+                  "first": {
+                    "correct": 299,
+                    "wrong": 122,
+                    "undelivered": 91
+                  },
+                  "last": {
+                    "correct": 393,
+                    "wrong": 33,
+                    "undelivered": 86
+                  }
+                },
+                "episodes": {
+                  "exact": 161,
+                  "complete_wrong": 129,
+                  "incomplete": 222
+                },
+                "order_on_moves": {
+                  "correct": 111,
+                  "reversed": 5,
+                  "other_known": 61,
+                  "unknown": 79
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1064,
+                "inherited_old_error": 93,
+                "new_error": 101,
+                "cancelled_old_error": 7,
+                "missing_old_correct": 243,
+                "missing_old_wrong": 28
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 230,
+            "shared_retests": 483,
+            "original_sole_retests": 201,
+            "candidate_sole_retests": 230
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 218,
+            "exact_to_exact": 203,
+            "complete_wrong_to_complete_wrong": 69,
+            "incomplete_to_complete_wrong": 8,
+            "incomplete_to_exact": 10,
+            "exact_to_incomplete": 4
+          }
+        },
+        "baseline_left": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 407,
+                    "wrong": 21,
+                    "undelivered": 84
+                  },
+                  "first": {
+                    "correct": 411,
+                    "wrong": 21,
+                    "undelivered": 80
+                  },
+                  "last": {
+                    "correct": 417,
+                    "wrong": 27,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 262,
+                  "complete_wrong": 47,
+                  "incomplete": 203
+                },
+                "order_on_moves": {
+                  "correct": 111,
+                  "reversed": 1,
+                  "other_known": 19,
+                  "unknown": 61
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 407,
+                    "wrong": 21,
+                    "undelivered": 84
+                  },
+                  "first": {
+                    "correct": 311,
+                    "wrong": 121,
+                    "undelivered": 80
+                  },
+                  "last": {
+                    "correct": 417,
+                    "wrong": 27,
+                    "undelivered": 68
+                  }
+                },
+                "episodes": {
+                  "exact": 198,
+                  "complete_wrong": 111,
+                  "incomplete": 203
+                },
+                "order_on_moves": {
+                  "correct": 82,
+                  "reversed": 2,
+                  "other_known": 65,
+                  "unknown": 63
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1132,
+                "inherited_old_error": 103,
+                "new_error": 66,
+                "cancelled_old_error": 3,
+                "missing_old_correct": 210,
+                "missing_old_wrong": 22
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 414,
+                    "wrong": 22,
+                    "undelivered": 76
+                  },
+                  "first": {
+                    "correct": 418,
+                    "wrong": 22,
+                    "undelivered": 72
+                  },
+                  "last": {
+                    "correct": 424,
+                    "wrong": 27,
+                    "undelivered": 61
+                  }
+                },
+                "episodes": {
+                  "exact": 281,
+                  "complete_wrong": 51,
+                  "incomplete": 180
+                },
+                "order_on_moves": {
+                  "correct": 117,
+                  "reversed": 1,
+                  "other_known": 21,
+                  "unknown": 53
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 414,
+                    "wrong": 22,
+                    "undelivered": 76
+                  },
+                  "first": {
+                    "correct": 315,
+                    "wrong": 125,
+                    "undelivered": 72
+                  },
+                  "last": {
+                    "correct": 424,
+                    "wrong": 27,
+                    "undelivered": 61
+                  }
+                },
+                "episodes": {
+                  "exact": 213,
+                  "complete_wrong": 119,
+                  "incomplete": 180
+                },
+                "order_on_moves": {
+                  "correct": 85,
+                  "reversed": 2,
+                  "other_known": 68,
+                  "unknown": 57
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 1150,
+                "inherited_old_error": 106,
+                "new_error": 68,
+                "cancelled_old_error": 3,
+                "missing_old_correct": 190,
+                "missing_old_wrong": 19
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 231,
+            "shared_retests": 476,
+            "original_sole_retests": 195,
+            "candidate_sole_retests": 231
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 174,
+            "exact_to_exact": 256,
+            "complete_wrong_to_complete_wrong": 47,
+            "incomplete_to_exact": 25,
+            "incomplete_to_complete_wrong": 4,
+            "exact_to_incomplete": 6
+          }
+        },
+        "baseline_right": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 346,
+                    "wrong": 55,
+                    "undelivered": 111
+                  },
+                  "first": {
+                    "correct": 369,
+                    "wrong": 41,
+                    "undelivered": 102
+                  },
+                  "last": {
+                    "correct": 352,
+                    "wrong": 45,
+                    "undelivered": 115
+                  }
+                },
+                "episodes": {
+                  "exact": 172,
+                  "complete_wrong": 81,
+                  "incomplete": 259
+                },
+                "order_on_moves": {
+                  "correct": 99,
+                  "reversed": 0,
+                  "other_known": 30,
+                  "unknown": 63
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 346,
+                    "wrong": 55,
+                    "undelivered": 111
+                  },
+                  "first": {
+                    "correct": 287,
+                    "wrong": 123,
+                    "undelivered": 102
+                  },
+                  "last": {
+                    "correct": 352,
+                    "wrong": 45,
+                    "undelivered": 115
+                  }
+                },
+                "episodes": {
+                  "exact": 118,
+                  "complete_wrong": 135,
+                  "incomplete": 259
+                },
+                "order_on_moves": {
+                  "correct": 67,
+                  "reversed": 0,
+                  "other_known": 63,
+                  "unknown": 82
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 976,
+                "inherited_old_error": 91,
+                "new_error": 132,
+                "cancelled_old_error": 9,
+                "missing_old_correct": 300,
+                "missing_old_wrong": 28
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 348,
+                    "wrong": 57,
+                    "undelivered": 107
+                  },
+                  "first": {
+                    "correct": 370,
+                    "wrong": 40,
+                    "undelivered": 102
+                  },
+                  "last": {
+                    "correct": 351,
+                    "wrong": 45,
+                    "undelivered": 116
+                  }
+                },
+                "episodes": {
+                  "exact": 181,
+                  "complete_wrong": 88,
+                  "incomplete": 243
+                },
+                "order_on_moves": {
+                  "correct": 100,
+                  "reversed": 0,
+                  "other_known": 29,
+                  "unknown": 63
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 348,
+                    "wrong": 57,
+                    "undelivered": 107
+                  },
+                  "first": {
+                    "correct": 287,
+                    "wrong": 123,
+                    "undelivered": 102
+                  },
+                  "last": {
+                    "correct": 351,
+                    "wrong": 45,
+                    "undelivered": 116
+                  }
+                },
+                "episodes": {
+                  "exact": 125,
+                  "complete_wrong": 144,
+                  "incomplete": 243
+                },
+                "order_on_moves": {
+                  "correct": 67,
+                  "reversed": 0,
+                  "other_known": 63,
+                  "unknown": 82
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 977,
+                "inherited_old_error": 92,
+                "new_error": 133,
+                "cancelled_old_error": 9,
+                "missing_old_correct": 298,
+                "missing_old_wrong": 27
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 225,
+            "shared_retests": 474,
+            "original_sole_retests": 187,
+            "candidate_sole_retests": 225
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 238,
+            "exact_to_exact": 168,
+            "complete_wrong_to_complete_wrong": 80,
+            "exact_to_incomplete": 4,
+            "incomplete_to_complete_wrong": 8,
+            "incomplete_to_exact": 13,
+            "complete_wrong_to_incomplete": 1
+          }
+        },
+        "bias_balanced": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 262,
+                    "wrong": 188,
+                    "undelivered": 62
+                  },
+                  "first": {
+                    "correct": 257,
+                    "wrong": 192,
+                    "undelivered": 63
+                  },
+                  "last": {
+                    "correct": 272,
+                    "wrong": 179,
+                    "undelivered": 61
+                  }
+                },
+                "episodes": {
+                  "exact": 73,
+                  "complete_wrong": 274,
+                  "incomplete": 165
+                },
+                "order_on_moves": {
+                  "correct": 28,
+                  "reversed": 0,
+                  "other_known": 168,
+                  "unknown": 62
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 262,
+                    "wrong": 188,
+                    "undelivered": 62
+                  },
+                  "first": {
+                    "correct": 253,
+                    "wrong": 196,
+                    "undelivered": 63
+                  },
+                  "last": {
+                    "correct": 272,
+                    "wrong": 179,
+                    "undelivered": 61
+                  }
+                },
+                "episodes": {
+                  "exact": 70,
+                  "complete_wrong": 277,
+                  "incomplete": 165
+                },
+                "order_on_moves": {
+                  "correct": 26,
+                  "reversed": 1,
+                  "other_known": 173,
+                  "unknown": 56
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 734,
+                "inherited_old_error": 57,
+                "new_error": 506,
+                "cancelled_old_error": 53,
+                "missing_old_correct": 168,
+                "missing_old_wrong": 18
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 268,
+                    "wrong": 189,
+                    "undelivered": 55
+                  },
+                  "first": {
+                    "correct": 264,
+                    "wrong": 194,
+                    "undelivered": 54
+                  },
+                  "last": {
+                    "correct": 278,
+                    "wrong": 180,
+                    "undelivered": 54
+                  }
+                },
+                "episodes": {
+                  "exact": 81,
+                  "complete_wrong": 290,
+                  "incomplete": 141
+                },
+                "order_on_moves": {
+                  "correct": 28,
+                  "reversed": 0,
+                  "other_known": 175,
+                  "unknown": 55
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 268,
+                    "wrong": 189,
+                    "undelivered": 55
+                  },
+                  "first": {
+                    "correct": 258,
+                    "wrong": 200,
+                    "undelivered": 54
+                  },
+                  "last": {
+                    "correct": 278,
+                    "wrong": 180,
+                    "undelivered": 54
+                  }
+                },
+                "episodes": {
+                  "exact": 77,
+                  "complete_wrong": 294,
+                  "incomplete": 141
+                },
+                "order_on_moves": {
+                  "correct": 27,
+                  "reversed": 1,
+                  "other_known": 177,
+                  "unknown": 51
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 751,
+                "inherited_old_error": 59,
+                "new_error": 510,
+                "cancelled_old_error": 53,
+                "missing_old_correct": 147,
+                "missing_old_wrong": 16
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 198,
+            "shared_retests": 478,
+            "original_sole_retests": 164,
+            "candidate_sole_retests": 198
+          },
+          "transitions": {
+            "exact_to_exact": 73,
+            "complete_wrong_to_complete_wrong": 272,
+            "incomplete_to_incomplete": 139,
+            "incomplete_to_complete_wrong": 18,
+            "incomplete_to_exact": 8,
+            "complete_wrong_to_incomplete": 2
+          }
+        },
+        "bias_left": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 277,
+                    "wrong": 167,
+                    "undelivered": 68
+                  },
+                  "first": {
+                    "correct": 282,
+                    "wrong": 170,
+                    "undelivered": 60
+                  },
+                  "last": {
+                    "correct": 279,
+                    "wrong": 161,
+                    "undelivered": 72
+                  }
+                },
+                "episodes": {
+                  "exact": 112,
+                  "complete_wrong": 234,
+                  "incomplete": 166
+                },
+                "order_on_moves": {
+                  "correct": 22,
+                  "reversed": 0,
+                  "other_known": 128,
+                  "unknown": 42
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 277,
+                    "wrong": 167,
+                    "undelivered": 68
+                  },
+                  "first": {
+                    "correct": 261,
+                    "wrong": 191,
+                    "undelivered": 60
+                  },
+                  "last": {
+                    "correct": 279,
+                    "wrong": 161,
+                    "undelivered": 72
+                  }
+                },
+                "episodes": {
+                  "exact": 94,
+                  "complete_wrong": 252,
+                  "incomplete": 166
+                },
+                "order_on_moves": {
+                  "correct": 17,
+                  "reversed": 2,
+                  "other_known": 141,
+                  "unknown": 52
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 770,
+                "inherited_old_error": 68,
+                "new_error": 451,
+                "cancelled_old_error": 47,
+                "missing_old_correct": 187,
+                "missing_old_wrong": 13
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 283,
+                    "wrong": 169,
+                    "undelivered": 60
+                  },
+                  "first": {
+                    "correct": 287,
+                    "wrong": 170,
+                    "undelivered": 55
+                  },
+                  "last": {
+                    "correct": 284,
+                    "wrong": 161,
+                    "undelivered": 67
+                  }
+                },
+                "episodes": {
+                  "exact": 120,
+                  "complete_wrong": 249,
+                  "incomplete": 143
+                },
+                "order_on_moves": {
+                  "correct": 23,
+                  "reversed": 0,
+                  "other_known": 134,
+                  "unknown": 35
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 283,
+                    "wrong": 169,
+                    "undelivered": 60
+                  },
+                  "first": {
+                    "correct": 262,
+                    "wrong": 195,
+                    "undelivered": 55
+                  },
+                  "last": {
+                    "correct": 284,
+                    "wrong": 161,
+                    "undelivered": 67
+                  }
+                },
+                "episodes": {
+                  "exact": 101,
+                  "complete_wrong": 268,
+                  "incomplete": 143
+                },
+                "order_on_moves": {
+                  "correct": 17,
+                  "reversed": 2,
+                  "other_known": 146,
+                  "unknown": 47
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 784,
+                "inherited_old_error": 70,
+                "new_error": 455,
+                "cancelled_old_error": 45,
+                "missing_old_correct": 169,
+                "missing_old_wrong": 13
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 197,
+            "shared_retests": 476,
+            "original_sole_retests": 161,
+            "candidate_sole_retests": 197
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 141,
+            "complete_wrong_to_complete_wrong": 233,
+            "incomplete_to_complete_wrong": 16,
+            "exact_to_exact": 111,
+            "incomplete_to_exact": 9,
+            "complete_wrong_to_incomplete": 1,
+            "exact_to_incomplete": 1
+          }
+        },
+        "bias_right": {
+          "arms": {
+            "A": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 256,
+                    "wrong": 198,
+                    "undelivered": 58
+                  },
+                  "first": {
+                    "correct": 264,
+                    "wrong": 186,
+                    "undelivered": 62
+                  },
+                  "last": {
+                    "correct": 260,
+                    "wrong": 195,
+                    "undelivered": 57
+                  }
+                },
+                "episodes": {
+                  "exact": 109,
+                  "complete_wrong": 247,
+                  "incomplete": 156
+                },
+                "order_on_moves": {
+                  "correct": 12,
+                  "reversed": 0,
+                  "other_known": 131,
+                  "unknown": 49
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 256,
+                    "wrong": 198,
+                    "undelivered": 58
+                  },
+                  "first": {
+                    "correct": 245,
+                    "wrong": 205,
+                    "undelivered": 62
+                  },
+                  "last": {
+                    "correct": 260,
+                    "wrong": 195,
+                    "undelivered": 57
+                  }
+                },
+                "episodes": {
+                  "exact": 92,
+                  "complete_wrong": 264,
+                  "incomplete": 156
+                },
+                "order_on_moves": {
+                  "correct": 9,
+                  "reversed": 0,
+                  "other_known": 148,
+                  "unknown": 55
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 717,
+                "inherited_old_error": 63,
+                "new_error": 535,
+                "cancelled_old_error": 44,
+                "missing_old_correct": 156,
+                "missing_old_wrong": 21
+              }
+            },
+            "single-gap": {
+              "old_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 259,
+                    "wrong": 203,
+                    "undelivered": 50
+                  },
+                  "first": {
+                    "correct": 268,
+                    "wrong": 191,
+                    "undelivered": 53
+                  },
+                  "last": {
+                    "correct": 268,
+                    "wrong": 199,
+                    "undelivered": 45
+                  }
+                },
+                "episodes": {
+                  "exact": 118,
+                  "complete_wrong": 267,
+                  "incomplete": 127
+                },
+                "order_on_moves": {
+                  "correct": 13,
+                  "reversed": 0,
+                  "other_known": 138,
+                  "unknown": 41
+                }
+              },
+              "world_to_new": {
+                "fields": {
+                  "object": {
+                    "correct": 259,
+                    "wrong": 203,
+                    "undelivered": 50
+                  },
+                  "first": {
+                    "correct": 250,
+                    "wrong": 209,
+                    "undelivered": 53
+                  },
+                  "last": {
+                    "correct": 268,
+                    "wrong": 199,
+                    "undelivered": 45
+                  }
+                },
+                "episodes": {
+                  "exact": 100,
+                  "complete_wrong": 285,
+                  "incomplete": 127
+                },
+                "order_on_moves": {
+                  "correct": 10,
+                  "reversed": 0,
+                  "other_known": 156,
+                  "unknown": 46
+                }
+              },
+              "field_origins": {
+                "faithful_correct": 732,
+                "inherited_old_error": 63,
+                "new_error": 548,
+                "cancelled_old_error": 45,
+                "missing_old_correct": 128,
+                "missing_old_wrong": 20
+              }
+            }
+          },
+          "allocation": {
+            "sole_gaps": 202,
+            "shared_retests": 478,
+            "original_sole_retests": 168,
+            "candidate_sole_retests": 202
+          },
+          "transitions": {
+            "exact_to_exact": 109,
+            "complete_wrong_to_complete_wrong": 247,
+            "incomplete_to_incomplete": 127,
+            "incomplete_to_exact": 9,
+            "incomplete_to_complete_wrong": 20
+          }
+        }
+      },
+      "by_session": {
+        "u51201-8d3bdcf9570d": {
+          "seed": 51201,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 62,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 25,
+            "exact_to_exact": 33,
+            "complete_wrong_to_complete_wrong": 5,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 33,
+              "complete_wrong": 5,
+              "incomplete": 26
+            },
+            "single-gap": {
+              "exact": 33,
+              "complete_wrong": 6,
+              "incomplete": 25
+            }
+          }
+        },
+        "u51202-c3f6ee385d0f": {
+          "seed": 51202,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 32,
+            "shared_retests": 60,
+            "original_sole_retests": 28,
+            "candidate_sole_retests": 32
+          },
+          "transitions": {
+            "exact_to_exact": 29,
+            "complete_wrong_to_complete_wrong": 9,
+            "incomplete_to_incomplete": 24,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 29,
+              "complete_wrong": 9,
+              "incomplete": 26
+            },
+            "single-gap": {
+              "exact": 31,
+              "complete_wrong": 9,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51203-fd37c38e8657": {
+          "seed": 51203,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 27,
+            "shared_retests": 62,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 27
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 10,
+            "incomplete_to_incomplete": 34,
+            "exact_to_exact": 19,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 19,
+              "complete_wrong": 10,
+              "incomplete": 35
+            },
+            "single-gap": {
+              "exact": 20,
+              "complete_wrong": 10,
+              "incomplete": 34
+            }
+          }
+        },
+        "u51204-65605e660731": {
+          "seed": 51204,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 59,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "exact_to_exact": 26,
+            "incomplete_to_incomplete": 30,
+            "incomplete_to_complete_wrong": 2,
+            "incomplete_to_exact": 1,
+            "exact_to_incomplete": 2,
+            "complete_wrong_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 28,
+              "complete_wrong": 3,
+              "incomplete": 33
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 5,
+              "incomplete": 32
+            }
+          }
+        },
+        "u51205-b3524996a96f": {
+          "seed": 51205,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 59,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 26,
+            "exact_to_exact": 22,
+            "complete_wrong_to_complete_wrong": 14,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 22,
+              "complete_wrong": 14,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 24,
+              "complete_wrong": 14,
+              "incomplete": 26
+            }
+          }
+        },
+        "u51206-5f448f4d18e8": {
+          "seed": 51206,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 60,
+            "original_sole_retests": 24,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "incomplete_to_complete_wrong": 3,
+            "complete_wrong_to_complete_wrong": 11,
+            "incomplete_to_incomplete": 25,
+            "exact_to_exact": 24,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 24,
+              "complete_wrong": 11,
+              "incomplete": 29
+            },
+            "single-gap": {
+              "exact": 25,
+              "complete_wrong": 14,
+              "incomplete": 25
+            }
+          }
+        },
+        "u51207-a61f00f6f5ba": {
+          "seed": 51207,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 63,
+            "original_sole_retests": 28,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 11,
+            "incomplete_to_incomplete": 24,
+            "exact_to_exact": 28,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 28,
+              "complete_wrong": 11,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 12,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51208-7c5d74c268c7": {
+          "seed": 51208,
+          "condition": "baseline_balanced",
+          "allocation": {
+            "sole_gaps": 35,
+            "shared_retests": 58,
+            "original_sole_retests": 29,
+            "candidate_sole_retests": 35
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 30,
+            "complete_wrong_to_complete_wrong": 6,
+            "exact_to_exact": 22,
+            "incomplete_to_exact": 3,
+            "exact_to_incomplete": 2,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 24,
+              "complete_wrong": 6,
+              "incomplete": 34
+            },
+            "single-gap": {
+              "exact": 25,
+              "complete_wrong": 7,
+              "incomplete": 32
+            }
+          }
+        },
+        "u51201-f643ed2cd7f6": {
+          "seed": 51201,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 21,
+            "shared_retests": 61,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 21
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 22,
+            "exact_to_exact": 33,
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_exact": 1,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 33,
+              "complete_wrong": 6,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 34,
+              "complete_wrong": 8,
+              "incomplete": 22
+            }
+          }
+        },
+        "u51202-f650c2a437a1": {
+          "seed": 51202,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 61,
+            "original_sole_retests": 27,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "exact_to_exact": 32,
+            "complete_wrong_to_complete_wrong": 5,
+            "incomplete_to_incomplete": 26,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 32,
+              "complete_wrong": 5,
+              "incomplete": 27
+            },
+            "single-gap": {
+              "exact": 33,
+              "complete_wrong": 5,
+              "incomplete": 26
+            }
+          }
+        },
+        "u51203-7be0412a4536": {
+          "seed": 51203,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 60,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 4,
+            "exact_to_exact": 33,
+            "incomplete_to_incomplete": 24,
+            "incomplete_to_exact": 2,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 34,
+              "complete_wrong": 4,
+              "incomplete": 26
+            },
+            "single-gap": {
+              "exact": 35,
+              "complete_wrong": 4,
+              "incomplete": 25
+            }
+          }
+        },
+        "u51204-9a7a7abb3376": {
+          "seed": 51204,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 59,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "exact_to_exact": 32,
+            "incomplete_to_incomplete": 21,
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_complete_wrong": 1,
+            "exact_to_incomplete": 1,
+            "incomplete_to_exact": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 33,
+              "complete_wrong": 6,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 35,
+              "complete_wrong": 7,
+              "incomplete": 22
+            }
+          }
+        },
+        "u51205-6b9e66828d59": {
+          "seed": 51205,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 60,
+            "original_sole_retests": 24,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "exact_to_exact": 36,
+            "incomplete_to_incomplete": 19,
+            "complete_wrong_to_complete_wrong": 5,
+            "incomplete_to_exact": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 36,
+              "complete_wrong": 5,
+              "incomplete": 23
+            },
+            "single-gap": {
+              "exact": 40,
+              "complete_wrong": 5,
+              "incomplete": 19
+            }
+          }
+        },
+        "u51206-aad22fdafe2c": {
+          "seed": 51206,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 58,
+            "original_sole_retests": 22,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "exact_to_exact": 38,
+            "incomplete_to_incomplete": 14,
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_exact": 4,
+            "exact_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 39,
+              "complete_wrong": 6,
+              "incomplete": 19
+            },
+            "single-gap": {
+              "exact": 42,
+              "complete_wrong": 7,
+              "incomplete": 15
+            }
+          }
+        },
+        "u51207-2aac472aa7cc": {
+          "seed": 51207,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 59,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 6,
+            "exact_to_exact": 30,
+            "incomplete_to_incomplete": 24,
+            "incomplete_to_exact": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 30,
+              "complete_wrong": 6,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 34,
+              "complete_wrong": 6,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51208-ea6d35bab2f6": {
+          "seed": 51208,
+          "condition": "baseline_left",
+          "allocation": {
+            "sole_gaps": 37,
+            "shared_retests": 58,
+            "original_sole_retests": 31,
+            "candidate_sole_retests": 37
+          },
+          "transitions": {
+            "exact_to_exact": 22,
+            "incomplete_to_exact": 6,
+            "complete_wrong_to_complete_wrong": 9,
+            "incomplete_to_incomplete": 24,
+            "exact_to_incomplete": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 9,
+              "incomplete": 30
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 9,
+              "incomplete": 27
+            }
+          }
+        },
+        "u51201-631a73850fa2": {
+          "seed": 51201,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 57,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 31,
+            "exact_to_exact": 17,
+            "complete_wrong_to_complete_wrong": 11,
+            "exact_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 2,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 18,
+              "complete_wrong": 11,
+              "incomplete": 35
+            },
+            "single-gap": {
+              "exact": 19,
+              "complete_wrong": 13,
+              "incomplete": 32
+            }
+          }
+        },
+        "u51202-49af2188ad54": {
+          "seed": 51202,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 24,
+            "shared_retests": 58,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 24
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 27,
+            "exact_to_exact": 21,
+            "complete_wrong_to_complete_wrong": 11,
+            "incomplete_to_exact": 3,
+            "exact_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 22,
+              "complete_wrong": 11,
+              "incomplete": 31
+            },
+            "single-gap": {
+              "exact": 24,
+              "complete_wrong": 12,
+              "incomplete": 28
+            }
+          }
+        },
+        "u51203-a2396bad66a0": {
+          "seed": 51203,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 56,
+            "original_sole_retests": 20,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "exact_to_exact": 21,
+            "complete_wrong_to_complete_wrong": 6,
+            "incomplete_to_incomplete": 36,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 21,
+              "complete_wrong": 6,
+              "incomplete": 37
+            },
+            "single-gap": {
+              "exact": 22,
+              "complete_wrong": 6,
+              "incomplete": 36
+            }
+          }
+        },
+        "u51204-7e706f8e3fd5": {
+          "seed": 51204,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 60,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "exact_to_exact": 24,
+            "incomplete_to_incomplete": 28,
+            "complete_wrong_to_complete_wrong": 11,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 24,
+              "complete_wrong": 11,
+              "incomplete": 29
+            },
+            "single-gap": {
+              "exact": 24,
+              "complete_wrong": 12,
+              "incomplete": 28
+            }
+          }
+        },
+        "u51205-097d2f9ea360": {
+          "seed": 51205,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 37,
+            "shared_retests": 63,
+            "original_sole_retests": 36,
+            "candidate_sole_retests": 37
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 26,
+            "complete_wrong_to_complete_wrong": 15,
+            "exact_to_exact": 22,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 23,
+              "complete_wrong": 15,
+              "incomplete": 26
+            },
+            "single-gap": {
+              "exact": 22,
+              "complete_wrong": 15,
+              "incomplete": 27
+            }
+          }
+        },
+        "u51206-80c55c215ad5": {
+          "seed": 51206,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 61,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 32,
+            "complete_wrong_to_complete_wrong": 9,
+            "incomplete_to_complete_wrong": 2,
+            "exact_to_exact": 19,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 19,
+              "complete_wrong": 9,
+              "incomplete": 36
+            },
+            "single-gap": {
+              "exact": 21,
+              "complete_wrong": 11,
+              "incomplete": 32
+            }
+          }
+        },
+        "u51207-0f7b72100bf4": {
+          "seed": 51207,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 28,
+            "shared_retests": 57,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 28
+          },
+          "transitions": {
+            "exact_to_exact": 19,
+            "incomplete_to_incomplete": 29,
+            "exact_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 2,
+            "complete_wrong_to_complete_wrong": 8,
+            "complete_wrong_to_incomplete": 1,
+            "incomplete_to_exact": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 20,
+              "complete_wrong": 9,
+              "incomplete": 35
+            },
+            "single-gap": {
+              "exact": 23,
+              "complete_wrong": 10,
+              "incomplete": 31
+            }
+          }
+        },
+        "u51208-7152b08a9eca": {
+          "seed": 51208,
+          "condition": "baseline_right",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 62,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "exact_to_exact": 25,
+            "incomplete_to_incomplete": 29,
+            "complete_wrong_to_complete_wrong": 9,
+            "incomplete_to_exact": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 9,
+              "incomplete": 30
+            },
+            "single-gap": {
+              "exact": 26,
+              "complete_wrong": 9,
+              "incomplete": 29
+            }
+          }
+        },
+        "u51201-d9c8dbdeb2d0": {
+          "seed": 51201,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 29,
+            "shared_retests": 60,
+            "original_sole_retests": 25,
+            "candidate_sole_retests": 29
+          },
+          "transitions": {
+            "exact_to_exact": 11,
+            "complete_wrong_to_complete_wrong": 23,
+            "incomplete_to_incomplete": 26,
+            "incomplete_to_complete_wrong": 2,
+            "incomplete_to_exact": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 11,
+              "complete_wrong": 23,
+              "incomplete": 30
+            },
+            "single-gap": {
+              "exact": 13,
+              "complete_wrong": 25,
+              "incomplete": 26
+            }
+          }
+        },
+        "u51202-b63b8c24e375": {
+          "seed": 51202,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 61,
+            "original_sole_retests": 20,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 36,
+            "exact_to_exact": 8,
+            "incomplete_to_incomplete": 18,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 8,
+              "complete_wrong": 36,
+              "incomplete": 20
+            },
+            "single-gap": {
+              "exact": 8,
+              "complete_wrong": 38,
+              "incomplete": 18
+            }
+          }
+        },
+        "u51203-5c748d04b12f": {
+          "seed": 51203,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 60,
+            "original_sole_retests": 19,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 25,
+            "exact_to_exact": 14,
+            "incomplete_to_incomplete": 23,
+            "incomplete_to_complete_wrong": 1,
+            "complete_wrong_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 14,
+              "complete_wrong": 26,
+              "incomplete": 24
+            },
+            "single-gap": {
+              "exact": 14,
+              "complete_wrong": 26,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51204-55c4a46c870f": {
+          "seed": 51204,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 59,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 16,
+            "complete_wrong_to_complete_wrong": 37,
+            "incomplete_to_exact": 1,
+            "exact_to_exact": 7,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 7,
+              "complete_wrong": 37,
+              "incomplete": 20
+            },
+            "single-gap": {
+              "exact": 8,
+              "complete_wrong": 40,
+              "incomplete": 16
+            }
+          }
+        },
+        "u51205-b31625febd1e": {
+          "seed": 51205,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 21,
+            "shared_retests": 63,
+            "original_sole_retests": 20,
+            "candidate_sole_retests": 21
+          },
+          "transitions": {
+            "exact_to_exact": 8,
+            "incomplete_to_incomplete": 16,
+            "complete_wrong_to_complete_wrong": 39,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 8,
+              "complete_wrong": 39,
+              "incomplete": 17
+            },
+            "single-gap": {
+              "exact": 8,
+              "complete_wrong": 40,
+              "incomplete": 16
+            }
+          }
+        },
+        "u51206-3ea936ebaacc": {
+          "seed": 51206,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 24,
+            "shared_retests": 61,
+            "original_sole_retests": 21,
+            "candidate_sole_retests": 24
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 46,
+            "incomplete_to_incomplete": 9,
+            "exact_to_exact": 6,
+            "complete_wrong_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 6,
+              "complete_wrong": 47,
+              "incomplete": 11
+            },
+            "single-gap": {
+              "exact": 6,
+              "complete_wrong": 48,
+              "incomplete": 10
+            }
+          }
+        },
+        "u51207-1012fb36bfd6": {
+          "seed": 51207,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 24,
+            "shared_retests": 58,
+            "original_sole_retests": 18,
+            "candidate_sole_retests": 24
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 29,
+            "incomplete_to_incomplete": 19,
+            "exact_to_exact": 10,
+            "incomplete_to_exact": 3,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 10,
+              "complete_wrong": 29,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 13,
+              "complete_wrong": 32,
+              "incomplete": 19
+            }
+          }
+        },
+        "u51208-f89f6500a00f": {
+          "seed": 51208,
+          "condition": "bias_balanced",
+          "allocation": {
+            "sole_gaps": 31,
+            "shared_retests": 56,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 31
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 37,
+            "incomplete_to_exact": 2,
+            "exact_to_exact": 9,
+            "incomplete_to_incomplete": 12,
+            "incomplete_to_complete_wrong": 4
+          },
+          "episodes": {
+            "A": {
+              "exact": 9,
+              "complete_wrong": 37,
+              "incomplete": 18
+            },
+            "single-gap": {
+              "exact": 11,
+              "complete_wrong": 41,
+              "incomplete": 12
+            }
+          }
+        },
+        "u51201-3a04e5c83909": {
+          "seed": 51201,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 32,
+            "shared_retests": 60,
+            "original_sole_retests": 28,
+            "candidate_sole_retests": 32
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 30,
+            "complete_wrong_to_complete_wrong": 28,
+            "incomplete_to_complete_wrong": 3,
+            "exact_to_exact": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 3,
+              "complete_wrong": 28,
+              "incomplete": 33
+            },
+            "single-gap": {
+              "exact": 3,
+              "complete_wrong": 31,
+              "incomplete": 30
+            }
+          }
+        },
+        "u51202-790391477925": {
+          "seed": 51202,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 13,
+            "shared_retests": 59,
+            "original_sole_retests": 8,
+            "candidate_sole_retests": 13
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 28,
+            "exact_to_exact": 25,
+            "incomplete_to_incomplete": 7,
+            "incomplete_to_exact": 2,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 28,
+              "incomplete": 11
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 30,
+              "incomplete": 7
+            }
+          }
+        },
+        "u51203-450aa7073f73": {
+          "seed": 51203,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 31,
+            "shared_retests": 57,
+            "original_sole_retests": 24,
+            "candidate_sole_retests": 31
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 27,
+            "incomplete_to_incomplete": 31,
+            "exact_to_exact": 3,
+            "complete_wrong_to_incomplete": 1,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 3,
+              "complete_wrong": 28,
+              "incomplete": 33
+            },
+            "single-gap": {
+              "exact": 3,
+              "complete_wrong": 29,
+              "incomplete": 32
+            }
+          }
+        },
+        "u51204-df77d63e15bc": {
+          "seed": 51204,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 16,
+            "shared_retests": 59,
+            "original_sole_retests": 11,
+            "candidate_sole_retests": 16
+          },
+          "transitions": {
+            "exact_to_exact": 22,
+            "complete_wrong_to_complete_wrong": 28,
+            "incomplete_to_exact": 3,
+            "incomplete_to_incomplete": 9,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 22,
+              "complete_wrong": 28,
+              "incomplete": 14
+            },
+            "single-gap": {
+              "exact": 25,
+              "complete_wrong": 30,
+              "incomplete": 9
+            }
+          }
+        },
+        "u51205-523346f9f873": {
+          "seed": 51205,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 39,
+            "shared_retests": 63,
+            "original_sole_retests": 38,
+            "candidate_sole_retests": 39
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 21,
+            "complete_wrong_to_complete_wrong": 40,
+            "exact_to_exact": 2,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 2,
+              "complete_wrong": 40,
+              "incomplete": 22
+            },
+            "single-gap": {
+              "exact": 2,
+              "complete_wrong": 41,
+              "incomplete": 21
+            }
+          }
+        },
+        "u51206-95e2ea9d9bd0": {
+          "seed": 51206,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 13,
+            "shared_retests": 61,
+            "original_sole_retests": 10,
+            "candidate_sole_retests": 13
+          },
+          "transitions": {
+            "exact_to_exact": 26,
+            "complete_wrong_to_complete_wrong": 32,
+            "incomplete_to_exact": 1,
+            "incomplete_to_incomplete": 3,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 32,
+              "incomplete": 6
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 34,
+              "incomplete": 3
+            }
+          }
+        },
+        "u51207-f5c79c40f51c": {
+          "seed": 51207,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 60,
+            "original_sole_retests": 26,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 25,
+            "incomplete_to_incomplete": 31,
+            "exact_to_exact": 5,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 5,
+              "complete_wrong": 25,
+              "incomplete": 34
+            },
+            "single-gap": {
+              "exact": 5,
+              "complete_wrong": 28,
+              "incomplete": 31
+            }
+          }
+        },
+        "u51208-6a7607bf7127": {
+          "seed": 51208,
+          "condition": "bias_left",
+          "allocation": {
+            "sole_gaps": 23,
+            "shared_retests": 57,
+            "original_sole_retests": 16,
+            "candidate_sole_retests": 23
+          },
+          "transitions": {
+            "exact_to_exact": 25,
+            "incomplete_to_incomplete": 9,
+            "complete_wrong_to_complete_wrong": 25,
+            "incomplete_to_exact": 3,
+            "incomplete_to_complete_wrong": 1,
+            "exact_to_incomplete": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 25,
+              "incomplete": 13
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 26,
+              "incomplete": 10
+            }
+          }
+        },
+        "u51201-f7cabd478f9f": {
+          "seed": 51201,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 19,
+            "shared_retests": 61,
+            "original_sole_retests": 16,
+            "candidate_sole_retests": 19
+          },
+          "transitions": {
+            "exact_to_exact": 26,
+            "complete_wrong_to_complete_wrong": 22,
+            "incomplete_to_incomplete": 13,
+            "incomplete_to_exact": 2,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 26,
+              "complete_wrong": 22,
+              "incomplete": 16
+            },
+            "single-gap": {
+              "exact": 28,
+              "complete_wrong": 23,
+              "incomplete": 13
+            }
+          }
+        },
+        "u51202-cec127402716": {
+          "seed": 51202,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 25,
+            "shared_retests": 61,
+            "original_sole_retests": 22,
+            "candidate_sole_retests": 25
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 37,
+            "incomplete_to_incomplete": 24,
+            "exact_to_exact": 2,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 2,
+              "complete_wrong": 37,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 2,
+              "complete_wrong": 38,
+              "incomplete": 24
+            }
+          }
+        },
+        "u51203-64fb217bd25c": {
+          "seed": 51203,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 22,
+            "shared_retests": 61,
+            "original_sole_retests": 19,
+            "candidate_sole_retests": 22
+          },
+          "transitions": {
+            "exact_to_exact": 30,
+            "complete_wrong_to_complete_wrong": 17,
+            "incomplete_to_incomplete": 14,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 30,
+              "complete_wrong": 17,
+              "incomplete": 17
+            },
+            "single-gap": {
+              "exact": 30,
+              "complete_wrong": 20,
+              "incomplete": 14
+            }
+          }
+        },
+        "u51204-ea60939ebb0b": {
+          "seed": 51204,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 22,
+            "shared_retests": 59,
+            "original_sole_retests": 17,
+            "candidate_sole_retests": 22
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 21,
+            "complete_wrong_to_complete_wrong": 39,
+            "incomplete_to_exact": 1,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 0,
+              "complete_wrong": 39,
+              "incomplete": 25
+            },
+            "single-gap": {
+              "exact": 1,
+              "complete_wrong": 42,
+              "incomplete": 21
+            }
+          }
+        },
+        "u51205-a7cc8f41ac42": {
+          "seed": 51205,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 26,
+            "shared_retests": 61,
+            "original_sole_retests": 23,
+            "candidate_sole_retests": 26
+          },
+          "transitions": {
+            "exact_to_exact": 25,
+            "incomplete_to_incomplete": 10,
+            "complete_wrong_to_complete_wrong": 26,
+            "incomplete_to_exact": 2,
+            "incomplete_to_complete_wrong": 1
+          },
+          "episodes": {
+            "A": {
+              "exact": 25,
+              "complete_wrong": 26,
+              "incomplete": 13
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 27,
+              "incomplete": 10
+            }
+          }
+        },
+        "u51206-e55dc3ec207a": {
+          "seed": 51206,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 30,
+            "shared_retests": 60,
+            "original_sole_retests": 26,
+            "candidate_sole_retests": 30
+          },
+          "transitions": {
+            "complete_wrong_to_complete_wrong": 47,
+            "incomplete_to_incomplete": 13,
+            "exact_to_exact": 1,
+            "incomplete_to_complete_wrong": 3
+          },
+          "episodes": {
+            "A": {
+              "exact": 1,
+              "complete_wrong": 47,
+              "incomplete": 16
+            },
+            "single-gap": {
+              "exact": 1,
+              "complete_wrong": 50,
+              "incomplete": 13
+            }
+          }
+        },
+        "u51207-2069a3a018dd": {
+          "seed": 51207,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 22,
+            "shared_retests": 57,
+            "original_sole_retests": 15,
+            "candidate_sole_retests": 22
+          },
+          "transitions": {
+            "exact_to_exact": 23,
+            "complete_wrong_to_complete_wrong": 25,
+            "incomplete_to_incomplete": 10,
+            "incomplete_to_exact": 4,
+            "incomplete_to_complete_wrong": 2
+          },
+          "episodes": {
+            "A": {
+              "exact": 23,
+              "complete_wrong": 25,
+              "incomplete": 16
+            },
+            "single-gap": {
+              "exact": 27,
+              "complete_wrong": 27,
+              "incomplete": 10
+            }
+          }
+        },
+        "u51208-e2c366cf60cc": {
+          "seed": 51208,
+          "condition": "bias_right",
+          "allocation": {
+            "sole_gaps": 36,
+            "shared_retests": 58,
+            "original_sole_retests": 30,
+            "candidate_sole_retests": 36
+          },
+          "transitions": {
+            "incomplete_to_incomplete": 22,
+            "complete_wrong_to_complete_wrong": 34,
+            "exact_to_exact": 2,
+            "incomplete_to_complete_wrong": 6
+          },
+          "episodes": {
+            "A": {
+              "exact": 2,
+              "complete_wrong": 34,
+              "incomplete": 28
+            },
+            "single-gap": {
+              "exact": 2,
+              "complete_wrong": 40,
+              "incomplete": 22
+            }
+          }
+        }
+      },
+      "checks": {
+        "baseline_balanced/exact_preserved": true,
+        "baseline_left/exact_preserved": true,
+        "baseline_right/exact_preserved": true,
+        "bias_balanced/exact_preserved": true,
+        "bias_left/exact_preserved": true,
+        "bias_right/exact_preserved": true,
+        "normal_gain_at_least_32": true,
+        "baseline/complete_wrong_bounded": false,
+        "bias/complete_wrong_bounded": false
+      },
+      "passed": false
+    }
+  },
+  "advance": false
+}

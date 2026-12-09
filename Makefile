@@ -131,6 +131,17 @@ codebook: codebook-initial codebook-replication
 	$(PYTHON) -m tools.codebook_score $(CODEBOOK_RUN) $(CODEBOOK_REF) $(CODEBOOK_RUN)/score.json
 	cmp $(CODEBOOK_REF)/score.json $(CODEBOOK_RUN)/score.json
 
+GAP_RUN = build/single-gap
+GAP_REF = docs/single-gap
+
+.PHONY: single-gap single-gap-initial single-gap-replication
+single-gap-initial single-gap-replication: single-gap-%: | build
+	$(PYTHON) -m tools.single_gap_experiment predict $* $(GAP_RUN)/$*
+
+single-gap: single-gap-initial single-gap-replication
+	$(PYTHON) -m tools.single_gap_score $(GAP_RUN) $(GAP_REF) $(GAP_RUN)/score.json
+	cmp $(GAP_REF)/score.json $(GAP_RUN)/score.json
+
 OFFSET_RUN = build/receiver-offset
 OFFSET_REF = docs/receiver-offset
 OFFSET_PROFILE = $(OFFSET_RUN)/fit/profile.json $(OFFSET_REF)/fit/receipt.json
