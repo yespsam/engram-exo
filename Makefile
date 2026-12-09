@@ -97,6 +97,16 @@ recode-episodes: | build
 	$(PYTHON) -m tools.recode_episode_score $(RECODE_EPISODES_RUN) $(RECODE_EPISODES_REFERENCE) $(RECODE_EPISODES_RUN)/score.json
 	cmp $(RECODE_EPISODES_REFERENCE)/score.json $(RECODE_EPISODES_RUN)/score.json
 
+PROBE_RUN = build/probe-episodes
+PROBE_REFERENCE = docs/probe-episodes
+
+.PHONY: probe-episodes
+probe-episodes: | build
+	$(PYTHON) -m tools.probe_episodes predict initial $(PROBE_RUN)/initial
+	$(PYTHON) -m tools.probe_episodes predict replication $(PROBE_RUN)/replication
+	$(PYTHON) -m tools.probe_score $(PROBE_RUN) $(PROBE_REFERENCE) $(PROBE_RUN)/score.json
+	cmp $(PROBE_REFERENCE)/score.json $(PROBE_RUN)/score.json
+
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
 	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)
