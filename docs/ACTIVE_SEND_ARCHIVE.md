@@ -10,7 +10,7 @@
 | 故障对照 | 在已校验的镜像副本内，只翻转第一包 UTC 时间秒个位的一位。变化后的时间仍合法。独立核验与提取都须因成员哈希不符退出 2，标准输出为空，损坏副本不得产生提取目录 |
 | 本轮冻结范围 | 软件工程。实体 W25Q16JV 断电 cmp 取决于台架到位；本轮沿用已有预测，归档不使用评分键 |
 
-## 复现一次完整验收
+## 复现含重发的合成演示
 
 在仓库根目录、已有 NumPy 和 SciPy 的项目环境中执行以下命令。文件 SPI 使用 POSIX 文件锁，支持 Linux 和 macOS。若已激活研究环境，可省略 `PYTHON=.venv/bin/python`。
 
@@ -18,7 +18,7 @@
 make PYTHON=.venv/bin/python active-send-archive
 ```
 
-命令先用第二周的合成任务生成盲预测和 P7 样本，再从这两个文件启动通用归档程序。报告为 `build/active-send-archive.json`；其中 `archive_directory` 是相对于报告目录的恢复文件夹，含全片 `archive.nor`、`waveform.exo`、`packets.asend.jsonl` 和 `archive.manifest.json`。相同输入可重复运行。程序逐项校验后才发布报告。针对同一报告路径处理其他输入时，新报告指向按镜像 SHA-256 命名的目录，旧镜像仍可按原摘要查找。
+当前演示沿用第二周的 12 题任务，另建一个合成场次。第 10 题的后组响应反向，盲读得到先左后右，状态为 `retry`。第 12 题缺信号，状态为 `unknown`。用文件 SPI 写入并冷读后，程序逐题核对包，再启动通用归档程序。预测与包文件逐字节核对[含重发的合成摘要](paired-packet-retry-fixture.json)。要复现表中的第二周原场次，可在[冻结版本](https://github.com/yespsam/engram-exo/tree/80ce03a9b978b92c008b54a3c8595d69b7859910)运行同一命令。报告为 `build/active-send-archive.json`；其中 `archive_directory` 是相对于报告目录的恢复文件夹，含全片 `archive.nor`、`waveform.exo`、`packets.asend.jsonl` 和 `archive.manifest.json`。相同输入可重复运行。程序逐项校验后才发布报告。针对同一报告路径处理其他输入时，新报告指向按镜像 SHA-256 命名的目录，旧镜像仍可按原摘要查找。
 
 用自己的已生成盲预测运行时：
 
@@ -56,8 +56,12 @@ def load(path):
     return json.loads(Path(path).read_bytes())
 
 expected = load("docs/active-send-archive-acceptance.json")
-if load("build/active-send-archive.json") != expected["paired_synthetic"]:
-    raise SystemExit("paired summary differs")
+paired = load("build/active-send-archive.json")
+fixture = load("docs/paired-packet-retry-fixture.json")
+for key in ("predictions_sha256", "packets_sha256", "manifest_sha256", "bank_sha256"):
+    fixture_key = "file_bank_sha256" if key == "bank_sha256" else key
+    if paired[key] != fixture[fixture_key]:
+        raise SystemExit(f"paired digest differs: {key}")
 for session in expected["historical"]["by_session"]:
     subject = session["subject_id"]
     actual = load(f"build/month-freeze/{subject}.json")
@@ -67,4 +71,4 @@ print("Matched the paired fixture and all 17 historical sessions")
 PY
 ```
 
-公开参照为[第一周逐场摘要](active-packet-export.json)与[第二周合成场次摘要](paired-packet-fixture.json)。JSON Lines 的 SHA-256 覆盖原文件全部字节，含最终 LF，写入场次清单的 `packets_sha256`。清单保存 EXO1 的原始字节哈希。ASB0 提交页再保存清单字节哈希。判断原预测能否正确传达本人意图，仍须使用独立行为参照。
+公开参照为[第一周逐场摘要](active-packet-export.json)与[第二周原合成场次摘要](paired-packet-fixture.json)。JSON Lines 的 SHA-256 覆盖原文件全部字节，含最终 LF，写入场次清单的 `packets_sha256`。清单保存 EXO1 的原始字节哈希。ASB0 提交页再保存清单字节哈希。判断原预测能否正确传达本人意图，仍须使用独立行为参照。

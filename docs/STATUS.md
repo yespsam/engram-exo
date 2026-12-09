@@ -1,8 +1,8 @@
-# 30 天工程验收
-
-## 30 天工程核验记录 · 待用户确认
+# 30 天工程核验记录 · 待用户确认
 
 软件交付已冻结在 [`80ce03a9b978b92c008b54a3c8595d69b7859910`](https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910)。提交正文列出执行代码、参照文件及验收记录的 SHA-256。下表的 PASS 记录已执行的软件检查。四周交付的审查状态均为**待用户确认**，设备项另列。
+
+## 冻结版本的软件检查
 
 | 验收项 | 结论 | 计数或证据 |
 | --- | --- | --- |
@@ -16,6 +16,10 @@
 | 同一人的隔日回忆与实时主动发送 | 待设备及实采条件 | 尚缺 EEG 采集、同一时钟双光敏设备桥及经授权的实采场次。[同试次采集协议](PAIRED_MEMORY.md) |
 
 本轮验证的是已生成标签能否保真存储、在错误时能否阻止输出。74.55% 是旧主动发送任务中按人计算的平衡准确率。自传记忆保留、情感和第一人称体验连续性仍缺直接测量。[原主动发送计分](ACTIVE_SEND.md)
+
+## 审查补充记录
+
+当前 `make active-send-archive` 使用一个单独编号的合成场次。第 10 题的两组模拟信号分别读为左和右。经文件 SPI 写入、冷读和盲评分，这题仍记录为 `retry`，方向为 `unknown`。12 题中有 10 题交付、1 题请求重发、1 题缺信号，9 题可完整评分。原冻结场次保留在上表。[含冲突的场次摘要](paired-packet-retry-fixture.json) · [复现命令](ACTIVE_SEND_ARCHIVE.md)
 
 ## 第 1 周 · 待用户确认
 
@@ -65,7 +69,7 @@ done
 | B · 场次清单和字节绑定 | 通过。清单包含匿名被试、session_id、model_version、created_at、包哈希及可选波形哈希。带波形的清单随 bank 冷读并核验，旧版镜像仍可读。[格式与命令](ACTIVE_SEND_PACKET.md) |
 | C · 无设备文件 SPI | 通过。经模拟的 JEDEC、写使能、分页编程、读回比对，用独立进程打开持久文件。测试涵盖空片、相同镜像重试、占用页拒绝和文件截短。实体断电仍待硬件。[文件台架](NOR_BENCH.md) · [测试](../tests/test_file_spi.py) |
 
-在有 NumPy、SciPy 的项目研究环境中运行 `make paired-packet-demo`；摘要写到 `build/paired-packet-demo/summary.json`。原 `make demo`、`make active-packet-demo` 也已复验。全套 325 项中 323 项在主研究环境通过，另 2 项在 FlyGym 环境通过。评分方在打开键前核对预测摘要、包摘要和逐题决定。此次测量软件归档和既有判断的复现性。真人隔日记忆发送、实体断电及实际重发效果仍待验证。
+冻结版本运行 `make paired-packet-demo` 的摘要保存在[第二周合成记录](paired-packet-fixture.json)。原 `make demo`、`make active-packet-demo` 也已复验。全套 325 项中 323 项在主研究环境通过，另 2 项在 FlyGym 环境通过。评分方在打开键前核对预测摘要、包摘要和逐题决定。此次测量软件归档和既有判断的复现性。真人隔日记忆发送、实体断电及实际重发效果仍待验证。
 
 ## 第 3 周 · 待用户确认
 
@@ -89,7 +93,7 @@ done
 make PYTHON=.venv/bin/python active-send-archive
 ```
 
-默认合成样本的输出为 `build/active-send-archive.json`。本次该报告 SHA-256 为 `bd75dccf8f6be062f922346d50e7c1889ae89d9054733a8d6fe1a169a56f90b8`。单独的原始预测核对还验证了全部 2,039 题的试次号、三路来源与二元标签。四周工程清单在本次软件冻结处结束。[复现历史场次和核对报告](ACTIVE_SEND_ARCHIVE.md)
+冻结版本的合成报告写入 `build/active-send-archive.json`。该版本的报告 SHA-256 为 `bd75dccf8f6be062f922346d50e7c1889ae89d9054733a8d6fe1a169a56f90b8`。单独的原始预测核对还验证了全部 2,039 题的试次号、三路来源与二元标签。四周工程清单在本次软件冻结处结束。[复现历史场次和核对报告](ACTIVE_SEND_ARCHIVE.md)
 
 ## 里程碑归档
 

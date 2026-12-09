@@ -36,13 +36,15 @@ source-demo: build/exo-robot
 optical-demo:
 	$(PYTHON) -m source_memory.optical demo build/optical-demo
 
+PAIRED_DEMO = build/paired-packet-retry-demo
+
 .PHONY: active-send-archive
 active-send-archive: paired-packet-demo
-	$(PYTHON) -m tools.active_send_archive build/paired-packet-demo/predictions.json build/paired-packet-demo/waveform.exo --subject-id synthetic --timestamp-utc 2000-01-01T00:00:00Z --receipt docs/paired-packet-fixture.json --output build/active-send-archive.json
+	$(PYTHON) -m tools.active_send_archive $(PAIRED_DEMO)/predictions.json $(PAIRED_DEMO)/waveform.exo --subject-id synthetic --timestamp-utc 2000-01-01T00:00:00Z --receipt docs/paired-packet-retry-fixture.json --output build/active-send-archive.json
 
 .PHONY: paired-packet-demo
 paired-packet-demo: | build
-	$(PYTHON) -m tools.paired_packet_demo build/paired-packet-demo
+	$(PYTHON) -m tools.paired_packet_demo $(PAIRED_DEMO)
 
 .PHONY: active-packet-demo
 PACKET_DEMO = build/active-packet-demo

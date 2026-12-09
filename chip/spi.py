@@ -154,7 +154,9 @@ def hardware_device(bus, cs):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["write", "read", "check-blank"])
+    parser.add_argument("action", choices=["write", "read", "check-blank"],
+                        help="check-blank requires every byte to be 0xFF; a chip already holding "
+                             "the same programmed image is reported as occupied")
     parser.add_argument("path", type=Path, nargs="?", help="input for write, output for read")
     parser.add_argument("--bus", type=int)
     parser.add_argument("--cs", type=int)

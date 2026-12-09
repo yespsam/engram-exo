@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
+from engram.active_packet import decode_sidecar
 from engram.cartridge import Recording, atomic_write, encode
 from engram.packet_bank import FILES, write_members
 from source_memory.paired_send import CAL, groups
@@ -63,14 +64,22 @@ def demo(scratch, out):
     scored = json.loads(command("tools.paired_memory_score", pred, key, "--prediction-sha256",
                                 recorded["predictions_sha256"], "--packets", restored / FILES[1],
                                 "--packets-sha256", recorded["packets_sha256"], "--export-packets", checked))
+    conflict = json.loads(pred.read_bytes())["trials"][9]
+    recovered = decode_sidecar((restored / FILES[1]).read_bytes())[9]
+    if (conflict["readings"] != {"first": "left", "last": "right"}
+            or recovered["trial_id"] != conflict["trial"]
+            or (recovered["intent_label"], recovered["delivery_status"]) != ("unknown", "retry")):
+        raise ValueError("planted conflict did not survive the cold read as a retry")
     if (digest(checked) != recorded["packets_sha256"] or [baseline[c] for c in CELLS] != [3, 3, 2, 2]
-            or [scored[c] for c in CELLS] != [3, 3, 2, 2]
-            or scored["missing"] != {"report": 1, "decoded": 1}
-            or scored["packet_status"] != {"delivered": 11, "unknown": 1}):
+            or [scored[c] for c in CELLS] != [3, 2, 2, 2]
+            or scored["missing"] != {"report": 1, "decoded": 2}
+            or scored["packet_status"] != {"delivered": 10, "retry": 1, "unknown": 1}):
         raise ValueError("synthetic packet score differs from planted attempts")
     summary = scratch / "summary.json"
     save(summary, dict(origin="synthetic", session=scored["session"], attempts=scored["attempts"],
                        model_version=scored["model_version"], packet_status=scored["packet_status"],
+                       retry_trial=dict(trial_id=recovered["trial_id"], readings=conflict["readings"],
+                                       intent_label=recovered["intent_label"], delivery_status=recovered["delivery_status"]),
                        complete=scored["complete"], missing=scored["missing"],
                        error_cells={c: scored[c] for c in CELLS}, baseline_error_cells={c: baseline[c] for c in CELLS},
                        **recorded, file_bank_sha256=digest(cold), waveform_scope="first test trial P7",

@@ -55,7 +55,7 @@ python -m tools.paired_memory_score build/predictions.json data/key.json \
   --packets-sha256 "$PACKETS_SHA256" --export-packets build/scored.asend.jsonl
 ```
 
-评分端先验证两个预存摘要，再核对试次、方向、状态和对照。评分按冷读包中已交付的方向进行；评分输出可附原样校验过的盲包，不含评分键。日常无设备复现使用 `make paired-packet-demo`。该演示的 EXO1 仅保存同一合成场次第一道测试题的 P7 波形，合成时间固定以便重算摘要。
+评分端先验证两个预存摘要，再核对试次、方向、状态和对照。评分按冷读包中已交付的方向进行；评分输出可附原样校验过的盲包，不含评分键。日常无设备复现使用 `make paired-packet-demo`。该演示的 EXO1 仅保存同一合成场次第一道测试题的 P7 波形，合成时间固定以便重算摘要。第 10 题两组脑电读数分别为左和右，演示会检查冷读包的状态仍为 `retry`、方向仍为 `unknown`。第 12 题缺信号，单独记为 `unknown`。[12 题计分与重发包字段](paired-packet-retry-fixture.json)
 
 复现 17 人真实脑电回放时，从原主动发送数据和盲预测目录运行以下命令。场次使用 recording-regression-Pxx，trial_id 为该人的原试次号。公开汇总记录两个读数及交付决定与封存账本一致的试次数，以及每份包文件的摘要。[公开回放摘要](paired-packet-replay.json) · [17 个场次的包与清单](paired-packet-replay/)
 

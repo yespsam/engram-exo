@@ -1,0 +1,42 @@
+{
+  "origin": "synthetic",
+  "session": "00000000-0000-0000-0000-0000000003ad",
+  "attempts": 12,
+  "model_version": "paired-agree4x2-v1",
+  "packet_status": {
+    "delivered": 10,
+    "retry": 1,
+    "unknown": 1
+  },
+  "retry_trial": {
+    "trial_id": "00000000-0000-0000-0000-00000000003a",
+    "readings": {
+      "first": "left",
+      "last": "right"
+    },
+    "intent_label": "unknown",
+    "delivery_status": "retry"
+  },
+  "complete": 9,
+  "missing": {
+    "decoded": 2,
+    "report": 1
+  },
+  "error_cells": {
+    "correct_recall_delivered": 3,
+    "correct_recall_misdelivered": 2,
+    "wrong_recall_delivered": 2,
+    "wrong_recall_changed_to_studied": 2
+  },
+  "baseline_error_cells": {
+    "correct_recall_delivered": 3,
+    "correct_recall_misdelivered": 3,
+    "wrong_recall_delivered": 2,
+    "wrong_recall_changed_to_studied": 2
+  },
+  "predictions_sha256": "5c55d158b3ed13e37c67fc336db529367b7b7294ff1b24818c4e2e3e08e8f67f",
+  "packets_sha256": "cf266905280366de6ae973a976c0fb69b02ba710be69c10591a148cf34416fc5",
+  "file_bank_sha256": "8a18bdc36d0ec73877e564b2946e6a8771dc67a555eca5426b047f1a87e9626f",
+  "waveform_scope": "first test trial P7",
+  "manifest_sha256": "c388421d2dd2f13e714ea4a064f1313ebbe6d9446741787598abacc2724efd79"
+}

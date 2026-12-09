@@ -10,7 +10,7 @@ from tools.active_send import TRAIN, save
 from tools.paired_memory_score import grade
 
 
-def synthetic_capture(log, encoded, missing=()):
+def synthetic_capture(log, encoded, missing=(), conflict_trial=None):
     if log["origin"] != "synthetic" or len(encoded) != len(log["trials"]):
         raise ValueError("Fixtures require an explicitly synthetic session")
     rng = np.random.default_rng(519)
@@ -20,9 +20,17 @@ def synthetic_capture(log, encoded, missing=()):
     left, right = np.zeros(n, dtype=np.uint8), np.zeros(n, dtype=np.uint8)
     for i, (row, bit) in enumerate(zip(log["trials"], encoded)):
         starts = period*i + 100 + 215*np.arange(10)
-        for at, side in zip(starts, row["green_left"]):
+        sides = np.asarray(row["green_left"])
+        inverted = set()
+        if i == conflict_trial:
+            # Reverse the last two responses on each side, preserving the ten-flash majority.
+            for side in (0, 1):
+                inverted.update(starts[sides == side][-2:])
+        for at, side in zip(starts, sides):
             (left if side else right)[at:at+63] = 1
             amplitude = (2*int(bit)-1) * (2*side-1)
+            if at in inverted:
+                amplitude = -amplitude
             uv[at+45:at+75, :8:2] += 3*amplitude
             uv[at+45:at+75, 1:8:2] -= 3*amplitude
         end = int(starts[-1]) + 215
@@ -36,7 +44,7 @@ def synthetic_capture(log, encoded, missing=()):
 
 def fixture():
     rng = np.random.default_rng(940)
-    base = dict(protocol=SCHEMA, session=str(UUID(int=940)), origin="synthetic", status="complete")
+    base = dict(protocol=SCHEMA, session=str(UUID(int=941)), origin="synthetic", status="complete")
     trials = []
     for i in range(CAL+TEST):
         while True:
@@ -56,7 +64,7 @@ def fixture():
                                   report=None if i == 10 else ("left", "right")[reported],
                                   send_end_ms=(i+CAL)*10400+9000, report_ms=(i+CAL)*10400+9800,
                                   feedback_ms=None))
-    return log, key, synthetic_capture(log, encoded, missing=[CAL+11])
+    return log, key, synthetic_capture(log, encoded, missing=[CAL+11], conflict_trial=CAL+9)
 
 
 def main():
