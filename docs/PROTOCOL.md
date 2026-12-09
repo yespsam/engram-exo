@@ -33,6 +33,8 @@ sample,uv,cue
 
 CRC 用于发现意外损坏。它不提供加密、身份认证或来源证明。实际神经数据的存储介质需要按参与者授权管理。
 
+单通道波形可与独立 ASEND 包旁路一起归档。ASB0 外层包裹完整 EXO1。若直接提供 EXO1 专用 NOR，应另给旁路和清单，核验器会检查擦除尾部并重算紧凑波形的哈希。[共存格式](EXO2_DRAFT.md) · [核验命令](ACTIVE_SEND_PACKET.md#独立核验命令)
+
 ## 体外 SPI 台架
 
 `chip/spi.py` 使用 Linux spidev 发起普通 SPI 事务。驱动针对 JEDEC ID `EF 40 15` 的 W25Q16JV-IQ/JQ，模式 0，1 MHz。它在写前读取全片，遇到不相容的已占用页就退出。依次写入数据页、逐页校验，最后提交头部页并全片比对。相同镜像可以重复提交。若断电造成某页仅部分写入，读取器会拒绝不完整镜像，须在专用台架恢复空片后重试。命令级设备模型已经验证，实体 SPI 台架尚待接入。[厂商数据手册](https://cdn-learn.adafruit.com/assets/assets/000/116/709/original/datasheetQspi.pdf)
@@ -41,6 +43,7 @@ CRC 用于发现意外损坏。它不提供加密、身份认证或来源证明�
 
 ```sh
 python3 -m pip install spidev
+python3 -m chip.spi check-blank --bus BUS --cs CS
 python3 -m chip.spi write build/demo.exo --bus BUS --cs CS
 python3 -m chip.spi read build/readback.nor --bus BUS --cs CS
 cmp build/demo.nor build/readback.nor

@@ -64,6 +64,20 @@ python -m tools.paired_send_replay data/active-send data/active-send-audit build
   --packets-dir build/week2-replay --timestamp-utc 2026-12-09T05:13:06Z
 ```
 
+## 独立核验命令
+
+`packet-verify` 只读输入。ASB0 共存镜像内置清单，可额外指定外部旁路和清单，按原始字节与内置成员比对。紧凑 EXO1 或 EXO1 专用 NOR 需要同时指定旁路和含波形哈希的清单。对 EXO1 专用 NOR，程序另检查整片长度与擦除尾部，波形 SHA-256 覆盖有效的紧凑 EXO1。单独存放的清单允许 JSON 排版差异，重复键会被拒绝。
+
+```sh
+make demo active-packet-demo
+d=build/active-packet-demo
+python3 -m engram packet-verify "$d/archive.nor"
+python3 -m engram packet-verify "$d/input/waveform.exo" --sidecar "$d/input/packets.asend.jsonl" --manifest "$d/input/archive.manifest.json"
+python3 -m engram packet-verify build/demo.nor --sidecar "$d/input/packets.asend.jsonl" --manifest "$d/input/archive.manifest.json"
+```
+
+成功时 JSON 报告总包数（含 retry 和 unknown）、清单版本及清单、波形、旁路的 SHA-256。损坏或错配时返回非零，标准输出为空。判断存档内部一致后，仍可将返回的摘要与事先封存的外部摘要直接比对。[格式共存与 EXO2 草案](EXO2_DRAFT.md)
+
 ## 软件 NOR 布局与读回
 
 ASB0 是外层的 2 MiB 软件 bank，页长 256 字节。第 0 页的前 40 字节依次为 ASCII `ASB0`、小端 uint32 清单长度、清单原始字节的 32 字节 SHA-256，其余填 0xFF。从偏移 256 起依次连续存放 UTF-8 清单、完整紧凑 EXO1 和 JSON Lines 旁路，剩余空间填 0xFF。清单记录两项长度和两个 SHA-256。写入器先编程正文页，最后编程第 0 页，读回比对通过后原子替换镜像文件。容量计算包含清单和提交页。

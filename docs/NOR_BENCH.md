@@ -1,6 +1,6 @@
 # W25Q16JV 体外断电台架
 
-第 1 周已完成软件 NOR 冷读和损坏拒读。实体台架尚缺硬件。下列实物步骤供设备到位后执行。
+软件 NOR 冷读、独立包核验和模拟 SPI 故障已通过第三周验收。下列实物步骤供专用台架到位后执行。
 
 ## 软件预飞
 
@@ -37,13 +37,12 @@ cmp build/active-packet-demo/archive.nor build/active-demo-read.nor
 
 当前 `chip.spi write` 接收紧凑的 EXO1 或已通过解析与校验的 ASB0 镜像。以下步骤验证整片的 EXO1 基线，两个格式的实体写入和断电读回均待实测。
 
-1. 在台架 Python 环境安装 `spidev`。确认所接设备的 `/dev/spidevBUS.CS`，把实际数字赋给环境变量 `BUS`、`CS`。先读取整片做空白预检，再运行写入。
+1. 在台架 Python 环境安装 `spidev`。确认所接设备的 `/dev/spidevBUS.CS`，把实际数字赋给环境变量 `BUS`、`CS`。先用只读命令检查全部 2,097,152 字节。首次写入应选专用已擦除片；出现占用页时保留片内数据，换用已确认的空片。
 
    ```sh
    set -e
    python3 -m pip install spidev
-   python3 -m chip.spi read build/preflight.nor --bus "$BUS" --cs "$CS"
-   python3 -c 'from pathlib import Path; from engram.cartridge import CAPACITY; import sys; sys.exit(0 if Path("build/preflight.nor").read_bytes() == bytes([255])*CAPACITY else "use an erased dedicated chip")'
+   python3 -m chip.spi check-blank --bus "$BUS" --cs "$CS"
    python3 -m chip.spi write build/demo.exo --bus "$BUS" --cs "$CS"
    ```
 
@@ -64,3 +63,48 @@ cmp build/active-packet-demo/archive.nor build/active-demo-read.nor
    if build/exo-robot build/readback-damaged.nor --trace > build/damaged-trace.txt; then exit 1; fi
    test ! -s build/damaged-trace.txt
    ```
+
+## 带包镜像的实体步骤（待执行）
+
+此流程使用另一片专用已擦除的 W25Q16JV。分别记录镜像哈希、JEDEC 型号、总线号和片选号。以下 `BUS`、`CS` 取自实际接线对应的 `/dev/spidev<BUS>.<CS>`。保留写前输入和清单，作为读回后的独立参照。
+
+1. 生成软件样本，用独立命令检查样本及其外部清单，通过后预检实物并写入。
+
+   ```sh
+   set -e
+   : "${BUS:?set BUS for the dedicated chip}" "${CS:?set CS for the dedicated chip}"
+   make active-packet-demo
+   d=build/active-packet-demo
+   python3 -m engram packet-verify "$d/archive.nor" --sidecar "$d/input/packets.asend.jsonl" --manifest "$d/input/archive.manifest.json"
+   python3 -m chip.spi check-blank --bus "$BUS" --cs "$CS"
+   python3 -m chip.spi write "$d/archive.nor" --bus "$BUS" --cs "$CS"
+   ```
+
+2. 按前节步骤断开全部供电至少 5 秒，记录实测时长，重新上电。核对 BUS、CS，读取整片。保存 cmp 的退出码和核验器的 JSON。预期包数为 4，波形和包的哈希分别与外部清单一致。
+
+   ```sh
+   set -e
+   d=build/active-packet-demo
+   python3 -m chip.spi read build/packet-bench-cold.nor --bus "$BUS" --cs "$CS"
+   cmp "$d/archive.nor" build/packet-bench-cold.nor
+   python3 -m engram packet-verify build/packet-bench-cold.nor --sidecar "$d/input/packets.asend.jsonl" --manifest "$d/input/archive.manifest.json"
+   ```
+
+3. 在读回文件的副本翻转包内一位。此样本中试次号从 1 变为 0 后 JSON 仍可解析。核验器应返回 2，诊断进入标准错误，标准输出为零字节。
+
+   ```sh
+   set -e
+   python3 - <<'PY'
+   from pathlib import Path
+   image = bytearray(Path("build/packet-bench-cold.nor").read_bytes())
+   offset = image.index(b'"trial_id":"1"') + len(b'"trial_id":"')
+   image[offset] ^= 1
+   Path("build/packet-bench-flip.nor").write_bytes(image)
+   PY
+   rc=0
+   python3 -m engram packet-verify build/packet-bench-flip.nor >build/packet-bench-flip.out || rc=$?
+   test "$rc" -eq 2
+   test ! -s build/packet-bench-flip.out
+   ```
+
+在无设备机器上运行 `python3 -m unittest discover -s tests -p test_spi_bank.py -v`。命令级测试注入错误 JEDEC、一直忙、写使能失效、占用页、短读、页校验错误及最终整片比对错误。第 0 页是提交页，正文未写完且未核验时应保持擦除态。最终整片比对发生在提交页写入后，失败时驱动仍须报错。[SPI 故障测试](../tests/test_spi_bank.py)
