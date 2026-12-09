@@ -1,0 +1,32 @@
+{
+  "origin": "synthetic",
+  "session": "00000000-0000-0000-0000-0000000003ac",
+  "attempts": 12,
+  "model_version": "paired-agree4x2-v1",
+  "packet_status": {
+    "delivered": 11,
+    "unknown": 1
+  },
+  "complete": 10,
+  "missing": {
+    "report": 1,
+    "decoded": 1
+  },
+  "error_cells": {
+    "correct_recall_delivered": 3,
+    "correct_recall_misdelivered": 3,
+    "wrong_recall_delivered": 2,
+    "wrong_recall_changed_to_studied": 2
+  },
+  "baseline_error_cells": {
+    "correct_recall_delivered": 3,
+    "correct_recall_misdelivered": 3,
+    "wrong_recall_delivered": 2,
+    "wrong_recall_changed_to_studied": 2
+  },
+  "predictions_sha256": "556b6082597b383b2fd5dee2a104680f827d1be93b7be6a978a7ac3f6fff8c47",
+  "packets_sha256": "4253af6e07e59a70308f21d1d74ac97426665497448af6b1dc37b0aafe085f6f",
+  "file_bank_sha256": "f7c7694d157769ea34286d9645f3524a5ee87b94bccb63a489d99bc97d9a409f",
+  "waveform_scope": "first test trial P7",
+  "manifest_sha256": "73e2f2f0631fbf184ba513b806b96aef5b1843167f4dd33714238a0ab10b2721"
+}

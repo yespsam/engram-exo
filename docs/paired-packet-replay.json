@@ -1,0 +1,39 @@
+{
+  "check": "receiver_agreement_with_prior_blind_predictions",
+  "source": "Reichert 2020",
+  "optical_lines": "reconstructed",
+  "people": 17,
+  "matched": 204,
+  "tested": 204,
+  "matched_by_method": {
+    "eeg": 204,
+    "eye": 204,
+    "pre": 204
+  },
+  "memory_recall_trials": 0,
+  "created_at": "2026-12-09T05:13:06Z",
+  "packets_sha256": {
+    "P02": "3c5fc7101bf13d729cf6c5f9c7dff77429736322a79afb003fe94cc2170046bc",
+    "P03": "c9f90d22ffd950524dc46be30788ae57db290ced494be869b36fe3b981070d95",
+    "P04": "7c3df3f5dd8a700e57812e14897aaa83e2abf1f89411cc5b81d1232aedf143e9",
+    "P05": "fa5481f98cbcf8b2fc2b859557a0d1e21b551ab86fe4d50eb1fac4a6ef7c10cd",
+    "P06": "6d2a7836329d13955f41a1013d69ffe2b297898802677628fa6491c47e457450",
+    "P07": "cde0a2f97996042e23224a5292a8d1a8d7228f73e7369f9183fb91fd5eb00032",
+    "P08": "bb9083952b516f2548d1e1e1fb1ea561f22b2e78accca2522d8724c2c5cd5e69",
+    "P09": "584597456d2cce0fd2711941f515c752a1781d0c5cc094565bb05e13a83c38b6",
+    "P10": "e81fe815e233a9ba8df866db7f90c9085d9391a20fbc59823ae3ca74b958ebb6",
+    "P11": "187075e17727457e09a91dccc612d0b92aab337c9db139ce79ef7477458ce3ca",
+    "P12": "1da0635d2175f1fecc5dfe32e7f09a7acbe304dea853ecce3ca435e49170fe46",
+    "P13": "2e8fe4c8f19cd1b4b0340c9a0e21826b41feafad1fe54d54719d1f0e1e0fd3fa",
+    "P14": "d358db45a2612591259ca2f03963f76162045b22d006fcf0e70be85779d197aa",
+    "P15": "8338bf7b56523dca78091c3fd02980d2b04661533706841fc366453fe1604543",
+    "P16": "38d7f57bdd04fca9c45d07d04fa6c1cc50fef9f186d084710a4b91bb98511342",
+    "P17": "298c296b021e95c3d34b1da8ae971b22e6685928b11714a4a384e192190ccd62",
+    "P18": "8dd2c8a8ec1e65270876048343f947c06a03e7197b9844707445b871a756e1fe"
+  },
+  "packet_status": {
+    "delivered": 113,
+    "retry": 91
+  },
+  "matched_agreement_decisions": 204
+}

@@ -35,6 +35,35 @@ done
 
 [导出汇总](active-packet-export.json)记录输入与旁路的 SHA-256。可用同一时间参数复现该次导出，逐文件对照。仅归档包的元数据使用该时间。
 
+## 同试次预测与场次清单
+
+`source_memory.paired_send` 带 `--packets` 时默认执行一致规则。传入盲显示清单、同步 NPZ、匿名号和 UTC 包时间，即可获得盲预测 JSON 与每题一个 ASEND 包。四次读数分别使用左右各自最先两次和最后两次呈现。模型版本 `paired-agree4x2-v1` 表示两组一致才交付；`--policy ten` 使用 `paired-ten-v1`。两组冲突标记 retry，缺信号标记 unknown。包内的眼电和刺激前对照均来自十次刺激。合成记录使用 synthetic_fixture，真实主动发送回放使用 active_send_eeg。参照键由评分方单独保管。
+
+```sh
+python -m source_memory.paired_send data/session-manifest.json build/predictions.json \
+  --capture data/session.npz --packets build/packets.asend.jsonl \
+  --subject-id "$SUBJECT_ID" --timestamp-utc "$STAMP"
+```
+
+在查看参照前，分别保存预测文件和包文件原始字节的 SHA-256，另交评分方。归档写入命令附 `--created-at "$STAMP"` 时生成 `asend.session.v1` 清单；读回重算清单并与包内被试、场次和模型核对。JSON 清单总含 packets_sha256、session_id、model_version、created_at；包含波形时附加 waveform_sha256。历史回放的独立包清单可省略波形。原 ASB0 提交页布局继续使用，原 `asend.bank.v0` 清单仍可读。
+
+```sh
+python -m engram.packet_bank write data/waveform.exo build/packets.asend.jsonl build/session.nor --created-at "$STAMP"
+python -m engram.packet_bank read build/session.nor build/session-restored
+python -m tools.paired_memory_score build/predictions.json data/key.json \
+  --prediction-sha256 "$PREDICTION_SHA256" --packets build/session-restored/packets.asend.jsonl \
+  --packets-sha256 "$PACKETS_SHA256" --export-packets build/scored.asend.jsonl
+```
+
+评分端先验证两个预存摘要，再核对试次、方向、状态和对照。评分按冷读包中已交付的方向进行；评分输出可附原样校验过的盲包，不含评分键。日常无设备复现使用 `make paired-packet-demo`。该演示的 EXO1 仅保存同一合成场次第一道测试题的 P7 波形，合成时间固定以便重算摘要。
+
+复现 17 人真实脑电回放时，从原主动发送数据和盲预测目录运行以下命令。场次使用 recording-regression-Pxx，trial_id 为该人的原试次号。公开汇总记录两个读数及交付决定与封存账本一致的试次数，以及每份包文件的摘要。[公开回放摘要](paired-packet-replay.json)
+
+```sh
+python -m tools.paired_send_replay data/active-send data/active-send-audit build/week2-replay.json \
+  --packets-dir build/week2-replay --timestamp-utc 2026-12-09T05:13:06Z
+```
+
 ## 软件 NOR 布局与读回
 
 ASB0 是外层的 2 MiB 软件 bank，页长 256 字节。第 0 页的前 40 字节依次为 ASCII `ASB0`、小端 uint32 清单长度、清单原始字节的 32 字节 SHA-256，其余填 0xFF。从偏移 256 起依次连续存放 UTF-8 清单、完整紧凑 EXO1 和 JSON Lines 旁路，剩余空间填 0xFF。清单记录两项长度和两个 SHA-256。写入器先编程正文页，最后编程第 0 页，读回比对通过后原子替换镜像文件。容量计算包含清单和提交页。
