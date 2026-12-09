@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        experiment: [single-gap, delivery-confidence, low-confidence-retest, archive-ownership]
+        experiment: [single-gap, delivery-confidence, low-confidence-retest, archive-ownership, event-affect-binding]
     name: ${{ matrix.experiment }}
     runs-on: ubuntu-latest
     env:
