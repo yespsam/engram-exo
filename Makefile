@@ -37,10 +37,17 @@ optical-demo:
 	$(PYTHON) -m source_memory.optical demo build/optical-demo
 
 PAIRED_DEMO = build/paired-packet-retry-demo
+FROZEN_DEMO = build/frozen-03ac
+SYNTHETIC_SENDER = --subject-id synthetic --timestamp-utc 2000-01-01T00:00:00Z
 
-.PHONY: active-send-archive
+.PHONY: active-send-archive active-send-archive-frozen
 active-send-archive: paired-packet-demo
-	$(PYTHON) -m tools.active_send_archive $(PAIRED_DEMO)/predictions.json $(PAIRED_DEMO)/waveform.exo --subject-id synthetic --timestamp-utc 2000-01-01T00:00:00Z --receipt docs/paired-packet-retry-fixture.json --output build/active-send-archive.json
+	$(PYTHON) -m tools.active_send_archive $(PAIRED_DEMO)/predictions.json $(PAIRED_DEMO)/waveform.exo $(SYNTHETIC_SENDER) --receipt docs/paired-packet-retry-fixture.json --output build/active-send-archive.json
+
+active-send-archive-frozen: | build
+	$(PYTHON) -m tools.paired_packet_demo $(FROZEN_DEMO)/paired --frozen
+	$(PYTHON) -m tools.active_send_archive $(FROZEN_DEMO)/paired/predictions.json $(FROZEN_DEMO)/paired/waveform.exo $(SYNTHETIC_SENDER) --receipt docs/paired-packet-fixture.json --output $(FROZEN_DEMO)/active-send-archive.json
+	cd $(FROZEN_DEMO) && echo 'bd75dccf8f6be062f922346d50e7c1889ae89d9054733a8d6fe1a169a56f90b8  active-send-archive.json' | shasum -a 256 -c -
 
 .PHONY: paired-packet-demo
 paired-packet-demo: | build

@@ -42,9 +42,10 @@ def synthetic_capture(log, encoded, missing=(), conflict_trial=None):
                 sample=np.arange(n), uv=uv, green_left=left, green_right=right)
 
 
-def fixture():
+def fixture(*, frozen=False):
     rng = np.random.default_rng(940)
-    base = dict(protocol=SCHEMA, session=str(UUID(int=941)), origin="synthetic", status="complete")
+    session = UUID(int=940 if frozen else 941)
+    base = dict(protocol=SCHEMA, session=str(session), origin="synthetic", status="complete")
     trials = []
     for i in range(CAL+TEST):
         while True:
@@ -64,19 +65,21 @@ def fixture():
                                   report=None if i == 10 else ("left", "right")[reported],
                                   send_end_ms=(i+CAL)*10400+9000, report_ms=(i+CAL)*10400+9800,
                                   feedback_ms=None))
-    return log, key, synthetic_capture(log, encoded, missing=[CAL+11], conflict_trial=CAL+9)
+    conflict_trial = None if frozen else CAL+9
+    return log, key, synthetic_capture(log, encoded, missing=[CAL+11], conflict_trial=conflict_trial)
 
 
 def main():
     cmd = argparse.ArgumentParser(description=__doc__)
     cmd.add_argument("output", type=Path)
     cmd.add_argument("--inputs-only", action="store_true", help="leave prediction and scoring to separate processes")
+    cmd.add_argument("--frozen", action="store_true", help="generate the original 03ac session from 80ce03a")
     args = cmd.parse_args()
     directory = args.output
     directory.mkdir(exist_ok=True, parents=True)
     if any(directory.iterdir()):
         cmd.error("Choose an empty fixture directory")
-    log, key, capture = fixture()
+    log, key, capture = fixture(frozen=args.frozen)
     save(directory/"manifest.json", log)
     save(directory/"key.json", key)
     np.savez_compressed(directory/"capture.npz", **capture)

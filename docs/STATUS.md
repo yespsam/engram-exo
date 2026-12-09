@@ -1,6 +1,6 @@
 # 30 天工程核验记录 · 待用户确认
 
-软件交付已冻结在 [`80ce03a9b978b92c008b54a3c8595d69b7859910`](https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910)。提交正文列出执行代码、参照文件及验收记录的 SHA-256。下表的 PASS 记录已执行的软件检查。四周交付的审查状态均为**待用户确认**，设备项另列。
+30 天清单的软件基线冻结于 `80ce03a`，之后有审查补充改动。冻结提交正文列出了当时的代码、参照文件和核验记录的 SHA-256。下表的 PASS 记录当时通过的软件检查。四周交付均**待用户确认**，设备项另列。[冻结提交](https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910)
 
 ## 冻结版本的软件检查
 
@@ -11,7 +11,7 @@
 | EXO1 波形与包、清单共存 | PASS | 第三周两份样本各验证三种存放形式，成员哈希全部一致；16 个指定位翻转副本均拒读。[格式与第三周验收条件](EXO2_DRAFT.md) |
 | 软件 NOR 冷启动与逐字段一致 | PASS | 第四周从既有盲预测重建 17 份历史存档及 1 份合成存档。写进程退出后恢复 6,117 个历史包和 12 个合成包；逐字段、逐文件字节、整片镜像均匹配。历史包中每路各 2,039 个，17 份历史存档所附波形均为合成存储对照。[逐场冻结结果](active-send-archive-acceptance.json) |
 | 损坏一个字节时拒绝交付 | PASS | 第四周每份镜像翻转一个包时间字段的一位，18/18 份副本在核验和提取两条路径都返回 2，标准输出为空，未产生恢复目录。[拒读记录与复现](ACTIVE_SEND_ARCHIVE.md) |
-| 一条命令、全套测试及版本冻结 | PASS | `make PYTHON=.venv/bin/python active-send-archive` 在干净检出中复现相同的合成报告。345 项测试中 343 项在主研究环境通过，另 2 项在 FlyGym 环境通过。EXO1、文件 SPI、同试次、来源记忆与光敏演示及已有 RTL 仿真均通过。[归档入口](../tools/active_send_archive.py) · [Makefile](../Makefile) |
+| 一条命令、全套测试及版本冻结 | PASS | 冻结时的默认演示在干净检出中复现相同的合成报告。当前代码用 `make active-send-archive-frozen` 复现该报告。EXO1、文件 SPI、同试次、来源记忆与光敏演示及已有 RTL 仿真均通过。[归档入口](../tools/active_send_archive.py) · [Makefile](../Makefile) |
 | 实体 W25Q16JV 断电后逐字节比对 | 待设备 | 实体 cmp 未做。缺已接好的专用芯片、转接板及 SPI 主机。[实物步骤](NOR_BENCH.md) |
 | 同一人的隔日回忆与实时主动发送 | 待设备及实采条件 | 尚缺 EEG 采集、同一时钟双光敏设备桥及经授权的实采场次。[同试次采集协议](PAIRED_MEMORY.md) |
 
@@ -19,7 +19,9 @@
 
 ## 审查补充记录
 
-当前 `make active-send-archive` 使用一个单独编号的合成场次。第 10 题的两组模拟信号分别读为左和右。经文件 SPI 写入、冷读和盲评分，这题仍记录为 `retry`，方向为 `unknown`。12 题中有 10 题交付、1 题请求重发、1 题缺信号，9 题可完整评分。原冻结场次保留在上表。[含冲突的场次摘要](paired-packet-retry-fixture.json) · [复现命令](ACTIVE_SEND_ARCHIVE.md)
+当前版本共 **346 项测试**。主研究环境通过 344 项，另 2 项在 FlyGym 环境通过。审查补充加入了第二周公开回放包和清单的逐场哈希测试。[回放测试](../tests/test_replay_files.py)
+
+`make active-send-archive` 使用新增的合成场次 `…03ad`。第 10 题的两组模拟信号分别读为左和右。经文件 SPI 写入、冷读和盲评分，这题仍记录为 `retry`，方向为 `unknown`。12 题中有 10 题交付、1 题请求重发、1 题缺信号，9 题可完整评分。原场次 `…03ac` 由 `make active-send-archive-frozen` 复现，并与冻结时的报告逐字节核对。[含冲突的场次摘要](paired-packet-retry-fixture.json) · [复现命令](ACTIVE_SEND_ARCHIVE.md)
 
 ## 第 1 周 · 待用户确认
 
@@ -93,7 +95,7 @@ done
 make PYTHON=.venv/bin/python active-send-archive
 ```
 
-冻结版本的合成报告写入 `build/active-send-archive.json`。该版本的报告 SHA-256 为 `bd75dccf8f6be062f922346d50e7c1889ae89d9054733a8d6fe1a169a56f90b8`。单独的原始预测核对还验证了全部 2,039 题的试次号、三路来源与二元标签。四周工程清单在本次软件冻结处结束。[复现历史场次和核对报告](ACTIVE_SEND_ARCHIVE.md)
+冻结版本的合成报告写入 `build/active-send-archive.json`。当前代码复现同一报告时写入 `build/frozen-03ac/active-send-archive.json`。该版本的报告 SHA-256 为 `bd75dccf8f6be062f922346d50e7c1889ae89d9054733a8d6fe1a169a56f90b8`。单独的原始预测核对还验证了全部 2,039 题的试次号、三路来源与二元标签。四周工程清单在本次软件冻结处结束。[复现历史场次和核对报告](ACTIVE_SEND_ARCHIVE.md)
 
 ## 里程碑归档
 

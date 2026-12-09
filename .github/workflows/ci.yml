@@ -20,6 +20,6 @@ jobs:
       - name: Run unittest suite
         run: make PYTHON=python test
       - name: Run EXO1, packet and active-send archive demos
-        run: |
-          make PYTHON=python demo active-packet-demo active-send-archive
-          cmp build/paired-packet-retry-demo/summary.json docs/paired-packet-retry-fixture.json
+        run: make PYTHON=python demo active-packet-demo active-send-archive
+      - name: Reproduce the frozen 03ac report
+        run: make PYTHON=python active-send-archive-frozen
