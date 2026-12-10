@@ -71,6 +71,34 @@ def negative_markers(base, cap):
     return failures
 
 
+def scorer(pred, key, ledger, files, *options):
+    return module("tools.paired_memory_score", pred, key, "--packets", ledger,
+                  "--prediction-sha256", files["blind/predictions.json"],
+                  "--key-sha256", files["private/key.json"],
+                  "--packets-sha256", files["blind/"+FILES[1]], *options)
+
+
+def negative_scores(base, files):
+    faults = {}
+    pred, key = base/"blind/predictions.json", base/"private/key.json"
+    for name, original, diagnostic in (
+            ("prediction_one_byte", pred, "Prediction file differs from the recorded digest"),
+            ("key_one_byte", key, "Scoring key differs from the recorded digest")):
+        with TemporaryDirectory() as tmp:
+            altered, results, packets = (Path(tmp)/n for n in ("altered.json", "results.json", "export.jsonl"))
+            raw = original.read_bytes()
+            require(raw.startswith(b'{\n '), "expected indented JSON")
+            altered.write_bytes(raw[:2] + b'\t' + raw[3:])
+            run = scorer(altered if original == pred else pred, altered if original == key else key,
+                         base/"blind"/FILES[1], files, "--results", results, "--export-packets", packets)
+            message = run.stderr.decode().splitlines()[-1]
+            require(run.returncode and not run.stdout and not results.exists() and not packets.exists()
+                    and message.endswith(": error: " + diagnostic), f"incorrect rejection: {message}")
+            faults[name] = dict(exit=run.returncode, diagnostic=message, stdout_bytes=len(run.stdout),
+                                results_written=results.exists(), packets_written=packets.exists())
+    return faults
+
+
 def prepare(base):
     run_pages(base)
     optics = build_capture(base)
@@ -84,8 +112,10 @@ def prepare(base):
         wave = Recording(0, "paired-recall:P8", 250, array("f", cap["uv"][:, idx]), [])
         atomic_write(blind/FILES[0], encode(wave))
         bad = negative_markers(base, cap)
+    files = {n: digest(base/n) for n in INPUTS}
+    bad.update(negative_scores(base, files))
     save(base/"receipt.json", dict(origin="synthetic", session=load(manifest)["session"],
-         files={n: digest(base/n) for n in INPUTS}, receiver_sha256=pin,
+         files=files, receiver_sha256=pin,
          lane_sha256=channels(load(pred)), optics=optics, rejected=bad))
 
 
@@ -101,9 +131,8 @@ def verify_receipt(base, ref):
 
 
 def grade(base, receipt, ledger):
-    return json.loads(succeeded(module("tools.paired_memory_score", base/"blind/predictions.json",
-                      base/"private/key.json", "--prediction-sha256", receipt["receiver_sha256"],
-                      "--packets", ledger, "--packets-sha256", receipt["files"]["blind/"+FILES[1]])).stdout)
+    return json.loads(succeeded(scorer(base/"blind/predictions.json", base/"private/key.json",
+                                       ledger, receipt["files"])).stdout)
 
 
 def check_trials(base, receipt):

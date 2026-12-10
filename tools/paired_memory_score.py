@@ -163,10 +163,15 @@ if __name__ == "__main__":
     parser.add_argument("predictions", type=Path)
     parser.add_argument("key", type=Path)
     parser.add_argument("--prediction-sha256", help="digest recorded before opening the key")
+    parser.add_argument("--key-sha256", help="independently sealed scoring key digest")
     parser.add_argument("--packets", type=Path, help="grade the independently restored ASEND ledger")
     parser.add_argument("--packets-sha256", help="packet digest sealed before scoring")
     parser.add_argument("--export-packets", type=Path, help="export verified blind packets alongside scoring")
+    parser.add_argument("--results", type=Path, help="write the verified score to this file")
     args = parser.parse_args()
+    if args.results and args.results.resolve() in {p.resolve() for p in
+            (args.predictions, args.key, args.packets, args.export_packets) if p}:
+        parser.error("choose a separate results path")
     if args.packets and not (args.prediction_sha256 and args.packets_sha256):
         parser.error("packet scoring requires both independently recorded digests")
     if not args.packets and (args.packets_sha256 or args.export_packets):
@@ -178,14 +183,21 @@ if __name__ == "__main__":
     if args.prediction_sha256 and hashlib.sha256(raw).hexdigest() != args.prediction_sha256:
         parser.error("Prediction file differs from the recorded digest")
     predictions = json.loads(raw)
+    key_bytes = args.key.read_bytes()
+    if args.key_sha256 is not None and hashlib.sha256(key_bytes).hexdigest() != args.key_sha256:
+        parser.error("Scoring key differs from the recorded digest")
     if args.packets:
         blob = args.packets.read_bytes()
         if hashlib.sha256(blob).hexdigest() != args.packets_sha256:
             parser.error("packet file differs from the recorded digest")
         packets = check_packets(predictions, blob)
-        score = grade_packets(predictions, json.loads(args.key.read_bytes()), packets)
+        score = grade_packets(predictions, json.loads(key_bytes), packets)
         if args.export_packets:
             atomic_write(args.export_packets, blob)
     else:
-        score = grade(predictions, json.loads(args.key.read_bytes()))
-    print(json.dumps(score, indent=2))
+        score = grade(predictions, json.loads(key_bytes))
+    output = json.dumps(score, indent=2)
+    if args.results:
+        atomic_write(args.results, (output+"\n").encode("utf-8"))
+    else:
+        print(output)

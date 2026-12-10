@@ -37,6 +37,20 @@
       "exit": 1,
       "stdout_bytes": 0,
       "diagnostic": "ValueError: Missing final confirmation marker"
+    },
+    "prediction_one_byte": {
+      "exit": 2,
+      "diagnostic": "paired_memory_score.py: error: Prediction file differs from the recorded digest",
+      "stdout_bytes": 0,
+      "results_written": false,
+      "packets_written": false
+    },
+    "key_one_byte": {
+      "exit": 2,
+      "diagnostic": "paired_memory_score.py: error: Scoring key differs from the recorded digest",
+      "stdout_bytes": 0,
+      "results_written": false,
+      "packets_written": false
     }
   }
 }
