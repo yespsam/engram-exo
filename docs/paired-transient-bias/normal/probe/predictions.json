@@ -1,0 +1,152 @@
+{
+  "protocol": "exo-paired-send/1",
+  "session": "9b4ee157-3272-4179-b7bd-4aa9400433ea",
+  "origin": "synthetic",
+  "status": "complete",
+  "trials": [
+    {
+      "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    },
+    {
+      "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+      "decoded": "left",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    },
+    {
+      "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    },
+    {
+      "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    },
+    {
+      "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    },
+    {
+      "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+      "decoded": "right",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+      "decoded": "right",
+      "controls": {
+        "eye": "right",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    }
+  ]
+}
