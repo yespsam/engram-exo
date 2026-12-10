@@ -1,0 +1,72 @@
+{
+  "P01.mat": {
+    "bytes": 18384447,
+    "md5": "4b64cf8b0daf73e16672fafba4375451",
+    "sha256": "8fcb36a48c9b81ab050659d273992536b97ab9febd086c4fbee970e78cd0a96d"
+  },
+  "P02.mat": {
+    "bytes": 16600605,
+    "md5": "e21d5156d09be0530f06045cbcc47e64",
+    "sha256": "bfd685c6b62fc2852f87692bd15f185ddb0f5bc8c818a18e5240133b6e4de165"
+  },
+  "P03.mat": {
+    "bytes": 18114824,
+    "md5": "10f233370e5cf1cbd04a14fdb2d53780",
+    "sha256": "3d0d65c7cbbbafb7c4449013d84cadc871d5d32b553c452a6ddd92c6af47c2be"
+  },
+  "P04.mat": {
+    "bytes": 18965724,
+    "md5": "26b02c0bda64b032f92b70e5ceab0c0f",
+    "sha256": "2ed26786b500ad1027cca28aed55d02b9e00d2185ea686b1ad7f1eef7c86ed89"
+  },
+  "P05.mat": {
+    "bytes": 16907271,
+    "md5": "4a3850b104b9039aa0dac593c578fb66",
+    "sha256": "b4db30f68b92c95ce4114cf6e3e26419a3ebce929c7a901a5cb219dd58fe6b4f"
+  },
+  "P06.mat": {
+    "bytes": 16649986,
+    "md5": "b937add1a1689dd538a2c0e94fc84a8f",
+    "sha256": "1b636809480ba4fb8ed7d9e31b26d836c6f7bd6478eae142411290e91426ef9b"
+  },
+  "P07.mat": {
+    "bytes": 17113671,
+    "md5": "827c134b7d4549f95e7f970b9ec7dee7",
+    "sha256": "781182ad6d3e0666814f991397aa2c2bf751be298b5ff74dd89be52e70b35a96"
+  },
+  "P08.mat": {
+    "bytes": 18258498,
+    "md5": "34b8ed984a93326aab23b3a83354e803",
+    "sha256": "7c36e975674ab5a607870ca2ed8d0f7f1f0b8cf617a64d572915c30db387f629"
+  },
+  "P09.mat": {
+    "bytes": 17051169,
+    "md5": "2af8a0db17e162724e68ac2c3b3d8ea9",
+    "sha256": "040275e812f506401a6925a3bee3063889081fdcf0b751487eeef22d0b272ff7"
+  },
+  "P10.mat": {
+    "bytes": 17490164,
+    "md5": "5963c032b0df0a3403ecac807a71c0cc",
+    "sha256": "87a5ea55f9b806abfba5ab4e0a3731120d694d2946f475e360103fe3799a1b8e"
+  },
+  "P11.mat": {
+    "bytes": 13888320,
+    "md5": "3afc8e98df9cd5685057c41a6235283b",
+    "sha256": "9a48114f742f7b4bd0018b70ae766dc3641e4c1fcc731ccb00f3d57de91861b4"
+  },
+  "P12.mat": {
+    "bytes": 17721521,
+    "md5": "40549fd347a9d999c15089dfbc3ba0b3",
+    "sha256": "4df1a352881bc1ca0b1e6d5abd5ea169647b1ec672c1444cee44bc66aef71b9b"
+  },
+  "P13.mat": {
+    "bytes": 17201915,
+    "md5": "88dffcc05552ea39561668ceac10c94d",
+    "sha256": "b3573e7f8cc09053c111003058092d050b3b94751f2b43ee1de9f54f7be8080a"
+  },
+  "P14.mat": {
+    "bytes": 17376511,
+    "md5": "b3208dbb56a9d93403c63998b0cc4280",
+    "sha256": "f471795e81567c3ed4052060b7de98fafd6899c12e07f748c567b097dca35ed6"
+  }
+}

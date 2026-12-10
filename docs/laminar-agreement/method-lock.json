@@ -1,0 +1,13 @@
+{
+  "tools/laminar_agreement.py": "d09dc23d57f79d5bec461a7ef5812f7394442a2f5d12f3b64bb3367c32fe5680",
+  "docs/LAMINAR_AGREEMENT_PROTOCOL.md": "c2debc63147a2be9ad3f4928ae897594129e7a9608edfb822293268a4e3b9318",
+  "docs/laminar-agreement/sources.json": "7994118994dac37d581f1ccf0d5c2ce487e59900e437eeada46355427d89ba79",
+  "tools/active_send.py": "22f7bdda0e99fe2fa1e322d98da719cd1a976c4bc328c8647d8f30ea66b29df5",
+  "tools/active_send_agreement.py": "cd9cc355b8c7b60e65c206766d27e57b823bc525c13b4498aed8ffb4325337fc",
+  "tools/recognition.py": "abd3867b2fc3011fa2678f103f6b502dadc090fe1f9e60f7a16174ac10c032dc",
+  "tools/research_lock.py": "c6666bcb24270b6f051d6415af7ae796672a7f835611a0a73e6df81f4a0defff",
+  "source_memory/paired_format.py": "c9ff6f8750f75e6c5258b4523436e05f2c6d68864b3888a6448e20cf0c6908cb",
+  "tools/research-requirements.txt": "6ef362a87dc88e5fe842582f53e3171f77d8d2ea81734ae3246cc45b1ea54033",
+  "tools/repfr_word_audit.py": "0efef7de2d38fe591f2b4de367412df32a351b2893048bd9a58128ed4495cce2",
+  "engram/cartridge.py": "be9b51357cf9cd2c0f29b871e1ad79cbdc6806c3f0f9fdf03af3cd8b4505f564"
+}
