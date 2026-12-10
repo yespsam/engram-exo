@@ -157,6 +157,21 @@ CUP_RUN = build/cup-locator
 ANNOTATED_REF = docs/annotated-handoff
 ANNOTATED_RUN = build/annotated-handoff
 
+EXTRA_REF = docs/extra-send
+EXTRA_RUN = build/extra-send
+
+.PHONY: extra-send extra-send-initial extra-send-replication extra-send-score
+extra-send-initial extra-send-replication: extra-send-%: | build
+	$(PYTHON) -m tools.extra_send $* $(EXTRA_RUN)/$*
+
+extra-send: extra-send-initial extra-send-replication
+	$(PYTHON) -m tools.extra_send_score $(EXTRA_RUN) $(EXTRA_REF) $(EXTRA_RUN)/score.json
+	cmp $(EXTRA_REF)/score.json $(EXTRA_RUN)/score.json
+
+extra-send-score: | build
+	$(PYTHON) -m tools.extra_send_score $(EXTRA_REF) $(EXTRA_REF) $(EXTRA_RUN)/score.json
+	cmp $(EXTRA_REF)/score.json $(EXTRA_RUN)/score.json
+
 .PHONY: annotated-handoff annotated-handoff-initial annotated-handoff-replication annotated-handoff-score
 annotated-handoff-initial annotated-handoff-replication: annotated-handoff-%: | build
 	$(PYTHON) -m tools.annotated_handoff predict $* $(ANNOTATED_RUN)/$*
