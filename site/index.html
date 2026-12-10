@@ -73,17 +73,26 @@
       <div class="section-head"><h2 id="fly-title">虚拟果蝇实验状态</h2></div>
       <!-- fly:begin -->
       <div class="fly-columns">
-        <article class="fly-current"><div class="fly-state"><strong>方案已锁定</strong><span>待用户确认</span></div>
-          <h3>探索方向持续性</h3><p>在原学习权重上延长探索方向的保持时间，比较换边、两侧停留及换档后的气味偏好。</p>
-          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/b462777b4af9ea8d759e03ea939baf6596219378/docs/ODOR_HEADING_PROTOCOL.md">运行前协议 ↗</a></div>
+        <article class="fly-current"><div class="fly-state"><strong>已评分</strong><span>待用户确认</span></div>
+          <h3>探索方向持续性</h3><p>延长探索方向后，两批在气味两侧的典型停留都更接近实测，但换边更频繁，换档后的气味偏好也偏弱。两批均未达到采用门槛，继续使用原行走规则。</p>
+          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_HEADING_RESULTS.md">两批结果 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/odor-heading/score.json">评分 JSON ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_HEADING_PROTOCOL.md">运行前协议 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/odor-heading/receipts.json">封存回执 ↗</a></div>
         </article>
-        <div class="fly-baseline"><table><caption>原模型与实测 · 首分钟</caption>
+        <div class="fly-baseline"><table><caption>自己档与真实单蝇 · 首分钟</caption>
           <thead><tr><th scope="col">来源</th><th scope="col">高奖励侧占时</th><th scope="col">平均换边次数</th></tr></thead>
-          <tbody><tr><th scope="row">初测 · 自己档</th><td>87.0%</td><td>20.97</td></tr><tr><th scope="row">复验 · 自己档</th><td>87.9%</td><td>18.88</td></tr><tr><th scope="row">真实单蝇参照</th><td>65.8%</td><td>2.71</td></tr></tbody></table>
-          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/d7cbb5ee2235d4016496d2911b8ffa809b54e5a1/docs/ODOR_WALK_HANDOFF_RESULTS.md">冷归档交接 ↗</a>
-            <a href="https://github.com/yespsam/engram-exo/blob/d7cbb5ee2235d4016496d2911b8ffa809b54e5a1/docs/ODOR_WALK_BOUT_RESULTS.md">逐帧图与实测对照 ↗</a></div>
+          <tbody><tr><th scope="row">初测 · 原规则</th><td>87.0%</td><td>20.97</td></tr><tr><th scope="row">初测 · 候选</th><td>55.0%</td><td>26.12</td></tr><tr><th scope="row">复验 · 原规则</th><td>87.9%</td><td>18.88</td></tr><tr><th scope="row">复验 · 候选</th><td>54.7%</td><td>24.11</td></tr><tr><th scope="row">真实单蝇参照</th><td>65.8%</td><td>2.71</td></tr></tbody></table>
+          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_WALK_HANDOFF_RESULTS.md">冷归档交接 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_WALK_BOUT_RESULTS.md">逐帧图与实测对照 ↗</a></div>
         </div>
       </div>
+      <figure class="fly-trace"><figcaption>一只虚拟果蝇的首分钟</figcaption>
+        <p>初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。</p>
+        <div class="fly-strip"><span>原规则</span><div class="fly-runs" role="img" aria-label="原规则，高奖励侧占时 99.0%"><i class="side-2" data-frames="99" style="flex-grow:99"></i><i class="side-0" data-frames="4" style="flex-grow:4"></i><i class="side-2" data-frames="348" style="flex-grow:348"></i><i class="side-0" data-frames="5" style="flex-grow:5"></i><i class="side-2" data-frames="444" style="flex-grow:444"></i></div></div><div class="fly-strip"><span>候选规则</span><div class="fly-runs" role="img" aria-label="候选规则，高奖励侧占时 55.9%"><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="56" style="flex-grow:56"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i><i class="side-0" data-frames="37" style="flex-grow:37"></i><i class="side-2" data-frames="10" style="flex-grow:10"></i><i class="side-0" data-frames="23" style="flex-grow:23"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="34" style="flex-grow:34"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="27" style="flex-grow:27"></i><i class="side-0" data-frames="35" style="flex-grow:35"></i><i class="side-2" data-frames="44" style="flex-grow:44"></i><i class="side-0" data-frames="34" style="flex-grow:34"></i><i class="side-2" data-frames="62" style="flex-grow:62"></i><i class="side-0" data-frames="14" style="flex-grow:14"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="18" style="flex-grow:18"></i><i class="side-2" data-frames="53" style="flex-grow:53"></i><i class="side-0" data-frames="8" style="flex-grow:8"></i><i class="side-2" data-frames="112" style="flex-grow:112"></i><i class="side-0" data-frames="120" style="flex-grow:120"></i><i class="side-2" data-frames="37" style="flex-grow:37"></i><i class="side-0" data-frames="33" style="flex-grow:33"></i><i class="side-2" data-frames="87" style="flex-grow:87"></i><i class="side-0" data-frames="7" style="flex-grow:7"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i></div></div>
+        <div class="fly-clock" hidden><label for="fly-frame">查看时刻</label>
+          <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
+          <output for="fly-frame"></output></div></figure>
       <!-- fly:end -->
     </section>
 

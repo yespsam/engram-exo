@@ -159,34 +159,63 @@ def digest_image(digest):
     return "data:image/png;base64," + b64encode(png).decode("ascii")
 
 
+def build_fly_trace():
+    # Show a fixed subject by study order, regardless of its outcome.
+    root = DOCS / "odor-walk-handoff/initial"
+    ledger = DOCS / "odor-heading/initial/blind.jsonl"
+    refs = map(json.loads, (root / "references.jsonl").read_text().splitlines())
+    token = next(r["token"] for r in refs if (r["pair"], r["target"], r["arm"]) == (0, 0, "own"))
+    record = next(r for r in map(json.loads, ledger.read_text().splitlines()) if r["token"] == token)
+    strips = []
+    for label, key in (("原规则", "baseline"), ("候选规则", "candidate")):
+        runs = record[key]
+        assert sum(n for _, n in runs) == 900
+        high_frames = sum(n for side, n in runs if side == 2)
+        segments = "".join(f'<i class="side-{side}" data-frames="{n}" style="flex-grow:{n}"></i>'
+                           for side, n in runs)
+        strips.append(f'<div class="fly-strip"><span>{label}</span><div class="fly-runs" role="img" '
+                      f'aria-label="{label}，高奖励侧占时 {high_frames / 900:.1%}">{segments}</div></div>')
+    return f'''<figure class="fly-trace"><figcaption>一只虚拟果蝇的首分钟</figcaption>
+        <p>初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。</p>
+        {"".join(strips)}
+        <div class="fly-clock" hidden><label for="fly-frame">查看时刻</label>
+          <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
+          <output for="fly-frame"></output></div></figure>'''
+
+
 def build_fly():
     status = (DOCS / "STATUS.md").read_text(encoding="utf-8")
     section = status.split("## 虚拟果蝇探索方向持续性 · ", 1)[1].split("\n## ", 1)[0]
     review = escape(section.splitlines()[0])
     stage = escape(capture(r"^实验阶段：(.+)$", section))
     note = escape(capture(r"^实验摘要：(.+)$", section))
-    bouts = data("odor-walk-bouts/score.json")
-    source_rev = "d7cbb5ee2235d4016496d2911b8ffa809b54e5a1"
-    base = f"{REPO}/blob/{source_rev}/docs"
-    link = f"{REPO}/blob/b462777b4af9ea8d759e03ea939baf6596219378/docs/ODOR_HEADING_PROTOCOL.md"
-    rows = []
-    for title, key in (("初测 · 自己档", "initial-own"), ("复验 · 自己档", "replication-own"),
-                       ("真实单蝇参照", "observed")):
-        sample = bouts[key]
-        rows.append(f"<tr><th scope=\"row\">{title}</th><td>{sample['occupancy']:.1%}</td>"
-                    f"<td>{sample['switches_mean']:.2f}</td></tr>")
+    score = data("odor-heading/score.json")
+    base = f"{REPO}/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs"
+    if score["adopt"] or any(score["batches"][b]["passed"] for b in BATCHES):
+        raise ValueError("review the fly summary against the adoption decision")
+    samples = []
+    for label, batch in (("初测", "initial"), ("复验", "replication")):
+        for variant, key in (("原规则", "baseline"), ("候选", "candidate")):
+            samples.append((f"{label} · {variant}", score["batches"][batch][key]))
+    samples.append(("真实单蝇参照", score["observed"]))
+    rows = "".join(f'<tr><th scope="row">{label}</th><td>{s["occupancy"]:.1%}</td>'
+                   f'<td>{s["switches_mean"]:.2f}</td></tr>' for label, s in samples)
     return f'''      <div class="fly-columns">
         <article class="fly-current"><div class="fly-state"><strong>{stage}</strong><span>{review}</span></div>
           <h3>探索方向持续性</h3><p>{note}</p>
-          <div class="evidence"><a href="{link}">运行前协议 ↗</a></div>
+          <div class="evidence"><a href="{base}/ODOR_HEADING_RESULTS.md">两批结果 ↗</a>
+            <a href="{base}/odor-heading/score.json">评分 JSON ↗</a>
+            <a href="{base}/ODOR_HEADING_PROTOCOL.md">运行前协议 ↗</a>
+            <a href="{base}/odor-heading/receipts.json">封存回执 ↗</a></div>
         </article>
-        <div class="fly-baseline"><table><caption>原模型与实测 · 首分钟</caption>
+        <div class="fly-baseline"><table><caption>自己档与真实单蝇 · 首分钟</caption>
           <thead><tr><th scope="col">来源</th><th scope="col">高奖励侧占时</th><th scope="col">平均换边次数</th></tr></thead>
-          <tbody>{''.join(rows)}</tbody></table>
+          <tbody>{rows}</tbody></table>
           <div class="evidence"><a href="{base}/ODOR_WALK_HANDOFF_RESULTS.md">冷归档交接 ↗</a>
             <a href="{base}/ODOR_WALK_BOUT_RESULTS.md">逐帧图与实测对照 ↗</a></div>
         </div>
-      </div>'''
+      </div>
+      {build_fly_trace()}'''
 
 
 def build_bench():
