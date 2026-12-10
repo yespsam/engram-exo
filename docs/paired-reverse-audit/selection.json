@@ -1,0 +1,22 @@
+{
+  "original_receipt_sha256": "61495edb3aaa73ca67af8bc931cac4495741dd8d567f4962e725caa987624502",
+  "budget": 4,
+  "selected": [
+    {
+      "number": 1,
+      "original_trial": "0d5168da-aee9-4005-a298-078a3c8ca9b8"
+    },
+    {
+      "number": 2,
+      "original_trial": "ce2e43be-ebc4-48bf-86e5-990a009b965c"
+    },
+    {
+      "number": 3,
+      "original_trial": "08d92ebd-96d3-4477-ad3c-2325dd1b567a"
+    },
+    {
+      "number": 4,
+      "original_trial": "5c909dd0-7eee-405c-aa9b-f60ad6fa9b22"
+    }
+  ]
+}
