@@ -46,6 +46,15 @@
 
 先提交原包与盲预测，同时只封存确认文件的摘要；再提交探针包、逐题指令和判定；最后开封共享的本人确认。复算评分前验证两次封存。各臂的整段采集与两个接收端输入都按数组内容取摘要。独立核对了 216 段（每臂 48 段校准、12 段回忆、12 段探针）的噪声、物理偏向、信号和缺失掩码，以及连续采集中取出的原题和探针片段。在单独副本上改动原包、探针判定或评分键，三种情况均在写出评分前失败。[原包摘要](paired-item-probe/original/seal.json) · [探针摘要](paired-item-probe/probe/seal.json) · [逐题关联](paired-item-probe/page/links.json)
 
-在装有项目研究依赖、Playwright 和 Chromium 的环境中，从仓库根目录运行 `make paired-item-probe`。使用不同 Python 环境可传入 `PYTHON=/path/to/python`。在全新输出目录重放后，两次封存均核验通过，最终 JSON 与发布文件逐字节一致。
+两份封存回执的 SHA-256 已从各自的封存提交独立核对。评分入口先校验下列两个固定摘要，然后查验文件与采集数组，最后才解析本人确认。
+
+| 回执 | 封存提交 | SHA-256 |
+| --- | --- | --- |
+| 原包 | `31dfb1a` | `4944e6af5678d1072b1780f3992307b96b0227545d94975ebcb6d805a21c7f7a` |
+| 逐题探针 | `acf6977` | `3af517fb6f9ddb24d61efe892a406e253f11e32d1b05c818c411d22707f967cd` |
+
+对已有封存输入，运行 `make paired-item-probe-score` 单独开封评分。默认从 `build/paired-item-probe/` 读取并把 `score.json` 写入该目录；可传入 `ITEM_PROBE_BENCH=build/其他目录` 和 `PYTHON=/path/to/python`。在单独输出目录复核时复用已封存采集和文件，评分 SHA-256 为 `d01bb0abee38f64102b11d53c5e67a6e78c8e7589062671b03ce5a713094add3`。这与首次加入评分文件的开封提交逐字节一致。[首次开封提交](https://github.com/yespsam/engram-exo/commit/0df974fb7e03b686a85817dc154d6e432e1d1306)
+
+从头重放前两个阶段时，`make paired-item-probe` 只运行原回忆包及探针两步，需要研究依赖、Playwright 和 Chromium。开封后可用 `cmp build/paired-item-probe/score.json docs/paired-item-probe/score.json` 核对评分。
 
 本场参与者、回忆、脑电和干扰均为 synthetic，结果仅描述软件流程。

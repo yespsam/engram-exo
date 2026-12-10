@@ -14,6 +14,11 @@ from tools.simulated_nor_bench import module, require, succeeded
 
 PRED = 'predictions.json'
 PACK = 'packets.asend.jsonl'
+# SHA-256 of the original receipt in 31dfb1a and the blind probe receipt in acf6977.
+SEALED_RECEIPTS = {
+    'original': '4944e6af5678d1072b1780f3992307b96b0227545d94975ebcb6d805a21c7f7a',
+    'probe': '3af517fb6f9ddb24d61efe892a406e253f11e32d1b05c818c411d22707f967cd',
+}
 
 
 def decode(base, phase, plan=PLAN):
@@ -102,6 +107,10 @@ def confirmed_reports(base, ids, plan, stride):
 
 
 def grade(base):
+    for phase, expected in SEALED_RECEIPTS.items():
+        path = Path(phase)/'seal.json'
+        require(digest(PUBLIC/path) == expected and digest(base/path) == expected,
+                f'{phase} receipt SHA-256 differs from its sealing commit')
     verify(base,'original')
     verify(base,'probe')
     decisions = load(base/'probe/verdict.json')

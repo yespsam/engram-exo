@@ -385,12 +385,13 @@ active-packet-demo: | build
 	cmp $(PACKET_DEMO)/input/archive.manifest.json $(PACKET_DEMO)/readback/archive.manifest.json
 
 ITEM_PROBE_BENCH = build/paired-item-probe
-.PHONY: paired-item-probe
+.PHONY: paired-item-probe paired-item-probe-score
 paired-item-probe: | build
 	$(PYTHON) -m tools.paired_item_probe original $(ITEM_PROBE_BENCH)
 	$(PYTHON) -m tools.paired_item_probe probe $(ITEM_PROBE_BENCH)
+
+paired-item-probe-score:
 	$(PYTHON) -m tools.paired_item_probe score $(ITEM_PROBE_BENCH)
-	cmp $(ITEM_PROBE_BENCH)/score.json docs/paired-item-probe/score.json
 
 TWO_PROBE_BENCH = build/paired-two-probes
 .PHONY: paired-two-probes
