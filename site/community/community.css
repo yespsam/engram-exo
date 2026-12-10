@@ -37,3 +37,7 @@
 .pair-cards strong {font:600 1.4rem/1.4 var(--mono)}.pair-cards a,.pair-cards p {font-size:.86rem}
 #public-list .compare-to {margin:.35rem 0 .35rem .8rem;font-size:.8rem}
 @media(max-width:540px){.pair-cards{grid-template-columns:1fr}.community-pair label{display:block}#public-list .compare-to{display:block;margin-left:0}}
+.seed-study table {border-collapse:collapse;max-width:40rem;width:100%;margin:1rem 0;font-variant-numeric:tabular-nums}
+.seed-study caption {text-align:left;color:var(--muted);font-size:.88rem;margin-bottom:.4rem}
+.seed-study td,.seed-study th {border-bottom:1px solid var(--line);padding:.4rem .3rem;text-align:right}
+.seed-study th:first-child {text-align:left}.seed-study tbody th {font-weight:450}.seed-study .community-links span {color:var(--muted);font-size:.85rem}

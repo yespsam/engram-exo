@@ -218,6 +218,27 @@ def build_fly():
       {build_fly_trace()}'''
 
 
+def build_seed_study():
+    batches = data("fly-choice-seeds/score.json")["batches"]
+    review = capture(r"^## 公众果蝇模型的跨种子配对实验 · (.+)$", (DOCS / "STATUS.md").read_text())
+    base = f"{REPO}/blob/aea9eec8ccbb47b4bbd38ec3301a52da8541b409/docs"
+    rows = []
+    for key, label in (("positive", "清空组更多"), ("atLeastFive", "其中至少多选 5 次"),
+                       ("tied", "两组一样多"), ("negative", "清空组更少")):
+        cells = "".join(f"<td>{fraction(batches[b][key], batches[b]['seeds'])}</td>" for b in BATCHES)
+        rows.append(f'<tr><th scope="row">{label}</th>{cells}</tr>')
+    return f'''      <section class="community-pair seed-study" id="seed-study" aria-labelledby="seed-study-title">
+        <h3 id="seed-study-title">清空记录和换一份记录，哪种更常选 A？</h3>
+        <p>项目组在两批新种子上做了同一项模拟。换来的记录比较偏爱 B，清空后选择更接近一半。</p>
+        <table><caption>各结果出现的种子数 / 本批全部种子</caption>
+          <thead><tr><th scope="col">每个种子比什么</th><th scope="col">第一批</th><th scope="col">第二批</th></tr></thead>
+          <tbody>{''.join(rows)}</tbody></table>
+        <p>打平的种子里，两份学习记录的偏好也有差别，只是这次测试的每道题都得到了相同选择。</p>
+        <div class="community-links"><a href="{base}/FLY_CHOICE_SEEDS_RESULTS.md">两批报告与原始账本 ↗</a>
+          <a href="{base}/fly-choice-seeds/score.json">评分 JSON ↗</a><span>{escape(review)}</span></div>
+      </section>'''
+
+
 def build_bench():
     report = data("simulated-nor-bench-results.json")
     cases = {item["scenario"]: item for item in report["scenarios"]}
@@ -273,7 +294,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     page = Path(__file__).with_name("overview_template.html").read_text(encoding="utf-8")
     rendered = page
-    for name, build in (("bench", build_bench), ("fly", build_fly), ("evidence", build_board)):
+    for name, build in (("bench", build_bench), ("fly", build_fly), ("seed-study", build_seed_study), ("evidence", build_board)):
         start, end = f"<!-- {name}:begin -->\n", f"\n      <!-- {name}:end -->"
         if rendered.count(start) != 1 or rendered.count(end) != 1:
             parser.error(f"missing or duplicate {name} markers in site/index.html")

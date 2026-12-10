@@ -210,3 +210,15 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 把这次对照存到公开库||Publish this follow-up
 这组对照的永久链接||Permanent comparison link
 从公开记录挑一份 ↓||Pick a public record ↓
+清空记录和换一份记录，哪种更常选 A？||Does the fly choose A more with a blank or a swapped memory?
+项目组在两批新种子上做了同一项模拟。换来的记录比较偏爱 B，清空后选择更接近一半。||We repeated the simulation on two new seed batches. The swapped memories tended to favor B. With a blank memory, choices were closer to an even split.
+各结果出现的种子数 / 本批全部种子||Seeds with this outcome / all seeds in the batch
+每个种子比什么||Choices of A per seed
+第一批||First batch
+第二批||Second batch
+清空组更多||More with a blank memory
+其中至少多选 5 次||Of these: at least five more choices of A
+两组一样多||Same number in both groups
+清空组更少||Fewer with a blank memory
+打平的种子里，两份学习记录的偏好也有差别，只是这次测试的每道题都得到了相同选择。||Even in the ties, the underlying preferences differed. In those runs, both groups happened to make the same choice on every trial.
+两批报告与原始账本 ↗||Report and raw ledgers ↗
