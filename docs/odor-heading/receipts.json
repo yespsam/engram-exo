@@ -1,0 +1,18 @@
+{
+  "initial": {
+    "batch": "initial",
+    "old_seal": "5883c86895f501b1724c05fb0648a21b76c3644e391c6918c0f252a36b03ea78",
+    "files": {
+      "source.jsonl": "6bd07ba2a8959527a81a84f5c19b5490b0fd84c08085624260845c43f0dbcb91",
+      "blind.jsonl": "48e2ace560d258ea3461d16d926338b7959838683d514ae490ae79ed1ec03899"
+    }
+  },
+  "replication": {
+    "batch": "replication",
+    "old_seal": "6e7406d6a93c802512fe1266e091ada447740ce897c0bbd783547ab90d2cd714",
+    "files": {
+      "source.jsonl": "98930da2c9055ae087fbcd88ebfe5a1890e0f90f11c106752b0c42a4b4590380",
+      "blind.jsonl": "1f713591e925dae4a59ffacd8e056deca781701cb6b7826559491d600222b2b0"
+    }
+  }
+}
