@@ -26,6 +26,8 @@ jobs:
           PY
       - name: Replay the browser session, cold read and published comparison
         run: make PYTHON=python simulated-paired-recall
+      - name: Replay both interrupted sessions and compare the sealed score
+        run: make PYTHON=python simulated-paired-recall-interruption
 
   archive-experiments:
     strategy:
