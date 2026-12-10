@@ -1,4 +1,5 @@
 import {model,simulate,digest} from './fly-choice-v1.mjs';
+import {mountPairing} from './pair-view.mjs';
 import {modelHash} from './model-hash.mjs';
 
 const en=document.documentElement.lang==='en';
@@ -12,7 +13,8 @@ const list=document.querySelector('#public-list'), load=document.querySelector('
 const link=document.querySelector('#record-link'), listMessage=document.querySelector('#list-message');
 const names={swap:t('换一份学习记录','Swap memories'),empty:t('清空学习记录','Erase memory'),short:t('只学一半','Half the training')};
 const pendingPrefix='engram:unsent:'+ (check?'check:':'public:');
-let current, pending, cursor=null, listing=false;
+let current, pending, cursor=null, listing=false, submitting=false;
+const pairing=mountPairing({t,names,address,verified,publish:saveRun});
 function getLocal(key){try{return localStorage.getItem(key);}catch{return null;}}
 function putLocal(key,value){try{localStorage.setItem(key,value);}catch{/* in-memory submission remains available */}}
 function removeLocal(key){try{localStorage.removeItem(key);}catch{/* storage can be unavailable */}}
@@ -64,44 +66,75 @@ function display(record,saved){
     saved?t('记录编号 ','Run ID ')+record.id:'', saved?record.savedAt:'',model,'SHA-256 '+record.sha256].filter(Boolean).join(' · ');
   document.querySelector('#result-empty').hidden=true;document.querySelector('#run-result').hidden=false;
   link.hidden=!saved;if(saved)link.href=address(record.id);
+  document.querySelector('#start-pair').hidden=!saved;
+  pairing.selectSource(saved?record:null);
+  updateComparisonLinks();
 }
 async function verified(id){
   const record=await request({id});
-  if(record.model!==model || record.modelSha256!==modelHash || record.id!==id)throw Error('version');
+  if(record.space!==(check?'checks':'public') || record.model!==model || record.modelSha256!==modelHash || record.id!==id)throw Error('version');
   if(await digest(simulate(record.data))!==record.sha256 || await digest(record.data)!==record.sha256)throw Error('digest');
   return record;
 }
 function busy(value){
   for(const el of form.querySelectorAll('input,select,#new-seed'))el.disabled=value||Boolean(pending);
   submit.disabled=value;
+  pairing.setLocked(value||Boolean(pending));
   submit.textContent=value?t('正在复算并保存…','Checking and saving…'):pending?t('重试保存这次实验','Retry saving this run'):t('运行并公开保存','Run and publish');
 }
-form.addEventListener('submit',async event=>{
-  event.preventDefault();submit.disabled=true;
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  saveRun({condition:form.elements.condition.value,seed:form.elements.seed.valueAsNumber,training:Number(form.elements.training.value)});
+});
+
+async function saveRun(settings,parentId){
+  if(submitting)return;
+  submitting=true;busy(true);
   try{
     if(!pending){
-      const settings={condition:form.elements.condition.value,seed:form.elements.seed.valueAsNumber,training:Number(form.elements.training.value)};
       const data=simulate(settings);
       pending={model,...settings,participant:participant(),id:Date.now()+'-'+crypto.randomUUID(),sha256:await digest(data)};
+      if(parentId)pending.parentId=parentId;
       putLocal(pendingPrefix+pending.id,JSON.stringify(pending));
     }
-    busy(true);display({...pending,data:simulate(pending)},false);
+    display({...pending,data:simulate(pending)},false);
     msg.textContent=t('正在送到项目数据库…','Sending to the project database…');
     const saved=await request({},pending);
-    if(saved.id!==pending.id||saved.sha256!==pending.sha256||saved.modelSha256!==modelHash||await digest(saved.data)!==saved.sha256)throw Error('receipt');
+    if(saved.id!==pending.id || saved.sha256!==pending.sha256 || saved.parentId!==pending.parentId ||
+       saved.modelSha256!==modelHash || await digest(saved.data)!==saved.sha256)throw Error('receipt');
     removeLocal(pendingPrefix+pending.id);pending=null;
-    display(saved,true);msg.textContent=t('已入库。可以复制永久记录的链接给别人。','Saved. Share the permanent record link with anyone.');
+    display(saved,true);
+    form.elements.condition.value=saved.data.condition;
+    form.elements.seed.value=saved.data.seed;
+    form.elements.training.value=saved.data.training;
+    msg.textContent=t('已入库。可以复制永久记录的链接给别人。','Saved. Share the permanent record link with anyone.');
+    if(saved.parentId)await pairing.openSaved(saved,saved.parentId);
     await showList(true);
   } catch {
     msg.textContent=t('尚未确认入库。请重试保存；同一次实验会沿用原编号。','Save not confirmed. Retry to use the same record ID.');
-  } finally {busy(false);}
-});
+    if(parentId)msg.scrollIntoView({block:'center'});
+  } finally {submitting=false;busy(false);}
+}
 document.querySelector('#new-seed').addEventListener('click',newSeed);
 document.querySelector('#export-run').addEventListener('click',()=>{
   if(!current)return;
   const url=URL.createObjectURL(new Blob([JSON.stringify(current,null,2)+'\n'],{type:'application/json'}));
   const a=document.createElement('a');a.href=url;a.download=current.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
 });
+function updateComparisonLinks(){
+  for(const item of list.querySelectorAll('.compare-to')){
+    const source=current && !link.hidden ? current.id : null;
+    item.hidden=item.dataset.id===source;
+    if(source){
+      item.href=pairing.comparisonLink(source,item.dataset.id);
+      item.textContent=t('与当前记录比较','Compare with current run');
+    }else{
+      const url=new URL(address(item.dataset.id));
+      url.hash='pairing';item.href=url.href;
+      item.textContent=t('接着这份做','Try a follow-up');
+    }
+  }
+}
 async function showList(reset){
   if(listing)return;
   listing=true;load.disabled=true;
@@ -112,8 +145,11 @@ async function showList(reset){
       const li=document.createElement('li'),a=document.createElement('a');
       a.href=address(r.id);a.textContent=[names[r.condition],r.participant,r.savedAt.slice(0,10),
         'A '+r.summary.originalA+' → '+r.summary.changedA+' / '+r.summary.trials].join(' · ');
-      li.append(a);list.append(li);
+      const compare=document.createElement('a');
+      compare.className='compare-to';compare.dataset.id=r.id;
+      li.append(a,compare);list.append(li);
     }
+    updateComparisonLinks();
     cursor=page.next;
     listMessage.textContent=list.children.length?'':t('还没有公开提交。你可以留下第一份。','No public submissions yet. You can add the first.');
     load.textContent=cursor?t('更多记录','More records'):t('刷新记录','Refresh records');
@@ -133,6 +169,9 @@ if(qs.has('run')){
     const record=await verified(qs.get('run'));display(record,true);
     msg.textContent=t('已从数据库取回记录，本机复算一致。','Loaded from the database and reproduced in this browser.');
     if(!pending){form.elements.condition.value=record.data.condition;form.elements.seed.value=record.data.seed;form.elements.training.value=record.data.training;}
+    if(qs.has('with'))await pairing.openSaved(record,qs.get('with'));
+    else if(qs.has('try'))pairing.previewCondition(qs.get('try'));
+    else if(record.parentId)await pairing.openSaved(record,record.parentId);
   } catch {msg.textContent=t('记录不存在，或复算没有成功。','Record unavailable or reproduction failed.');}
 }
 const observer=new IntersectionObserver(([entry])=>{if(entry.isIntersecting){observer.disconnect();showList(true);}});

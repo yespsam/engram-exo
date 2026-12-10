@@ -4,6 +4,12 @@
 
 每次主动提交有独立记录编号。同一浏览器保存一个随机参与编号，换设备或清除浏览器数据会产生新编号。这个编号不能验证独立人数。来源是合成选择模型，和三维舱原有的封存行走实验分别登记。
 
+## 接着一份记录做对照
+
+打开已有公开记录，选另一种改动，点「预览对照」。两次运行使用同一个模型、同一个随机种子和相同的训练次数，因此可以逐题核对哪些选择从 A 变成 B，哪些从 B 变成 A。预览在浏览器内完成，分享预览链接只会在对方浏览器复算，不写入新记录。点「把这次对照存到公开库」后，服务器复查这些条件，并把来源记录编号 `parentId` 和来源数据摘要 `parentSha256` 写入新回执。按新记录的永久链接，可以重新读回这两份数据。
+
+打开一份记录后，公众列表中其余记录也可以选「与当前记录比较」。如果种子或训练次数不同，页面分别列出两份的结果；如果全部条件相同，页面标为对同一模拟结果的复现。单组模拟选择的差异不代表真实果蝇的总体效应。
+
 ## 怎样核对
 
 公开接口位于 `https://engram-exo-ledger.netlify.app/api/runs`。GET 按页返回参与记录；下一页用响应中的 `next` 作为 `before` 查询参数。GET 加 `id` 返回整份原始记录。记录含参与编号、服务器保存时间、条件、种子、两组的训练反馈和逐次选择、模型版本、代码及数据的 SHA-256。实验规则见 [fly-choice-v1.mjs](../site/community/fly-choice-v1.mjs)。
@@ -12,4 +18,4 @@ POST 时服务器用相同设置独立重算原始记录，将 UTF-8 编码的�
 
 ## 维护
 
-在仓库根目录运行 `python3 -m tools.build_overview --check` 核对中英文静态页。在 `community-api/` 运行 `npm ci` 和 `node --test ledger.test.mjs` 核对服务端行为。后端部署在 Netlify 项目 `engram-exo-ledger`，在该目录链接到这个项目后运行 `netlify deploy --prod`。GitHub Pages 继续发布 `site/`。已发表的 v1 模型文件保持稳定；变更计算规则时须使用新版本，并为旧记录保留复算入口。
+在仓库根目录运行 `python3 -m tools.build_overview --check` 核对中英文静态页。在 `community-api/` 运行 `npm ci` 和 `node --test ledger.test.mjs compare.test.mjs` 核对服务端行为。后端部署在 Netlify 项目 `engram-exo-ledger`，在该目录链接到这个项目后运行 `netlify deploy --prod`。GitHub Pages 继续发布 `site/`。已发表的 v1 模型文件保持稳定；变更计算规则时须使用新版本，并为旧记录保留复算入口。

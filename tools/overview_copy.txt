@@ -200,3 +200,13 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 换载体后，延续与副本能否区分？目前没有可判定的实验结果。|怎样分清「我延续了」和「有了一个和我一样的副本」？目前没有能判定的实验结果。|Could an experiment distinguish continuing as yourself from creating an identical copy? We have no result that decides this.
 查看主体连续性的判据|看我们怎样判断这个问题|Read the identity criteria
 回到顶部||Back to top
+接着这份做对照 ↓||Continue with a comparison ↓
+只改一项，再做一次||Change one thing and try again
+从大家的记录里打开一份，或者先保存自己的实验。你可以沿用它的种子和训练次数，再换一种做法。||Open a public record or save a run of your own. Keep its seed and training length, then try a different change.
+想和哪种做法比？||Which change would you like to compare?
+预览对照||Preview comparison
+打开第一份记录||Open first record
+打开第二份记录||Open second record
+把这次对照存到公开库||Publish this follow-up
+这组对照的永久链接||Permanent comparison link
+从公开记录挑一份 ↓||Pick a public record ↓

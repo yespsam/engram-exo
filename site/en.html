@@ -150,10 +150,29 @@
             <p>Each square is a choice. Mint is A; sand is B.</p>
             <p id="run-details"></p>
             <div class="community-links"><a id="record-link" hidden>Open permanent record</a>
-            <button type="button" id="export-run">Download raw data</button></div>
+            <button type="button" id="export-run">Download raw data</button><a id="start-pair" href="#pairing" hidden>Continue with a comparison ↓</a></div>
           </div><p id="result-empty">Run an experiment or open a public record below.</p>
         </article>
       </div>
+      <section class="community-pair" id="pairing" aria-labelledby="pair-title">
+        <h3 id="pair-title">Change one thing and try again</h3>
+        <div id="pair-empty"><p>Open a public record or save a run of your own. Keep its seed and training length, then try a different change.</p><a href="#public-runs">Pick a public record ↓</a></div>
+        <div id="pair-tools" hidden>
+          <p id="pair-settings"></p>
+          <label for="pair-condition">Which change would you like to compare?</label>
+          <select id="pair-condition"></select>
+          <button type="button" id="pair-preview">Preview comparison</button>
+          <div id="pair-report" hidden>
+            <div class="pair-cards">
+              <div><h4 id="pair-first-name"></h4><strong id="pair-first-count"></strong><p id="pair-first-meta"></p><a id="pair-first-link">Open first record</a></div>
+              <div><h4 id="pair-second-name"></h4><strong id="pair-second-count"></strong><p id="pair-second-meta"></p><a id="pair-second-link" hidden>Open second record</a></div>
+            </div>
+            <p id="pair-outcome"></p>
+            <div class="community-links"><button type="button" id="pair-save" hidden>Publish this follow-up</button><a id="pair-share" hidden>Permanent comparison link</a></div>
+          </div>
+          <p id="pair-status" role="status"></p>
+        </div>
+      </section>
       <div class="community-register" id="public-runs"><h3>Public experiments</h3>
         <p>Each run has its own ID. Open it to see the settings, individual choices and checksum. Your browser checks the result by repeating it.</p>
         <div id="list-message" role="status"></div><ol id="public-list"></ol>

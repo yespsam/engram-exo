@@ -9,7 +9,8 @@ const participant = /^F-[0-9a-f]{16}$/;
 const headers = {'Access-Control-Allow-Origin':site, 'Access-Control-Allow-Methods':'GET, POST, OPTIONS',
   'Access-Control-Allow-Headers':'Content-Type', 'Cache-Control':'no-store', 'Vary':'Origin'};
 const json = (value, status=200) => Response.json(value, {status,headers});
-const sameRun = (a,b) => a.participant===b.participant && a.sha256===b.sha256;
+const sameRun = (a,b) => a.participant===b.participant && a.sha256===b.sha256 &&
+  (a.parentId ?? null)===(b.parentId ?? null);
 
 export function handler(store) {
   return async req => {
@@ -54,10 +55,23 @@ export function handler(store) {
     const record={id:input.id,participant:input.participant,space:space.slice(0,-1),
       savedAt:new Date().toISOString(),model,modelSha256:modelHash,sha256:hash,data};
     // A lost response or two simultaneous retries must keep the original receipt.
+    if ('parentId' in input) {
+      if (typeof input.parentId!=='string' || !keyFormat.test(input.parentId) || input.parentId===input.id)
+        return json({error:'parent-id'},400);
+      record.parentId=input.parentId;
+    }
     const key=space+record.id;
     const existing=await store.get(key,{type:'json'});
     if(existing) return sameRun(existing,record)?json(existing):json({error:'id-conflict'},409);
     if(Math.abs(Date.now()-Number(record.id.slice(0,13)))>7*86400000) return json({error:'timestamp'},400);
+    if(record.parentId) {
+      const parent=await store.get(space+record.parentId,{type:'json'});
+      if(!parent) return json({error:'parent-missing'},404);
+      if(parent.model!==model || parent.modelSha256!==modelHash ||
+         parent.data.seed!==data.seed || parent.data.training!==data.training || parent.data.condition===data.condition)
+        return json({error:'unmatched-parent'},422);
+      record.parentSha256=parent.sha256;
+    }
     const {modified}=await store.setJSON(key,record,{onlyIfNew:true});
     if(modified) return json(record,201);
     const prior=await store.get(key,{type:'json'});

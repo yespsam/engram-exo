@@ -150,10 +150,29 @@
             <p>每格是一次选择。薄荷绿表示 A，沙色表示 B。</p>
             <p id="run-details"></p>
             <div class="community-links"><a id="record-link" hidden>打开永久记录</a>
-            <button type="button" id="export-run">下载原始数据</button></div>
+            <button type="button" id="export-run">下载原始数据</button><a id="start-pair" href="#pairing" hidden>接着这份做对照 ↓</a></div>
           </div><p id="result-empty">运行一次，或从下方打开一份公开记录。</p>
         </article>
       </div>
+      <section class="community-pair" id="pairing" aria-labelledby="pair-title">
+        <h3 id="pair-title">只改一项，再做一次</h3>
+        <div id="pair-empty"><p>从大家的记录里打开一份，或者先保存自己的实验。你可以沿用它的种子和训练次数，再换一种做法。</p><a href="#public-runs">从公开记录挑一份 ↓</a></div>
+        <div id="pair-tools" hidden>
+          <p id="pair-settings"></p>
+          <label for="pair-condition">想和哪种做法比？</label>
+          <select id="pair-condition"></select>
+          <button type="button" id="pair-preview">预览对照</button>
+          <div id="pair-report" hidden>
+            <div class="pair-cards">
+              <div><h4 id="pair-first-name"></h4><strong id="pair-first-count"></strong><p id="pair-first-meta"></p><a id="pair-first-link">打开第一份记录</a></div>
+              <div><h4 id="pair-second-name"></h4><strong id="pair-second-count"></strong><p id="pair-second-meta"></p><a id="pair-second-link" hidden>打开第二份记录</a></div>
+            </div>
+            <p id="pair-outcome"></p>
+            <div class="community-links"><button type="button" id="pair-save" hidden>把这次对照存到公开库</button><a id="pair-share" hidden>这组对照的永久链接</a></div>
+          </div>
+          <p id="pair-status" role="status"></p>
+        </div>
+      </section>
       <div class="community-register" id="public-runs"><h3>大家的实验记录</h3>
         <p>每一份都有独立编号。打开后可以查看条件、逐次选择和校验值，也可以在自己的浏览器里重做。</p>
         <div id="list-message" role="status"></div><ol id="public-list"></ol>
