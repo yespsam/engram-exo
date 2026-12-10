@@ -40,6 +40,17 @@ jobs:
         run: make PYTHON=python simulated-paired-recall-retest
       - name: Check the sealed retest capture under the default agreement rule
         run: make PYTHON=python paired-recall-agreement
+      - name: Replay the new study day, four reverse checks and the cold archive
+        run: make PYTHON=python paired-reverse-audit
+      - name: Save the verified 16-packet cold archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-reverse-audit-cold
+          path: |
+            build/paired-reverse-audit/cold.nor
+            build/paired-reverse-audit/cold-verification.json
+            build/paired-reverse-audit/results.json
+          if-no-files-found: error
 
   archive-experiments:
     strategy:

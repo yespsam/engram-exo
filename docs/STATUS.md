@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## 新学习日的反向编码抽查 · 待用户确认
+
+新学习记录隔日回忆后先封存 12 个原包，11 个交付、0 个 retry、1 个未知。按预定顺序盲选前 4 个已交付题，反向抽查后第 2、4 题改记为未知。两题的原交付均与本人确认相反，误撤原本一致的交付 0 题。全场另有 1 个与确认相反的交付未抽中。12 个原包及 4 个抽查包、原 P8 及追加 P8 段均经 ASB0 文件 SPI 模拟断电冷读还原。参与者、回忆与脑电均为 synthetic，结论限于软件流程。[协议](PAIRED_REVERSE_AUDIT_PROTOCOL.md) · [盲选名单](paired-reverse-audit/selection.json) · [报告与复现](PAIRED_REVERSE_AUDIT_RESULTS.md)
+
 ## 同一采集的一致读数与条件重发 · 待用户确认
 
 复测原采集按默认 `paired-agree4x2-v1` 生成并封存 12 个原包。开封后第 10 题为右、右，交付右，本人确认左。预期的 retry 未出现，页面重发 0 次，重发后交付不适用。全场 11 个交付、0 个 retry、1 个未知。十次整体读数的四格与原复测相符；ASB0 文件 SPI 断电至少 5 秒后整片比对一致。参与者、回忆内容、脑电均为 synthetic。[运行前协议](PAIRED_RECALL_AGREEMENT_PROTOCOL.md) · [本轮评分与复现](PAIRED_RECALL_AGREEMENT_RESULTS.md) · [上轮最终 CI 与逐词学习对照补记](PAIRED_RECALL_RETEST_REVIEW.md)
