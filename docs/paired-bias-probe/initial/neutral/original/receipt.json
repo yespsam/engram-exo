@@ -1,0 +1,74 @@
+{
+  "origin": "synthetic",
+  "session": "5bdc9c08-d1d4-4422-9864-fabb6a6df49b",
+  "files": {
+    "receiver/manifest.json": "a2ee473a9c9b307176710bbf5482d4632f071078dd5b96793e0529c9e6cff2d7",
+    "blind/waveform.exo": "1558766aef9ecb0d785f974c6700b2ebc148a81f5d8d3f19d4a320b82c02f688",
+    "blind/packets.asend.jsonl": "898b241fd60fbf19c2dd9810fea46ce7539cd04f2c580dacd5674210d9a380c2",
+    "blind/predictions.json": "c77b56a7273ae855afc5761b3e48433ca1f0625d707db01bc02305064ee4d829",
+    "private/key.json": "3eff647c26b7173c5aaa29872f5bbfbfb60f05dba7c8a5e39adab8bc022419f8",
+    "private/page-trace.json": "833b99716ce2248b0ea253dfcf0f418774e663bec1acd160fccc398e2f2b8073",
+    "private/study.json": "a0627f396ac0aacfa4551d8c0eb08894c9ab645e9ced1c9c9518dd7e038dd947",
+    "private/prompts.json": "2fd16fda53c54026918ba6358085a6b5037102357ced1dfe98c763bb9d7d39b6"
+  },
+  "capture_arrays": {
+    "receiver/capture.npz": {
+      "channels": {
+        "dtype": "<U4",
+        "shape": [
+          10
+        ],
+        "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+      },
+      "green_left": {
+        "dtype": "|u1",
+        "shape": [
+          156252
+        ],
+        "sha256": "4e09cc52bec0f0890da9634344caf0e58becf72599621ce10c9464f4349db4aa"
+      },
+      "green_right": {
+        "dtype": "|u1",
+        "shape": [
+          156252
+        ],
+        "sha256": "38d43ff2e247d8e3888d68ca8c0853a275aa781d6eca8f9473f99aa295ab1136"
+      },
+      "origin": {
+        "dtype": "<U9",
+        "shape": [],
+        "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+      },
+      "rate_hz": {
+        "dtype": "<i8",
+        "shape": [],
+        "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+      },
+      "sample": {
+        "dtype": "<i8",
+        "shape": [
+          156252
+        ],
+        "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+      },
+      "session": {
+        "dtype": "<U36",
+        "shape": [],
+        "sha256": "f0710ab0940cd48c29ec4a9aadb3ceff5febcd5d46412d801e842d6ecdbf3ae1"
+      },
+      "unit": {
+        "dtype": "<U2",
+        "shape": [],
+        "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+      },
+      "uv": {
+        "dtype": "<f4",
+        "shape": [
+          156252,
+          10
+        ],
+        "sha256": "509ef3e6acf529b116420276b19be3bb0aadb43f524e15cb7aab8e0644d551ed"
+      }
+    }
+  }
+}
