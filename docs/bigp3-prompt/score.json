@@ -1,0 +1,85 @@
+{
+  "people": 36,
+  "visit_ids": 107,
+  "total": {
+    "files": 108,
+    "trials": 756,
+    "classifier_correct": 0,
+    "classifier_wrong": 0,
+    "classifier_unscorable": 756,
+    "shown_correct": 0,
+    "shown_wrong": 0,
+    "shown_unscorable": 756,
+    "disabled_or_missing_display": 378,
+    "override_used": 0,
+    "coordinate_conflict": 756,
+    "next_prompt_after_shown_error": {
+      "different_character": 0,
+      "same_character": 0,
+      "end_of_file": 0,
+      "next_unknown": 0
+    }
+  },
+  "by_condition": {
+    "ColorIntensification": {
+      "files": 36,
+      "trials": 252,
+      "classifier_correct": 0,
+      "classifier_wrong": 0,
+      "classifier_unscorable": 252,
+      "shown_correct": 0,
+      "shown_wrong": 0,
+      "shown_unscorable": 252,
+      "disabled_or_missing_display": 112,
+      "override_used": 0,
+      "coordinate_conflict": 252,
+      "next_prompt_after_shown_error": {
+        "different_character": 0,
+        "same_character": 0,
+        "end_of_file": 0,
+        "next_unknown": 0
+      }
+    },
+    "Grey-to-Color": {
+      "files": 36,
+      "trials": 252,
+      "classifier_correct": 0,
+      "classifier_wrong": 0,
+      "classifier_unscorable": 252,
+      "shown_correct": 0,
+      "shown_wrong": 0,
+      "shown_unscorable": 252,
+      "disabled_or_missing_display": 140,
+      "override_used": 0,
+      "coordinate_conflict": 252,
+      "next_prompt_after_shown_error": {
+        "different_character": 0,
+        "same_character": 0,
+        "end_of_file": 0,
+        "next_unknown": 0
+      }
+    },
+    "Grey-to-White": {
+      "files": 36,
+      "trials": 252,
+      "classifier_correct": 0,
+      "classifier_wrong": 0,
+      "classifier_unscorable": 252,
+      "shown_correct": 0,
+      "shown_wrong": 0,
+      "shown_unscorable": 252,
+      "disabled_or_missing_display": 126,
+      "override_used": 0,
+      "coordinate_conflict": 252,
+      "next_prompt_after_shown_error": {
+        "different_character": 0,
+        "same_character": 0,
+        "end_of_file": 0,
+        "next_unknown": 0
+      }
+    }
+  },
+  "annotations": [
+    "Begin recording"
+  ]
+}

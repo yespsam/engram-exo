@@ -1,0 +1,32 @@
+{
+  "prompt_sequences": [
+    {
+      "sequence": [
+        "D",
+        "R",
+        "I",
+        "V",
+        "I",
+        "N",
+        "G"
+      ],
+      "files": 108
+    }
+  ],
+  "within_file_next_cues": {
+    "different": 648
+  },
+  "rowcol_address_minus_selected_id": {
+    "1": 756
+  },
+  "id_disagrees_with_cue": 120,
+  "display_enabled": 378,
+  "id_disagrees_with_cue_display_enabled": {
+    "different": 52,
+    "end_of_file": 8
+  },
+  "confirmed_first_resend_success_rate": null,
+  "stimulus_check": {
+    "matches_cue": 756
+  }
+}
