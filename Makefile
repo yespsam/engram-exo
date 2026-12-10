@@ -169,6 +169,11 @@ annotated-handoff-score: | build
 	$(PYTHON) -m tools.annotated_handoff_score $(ANNOTATED_REF) $(ANNOTATED_REF) $(ANNOTATED_RUN)/score.json
 	cmp $(ANNOTATED_REF)/score.json $(ANNOTATED_RUN)/score.json
 
+.PHONY: annotated-handoff-unknowns
+annotated-handoff-unknowns: | build
+	$(PYTHON) -m tools.annotated_unknowns $(ANNOTATED_REF) $(ANNOTATED_RUN)/unknowns.json
+	cmp $(ANNOTATED_REF)/unknowns.json $(ANNOTATED_RUN)/unknowns.json
+
 .PHONY: cup-locator cup-locator-initial cup-locator-replication cup-locator-score
 cup-locator-initial cup-locator-replication: cup-locator-%: | build
 	$(PYTHON) -m tools.cup_locator_trial predict $* $(PHOTO_CACHE) $(CUP_REF) $(CUP_RUN)/$*
