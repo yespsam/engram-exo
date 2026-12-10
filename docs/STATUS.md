@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## 模拟隔日回忆中断审计 · 待用户确认
+
+两场均在第三道回忆题发送中中断，一场按 Esc，一场切到另一标签页。每场保留两次已确认尝试，盲清单及私下评分键均标为 interrupted，同一标签页刷新后重导出逐字节一致。封存后原接收端两次均以退出码 1 拒收，标准输出为空，没有预测或包，中断题完整交付为零。参与者、回忆与 EEG 为合成，结论限于软件流程。`make simulated-paired-recall-interruption` 可重放。[运行前协议](PAIRED_RECALL_INTERRUPTION_PROTOCOL.md) · [审计报告](PAIRED_RECALL_INTERRUPTION_RESULTS.md) · [逐场评分](paired-recall-interruption/score.json)
+
 ## 模拟隔日回忆与主动发送台架 · 待用户确认
 
 合成参与者学习 12 个物品词（左右各 6 个），在模拟时钟推进 24 小时 15 分后重载同一学习文件。48 次校准与 12 次发送产生的 600 次呈现、60 个双光敏结束标记均与 250 Hz NPZ 对齐。先封存主预测、眼电与刺激前对照，后开封评分，四格逐题符合预设 3、3、2、2，缺报告与缺信号各 1 题。两种畸形光敏副本均拒收。本场 12 个包和全场 P8 波形经文件 SPI 模拟断电 5.002 秒后逐字节一致。参与者、回忆内容和脑电均为合成；同一人的隔日回忆与实时主动发送仍待设备和实采条件。`make simulated-paired-recall` 可重放。[步骤与结果](SIMULATED_PAIRED_RECALL_BENCH.md) · [封存回执](simulated-paired-recall/receipt.json) · [评分及断电记录](simulated-paired-recall/results.json)

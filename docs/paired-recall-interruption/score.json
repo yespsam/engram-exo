@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "receipt_sha256": "82ed39c2ddba7eb7e4527d13dbdbfee919feb4fa289c2bbcd2ff8fba6b9185c0",
+  "cases": {
+    "escape": {
+      "session": "d0de5791-bbbe-4e5b-83d9-8c8bb2b2b80a",
+      "origin": "synthetic",
+      "status": "interrupted",
+      "trigger": [
+        [
+          "Escape",
+          true,
+          false
+        ]
+      ],
+      "saved_confirmations": [
+        "dfd8e3df-f322-4054-bac0-bef38769fb86",
+        "f3c3e651-5759-41f4-a69a-7ea76f38c6cb"
+      ],
+      "finished_calibrations": 48,
+      "interrupted_trial": "af8e68f0-8cc6-43a2-b5a0-f857ba1b9eac",
+      "unstarted_tests": 9,
+      "partial_flash_samples": 32,
+      "same_tab_exports_identical": true,
+      "complete_deliveries": 0,
+      "receiver_exit": 1,
+      "diagnostic": "ValueError: Invalid or interrupted blind display log",
+      "stdout_bytes": 0,
+      "predictions_written": false,
+      "packets_written": false
+    },
+    "background": {
+      "session": "4c8e8566-570e-4337-b1f5-d591dd70e6f9",
+      "origin": "synthetic",
+      "status": "interrupted",
+      "trigger": [
+        [
+          "visibilitychange",
+          true,
+          true
+        ],
+        [
+          "visibilitychange",
+          true,
+          false
+        ]
+      ],
+      "saved_confirmations": [
+        "ed71f25e-df6a-4580-806a-1d06148fff08",
+        "37ba0bf6-2118-44d5-8d29-45870c52ed1c"
+      ],
+      "finished_calibrations": 48,
+      "interrupted_trial": "bd480d0f-8a26-4f2d-a7e9-4ef8ed3df33e",
+      "unstarted_tests": 9,
+      "partial_flash_samples": 32,
+      "same_tab_exports_identical": true,
+      "complete_deliveries": 0,
+      "receiver_exit": 1,
+      "diagnostic": "ValueError: Invalid or interrupted blind display log",
+      "stdout_bytes": 0,
+      "predictions_written": false,
+      "packets_written": false
+    }
+  }
+}
