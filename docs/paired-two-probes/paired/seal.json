@@ -1,0 +1,19 @@
+{
+  "origin": "synthetic",
+  "files": {
+    "original/seal.json": "8100682f3d48186ef328a260b57208927757b239bf6dd7942f35c93b13f01522",
+    "paired/verdict.json": "aa327f4d9f05248b7640c748f482f343e2ec70be59fe460ceaa104d842de32bf",
+    "neutral/probe/predictions.json": "d0da34a8eef703a838057477ab86b451117f8ce509e93ebe12812f65a7a21a70",
+    "neutral/probe/packets.asend.jsonl": "b821d12c85476c12ce3aa38e09d49c1c8ebb9d3892edc643eb8beb48f033eaf0",
+    "neutral/second/predictions.json": "cb3309a3d59463ccc86c28336478a35eebaf651a9cb1025fbceba557a3411733",
+    "neutral/second/packets.asend.jsonl": "4971d985cd73f0132ec55f421046168d1d2d72dc665af610978be23fc24144eb",
+    "left/probe/predictions.json": "2262913395a95558e4b560f30216a8817f1b8f24b3365e6b217f003770f3d665",
+    "left/probe/packets.asend.jsonl": "0276965ed4c93f8f9b1dacf5caf07dec4dfe4bed260c98c84c2ad3132166eac0",
+    "left/second/predictions.json": "972071a8400353b60955bb6bb7380a592301d1277e1b4566138f61c335f0d8ec",
+    "left/second/packets.asend.jsonl": "ef4a7ad54e47a0a293d401247c35f8587ca0ac8367bd4de2671d4b1dec96537c",
+    "right/probe/predictions.json": "bd73f4f6d53941161ddf483b90a4a5085fb1ccd168d90dd59141f7298db894a5",
+    "right/probe/packets.asend.jsonl": "6cfa5dbb54d61cce935bc1bd28c86cafd8d77c9256566f1436c1f23c18ab1a9f",
+    "right/second/predictions.json": "fba44803b54f58fba29ce5a3212d706535b15a422344d75f052d7d0400c6fb38",
+    "right/second/packets.asend.jsonl": "7eca644eae953e7835d2edc0d8cb6deafdee4b18b906580f340fc0cdbdd88477"
+  }
+}
