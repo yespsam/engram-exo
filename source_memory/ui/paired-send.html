@@ -10,10 +10,10 @@
 <main>
 <section id="home"><div class="rule"></div><h1>记住位置，再发送回忆</h1>
 <p>第一天学习 12 个物品的位置，保存学习记录。次日载入同一份记录，先完成 48 次注意力校准，再用相同方式发送每件物品的位置。</p>
-<button class="primary" id="learn">开始学习</button>
+<div id="memory-entry"><button class="primary" id="learn">开始学习</button>
 <label>载入已保存的学习记录 <input type="file" id="restore" accept=".json,application/json"></label>
 <label>回忆场次 <select id="origin"><option value="behavior_only">流程演练 · 无脑电</option><option value="recorded">配合同步脑电采集</option></select></label>
-<button id="recall" disabled>准备回忆场次</button><p id="message" role="status"></p>
+<button id="recall" disabled>准备回忆场次</button></div><button id="device-short" class="primary" hidden>准备设备短录</button><p id="message" role="status"></p>
 </section>
 <section id="study" hidden><span id="study-progress"></span><h1>记住这个物品出现的位置</h1>
 <div id="shelf"><span id="left-item"></span><span id="right-item"></span></div>
@@ -24,5 +24,5 @@
 <div id="symbols"><b id="sym-left"></b><span>·</span><b id="sym-right"></b></div>
 <div id="actions"></div></section>
 <section id="end" hidden><h1 id="outcome"></h1><p id="reason"></p>
-<button id="manifest" class="primary">导出盲测清单</button> <button id="key">单独导出评分键</button></section>
+<button id="manifest" class="primary">导出盲测清单</button> <button id="key">单独导出评分键</button> <button id="instructions" hidden>导出已知指令表</button></section>
 </main><div id="markers" aria-hidden="true"><i></i><i></i></div></body></html>

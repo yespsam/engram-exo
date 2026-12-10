@@ -3,7 +3,8 @@
 const $ = id => document.getElementById(id);
 const protocol = "exo-paired-send/1";
 const words = ["收音机","钥匙","台灯","茶壶","手表","邮票","书包","雨伞","相机","杯子","铅笔","剪刀"];
-const storeKey = protocol + "/last";
+const deviceShort = new URLSearchParams(location.search).get("bench") === "device-short";
+const storeKey = protocol + (deviceShort ? "/device-short/last" : "/last");
 let learning, studyIndex, run, index, busy = false, generation = 0;
 
 function shuffle(input) {
@@ -90,17 +91,32 @@ function end(status, reason) {
   generation++; busy = false; showSymbols(null);
   run.status = status; checkpoint();
   $("key").hidden = Boolean(run.probe);
+  $("instructions").hidden = !deviceShort || !run.probe || run.status !== "complete";
   $("outcome").textContent = status === "complete" ? "本场已完成" : "本场已中断";
   $("reason").textContent = reason; screen("end");
+}
+if (deviceShort) {
+  document.title = "真实设备短录 · ENGRAM//EXO";
+  $("home").querySelector("h1").textContent = "四条已知方向的设备短录";
+  $("home").querySelector("p").textContent = "先准备设备，记下场次号。两路光敏与 EEG 在同一时钟上开始记录后，再按提示逐题发送。";
+  $("memory-entry").hidden = true;
+  $("device-short").hidden = false;
+  $("device-short").onclick = () => startPhysicalProbes(crypto.randomUUID(), ["left","right","right","left"], "recorded");
+  $("instructions").onclick = () => {
+    if (!run?.probe || run.status !== "complete") return;
+    download(run.session+"-instructions.json", {session:run.session,
+      trials:run.rows.map(({trial, physical}) => ({trial, physical}))});
+  };
 }
 function calibrationCount() { return run.reverse || run.probe ? 0 : 48; }
 
 // New instructed transmissions in the synthetic bench. No learning file or recall report is used.
-function startPhysicalProbes(session, directions) {
+function startPhysicalProbes(session, directions, origin = "synthetic") {
   if (run?.status === "in_progress" || !session || !Array.isArray(directions) ||
       directions.length !== 4 || directions.filter(x=>x==="left").length !== 2 ||
       directions.filter(x=>x==="right").length !== 2) throw Error("Invalid probe schedule");
-  run = {protocol, session, origin:"synthetic", status:"in_progress", probe:true,
+  if (origin !== "synthetic" && !(deviceShort && origin === "recorded")) throw Error("Invalid probe origin");
+  run = {protocol, session, origin, status:"in_progress", probe:true,
          rows:directions.map(physical=>({physical, trial:crypto.randomUUID(), green_left:pattern()}))};
   index = 0; checkpoint(); rest();
 }
@@ -130,7 +146,9 @@ function rest() {
   if (run.probe) {
     $("progress").textContent = "物理方向探针 " + (index+1) + " / " + run.rows.length;
     $("prompt").textContent = row.physical === "left" ? "请发送物理左" : "请发送物理右";
-    $("guide").textContent = "按屏幕给出的方向发送。";
+    $("guide").textContent = deviceShort
+      ? "保持注视中央，注意" + (row.physical === "right" ? "绿色 +" : "红色 ×") + "，符号会交换位置。"
+      : "按屏幕给出的方向发送。";
     action("开始发送", send);
     return;
   }

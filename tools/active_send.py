@@ -14,12 +14,12 @@ import numpy as np
 from scipy.io import loadmat
 
 from engram.cartridge import atomic_write, write_sidecar
+from source_memory.paired_format import CHANNELS
 from tools.paired_memory_score import error_counts
 from tools.recognition import predict
 from tools.wave_archive import nor_roundtrip
 
 LOCK = Path(__file__).with_name("active-send-sources.json")
-CHANNELS = (("P7", "P8"), ("P3", "P4"), ("PO7", "PO8"), ("PO3", "PO4"))
 METHODS = ("eeg", "eye", "pre")
 TRAIN = np.repeat([1, 0], 24)
 

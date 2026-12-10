@@ -61,6 +61,10 @@ paired-bias-probe: | build
 	$(PYTHON) -m tools.paired_bias_direction score $(BIAS_DIRECTION_BENCH)
 	$(PYTHON) -m tools.paired_bias_direction compare $(BIAS_DIRECTION_BENCH)
 
+.PHONY: known-direction-kit
+known-direction-kit: | build
+	$(PYTHON) -m tools.package_device_intake build/engram-exo-device-intake.zip
+
 AGREEMENT_BENCH = build/paired-recall-agreement
 
 .PHONY: paired-recall-agreement

@@ -4,15 +4,17 @@
 
 ## 录什么
 
-1. 在研究环境中，从仓库根目录运行 `make source-task`，打开[设备短录入口](http://127.0.0.1:8742/paired-send.html?bench=device-short)。点「准备设备短录」生成匿名场次号，记入采集软件。将两个光敏探头分别对准屏幕右下角的左、右方块。记录设备型号、两个实际辅助通道、同一采样时钟的依据和转换阈值。
+1. 解压交接包，在包根目录运行 `python -m http.server 8742 --bind 127.0.0.1 --directory source_memory/ui`（仓库内也可用 `make source-task`），打开[设备短录入口](http://127.0.0.1:8742/paired-send.html?bench=device-short)。点「准备设备短录」生成匿名场次号，记入采集软件。将两个光敏探头分别对准屏幕右下角的左、右方块。记录设备型号、两个实际辅助通道、同一采样时钟的依据和转换阈值。
 2. 经参与者同意并具备实验室适用的实采条件后，用同一采样时钟连续记录 250 Hz EEG、HEOG、VEOG 和两路光敏电平。先记录暗基线，再点「开始发送」。屏幕会明确提示方向和应注意的符号。右对应绿色 +，左对应红色 ×；注视中央，注意目标符号，它在十次呈现中会换侧。每题结束均无解码反馈。用设备测试信号做无人接线检查也可，另标为体外检查，不能计为参与者发送。
 3. 四题结束、两路回到低电平后再停止录制。分别导出页面的盲显示清单和已知指令表。保存原始设备文件与转换说明，以匿名场次号私下交接。个人标识、原始脑电和参与者材料留在约定的数据保管环境。
 
 ## 怎么交接
 
 - `manifest.json` 为浏览器导出的完整盲显示清单，`instructions.json` 单独记录同一场次四个试次号与屏幕给出的方向，供验收时匹配。
-- `capture.npz` 使用[现有接收端的字段](PAIRED_MEMORY.md#接入同步采样与盲评分)。`session` 与页面一致，`origin=recorded`、`rate_hz=250`、`unit=uV`。整数 `sample` 从零连续，`uv` 每行一个采样点，`channels` 至少包含 P7、P8、P3、P4、PO7、PO8、PO3、PO4、HEOG、VEOG。两个等长的 0/1 数组 `green_left`、`green_right` 来自分别接入设备的两只光敏传感器。原始设备计数器的断点需保留；用重新编号掩盖丢样会使核对失去意义。
+- `capture.npz` 使用[现有接收端的字段](https://github.com/yespsam/engram-exo/blob/c2da4bf/docs/PAIRED_MEMORY.md#接入同步采样与盲评分)。`session` 与页面一致，`origin=recorded`、`rate_hz=250`、`unit=uV`。整数 `sample` 从零连续，`uv` 每行一个采样点，`channels` 至少包含 P7、P8、P3、P4、PO7、PO8、PO3、PO4、HEOG、VEOG。两个等长的 0/1 数组 `green_left`、`green_right` 来自分别接入设备的两只光敏传感器。原始设备计数器的断点需保留；用重新编号掩盖丢样会使核对失去意义。
 - 同时给出原始设备文件 SHA-256、记录类型（参与者 / 体外）、通道映射和导出方法。设备按其他格式落盘，可交原始格式先核对适配条件。软件事件、浏览器帧时戳或单路重建的左右标记不足以核对两路物理信号。
+
+验收工具使用 Python 3 和 NumPy（项目测试版本 2.0.2）。若未安装，在实验室 Python 环境运行 `python -m pip install numpy==2.0.2`。呈现页和验收都在本地运行。文件名可用实际下载路径替换。
 
 ```sh
 python -m tools.known_direction_intake manifest.json instructions.json capture.npz
@@ -20,9 +22,31 @@ python -m tools.known_direction_intake manifest.json instructions.json capture.n
 
 本命令只读文件。成功时输出输入 SHA-256、试次配对、采样数和双路结束边沿最大偏差；拒收时退出非零并将诊断写入标准错误。沿用已有光敏脉冲分组规则，核对 4 组 × 10 次呈现、每组左右各 5 次、顺序与盲清单一致、4 次双路结束标记且两路上升沿最多相差 3 个采样点。缺试次、错场、中断、合成来源或缺有效采集会被拒收。结构验收和设备来源分开登记，文件自身不能证明传感器接线，也不能证明谁在发送。四题没有训练同场接收器，不以方向正确率作为接收条件。
 
+设备桥导出示意如下。变量来自同一次设备采集；辅助模拟通道须先按记录在案的阈值转成亮暗。请从设备的原始采样编号减去首编号，保留可能的间断。
+
+```python
+import numpy as np
+
+np.savez_compressed("capture.npz", session=session_id, origin="recorded",
+                    unit="uV", rate_hz=250, channels=np.asarray(channel_names, dtype=str),
+                    sample=sample_counter - sample_counter[0], uv=voltages_in_microvolts,
+                    green_left=left_sensor_level, green_right=right_sensor_level)
+```
+
+记录单可直接复制填写：
+
+| 项目 | 实验室填写 |
+| --- | --- |
+| 匿名场次号、记录类型（参与者 / 体外） | |
+| 采集板型号、原始格式、原始文件 SHA-256 | |
+| EEG/EOG 通道映射、单位转换 | |
+| 左 / 右传感器输入、阈值与极性 | |
+| 同钟依据、原始采样编号与掉样检查结果 | |
+| 屏幕刷新率、浏览器、设备导出方法 | |
+
 ## 已核对的数据来源
 
-公开的 Reichert 数据含 250 Hz 真人 EEG 和注意力任务；原研究用光敏二极管同步。本地核对 P02.mat（SHA-256 `8ee1fd2b9ea3e101e299951af4b69893136b4ad395b5bf16e3189694076989d2`）的 EEG、眼电与刺激数组，项目回放另行重建双路结束标记。因此这份数据继续用于历史接收器回放，真实设备短录仍待交付。[数据发布方](https://doi.org/10.24352/UB.OVGU-2020-155) · [历史回放代码](../tools/paired_send_replay.py)
+公开的 Reichert 数据含 250 Hz 真人 EEG 和注意力任务；原研究用光敏二极管同步。本地核对 P02.mat（SHA-256 `8ee1fd2b9ea3e101e299951af4b69893136b4ad395b5bf16e3189694076989d2`）的 EEG、眼电与刺激数组，项目回放另行重建双路结束标记。因此这份数据继续用于历史接收器回放，真实设备短录仍待交付。[数据发布方](https://doi.org/10.24352/UB.OVGU-2020-155) · [历史回放代码](https://github.com/yespsam/engram-exo/blob/c2da4bf/tools/paired_send_replay.py)
 
 ## 实验室第一次询问用语
 
