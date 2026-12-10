@@ -1,0 +1,127 @@
+{
+  "origin": "synthetic",
+  "session": "6a56ba6f-3697-4c39-8ba9-cd93d6b64c82",
+  "files": {
+    "private/study.json": "71be30754c5b503ea15539e837daec62fbd02863d5852666bac7b800a6cc8019",
+    "private/key.json": "a7babad0f4d06f57b51b4b0ea7e7571e5a21223bbf6c9e91bc6be39b40f0ae9c",
+    "private/page-trace.json": "c8541d05a1653c7873f333611dab78ede4243e5bac135eefa354c7f696957b47",
+    "receiver/manifest.json": "6cdbb67140b205f1a8b1b91170d17f46a15190b0bca6c0e3b52f1f12279cb5a9",
+    "blind/predictions.json": "95769fe4b1c01996f8b43f188bcd667aabecbd63e72283c218ce7d64b523b7c2",
+    "blind/packets.asend.jsonl": "fc0e77c62ea89665780fdcc90260523cab945fa527f5398384715cab675bad33",
+    "blind/waveform.exo": "90cead3b532e3ab82d0a6038667dc4a6e7538635e89edd4668b29ef47ff37a19"
+  },
+  "capture_arrays": {
+    "channels": {
+      "dtype": "<U4",
+      "shape": [
+        10
+      ],
+      "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+    },
+    "green_left": {
+      "dtype": "|u1",
+      "shape": [
+        156252
+      ],
+      "sha256": "079fcac83c054209a6acb9e5753295c98e7c1435a2f7863a7361b8ee762e58a9"
+    },
+    "green_right": {
+      "dtype": "|u1",
+      "shape": [
+        156252
+      ],
+      "sha256": "38b9c0d0f666a946276433703ee5f4071329068df0436767f5764e2770769914"
+    },
+    "origin": {
+      "dtype": "<U9",
+      "shape": [],
+      "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+    },
+    "rate_hz": {
+      "dtype": "<i8",
+      "shape": [],
+      "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+    },
+    "sample": {
+      "dtype": "<i8",
+      "shape": [
+        156252
+      ],
+      "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+    },
+    "session": {
+      "dtype": "<U36",
+      "shape": [],
+      "sha256": "40b4e389a862d1cf60dabaee2388e431ad008f39dedbd9bc6fc612ae077a2ac2"
+    },
+    "unit": {
+      "dtype": "<U2",
+      "shape": [],
+      "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+    },
+    "uv": {
+      "dtype": "<f4",
+      "shape": [
+        156252,
+        10
+      ],
+      "sha256": "7fd331461514c6fcd40e025ccc6f595b984cf99a7c80778671139d29290732f6"
+    }
+  },
+  "receiver_sha256": "95769fe4b1c01996f8b43f188bcd667aabecbd63e72283c218ce7d64b523b7c2",
+  "lane_sha256": {
+    "eeg": "380511b8aa1ab7d0718ec84ec849467373ceb4848a3f9c25b23c4f31dfdd1963",
+    "eye": "b4afad060b2fef9a3d2d817f2bebf06cb3d2ca26019734fe3a859ade52efb5b7",
+    "pre": "3fb36db281b9cd5fee27bb38cb1890933c9455c9685df80828c098e0cf2c6ea7"
+  },
+  "optics": {
+    "flashes": 600,
+    "dual_ends": 60,
+    "pulse_width_samples": 63,
+    "interflash_samples": 215,
+    "last_flash_to_end_samples": 215,
+    "end_rise_skew_samples": 1,
+    "samples": 156252,
+    "rate_hz": 250
+  },
+  "rejected": {
+    "end_skew_4": {
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "ValueError: Unexpected interval between flashes"
+    },
+    "extra_pulse": {
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "ValueError: Missing final confirmation marker"
+    },
+    "prediction_one_byte": {
+      "exit": 2,
+      "diagnostic": "paired_memory_score.py: error: Prediction file differs from the recorded digest",
+      "stdout_bytes": 0,
+      "results_written": false,
+      "packets_written": false
+    },
+    "key_one_byte": {
+      "exit": 2,
+      "diagnostic": "paired_memory_score.py: error: Scoring key differs from the recorded digest",
+      "stdout_bytes": 0,
+      "results_written": false,
+      "packets_written": false
+    }
+  },
+  "studies": {
+    "initial": {
+      "session": "b1b4133f-e730-41a9-9e01-56280a17a55b",
+      "study_id": "0102853d-a396-4bc5-bbc2-b850fc4de8b6",
+      "study_sha256": "a992ddebe9e4e81ad158be0a9d59c40b411136b81895d59fb1c705e9e13495b9",
+      "completed_at": 946713624000
+    },
+    "retest": {
+      "session": "6a56ba6f-3697-4c39-8ba9-cd93d6b64c82",
+      "study_id": "a0bb28e5-d3e5-42f0-8bef-61c76718875e",
+      "study_sha256": "71be30754c5b503ea15539e837daec62fbd02863d5852666bac7b800a6cc8019",
+      "completed_at": 946972824000
+    }
+  }
+}
