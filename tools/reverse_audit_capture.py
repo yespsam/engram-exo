@@ -1,6 +1,9 @@
 """Collect the original and reverse physical transmissions for a single synthetic study."""
 from array import array
 from copy import deepcopy
+from dataclasses import dataclass
+from datetime import date, datetime, time, timedelta, timezone
+from pathlib import Path
 
 import numpy as np
 
@@ -10,14 +13,35 @@ from source_memory.paired_fixture import synthetic_capture
 from source_memory.paired_send import CAL, LEADS, blind_predict, groups
 from tools.active_send import TRAIN, save
 from tools.paired_recall_inputs import load, pulse_intervals
-from tools.paired_recall_page import (SIDES, STUDY_EPOCH, chrome_binary, click, collect_pages,
+from tools.paired_recall_page import (ROOT, SIDES, chrome_binary, click, collect_pages,
                                      download, open_day, page_url)
 from tools.simulated_nor_bench import require
 
-EPOCH = STUDY_EPOCH + 6*86_400_000
-AUDIT_EPOCH = EPOCH + 86_400_000 + 70*60_000
-ORIGINAL_STAMP = "2000-01-08T09:00:00Z"
-AUDIT_STAMP = "2000-01-08T09:30:00Z"
+
+@dataclass(frozen=True)
+class AuditSchedule:
+    study_day: date
+    study_seed: int
+    recall_seed: int
+    noise_seed: int
+    audit_seed: int
+    public: Path
+
+    @property
+    def epoch(self):
+        return int(datetime.combine(self.study_day, time(8), tzinfo=timezone.utc).timestamp())*1000
+
+    @property
+    def audit_epoch(self):
+        return self.epoch + 86_400_000 + 70*60_000
+
+    def packet_stamp(self, *, reverse):
+        recall_day = self.study_day + timedelta(days=1)
+        return recall_day.isoformat() + ("T09:30:00Z" if reverse else "T09:00:00Z")
+
+
+INITIAL = AuditSchedule(date(2000, 1, 7), 78101, 78201, 78301, 78401, ROOT/"docs/paired-reverse-audit")
+REPLICATION = AuditSchedule(date(2000, 1, 10), 79101, 79201, 79301, 79401, ROOT/"docs/paired-reverse-replication")
 BUDGET = 4
 PERIOD = 2600
 SIGNALS = ("uv", "green_left", "green_right")
@@ -53,7 +77,7 @@ def verify_markers(log, edges, cap):
         require(pulse_intervals(cap[name]) == expected, "marker differs from page")
 
 
-def acquire(folder, row_numbers, bits, *, reverse):
+def acquire(folder, row_numbers, bits, *, reverse, noise_seed):
     log = load(folder/"receiver/manifest.json")
     require(log["origin"] == "synthetic" and len(log["trials"]) == len(row_numbers) == len(bits),
             "invalid capture schedule")
@@ -66,7 +90,7 @@ def acquire(folder, row_numbers, bits, *, reverse):
         bias = 5 if test > 0 and test % 2 == 0 else 0
         physical = intended ^ int(reverse)
         cap = synthetic_capture(dict(log, trials=[row]), [physical], missing=[0] if test == 12 else [],
-                                seed=78301+number, right_bias=bias)
+                                seed=noise_seed+number, right_bias=bias)
         for name in SIGNALS:
             blocks[name].append(cap[name])
     cap = dict(session=log["session"], origin="synthetic", rate_hz=250, unit="uV", channels=LEADS)
@@ -81,15 +105,16 @@ def acquire(folder, row_numbers, bits, *, reverse):
     atomic_write(folder/"blind/waveform.exo", encode(rec))
 
 
-def collect_original(folder):
-    study, locations, words = collect_pages(folder, study_epoch=EPOCH, study_seed=78101, recall_seed=78201)
-    require(study["completed_at"] == EPOCH+24_000 and len(set(words)) == len(words) == 12, "wrong study day")
+def collect_original(folder, plan):
+    study, locations, words = collect_pages(folder, study_epoch=plan.epoch, study_seed=plan.study_seed,
+                                           recall_seed=plan.recall_seed)
+    require(study["completed_at"] == plan.epoch+24_000 and len(set(words)) == len(words) == 12, "wrong study day")
     save(folder/"private/prompts.json", words)
     bits = TRAIN.tolist()+[intention(locations[w], i) for i, w in enumerate(words, 1)]
-    acquire(folder, range(CAL+12), bits, reverse=False)
+    acquire(folder, range(CAL+12), bits, reverse=False, noise_seed=plan.noise_seed)
 
 
-def collect_checks(first, folder, selection):
+def collect_checks(first, folder, selection, plan):
     from playwright.sync_api import sync_playwright
     study_file = first/"private/study.json"
     study = load(study_file)
@@ -109,7 +134,7 @@ def collect_checks(first, folder, selection):
     errors = []
     with page_url() as url, sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-        page = open_day(browser, url, AUDIT_EPOCH, 78401, errors)
+        page = open_day(browser, url, plan.audit_epoch, plan.audit_seed, errors)
         page.locator("#restore").set_input_files(study_file)
         page.wait_for_function("!document.getElementById('recall').disabled")
         page.evaluate("([session, rows]) => {bench.watchMarkers(); startReverseAudit(session, rows)}",
@@ -137,7 +162,7 @@ def collect_checks(first, folder, selection):
     require([r["green_left"] for r in log["trials"]] == [p["green_left"] for p in schedule],
             "audit changed the physical stimulus sequence")
     save(folder/"links.json", [dict(p, audit_trial=t) for p, t in zip(selection, ids)])
-    acquire(folder, numbers, bits, reverse=True)
+    acquire(folder, numbers, bits, reverse=True, noise_seed=plan.noise_seed)
 
 
 def calibration_and_checks(first, folder):
@@ -158,7 +183,7 @@ def calibration_and_checks(first, folder):
     np.savez_compressed(folder/"receiver/decode-capture.npz", **cap)
 
 
-def receive_checks(manifest, capture, output):
+def receive_checks(manifest, capture, output, timestamp):
     # Blind process: one calibration and four newly transmitted tests, no placeholders or scoring inputs.
     with np.load(capture, allow_pickle=False) as cap:
         physical = blind_predict(load(manifest), cap, agreement=True, test_count=BUDGET)
@@ -169,15 +194,15 @@ def receive_checks(manifest, capture, output):
             row[group] = {k: REVERSE[v] for k, v in row[group].items()}
     save(output/"physical.json", physical)
     save(output/"predictions.json", semantic)
-    atomic_write(output/"packets.asend.jsonl", paired_sidecar(semantic, "synthetic", AUDIT_STAMP,
+    atomic_write(output/"packets.asend.jsonl", paired_sidecar(semantic, "synthetic", timestamp,
                                                              "agreement", test_count=BUDGET))
 
 
 if __name__ == "__main__":
     import argparse
-    from pathlib import Path
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("manifest", "capture", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--timestamp", default=INITIAL.packet_stamp(reverse=True))
     args = parser.parse_args()
-    receive_checks(args.manifest, args.capture, args.output)
+    receive_checks(args.manifest, args.capture, args.output, args.timestamp)
