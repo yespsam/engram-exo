@@ -183,14 +183,15 @@ if __name__ == "__main__":
     if args.prediction_sha256 and hashlib.sha256(raw).hexdigest() != args.prediction_sha256:
         parser.error("Prediction file differs from the recorded digest")
     predictions = json.loads(raw)
-    key_bytes = args.key.read_bytes()
-    if args.key_sha256 is not None and hashlib.sha256(key_bytes).hexdigest() != args.key_sha256:
-        parser.error("Scoring key differs from the recorded digest")
     if args.packets:
         blob = args.packets.read_bytes()
         if hashlib.sha256(blob).hexdigest() != args.packets_sha256:
             parser.error("packet file differs from the recorded digest")
         packets = check_packets(predictions, blob)
+    key_bytes = args.key.read_bytes()
+    if args.key_sha256 is not None and hashlib.sha256(key_bytes).hexdigest() != args.key_sha256:
+        parser.error("Scoring key differs from the recorded digest")
+    if args.packets:
         score = grade_packets(predictions, json.loads(key_bytes), packets)
         if args.export_packets:
             atomic_write(args.export_packets, blob)
