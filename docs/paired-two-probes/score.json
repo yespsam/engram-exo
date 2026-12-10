@@ -1,0 +1,1217 @@
+{
+  "origin": "synthetic",
+  "study_id": "50c2e12e-7ef9-4907-828b-2e685fe135a7",
+  "session": "cb721003-1a4a-4ee3-b0a7-766e8a9e6396",
+  "studied_at": 948528024000,
+  "started_at": 948615324000,
+  "seals": {
+    "original": "8100682f3d48186ef328a260b57208927757b239bf6dd7942f35c93b13f01522",
+    "paired": "57a3c9fdf7a82dfd3cbf3e5034d89f38f5a02058b8e6939d312ce5991216d816"
+  },
+  "arms": {
+    "neutral": {
+      "classes": {
+        "correct": 12
+      },
+      "odd": {
+        "channel_matches": 6,
+        "channel_total": 6,
+        "unassessable": [
+          11
+        ],
+        "first_reversed": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "unilateral": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "added_opposite": [],
+        "added_matching": []
+      },
+      "even": {
+        "channel_matches": 6,
+        "channel_total": 6,
+        "unassessable": [
+          12
+        ],
+        "first_reversed": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "unilateral": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "added_opposite": [],
+        "added_matching": []
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "7843d4bb-14d9-439b-9431-92c64445b81e",
+          "probes": [
+            {
+              "trial": "8e102cde-5674-43b6-9bd7-f8c1d16dae52",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "60d1bce9-5641-43f9-8234-9ed4678daac1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 2,
+          "original_trial": "cadc7da0-3da3-46c7-92f0-8bdb652caf36",
+          "probes": [
+            {
+              "trial": "b5b47ba1-11a0-4789-90f9-a3902645fad4",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "7de37790-2ccc-4a25-bab8-f393eb76b44d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 3,
+          "original_trial": "63754dfe-b974-46e8-b668-c222c2b7fc04",
+          "probes": [
+            {
+              "trial": "86b042ed-8796-4b28-b905-40030a240059",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "108f8842-2f8b-4852-9f06-9d8e1f048fec",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 4,
+          "original_trial": "a254de69-be07-4607-8641-c4bd50b3db98",
+          "probes": [
+            {
+              "trial": "02af5c54-bb7c-4846-9380-a82d83cd0698",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "0f84fa9e-a159-4ae7-8c28-e9047f0380f2",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 5,
+          "original_trial": "6ebc71b0-81d1-4fa2-ba7b-3f1bf13ed525",
+          "probes": [
+            {
+              "trial": "e48e7aa2-138a-46e3-8679-b47b58687425",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "e2b6529d-4059-475b-844d-ec2d6191dafc",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 6,
+          "original_trial": "a418ec6d-f027-42a6-a9b1-14ecfc982034",
+          "probes": [
+            {
+              "trial": "d30d3627-90aa-404a-b669-9af3a95768b1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "d08a73a1-76d0-4512-b094-fed2f02e902a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 7,
+          "original_trial": "c9176b2a-f6e4-4a02-844b-af18f14f9445",
+          "probes": [
+            {
+              "trial": "ea72d2c4-c416-4f9b-9bf1-cd149632c334",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "b7beeda0-19ee-494c-be77-5c729419a21c",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 8,
+          "original_trial": "50b72b26-db49-4079-9f1f-d4d7a1435789",
+          "probes": [
+            {
+              "trial": "3ba10b08-ef7f-484e-9dc1-65ac1824d643",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "a3fc74e1-45e7-4df7-9175-1b92a8bcf5e8",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 9,
+          "original_trial": "032755d7-e450-45e6-8137-aa220dd22b52",
+          "probes": [
+            {
+              "trial": "d09784bb-0d74-4d21-9ce1-78238f0b49bd",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "9a1cb7f6-50b2-4f2c-bbbc-6b8818ebbf88",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 10,
+          "original_trial": "c1660f8e-b000-4f45-9cac-44c8157fc454",
+          "probes": [
+            {
+              "trial": "0b2fba88-d536-4e17-a786-cf3ad05fd0b0",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "828d3425-9dda-408b-8de1-008dee7a345a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 11,
+          "original_trial": "eaa8ba30-b0b5-4935-bb02-1f213e95ee4d",
+          "probes": [
+            {
+              "trial": "056e553e-53a4-4887-82f7-5b8340059d6e",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "7e38d135-951e-4943-9002-5b0ceb35ba10",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": null
+        },
+        {
+          "number": 12,
+          "original_trial": "3681d513-5517-49f9-9545-ed26edcd77c3",
+          "probes": [
+            {
+              "trial": "8cec9629-d5ad-4a8e-a143-8f1464b95f92",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "d3957e78-3a47-4bc0-999c-f4f0c96ad2ae",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "original_opposite": null
+        }
+      ]
+    },
+    "left": {
+      "classes": {
+        "correct": 6,
+        "unilateral_left": 6
+      },
+      "odd": {
+        "channel_matches": 6,
+        "channel_total": 6,
+        "unassessable": [
+          11
+        ],
+        "first_reversed": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "unilateral": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "added_opposite": [],
+        "added_matching": []
+      },
+      "even": {
+        "channel_matches": 6,
+        "channel_total": 6,
+        "unassessable": [
+          12
+        ],
+        "first_reversed": {
+          "both": [],
+          "probe_only": [
+            2,
+            6,
+            10
+          ],
+          "original_only": [
+            4,
+            8
+          ],
+          "neither": []
+        },
+        "unilateral": {
+          "both": [
+            4,
+            8
+          ],
+          "probe_only": [
+            2,
+            6,
+            10
+          ],
+          "original_only": [],
+          "neither": []
+        },
+        "added_opposite": [
+          4,
+          8
+        ],
+        "added_matching": []
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "7843d4bb-14d9-439b-9431-92c64445b81e",
+          "probes": [
+            {
+              "trial": "8e102cde-5674-43b6-9bd7-f8c1d16dae52",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "60d1bce9-5641-43f9-8234-9ed4678daac1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 2,
+          "original_trial": "cadc7da0-3da3-46c7-92f0-8bdb652caf36",
+          "probes": [
+            {
+              "trial": "b5b47ba1-11a0-4789-90f9-a3902645fad4",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "7de37790-2ccc-4a25-bab8-f393eb76b44d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "applied_bias": -5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 3,
+          "original_trial": "63754dfe-b974-46e8-b668-c222c2b7fc04",
+          "probes": [
+            {
+              "trial": "86b042ed-8796-4b28-b905-40030a240059",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "108f8842-2f8b-4852-9f06-9d8e1f048fec",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 4,
+          "original_trial": "a254de69-be07-4607-8641-c4bd50b3db98",
+          "probes": [
+            {
+              "trial": "02af5c54-bb7c-4846-9380-a82d83cd0698",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "0f84fa9e-a159-4ae7-8c28-e9047f0380f2",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "applied_bias": -5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": true
+        },
+        {
+          "number": 5,
+          "original_trial": "6ebc71b0-81d1-4fa2-ba7b-3f1bf13ed525",
+          "probes": [
+            {
+              "trial": "e48e7aa2-138a-46e3-8679-b47b58687425",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "e2b6529d-4059-475b-844d-ec2d6191dafc",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 6,
+          "original_trial": "a418ec6d-f027-42a6-a9b1-14ecfc982034",
+          "probes": [
+            {
+              "trial": "d30d3627-90aa-404a-b669-9af3a95768b1",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "d08a73a1-76d0-4512-b094-fed2f02e902a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "applied_bias": -5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 7,
+          "original_trial": "c9176b2a-f6e4-4a02-844b-af18f14f9445",
+          "probes": [
+            {
+              "trial": "ea72d2c4-c416-4f9b-9bf1-cd149632c334",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "b7beeda0-19ee-494c-be77-5c729419a21c",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 8,
+          "original_trial": "50b72b26-db49-4079-9f1f-d4d7a1435789",
+          "probes": [
+            {
+              "trial": "3ba10b08-ef7f-484e-9dc1-65ac1824d643",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "a3fc74e1-45e7-4df7-9175-1b92a8bcf5e8",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "applied_bias": -5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": true
+        },
+        {
+          "number": 9,
+          "original_trial": "032755d7-e450-45e6-8137-aa220dd22b52",
+          "probes": [
+            {
+              "trial": "d09784bb-0d74-4d21-9ce1-78238f0b49bd",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "9a1cb7f6-50b2-4f2c-bbbc-6b8818ebbf88",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 10,
+          "original_trial": "c1660f8e-b000-4f45-9cac-44c8157fc454",
+          "probes": [
+            {
+              "trial": "0b2fba88-d536-4e17-a786-cf3ad05fd0b0",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "828d3425-9dda-408b-8de1-008dee7a345a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "applied_bias": -5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 11,
+          "original_trial": "eaa8ba30-b0b5-4935-bb02-1f213e95ee4d",
+          "probes": [
+            {
+              "trial": "056e553e-53a4-4887-82f7-5b8340059d6e",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "7e38d135-951e-4943-9002-5b0ceb35ba10",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": null
+        },
+        {
+          "number": 12,
+          "original_trial": "3681d513-5517-49f9-9545-ed26edcd77c3",
+          "probes": [
+            {
+              "trial": "8cec9629-d5ad-4a8e-a143-8f1464b95f92",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "d3957e78-3a47-4bc0-999c-f4f0c96ad2ae",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "applied_bias": -5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "original_opposite": null
+        }
+      ]
+    },
+    "right": {
+      "classes": {
+        "correct": 6,
+        "unilateral_right": 6
+      },
+      "odd": {
+        "channel_matches": 6,
+        "channel_total": 6,
+        "unassessable": [
+          11
+        ],
+        "first_reversed": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "unilateral": {
+          "both": [],
+          "probe_only": [],
+          "original_only": [],
+          "neither": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "added_opposite": [],
+        "added_matching": []
+      },
+      "even": {
+        "channel_matches": 6,
+        "channel_total": 6,
+        "unassessable": [
+          12
+        ],
+        "first_reversed": {
+          "both": [],
+          "probe_only": [
+            4,
+            8
+          ],
+          "original_only": [
+            2,
+            6,
+            10
+          ],
+          "neither": []
+        },
+        "unilateral": {
+          "both": [
+            2,
+            6,
+            10
+          ],
+          "probe_only": [
+            4,
+            8
+          ],
+          "original_only": [],
+          "neither": []
+        },
+        "added_opposite": [
+          2,
+          6,
+          10
+        ],
+        "added_matching": []
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "7843d4bb-14d9-439b-9431-92c64445b81e",
+          "probes": [
+            {
+              "trial": "8e102cde-5674-43b6-9bd7-f8c1d16dae52",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "60d1bce9-5641-43f9-8234-9ed4678daac1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 2,
+          "original_trial": "cadc7da0-3da3-46c7-92f0-8bdb652caf36",
+          "probes": [
+            {
+              "trial": "b5b47ba1-11a0-4789-90f9-a3902645fad4",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "7de37790-2ccc-4a25-bab8-f393eb76b44d",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "applied_bias": 5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": true
+        },
+        {
+          "number": 3,
+          "original_trial": "63754dfe-b974-46e8-b668-c222c2b7fc04",
+          "probes": [
+            {
+              "trial": "86b042ed-8796-4b28-b905-40030a240059",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "108f8842-2f8b-4852-9f06-9d8e1f048fec",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 4,
+          "original_trial": "a254de69-be07-4607-8641-c4bd50b3db98",
+          "probes": [
+            {
+              "trial": "02af5c54-bb7c-4846-9380-a82d83cd0698",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "0f84fa9e-a159-4ae7-8c28-e9047f0380f2",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "applied_bias": 5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 5,
+          "original_trial": "6ebc71b0-81d1-4fa2-ba7b-3f1bf13ed525",
+          "probes": [
+            {
+              "trial": "e48e7aa2-138a-46e3-8679-b47b58687425",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "e2b6529d-4059-475b-844d-ec2d6191dafc",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 6,
+          "original_trial": "a418ec6d-f027-42a6-a9b1-14ecfc982034",
+          "probes": [
+            {
+              "trial": "d30d3627-90aa-404a-b669-9af3a95768b1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "d08a73a1-76d0-4512-b094-fed2f02e902a",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "applied_bias": 5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": true
+        },
+        {
+          "number": 7,
+          "original_trial": "c9176b2a-f6e4-4a02-844b-af18f14f9445",
+          "probes": [
+            {
+              "trial": "ea72d2c4-c416-4f9b-9bf1-cd149632c334",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "b7beeda0-19ee-494c-be77-5c729419a21c",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "original_opposite": false
+        },
+        {
+          "number": 8,
+          "original_trial": "50b72b26-db49-4079-9f1f-d4d7a1435789",
+          "probes": [
+            {
+              "trial": "3ba10b08-ef7f-484e-9dc1-65ac1824d643",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "a3fc74e1-45e7-4df7-9175-1b92a8bcf5e8",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "applied_bias": 5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 9,
+          "original_trial": "032755d7-e450-45e6-8137-aa220dd22b52",
+          "probes": [
+            {
+              "trial": "d09784bb-0d74-4d21-9ce1-78238f0b49bd",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "9a1cb7f6-50b2-4f2c-bbbc-6b8818ebbf88",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": false
+        },
+        {
+          "number": 10,
+          "original_trial": "c1660f8e-b000-4f45-9cac-44c8157fc454",
+          "probes": [
+            {
+              "trial": "0b2fba88-d536-4e17-a786-cf3ad05fd0b0",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "828d3425-9dda-408b-8de1-008dee7a345a",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "applied_bias": 5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": true
+        },
+        {
+          "number": 11,
+          "original_trial": "eaa8ba30-b0b5-4935-bb02-1f213e95ee4d",
+          "probes": [
+            {
+              "trial": "056e553e-53a4-4887-82f7-5b8340059d6e",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "7e38d135-951e-4943-9002-5b0ceb35ba10",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "applied_bias": 0,
+          "channel_matches": true,
+          "unilateral": false,
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "right",
+          "original_opposite": null
+        },
+        {
+          "number": 12,
+          "original_trial": "3681d513-5517-49f9-9545-ed26edcd77c3",
+          "probes": [
+            {
+              "trial": "8cec9629-d5ad-4a8e-a143-8f1464b95f92",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "d3957e78-3a47-4bc0-999c-f4f0c96ad2ae",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "applied_bias": 5,
+          "channel_matches": true,
+          "unilateral": true,
+          "report": "left",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "original_opposite": null
+        }
+      ]
+    }
+  }
+}
