@@ -16,13 +16,13 @@ PRED = 'predictions.json'
 PACK = 'packets.asend.jsonl'
 
 
-def decode(base, phase):
+def decode(base, phase, plan=PLAN):
     for arm in ARMS:
         folder = base/arm/phase
         result = succeeded(module('source_memory.paired_send', base/phase/'manifest.json', folder/PRED,
                                   '--capture', folder/'capture.npz', '--packets', folder/PACK,
                                   '--subject-id','synthetic','--timestamp-utc',
-                                  PLAN.packet_stamp(reverse=phase=='probe')))
+                                  plan.packet_stamp(reverse=phase!='original')))
         require(result.stdout.decode().strip() == digest(folder/PRED), 'prediction digest mismatch')
 
 
@@ -82,27 +82,32 @@ def verdict(base):
     return arms
 
 
+def confirmed_reports(base, ids, plan, stride):
+    key, study, timeline = (load(base/p) for p in (KEY,STUDY,'page/timeline.json'))
+    rows = key['trials']
+    require(key['session']==timeline['session'] and key['study_id']==study['study_id'] and
+            key['origin']=='synthetic' and key['status']=='complete' and
+            key['started_at']==timeline['started_at']==study['completed_at']+INTERVAL_MS and
+            study['completed_at']==plan.epoch+24000 and [r['trial'] for r in rows]==ids,'study/key mismatch')
+    locations = {x['word']:x['studied'] for x in study['items']}
+    require(len(locations)==len(set(r['word'] for r in rows))==12 and
+            Counter(locations.values())=={'left':6,'right':6}, 'learning roster differs')
+    for i,r in enumerate(rows):
+        off = 22*(CAL+stride*i)
+        edges = timeline['edges']
+        require(r['studied']==locations[r['word']] and r['send_end_ms']==edges[off+20][0] and
+                edges[off+21][0]<r['report_ms']<edges[off+22][0] and r['feedback_ms'] is None,
+                'report outside interval between original end and probe')
+    return key, study, rows
+
+
 def grade(base):
     verify(base,'original')
     verify(base,'probe')
     decisions = load(base/'probe/verdict.json')
     require(verdict(base)==decisions,'sealed probe verdict differs')
-    key, study, timeline = (load(base/p) for p in (KEY,STUDY,'page/timeline.json'))
-    rows = key['trials']
     ids = [r['original_trial'] for r in decisions['neutral']]
-    require(key['session']==timeline['session'] and key['study_id']==study['study_id'] and
-            key['origin']=='synthetic' and key['status']=='complete' and
-            key['started_at']==timeline['started_at']==study['completed_at']+INTERVAL_MS and
-            study['completed_at']==PLAN.epoch+24000 and [r['trial'] for r in rows]==ids,'study/key mismatch')
-    locations = {x['word']:x['studied'] for x in study['items']}
-    require(len(locations)==len(set(r['word'] for r in rows))==12 and
-            Counter(locations.values())=={'left':6,'right':6}, 'learning roster differs')
-    for i,r in enumerate(rows):
-        off = 22*(CAL+2*i)
-        edges = timeline['edges']
-        require(r['studied']==locations[r['word']] and r['send_end_ms']==edges[off+20][0] and
-                edges[off+21][0]<r['report_ms']<edges[off+22][0] and r['feedback_ms'] is None,
-                'report outside interval between original end and probe')
+    key, study, rows = confirmed_reports(base, ids, PLAN, 2)
     arms = {}
     for arm,bias in ARMS.items():
         comparisons = []

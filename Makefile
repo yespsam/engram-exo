@@ -391,3 +391,11 @@ paired-item-probe: | build
 	$(PYTHON) -m tools.paired_item_probe probe $(ITEM_PROBE_BENCH)
 	$(PYTHON) -m tools.paired_item_probe score $(ITEM_PROBE_BENCH)
 	cmp $(ITEM_PROBE_BENCH)/score.json docs/paired-item-probe/score.json
+
+TWO_PROBE_BENCH = build/paired-two-probes
+.PHONY: paired-two-probes
+paired-two-probes: | build
+	$(PYTHON) -m tools.paired_two_probes original $(TWO_PROBE_BENCH)
+	$(PYTHON) -m tools.paired_two_probes paired $(TWO_PROBE_BENCH)
+	$(PYTHON) -m tools.paired_two_probes score $(TWO_PROBE_BENCH)
+	cmp $(TWO_PROBE_BENCH)/score.json docs/paired-two-probes/score.json
