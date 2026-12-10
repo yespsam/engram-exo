@@ -257,3 +257,16 @@ h1 em { letter-spacing: -.115em; margin-right: .035em }
   .bench-note, .bench-note a, .steps li { font-size: .74rem }.flow-toggle { font-size: .71rem; padding: .23rem .38rem }
 }
 @media (prefers-reduced-motion: reduce) { .pulse, .flow-toggle, .play-controls { display: none } }
+
+.fly-entry { display: block; width: fit-content; margin-top: 1rem; color: var(--mint); font-size: .94rem; text-decoration: underline; text-underline-offset: .28em }
+.fly-columns { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.2rem, 4vw, 3.5rem); margin-top: 1.25rem }
+.fly-current { padding: 1.3rem; border-left: 3px solid var(--mint); background: #15201e }
+.fly-state, .fly-lab .evidence { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem }
+.fly-state { font-size: .85rem; color: var(--muted) }.fly-state strong { color: var(--mint) }
+.fly-current h3 { margin: .6rem 0 .35rem; font-size: 1.35rem }.fly-current p { color: var(--muted) }
+.fly-lab .evidence { margin-top: .8rem }.fly-lab .evidence a { color: var(--mint); text-decoration: underline; text-underline-offset: .2em }
+.fly-lab table { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums }
+.fly-lab caption { text-align: left; font-weight: 650; font-size: 1rem; padding: 0 0 .55rem }
+.fly-lab th, .fly-lab td { text-align: right; padding: .34rem 0 .34rem .35rem; border-bottom: 1px solid var(--line) }
+.fly-lab th:first-child { text-align: left; padding-left: 0 }.fly-lab th { font-weight: 500; color: var(--muted) }
+@media (max-width: 850px) { .fly-columns { grid-template-columns: 1fr } }

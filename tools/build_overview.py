@@ -159,6 +159,36 @@ def digest_image(digest):
     return "data:image/png;base64," + b64encode(png).decode("ascii")
 
 
+def build_fly():
+    status = (DOCS / "STATUS.md").read_text(encoding="utf-8")
+    section = status.split("## 虚拟果蝇探索方向持续性 · ", 1)[1].split("\n## ", 1)[0]
+    review = escape(section.splitlines()[0])
+    stage = escape(capture(r"^实验阶段：(.+)$", section))
+    note = escape(capture(r"^实验摘要：(.+)$", section))
+    bouts = data("odor-walk-bouts/score.json")
+    source_rev = "d7cbb5ee2235d4016496d2911b8ffa809b54e5a1"
+    base = f"{REPO}/blob/{source_rev}/docs"
+    link = f"{REPO}/blob/b462777b4af9ea8d759e03ea939baf6596219378/docs/ODOR_HEADING_PROTOCOL.md"
+    rows = []
+    for title, key in (("初测 · 自己档", "initial-own"), ("复验 · 自己档", "replication-own"),
+                       ("真实单蝇参照", "observed")):
+        sample = bouts[key]
+        rows.append(f"<tr><th scope=\"row\">{title}</th><td>{sample['occupancy']:.1%}</td>"
+                    f"<td>{sample['switches_mean']:.2f}</td></tr>")
+    return f'''      <div class="fly-columns">
+        <article class="fly-current"><div class="fly-state"><strong>{stage}</strong><span>{review}</span></div>
+          <h3>探索方向持续性</h3><p>{note}</p>
+          <div class="evidence"><a href="{link}">运行前协议 ↗</a></div>
+        </article>
+        <div class="fly-baseline"><table><caption>原模型与实测 · 首分钟</caption>
+          <thead><tr><th scope="col">来源</th><th scope="col">高奖励侧占时</th><th scope="col">平均换边次数</th></tr></thead>
+          <tbody>{''.join(rows)}</tbody></table>
+          <div class="evidence"><a href="{base}/ODOR_WALK_HANDOFF_RESULTS.md">冷归档交接 ↗</a>
+            <a href="{base}/ODOR_WALK_BOUT_RESULTS.md">逐帧图与实测对照 ↗</a></div>
+        </div>
+      </div>'''
+
+
 def build_bench():
     report = data("simulated-nor-bench-results.json")
     cases = {item["scenario"]: item for item in report["scenarios"]}
@@ -214,7 +244,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     page = PAGE.read_text(encoding="utf-8")
     rendered = page
-    for name, build in (("bench", build_bench), ("evidence", build_board)):
+    for name, build in (("bench", build_bench), ("fly", build_fly), ("evidence", build_board)):
         start, end = f"<!-- {name}:begin -->\n", f"\n      <!-- {name}:end -->"
         if rendered.count(start) != 1 or rendered.count(end) != 1:
             parser.error(f"missing or duplicate {name} markers in site/index.html")

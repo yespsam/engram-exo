@@ -16,7 +16,7 @@
   <header class="mast">
     <div class="shell mast-inner">
       <a class="brand" href="#top" aria-label="ENGRAM//EXO 首页"><i class="logo" aria-hidden="true"><b></b><b></b><b></b></i><span>ENGRAM<em>//</em>EXO</span></a>
-      <nav aria-label="项目导航"><a href="#pipeline">传输链路</a><a href="#progress">进展看板</a><a href="#workflow">AI 如何完成</a><a href="#roadmap">长期路线</a></nav>
+      <nav aria-label="项目导航"><a href="#fly-lab">果蝇实验</a><a href="#pipeline">传输链路</a><a href="#progress">进展看板</a><a href="#workflow">AI 如何完成</a><a href="#roadmap">长期路线</a></nav>
       <a class="repo" href="https://github.com/yespsam/engram-exo"><span class="branch-icon" aria-hidden="true">⑂</span> GitHub</a>
     </div>
   </header>
@@ -29,6 +29,7 @@
           <p class="question">重启之后，我还是我吗？</p>
           <p class="intro">旧实例退出后，新实例能认领哪些经历？还能找回当时记录的感受吗？本阶段检验软件预编码记录的交接，不涉及生物意义上的脑到脑记忆转移。</p>
           <div class="hero-actions"><a class="primary" href="#progress">查看研究进展 ↓</a><a class="secondary" href="https://github.com/yespsam/engram-exo/blob/2b49240ea415fb00966c9d4f97ab256630b1ad11/docs/SOFTWARE_STAGE_SUMMARY.md">阅读阶段总结 ↗</a></div>
+          <a class="fly-entry" href="#fly-lab">查看虚拟果蝇实验状态 ↓</a>
           <a class="hero-credit" href="#workflow">Codex 实现 <span> / </span> AI 代码审查 <span> / </span> 用户确认关口</a>
         </div>
       <!-- bench:begin -->
@@ -66,6 +67,24 @@
         </section>
       <!-- bench:end -->
       </div>
+    </section>
+
+    <section class="shell section fly-lab" id="fly-lab" aria-labelledby="fly-title">
+      <div class="section-head"><h2 id="fly-title">虚拟果蝇实验状态</h2></div>
+      <!-- fly:begin -->
+      <div class="fly-columns">
+        <article class="fly-current"><div class="fly-state"><strong>方案已锁定</strong><span>待用户确认</span></div>
+          <h3>探索方向持续性</h3><p>在原学习权重上延长探索方向的保持时间，比较换边、两侧停留及换档后的气味偏好。</p>
+          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/b462777b4af9ea8d759e03ea939baf6596219378/docs/ODOR_HEADING_PROTOCOL.md">运行前协议 ↗</a></div>
+        </article>
+        <div class="fly-baseline"><table><caption>原模型与实测 · 首分钟</caption>
+          <thead><tr><th scope="col">来源</th><th scope="col">高奖励侧占时</th><th scope="col">平均换边次数</th></tr></thead>
+          <tbody><tr><th scope="row">初测 · 自己档</th><td>87.0%</td><td>20.97</td></tr><tr><th scope="row">复验 · 自己档</th><td>87.9%</td><td>18.88</td></tr><tr><th scope="row">真实单蝇参照</th><td>65.8%</td><td>2.71</td></tr></tbody></table>
+          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/d7cbb5ee2235d4016496d2911b8ffa809b54e5a1/docs/ODOR_WALK_HANDOFF_RESULTS.md">冷归档交接 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/d7cbb5ee2235d4016496d2911b8ffa809b54e5a1/docs/ODOR_WALK_BOUT_RESULTS.md">逐帧图与实测对照 ↗</a></div>
+        </div>
+      </div>
+      <!-- fly:end -->
     </section>
 
     <section class="shell section flow-section" id="pipeline" aria-labelledby="flow-title">
