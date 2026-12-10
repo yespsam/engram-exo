@@ -6,10 +6,67 @@
     "private/key.json": "a73bfee18210e8125793f9e9d33b87de93d593f98410aa5008eaff7f5c7c476d",
     "private/page-trace.json": "e8aa863e31aef9e1ab45b95bfe0b608a636e2c2767bec263e40156f8519c9913",
     "receiver/manifest.json": "1a12d3261643f784145ee7e08777c86ede5f3efb089f5dc70ee5283c31863376",
-    "receiver/capture.npz": "6d98765d5fa57f6428079cf6cb71fbb699577908cc9e691ac30552c623400cf9",
     "blind/predictions.json": "ea6288fcff790bd1b1c9013b239a8f637f8ce3fb7a7c64294f8717be14147d9f",
     "blind/packets.asend.jsonl": "8e621162f685865c829d33299a835c84804e362407bf2b96c0d0c7357c604a69",
     "blind/waveform.exo": "fc2930e2c84adcda133049cdcc8865eba92f9eea639d2f186f21ef79cf946ea3"
+  },
+  "capture_arrays": {
+    "channels": {
+      "dtype": "<U4",
+      "shape": [
+        10
+      ],
+      "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+    },
+    "green_left": {
+      "dtype": "|u1",
+      "shape": [
+        156252
+      ],
+      "sha256": "14e940d4f151f148827a1095b2521fd106cd72f158c1d8fec6fc263b19de6ef6"
+    },
+    "green_right": {
+      "dtype": "|u1",
+      "shape": [
+        156252
+      ],
+      "sha256": "9c74c4831da0eef2d89d6c88a9fc4ed86365be78d13d01500f5b8504c20ae1dc"
+    },
+    "origin": {
+      "dtype": "<U9",
+      "shape": [],
+      "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+    },
+    "rate_hz": {
+      "dtype": "<i8",
+      "shape": [],
+      "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+    },
+    "sample": {
+      "dtype": "<i8",
+      "shape": [
+        156252
+      ],
+      "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+    },
+    "session": {
+      "dtype": "<U36",
+      "shape": [],
+      "sha256": "b396776fe8e019bdc860a1fe9b93ad07bba434843d2345f0c8166ff0057ce66a"
+    },
+    "unit": {
+      "dtype": "<U2",
+      "shape": [],
+      "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+    },
+    "uv": {
+      "dtype": "<f4",
+      "shape": [
+        156252,
+        10
+      ],
+      "sha256": "be73c0a37b040e34767ac40f3757407c7195eb37fa44b011462bd85d95a220ba"
+    }
   },
   "receiver_sha256": "ea6288fcff790bd1b1c9013b239a8f637f8ce3fb7a7c64294f8717be14147d9f",
   "lane_sha256": {

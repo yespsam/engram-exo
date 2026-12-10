@@ -15,7 +15,7 @@ from engram.packet_bank import FILES, manifest_bytes
 from source_memory.paired_send import groups
 from tools.active_send import save
 from tools.paired_packet_demo import CELLS, digest
-from tools.paired_recall_inputs import build_capture, load, verify_edges
+from tools.paired_recall_inputs import build_capture, capture_digests, load, verify_edges
 from tools.paired_recall_page import INTERVAL_MS, run_pages
 from tools.simulated_nor_bench import (OFF_NS, compare, disconnect, file_spi, fresh_bank, module,
                                        require, restore, succeeded)
@@ -23,7 +23,7 @@ from tools.simulated_nor_bench import (OFF_NS, compare, disconnect, file_spi, fr
 STAMP = "2000-01-02T09:00:00Z"
 EXPECTED = dict(zip(CELLS, (3, 3, 2, 2)))
 INPUTS = ("private/study.json", "private/key.json", "private/page-trace.json", "receiver/manifest.json",
-          "receiver/capture.npz", "blind/predictions.json", "blind/packets.asend.jsonl", "blind/waveform.exo")
+          "blind/predictions.json", "blind/packets.asend.jsonl", "blind/waveform.exo")
 
 
 def channels(predictions):
@@ -115,7 +115,7 @@ def prepare(base):
     files = {n: digest(base/n) for n in INPUTS}
     bad.update(negative_scores(base, files))
     save(base/"receipt.json", dict(origin="synthetic", session=load(manifest)["session"],
-         files=files, receiver_sha256=pin,
+         files=files, capture_arrays=capture_digests(capture), receiver_sha256=pin,
          lane_sha256=channels(load(pred)), optics=optics, rejected=bad))
 
 
@@ -123,6 +123,7 @@ def verify_receipt(base, ref):
     receipt = load(ref)
     require((base/"receipt.json").read_bytes() == ref.read_bytes(), "receipt differs from public seal")
     require(set(receipt["files"]) == set(INPUTS), "incomplete file roster")
+    require(receipt["capture_arrays"] == capture_digests(base/"receiver/capture.npz"), "capture differs from seal")
     for name, pin in receipt["files"].items():
         require(digest(base/name) == pin, f"{name} differs from seal")
     require(receipt["lane_sha256"] == channels(load(base/"blind/predictions.json"))

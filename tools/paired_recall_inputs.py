@@ -1,4 +1,5 @@
 """Build the standard synthetic NPZ and compare its optical edges to the page's marker trace."""
+from hashlib import sha256
 import json
 
 import numpy as np
@@ -11,6 +12,20 @@ from tools.simulated_nor_bench import require
 
 def load(path):
     return json.loads(path.read_bytes())
+
+
+def capture_digests(path):
+    names = {"session", "origin", "rate_hz", "unit", "channels", "sample", "uv", "green_left", "green_right"}
+    result = {}
+    with np.load(path, allow_pickle=False) as capture:
+        require(set(capture.files) == names and len(capture.files) == len(names), "invalid capture array roster")
+        for name in sorted(names):
+            raw = capture[name]
+            require(raw.dtype.kind in "iufU", "unsupported capture dtype")
+            dtype = raw.dtype.newbyteorder("<")
+            data = np.asarray(raw, dtype=dtype).tobytes(order="C")
+            result[name] = dict(dtype=dtype.str, shape=list(raw.shape), sha256=sha256(data).hexdigest())
+    return result
 
 
 def pulse_intervals(level):
