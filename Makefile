@@ -20,6 +20,15 @@ demo: build/exo-robot
 test: build/exo-robot
 	$(PYTHON) -m unittest discover -s tests -v
 
+.PHONY: simulated-paired-recall
+RECALL_BENCH = build/simulated-paired-recall
+RECALL_REF = docs/simulated-paired-recall
+
+simulated-paired-recall: | build
+	$(PYTHON) -m tools.simulated_paired_recall prepare $(RECALL_BENCH)
+	$(PYTHON) -m tools.simulated_paired_recall score $(RECALL_BENCH) $(RECALL_REF)/receipt.json
+	$(PYTHON) -m tools.simulated_paired_recall compare $(RECALL_BENCH) $(RECALL_REF)/results.json
+
 .PHONY: simulated-nor-bench
 simulated-nor-bench: demo active-packet-demo
 	$(PYTHON) -m unittest discover -s tests -p 'test_packet_bank.py' -v
