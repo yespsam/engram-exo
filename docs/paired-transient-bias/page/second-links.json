@@ -1,0 +1,74 @@
+[
+  {
+    "number": 1,
+    "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+    "probe_trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+    "physical": "right"
+  },
+  {
+    "number": 2,
+    "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+    "probe_trial": "401af43b-debd-4230-9a2d-30089611b327",
+    "physical": "left"
+  },
+  {
+    "number": 3,
+    "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+    "probe_trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+    "physical": "left"
+  },
+  {
+    "number": 4,
+    "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+    "probe_trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+    "physical": "right"
+  },
+  {
+    "number": 5,
+    "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+    "probe_trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+    "physical": "right"
+  },
+  {
+    "number": 6,
+    "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+    "probe_trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+    "physical": "left"
+  },
+  {
+    "number": 7,
+    "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+    "probe_trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+    "physical": "left"
+  },
+  {
+    "number": 8,
+    "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+    "probe_trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+    "physical": "right"
+  },
+  {
+    "number": 9,
+    "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+    "probe_trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+    "physical": "right"
+  },
+  {
+    "number": 10,
+    "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+    "probe_trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+    "physical": "left"
+  },
+  {
+    "number": 11,
+    "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+    "probe_trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+    "physical": "left"
+  },
+  {
+    "number": 12,
+    "original_trial": "06060b08-289f-46de-9891-72c979504764",
+    "probe_trial": "ed350bed-7466-403d-9110-363087e00de1",
+    "physical": "right"
+  }
+]
