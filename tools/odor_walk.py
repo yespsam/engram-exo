@@ -28,9 +28,15 @@ def rows(path):
     return [json.loads(line) for line in path.read_bytes().splitlines()]
 
 
-def walk_sides(memory, a_side, seed):
-    """Yield 2 near A, 0 near B and 1 at equal distance, one observation per step."""
+def gaussian_steps(seed):
     rng = random.Random(seed)
+    while True:
+        yield rng.gauss(0, 1), rng.gauss(0, 1)
+
+
+def walk_sides(memory, a_side, seed, *, steps=None):
+    """Yield 2 near A, 0 near B and 1 at equal distance, one observation per step."""
+    steps = gaussian_steps(seed) if steps is None else iter(steps)
     values = [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
     ports = (0.60 * a_side, -0.60 * a_side)
     diffusion = math.sqrt(2 * 0.08 * DT)
@@ -42,8 +48,9 @@ def walk_sides(memory, a_side, seed):
             strength = value * math.exp(-2 * (dx * dx + y * y)) * 4
             gx += strength * dx
             gy -= strength * y
-        x += 0.55 * DT * gx + diffusion * rng.gauss(0, 1)
-        y += 0.55 * DT * gy + diffusion * rng.gauss(0, 1)
+        nx, ny = next(steps)
+        x += 0.55 * DT * gx + diffusion * nx
+        y += 0.55 * DT * gy + diffusion * ny
         radius = math.hypot(x, y)
         if radius > 1:
             x, y = x / radius, y / radius
@@ -157,8 +164,14 @@ def score(base, expected):
         raise ValueError('Incomplete or duplicate trial identifiers')
     grouped = {(r['pair'],r['target'],'source'):r['source'] for r in training}
     grouped.update({(r['pair'],r['target'],r['arm']):by_id[r['token']] for r in references})
+    if len(training) != 64:
+        raise ValueError('Incomplete training roster')
+    return evaluate_groups(grouped)
+
+
+def evaluate_groups(grouped):
     roster = {(pair,target,arm) for pair in range(32) for target in (0,1) for arm in ARMS}
-    if set(grouped) != roster or len(training) != 64:
+    if set(grouped) != roster:
         raise ValueError('Incomplete condition roster')
     result = {}
     for target in (0,1):
