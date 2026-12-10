@@ -1,0 +1,56 @@
+{
+  "origin": "synthetic",
+  "receipt_sha256": "878be68bae259e84385b5d8538a30776331a4415c5d4d507f5d68cd70041aea8",
+  "original_ten": {
+    "attempts": 12,
+    "complete": 10,
+    "missing": {
+      "report": 1,
+      "decoded": 1
+    },
+    "correct_recall_delivered": 3,
+    "correct_recall_misdelivered": 3,
+    "wrong_recall_delivered": 2,
+    "wrong_recall_changed_to_studied": 2
+  },
+  "agreement": {
+    "model_version": "paired-agree4x2-v1",
+    "packet_status": {
+      "delivered": 11,
+      "retry": 0,
+      "unknown": 1
+    },
+    "target": {
+      "test": 10,
+      "trial_id": "d587e256-f9ec-40e3-8db3-32cbdce9e4d3",
+      "readings": {
+        "first": "right",
+        "last": "right"
+      },
+      "delivery_status": "delivered",
+      "intent_label": "right",
+      "resend_requested": false
+    },
+    "target_report": "left",
+    "target_matches_report": false
+  },
+  "expected_retry_observed": false,
+  "resend": {
+    "status": "not_triggered",
+    "attempts": 0,
+    "packet": null,
+    "delivery_after_resend": null
+  },
+  "power": {
+    "off_ns": 5004680375,
+    "off_transfer_refused": true,
+    "power_on_status": 0,
+    "power_on_jedec": "EF 40 15",
+    "cmp_exit": 0,
+    "image_sha256": "322bbbafe05e2a49ec394fe43c476d3c963b30a5bdff8babb11b62692e25cd52",
+    "packets_sha256": "2285ab9efb87e3e698be5d17c5eef48168d94a103c078b7a1e6324dbd98f3c3f",
+    "waveform_sha256": "90cead3b532e3ab82d0a6038667dc4a6e7538635e89edd4668b29ef47ff37a19",
+    "manifest_sha256": "a5c2296120d73a2eeafbbbe90ffe4dc70d43764b8f1a055fc6863468188d3b92",
+    "packet_count": 12
+  }
+}

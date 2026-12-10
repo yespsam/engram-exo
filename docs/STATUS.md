@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## 同一采集的一致读数与条件重发 · 待用户确认
+
+复测原采集按默认 `paired-agree4x2-v1` 生成并封存 12 个原包。开封后第 10 题为右、右，交付右，本人确认左。预期的 retry 未出现，页面重发 0 次，重发后交付不适用。全场 11 个交付、0 个 retry、1 个未知。十次整体读数的四格与原复测相符；ASB0 文件 SPI 断电至少 5 秒后整片比对一致。参与者、回忆内容、脑电均为 synthetic。[运行前协议](PAIRED_RECALL_AGREEMENT_PROTOCOL.md) · [本轮评分与复现](PAIRED_RECALL_AGREEMENT_RESULTS.md) · [上轮最终 CI 与逐词学习对照补记](PAIRED_RECALL_RETEST_REVIEW.md)
+
 ## 新学习日的独立复测 · 待用户确认
 
 合成参与者在另一天重新学习 12 个词，24 小时 15 分后仅载入新学习文件。两场 study_id、学习文件 SHA-256 和回忆场次号均不同。先封存本场预测和两路对照，再评分。12 题中 10 题配对完整，四格符合预设的 3、3、2、2，缺报告和缺信号各 1 题。ASB0 中的 12 个包及 P8 波形经文件 SPI 模拟断电至少 5 秒后整片比对一致。参与者、回忆和 EEG 均为 synthetic，结论限于软件流程。`make simulated-paired-recall-retest` 可重放。[协议](PAIRED_RECALL_RETEST_PROTOCOL.md) · [两场学习摘要](paired-recall-retest/receipt.json) · [复测报告](PAIRED_RECALL_RETEST_RESULTS.md)

@@ -38,6 +38,8 @@ jobs:
         run: make PYTHON=python simulated-paired-recall-interruption
       - name: Replay the independent retest and compare its published results
         run: make PYTHON=python simulated-paired-recall-retest
+      - name: Check the sealed retest capture under the default agreement rule
+        run: make PYTHON=python paired-recall-agreement
 
   archive-experiments:
     strategy:

@@ -38,6 +38,14 @@ simulated-paired-recall-retest: | build
 	$(PYTHON) -m tools.simulated_paired_recall score $(RETEST_BENCH) $(RETEST_REF)/receipt.json --retest
 	$(PYTHON) -m tools.simulated_paired_recall compare $(RETEST_BENCH) $(RETEST_REF)/results.json
 
+AGREEMENT_BENCH = build/paired-recall-agreement
+
+.PHONY: paired-recall-agreement
+paired-recall-agreement: | build
+	$(PYTHON) -m tools.paired_recall_agreement prepare $(RETEST_BENCH) $(AGREEMENT_BENCH)
+	$(PYTHON) -m tools.paired_recall_agreement score $(RETEST_BENCH) $(AGREEMENT_BENCH)
+	$(PYTHON) -m tools.paired_recall_agreement compare $(RETEST_BENCH) $(AGREEMENT_BENCH)
+
 INTERRUPTION_BENCH = build/paired-recall-interruption
 INTERRUPTION_REF = docs/paired-recall-interruption
 
