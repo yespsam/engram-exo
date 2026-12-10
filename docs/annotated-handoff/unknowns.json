@@ -1,0 +1,689 @@
+{
+  "seal": "1003f397ccec93bc66f2d4127177460936e9e5e4",
+  "score_sha256": "ffb68363b6eb4331389a74d5544060a56f3fe1343f11c66148cc1f72124861ed",
+  "batches": {
+    "initial": {
+      "total": 16,
+      "reasons": {
+        "no_retest": 5,
+        "no_direction_on_either_attempt": 11,
+        "opposite_delivered_directions": 0
+      },
+      "forgone_retrievals": {
+        "no_retest": 5,
+        "no_direction_on_either_attempt": 11,
+        "opposite_delivered_directions": 0
+      },
+      "worlds": {
+        "A": {
+          "reasons": {
+            "no_retest": 3,
+            "no_direction_on_either_attempt": 5,
+            "opposite_delivered_directions": 0
+          },
+          "patterns": [
+            {
+              "first": "x",
+              "second": "x",
+              "count": 4
+            },
+            {
+              "first": "x",
+              "second": null,
+              "count": 1
+            },
+            {
+              "first": "x",
+              "second": "-",
+              "count": 1
+            },
+            {
+              "first": "-",
+              "second": null,
+              "count": 2
+            }
+          ],
+          "archive_allocation": {
+            "first_conflicts": 65,
+            "conflicts_retested": 64,
+            "retested": 64
+          },
+          "photo_allocation": {
+            "first_conflicts": 18,
+            "conflicts_retested": 17,
+            "retested": 17
+          },
+          "rows": [
+            {
+              "slot": 5,
+              "photo_id": 535842,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 21,
+              "photo_id": 123074,
+              "input_side": "R",
+              "first": "x",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 52,
+              "photo_id": 169682,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "-",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 54,
+              "photo_id": 181475,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 88,
+              "photo_id": 304858,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 89,
+              "photo_id": 213453,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 113,
+              "photo_id": 313071,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 133,
+              "photo_id": 525721,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            }
+          ]
+        },
+        "B": {
+          "reasons": {
+            "no_retest": 2,
+            "no_direction_on_either_attempt": 6,
+            "opposite_delivered_directions": 0
+          },
+          "patterns": [
+            {
+              "first": "x",
+              "second": "x",
+              "count": 5
+            },
+            {
+              "first": "x",
+              "second": "-",
+              "count": 1
+            },
+            {
+              "first": "-",
+              "second": null,
+              "count": 2
+            }
+          ],
+          "archive_allocation": {
+            "first_conflicts": 67,
+            "conflicts_retested": 64,
+            "retested": 64
+          },
+          "photo_allocation": {
+            "first_conflicts": 19,
+            "conflicts_retested": 19,
+            "retested": 19
+          },
+          "rows": [
+            {
+              "slot": 37,
+              "photo_id": 78260,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 49,
+              "photo_id": 546379,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 52,
+              "photo_id": 169682,
+              "input_side": "L",
+              "first": "x",
+              "retested": true,
+              "second": "-",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 54,
+              "photo_id": 181475,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 62,
+              "photo_id": 344955,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 88,
+              "photo_id": 304858,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 118,
+              "photo_id": 410331,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 166,
+              "photo_id": 320832,
+              "input_side": "L",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            }
+          ]
+        }
+      }
+    },
+    "replication": {
+      "total": 26,
+      "reasons": {
+        "no_retest": 12,
+        "no_direction_on_either_attempt": 14,
+        "opposite_delivered_directions": 0
+      },
+      "forgone_retrievals": {
+        "no_retest": 12,
+        "no_direction_on_either_attempt": 12,
+        "opposite_delivered_directions": 0
+      },
+      "worlds": {
+        "A": {
+          "reasons": {
+            "no_retest": 6,
+            "no_direction_on_either_attempt": 7,
+            "opposite_delivered_directions": 0
+          },
+          "patterns": [
+            {
+              "first": "-",
+              "second": null,
+              "count": 6
+            },
+            {
+              "first": "x",
+              "second": "x",
+              "count": 6
+            },
+            {
+              "first": "x",
+              "second": "-",
+              "count": 1
+            }
+          ],
+          "archive_allocation": {
+            "first_conflicts": 63,
+            "conflicts_retested": 63,
+            "retested": 64
+          },
+          "photo_allocation": {
+            "first_conflicts": 16,
+            "conflicts_retested": 16,
+            "retested": 16
+          },
+          "rows": [
+            {
+              "slot": 11,
+              "photo_id": 517049,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 24,
+              "photo_id": 290076,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 72,
+              "photo_id": 503567,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 81,
+              "photo_id": 141040,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 84,
+              "photo_id": 557888,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 85,
+              "photo_id": 326947,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 121,
+              "photo_id": 383594,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 122,
+              "photo_id": 307238,
+              "input_side": "L",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 133,
+              "photo_id": 581040,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "-",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "missed_grip"
+            },
+            {
+              "slot": 138,
+              "photo_id": 418196,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 178,
+              "photo_id": 302678,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 184,
+              "photo_id": 115866,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 189,
+              "photo_id": 502581,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "missed_grip"
+            }
+          ]
+        },
+        "B": {
+          "reasons": {
+            "no_retest": 6,
+            "no_direction_on_either_attempt": 7,
+            "opposite_delivered_directions": 0
+          },
+          "patterns": [
+            {
+              "first": "-",
+              "second": null,
+              "count": 6
+            },
+            {
+              "first": "x",
+              "second": "-",
+              "count": 3
+            },
+            {
+              "first": "x",
+              "second": "x",
+              "count": 4
+            }
+          ],
+          "archive_allocation": {
+            "first_conflicts": 53,
+            "conflicts_retested": 53,
+            "retested": 64
+          },
+          "photo_allocation": {
+            "first_conflicts": 17,
+            "conflicts_retested": 17,
+            "retested": 19
+          },
+          "rows": [
+            {
+              "slot": 11,
+              "photo_id": 517049,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 24,
+              "photo_id": 290076,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 40,
+              "photo_id": 152273,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "-",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 55,
+              "photo_id": 190826,
+              "input_side": "L",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 72,
+              "photo_id": 503567,
+              "input_side": "L",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 77,
+              "photo_id": 23451,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "-",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 84,
+              "photo_id": 557888,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 85,
+              "photo_id": 326947,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 124,
+              "photo_id": 462803,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 144,
+              "photo_id": 407173,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 162,
+              "photo_id": 520405,
+              "input_side": "L",
+              "first": "x",
+              "retested": true,
+              "second": "-",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 170,
+              "photo_id": 16757,
+              "input_side": "R",
+              "first": "x",
+              "retested": true,
+              "second": "x",
+              "reason": "no_direction_on_either_attempt",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            },
+            {
+              "slot": 184,
+              "photo_id": 115866,
+              "input_side": "R",
+              "first": "-",
+              "retested": false,
+              "second": null,
+              "reason": "no_retest",
+              "own_near": "?",
+              "own_far": "?",
+              "direct_outcome": "retrieved"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

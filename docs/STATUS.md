@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## 正确杯侧交接的未知拆分 · 待用户确认
+
+开封后逐槽复核了初测 16 次、复验 26 次冷读未知。初测 5 次未复测、11 次复测后仍无方向；复验分别为 12、14 次。两批均无首发与复测各给出相反有效方向的情况。42 次未知中有 40 次原本可取到，另外 2 次在原接触模型下也会夹空。原两批软件正对照均通过。`make annotated-handoff-unknowns` 可从封存日志复算。[原因与分母](ANNOTATED_UNKNOWN_ATTRIBUTION.md) · [逐槽记录](annotated-handoff/unknowns.json)
+
 ## 已知正确杯侧时的交接 · 待用户确认
 
 把独立标注的一位杯侧送入原软件通道，在上一轮两批相同场景上作配对正对照。每批每种朝向 104 次机会，自己档分别取到 62、63 次，无档为 45、46 次。初测传反 13 次、未知弃抓 16 次、伸对侧却夹空 13 次；复验分别为 6、26、9 次。实际伸手中的错向率为 14.77% 和 7.69%，两个朝向的动作映射错误均为零。两批正对照均通过原取物门槛。`make annotated-handoff-score` 复算封存记录。[协议](ANNOTATED_HANDOFF_PROTOCOL.md) · [结果与复现命令](ANNOTATED_HANDOFF_RESULTS.md) · [评分 JSON](annotated-handoff/score.json)
