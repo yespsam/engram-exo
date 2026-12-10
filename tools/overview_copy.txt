@@ -239,3 +239,7 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 查看果蝇复刻路线与核验方法||Read the fly research plan and validation methods (Chinese)
 两批虚拟果蝇的换边和停留预测已经封存。下一步用条件相同的新单蝇轨迹核对。||Predictions for crossings and time on each side are sealed for both batches of virtual flies. Next we need new tracks of solitary flies tested under comparable conditions.
 查看已封存的预测和实测数据筛选记录||See the sealed predictions and the dataset screening notes (Chinese)
+主检验未通过 · 待用户确认||Primary criterion not met · Awaiting user confirmation
+昨天能预测今天吗？||Can yesterday predict today?
+直接照用一只果蝇昨天的气味偏好，平均误差比用其他果蝇的均值大。各取一半更准。||Using a fly’s odor preference from yesterday gave a larger average error than using the other flies’ mean. An equal blend was more accurate in this cohort.
+看隔日预测结果||See next-day predictions (Chinese)
