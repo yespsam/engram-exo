@@ -104,19 +104,25 @@ def collect(base, plan=PLAN, probe_cues=None):
     return dict(orig, trials=rows), bits, edges
 
 
-def captures(base, manifest, bits, edges, plan=PLAN, phases=('original', 'probe')):
+def captures(base, manifest, bits, edges, plan=PLAN, phases=('original', 'probe'), bias_by_slot=None):
     stride = len(phases)
     count = CAL+12*stride
     pad = edges[0][0]//4-100
     require(pad>=0, 'negative leading dark interval')
-    buffers = {arm:{k:[] for k in SIGNALS} for arm in ARMS}
+    if bias_by_slot is None:
+        bias_by_slot = {arm: [0]*CAL + [bias if n%2==0 else 0 for n in range(1,13) for _ in phases]
+                        for arm,bias in ARMS.items()}
+    require(len(bits)==len(manifest['trials'])==count and
+            all(len(values)==count and not any(values[:CAL]) for values in bias_by_slot.values()),
+            'invalid slot schedule')
+    buffers = {arm:{k:[] for k in SIGNALS} for arm in bias_by_slot}
     for slot,(row,bit) in enumerate(zip(manifest['trials'],bits)):
         offset, kind = divmod(slot-CAL, stride)
         number = offset+1 if slot >= CAL else 0
         seed_index = CAL + 12*kind + offset if number else slot
-        for arm, bias in ARMS.items():
+        for arm, schedule in bias_by_slot.items():
             cap = synthetic_capture(dict(manifest,trials=[row]), [bit], seed=plan.noise_seed+seed_index,
-                                    right_bias=bias if number and number%2==0 else 0,
+                                    right_bias=schedule[slot],
                                     missing=[0] if number==12 and kind==0 else [])
             for k in SIGNALS:
                 buffers[arm][k].append(cap[k])

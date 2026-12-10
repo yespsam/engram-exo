@@ -400,3 +400,14 @@ paired-two-probes: | build
 	$(PYTHON) -m tools.paired_two_probes paired $(TWO_PROBE_BENCH)
 	$(PYTHON) -m tools.paired_two_probes score $(TWO_PROBE_BENCH)
 	cmp $(TWO_PROBE_BENCH)/score.json docs/paired-two-probes/score.json
+
+TRANSIENT_BENCH = build/paired-transient-bias
+.PHONY: transient-bias-original transient-bias-probes transient-bias-score
+transient-bias-original: | build
+	$(PYTHON) -m tools.paired_transient_bias original $(TRANSIENT_BENCH)
+
+transient-bias-probes:
+	$(PYTHON) -m tools.paired_transient_bias paired $(TRANSIENT_BENCH)
+
+transient-bias-score:
+	$(PYTHON) -m tools.paired_transient_bias score $(TRANSIENT_BENCH)

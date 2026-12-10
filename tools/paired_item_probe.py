@@ -21,8 +21,8 @@ SEALED_RECEIPTS = {
 }
 
 
-def decode(base, phase, plan=PLAN):
-    for arm in ARMS:
+def decode(base, phase, plan=PLAN, arms=ARMS):
+    for arm in arms:
         folder = base/arm/phase
         result = succeeded(module('source_memory.paired_send', base/phase/'manifest.json', folder/PRED,
                                   '--capture', folder/'capture.npz', '--packets', folder/PACK,

@@ -18,7 +18,7 @@ CUE_STREAMS = {'probe': CUES, 'second': tuple('right' if d=='left' else 'left' f
 PHASES = ('original', *CUE_STREAMS)
 
 
-def receipt(base, stage):
+def receipt(base, stage, arms=ARMS):
     if stage=='original':
         paths = [KEY, STUDY, 'page/timeline.json', 'page/links.json', 'page/second-links.json']
         paths.extend(f'{phase}/manifest.json' for phase in PHASES)
@@ -26,11 +26,11 @@ def receipt(base, stage):
     else:
         paths = ['original/seal.json', 'paired/verdict.json']
         streams = CUE_STREAMS
-    paths.extend(f'{arm}/{phase}/{name}' for arm in ARMS for phase in streams for name in (PRED, PACK))
+    paths.extend(f'{arm}/{phase}/{name}' for arm in arms for phase in streams for name in (PRED, PACK))
     seal = dict(origin='synthetic', files={path:digest(base/path) for path in paths})
     if stage=='original':
         seal['arrays'] = {f'{arm}/{phase}':capture_digests(base/arm/phase/'capture.npz')
-                          for arm in ARMS for phase in ('continuous', *PHASES)}
+                          for arm in arms for phase in ('continuous', *PHASES)}
     return seal
 
 
@@ -50,7 +50,7 @@ def classify(cues, labels):
     return 'correct' if labels==cues else 'swapped'
 
 
-def probe_verdicts(base):
+def probe_verdicts(base, trajectories=ARMS):
     originals = [r['trial'] for r in load(base/'original/manifest.json')['trials']]
     seen = set(originals)
     require(len(seen)==len(originals)==CAL+12, 'invalid recall roster')
@@ -67,7 +67,7 @@ def probe_verdicts(base):
         seen.update(probe_ids)
         instructions.append(links)
     arms = {}
-    for arm in ARMS:
+    for arm in trajectories:
         first, second = (packets(base,arm,phase) for phase in CUE_STREAMS)
         rows = []
         for i,(p,q) in enumerate(zip(first,second)):
