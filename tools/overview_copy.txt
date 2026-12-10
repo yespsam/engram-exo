@@ -228,7 +228,6 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 在气味选择实验里，新实例会用存档里学到的偏好找食物。||In the odor-choice task, a new virtual fly uses the learned preference in its saved record to look for food.
 下一项核验||Next test
 走得像真实果蝇吗？||Does it walk like a real fly?
-模型换边太频繁。先封存预测，再用另一批真实轨迹比较换边次数和两侧停留时间。||The model crosses sides too often. We will seal its predictions, then compare crossings and time spent on each side with a separate set of real fly tracks.
 待验证||Awaiting evidence
 换个条件还记得吗？||Does learning carry over?
 等一段时间、调换奖励位置，再看模型能否预测果蝇去哪边。||Can the model predict where flies go after a delay or when food switches sides?
@@ -238,3 +237,5 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 完整复刻果蝇||A complete fly replica
 把行为、身体和神经活动逐项核对，公开仍解释不了的差异。||Check behavior, body mechanics and neural activity individually, and publish the differences we still cannot explain.
 查看果蝇复刻路线与核验方法||Read the fly research plan and validation methods (Chinese)
+两批虚拟果蝇的换边和停留预测已经封存。下一步用条件相同的新单蝇轨迹核对。||Predictions for crossings and time on each side are sealed for both batches of virtual flies. Next we need new tracks of solitary flies tested under comparable conditions.
+查看已封存的预测和实测数据筛选记录||See the sealed predictions and the dataset screening notes (Chinese)
