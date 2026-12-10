@@ -1,0 +1,17 @@
+{
+  "source_commit": "c380fbd437b80306e16f7ce4f7c89818924db152",
+  "ledger_sha256": "c873030fe6b29acc522193081cb5cd9c5e2abf71a5aa483750f2d3777e282513",
+  "runs": 283,
+  "other_paths": [
+    ".datalad/config",
+    ".gitattributes",
+    "CHANGES",
+    "README",
+    "datacite.yml",
+    "dataset_description.json",
+    "participants.json",
+    "participants.tsv"
+  ],
+  "code_sha256": "9dd363752b7e04cc1bdf0e1a5efd22389943ac58ade231f34758259a4bc5ae1c",
+  "protocol_sha256": "0a6ad83680fc80a754600100789af5530e977d25e1931f97a753f5980e1b00e3"
+}
