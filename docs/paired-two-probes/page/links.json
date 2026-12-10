@@ -1,0 +1,74 @@
+[
+  {
+    "number": 1,
+    "original_trial": "7843d4bb-14d9-439b-9431-92c64445b81e",
+    "probe_trial": "8e102cde-5674-43b6-9bd7-f8c1d16dae52",
+    "physical": "left"
+  },
+  {
+    "number": 2,
+    "original_trial": "cadc7da0-3da3-46c7-92f0-8bdb652caf36",
+    "probe_trial": "b5b47ba1-11a0-4789-90f9-a3902645fad4",
+    "physical": "right"
+  },
+  {
+    "number": 3,
+    "original_trial": "63754dfe-b974-46e8-b668-c222c2b7fc04",
+    "probe_trial": "86b042ed-8796-4b28-b905-40030a240059",
+    "physical": "right"
+  },
+  {
+    "number": 4,
+    "original_trial": "a254de69-be07-4607-8641-c4bd50b3db98",
+    "probe_trial": "02af5c54-bb7c-4846-9380-a82d83cd0698",
+    "physical": "left"
+  },
+  {
+    "number": 5,
+    "original_trial": "6ebc71b0-81d1-4fa2-ba7b-3f1bf13ed525",
+    "probe_trial": "e48e7aa2-138a-46e3-8679-b47b58687425",
+    "physical": "left"
+  },
+  {
+    "number": 6,
+    "original_trial": "a418ec6d-f027-42a6-a9b1-14ecfc982034",
+    "probe_trial": "d30d3627-90aa-404a-b669-9af3a95768b1",
+    "physical": "right"
+  },
+  {
+    "number": 7,
+    "original_trial": "c9176b2a-f6e4-4a02-844b-af18f14f9445",
+    "probe_trial": "ea72d2c4-c416-4f9b-9bf1-cd149632c334",
+    "physical": "right"
+  },
+  {
+    "number": 8,
+    "original_trial": "50b72b26-db49-4079-9f1f-d4d7a1435789",
+    "probe_trial": "3ba10b08-ef7f-484e-9dc1-65ac1824d643",
+    "physical": "left"
+  },
+  {
+    "number": 9,
+    "original_trial": "032755d7-e450-45e6-8137-aa220dd22b52",
+    "probe_trial": "d09784bb-0d74-4d21-9ce1-78238f0b49bd",
+    "physical": "left"
+  },
+  {
+    "number": 10,
+    "original_trial": "c1660f8e-b000-4f45-9cac-44c8157fc454",
+    "probe_trial": "0b2fba88-d536-4e17-a786-cf3ad05fd0b0",
+    "physical": "right"
+  },
+  {
+    "number": 11,
+    "original_trial": "eaa8ba30-b0b5-4935-bb02-1f213e95ee4d",
+    "probe_trial": "056e553e-53a4-4887-82f7-5b8340059d6e",
+    "physical": "right"
+  },
+  {
+    "number": 12,
+    "original_trial": "3681d513-5517-49f9-9545-ed26edcd77c3",
+    "probe_trial": "8cec9629-d5ad-4a8e-a143-8f1464b95f92",
+    "physical": "left"
+  }
+]
