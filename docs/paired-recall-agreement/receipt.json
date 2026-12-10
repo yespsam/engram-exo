@@ -1,0 +1,16 @@
+{
+  "origin": "synthetic",
+  "retest_receipt_sha256": "576aa824106fcf559f4f47c20ea228caed0d9e09f17d459488e2df78cb4d6f93",
+  "study": {
+    "session": "6a56ba6f-3697-4c39-8ba9-cd93d6b64c82",
+    "study_id": "a0bb28e5-d3e5-42f0-8bef-61c76718875e",
+    "study_sha256": "71be30754c5b503ea15539e837daec62fbd02863d5852666bac7b800a6cc8019",
+    "completed_at": 946972824000
+  },
+  "manifest_sha256": "6cdbb67140b205f1a8b1b91170d17f46a15190b0bca6c0e3b52f1f12279cb5a9",
+  "files": {
+    "blind/predictions.json": "c27fc9c2598aa13c4ad976f894daf5796157fdd8413caa9e395d797d44aadda0",
+    "blind/packets.asend.jsonl": "2285ab9efb87e3e698be5d17c5eef48168d94a103c078b7a1e6324dbd98f3c3f",
+    "blind/waveform.exo": "90cead3b532e3ab82d0a6038667dc4a6e7538635e89edd4668b29ef47ff37a19"
+  }
+}
