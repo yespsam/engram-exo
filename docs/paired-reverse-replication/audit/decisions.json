@@ -1,0 +1,122 @@
+[
+  {
+    "number": 1,
+    "trial": "00efe84b-d4c2-46a1-bd5f-838963d7b1df",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "delivered",
+    "final_label": "right",
+    "reason": "same",
+    "audit_trial": "023f57cd-789c-4d19-bf0c-11825f275ff1",
+    "audit_status": "delivered",
+    "audit_semantic_label": "right"
+  },
+  {
+    "number": 2,
+    "trial": "ee4cfdba-f8b2-4800-ab8e-6f40de01c09a",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "unknown",
+    "final_label": "unknown",
+    "reason": "opposite",
+    "audit_trial": "4e3b44eb-85b6-4b0b-8281-25259756abe3",
+    "audit_status": "delivered",
+    "audit_semantic_label": "left"
+  },
+  {
+    "number": 3,
+    "trial": "8e7bd33b-7989-4507-9f04-51aa558b5ad1",
+    "original_status": "delivered",
+    "original_label": "left",
+    "final_status": "delivered",
+    "final_label": "left",
+    "reason": "same",
+    "audit_trial": "578be1d2-70e8-4c2f-9176-2ceee46472c3",
+    "audit_status": "delivered",
+    "audit_semantic_label": "left"
+  },
+  {
+    "number": 4,
+    "trial": "218d6abe-b038-4c14-85fe-f78bfbe3b28c",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "unknown",
+    "final_label": "unknown",
+    "reason": "opposite",
+    "audit_trial": "32678e36-d83b-42fa-b928-951ab3b461b3",
+    "audit_status": "delivered",
+    "audit_semantic_label": "left"
+  },
+  {
+    "number": 5,
+    "trial": "9f9d6c2f-12f3-4e69-855d-9c79060d8dd3",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "delivered",
+    "final_label": "right",
+    "reason": "not_selected"
+  },
+  {
+    "number": 6,
+    "trial": "74e2a0d9-98db-4573-8156-a47fbfdad80a",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "delivered",
+    "final_label": "right",
+    "reason": "not_selected"
+  },
+  {
+    "number": 7,
+    "trial": "ca98e3a3-c51a-4228-9503-01244569853b",
+    "original_status": "delivered",
+    "original_label": "left",
+    "final_status": "delivered",
+    "final_label": "left",
+    "reason": "not_selected"
+  },
+  {
+    "number": 8,
+    "trial": "86de1fbe-cac2-49e6-8044-38726121a069",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "delivered",
+    "final_label": "right",
+    "reason": "not_selected"
+  },
+  {
+    "number": 9,
+    "trial": "9e3f6e47-8777-4d4a-83a8-a5874ed7c111",
+    "original_status": "delivered",
+    "original_label": "left",
+    "final_status": "delivered",
+    "final_label": "left",
+    "reason": "not_selected"
+  },
+  {
+    "number": 10,
+    "trial": "a5286cef-14b0-42f1-b183-7819482aa852",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "delivered",
+    "final_label": "right",
+    "reason": "not_selected"
+  },
+  {
+    "number": 11,
+    "trial": "f43e502f-4eae-46d5-873e-911fff4e0e19",
+    "original_status": "delivered",
+    "original_label": "right",
+    "final_status": "delivered",
+    "final_label": "right",
+    "reason": "not_selected"
+  },
+  {
+    "number": 12,
+    "trial": "defe5092-08d6-414d-ad78-6741fe7cddab",
+    "original_status": "unknown",
+    "original_label": "unknown",
+    "final_status": "unknown",
+    "final_label": "unknown",
+    "reason": "not_selected"
+  }
+]
