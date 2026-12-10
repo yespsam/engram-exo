@@ -1,0 +1,45 @@
+{
+  "verdict": "unilateral_right",
+  "probes": [
+    {
+      "trial": "65f30cd2-f052-4641-b67f-ca523bf9b309",
+      "physical": "left",
+      "readings": {
+        "first": "right",
+        "last": "right"
+      },
+      "decoded": "right",
+      "status": "delivered"
+    },
+    {
+      "trial": "51793972-a645-42a7-af41-9203e8ffb411",
+      "physical": "right",
+      "readings": {
+        "first": "right",
+        "last": "right"
+      },
+      "decoded": "right",
+      "status": "delivered"
+    },
+    {
+      "trial": "e00949de-501f-45b1-9641-b366f10bd118",
+      "physical": "right",
+      "readings": {
+        "first": "right",
+        "last": "right"
+      },
+      "decoded": "right",
+      "status": "delivered"
+    },
+    {
+      "trial": "c30f1ba0-9864-469a-ae34-3e028e16f90f",
+      "physical": "left",
+      "readings": {
+        "first": "right",
+        "last": "right"
+      },
+      "decoded": "right",
+      "status": "delivered"
+    }
+  ]
+}

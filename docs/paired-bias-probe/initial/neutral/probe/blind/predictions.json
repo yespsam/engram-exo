@@ -1,0 +1,56 @@
+{
+  "protocol": "exo-paired-send/1",
+  "session": "5bdc9c08-d1d4-4422-9864-fabb6a6df49b",
+  "origin": "synthetic",
+  "status": "complete",
+  "trials": [
+    {
+      "trial": "65f30cd2-f052-4641-b67f-ca523bf9b309",
+      "decoded": "left",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    },
+    {
+      "trial": "51793972-a645-42a7-af41-9203e8ffb411",
+      "decoded": "right",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "e00949de-501f-45b1-9641-b366f10bd118",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "right",
+        "last": "right"
+      }
+    },
+    {
+      "trial": "c30f1ba0-9864-469a-ae34-3e028e16f90f",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    }
+  ]
+}

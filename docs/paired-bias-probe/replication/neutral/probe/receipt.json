@@ -1,0 +1,131 @@
+{
+  "original_receipt_sha256": "045b7bfa54a018f6bae836aba88f4a1678d5d79a2defc380b278cd685e22ef33",
+  "files": {
+    "receiver/manifest.json": "bd779ab3b24657dcb3e17e012c2e6b182562845ce9f4a68d13e7957bc1bc9b07",
+    "private/page-trace.json": "71ec97a486e2cf282f0ff0ff9aecc4578a9fd8f3757e11c5353a205253213188",
+    "blind/waveform.exo": "57794754f60a22e54367224b042261a9d1a1f32fe00bfaa0d2095fc411e72181",
+    "blind/packets.asend.jsonl": "944492865c1f3afcc46fed7d79af7c7f1ebcde3f1f67223e7762c6d5e5835034",
+    "blind/predictions.json": "f3a6e229fdbc87d2b66146584bfa7e1cc26c685eb7f19a2542c32f87e808a8bd",
+    "instructions.json": "a20db4f390bb448efbb5a3c328a60318a3ce1105450b431ed62a196d78343ffd",
+    "verdict.json": "cf580587a9406a6aa72d033c48189c1bf891291cda84a79f16d41d54a44a0c9d",
+    "receiver/decode-manifest.json": "d59c8895d8314784ae88ffa75f262dabfd135714231ee691b979ed1395cc343d"
+  },
+  "capture_arrays": {
+    "receiver/capture.npz": {
+      "channels": {
+        "dtype": "<U4",
+        "shape": [
+          10
+        ],
+        "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+      },
+      "green_left": {
+        "dtype": "|u1",
+        "shape": [
+          10652
+        ],
+        "sha256": "f9d6156abae5cd1a351b618d7452d747398641e8cb7980c264eabcf2677082b1"
+      },
+      "green_right": {
+        "dtype": "|u1",
+        "shape": [
+          10652
+        ],
+        "sha256": "be4a5ea9cf22395906dbf056b444adb772fe2a4db091975ec1a307aa68e8bd2e"
+      },
+      "origin": {
+        "dtype": "<U9",
+        "shape": [],
+        "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+      },
+      "rate_hz": {
+        "dtype": "<i8",
+        "shape": [],
+        "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+      },
+      "sample": {
+        "dtype": "<i8",
+        "shape": [
+          10652
+        ],
+        "sha256": "6bf1f31ea21aa63088ce271eece5c14ab51de719fc4e4537ecca35abc2f0858c"
+      },
+      "session": {
+        "dtype": "<U36",
+        "shape": [],
+        "sha256": "6c389e17dc6b02881b350c38c9829c5ff7f52761b634a32cef880c5705ae40dd"
+      },
+      "unit": {
+        "dtype": "<U2",
+        "shape": [],
+        "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+      },
+      "uv": {
+        "dtype": "<f4",
+        "shape": [
+          10652,
+          10
+        ],
+        "sha256": "1b08891a33dea44651cb8820fedc86f7c2d67388261fde2298086f4da83ae506"
+      }
+    },
+    "receiver/decode-capture.npz": {
+      "channels": {
+        "dtype": "<U4",
+        "shape": [
+          10
+        ],
+        "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+      },
+      "green_left": {
+        "dtype": "|u1",
+        "shape": [
+          135704
+        ],
+        "sha256": "3796243b224d8404564546c99dbc98da20a3a6ddb81cca05f133291718458e9f"
+      },
+      "green_right": {
+        "dtype": "|u1",
+        "shape": [
+          135704
+        ],
+        "sha256": "d801b685fb3f22a801e8b6934afdba62a0eb533d7edb538cd34e3265069d7917"
+      },
+      "origin": {
+        "dtype": "<U9",
+        "shape": [],
+        "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+      },
+      "rate_hz": {
+        "dtype": "<i8",
+        "shape": [],
+        "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+      },
+      "sample": {
+        "dtype": "<i8",
+        "shape": [
+          135704
+        ],
+        "sha256": "d835ba1bbdd30382e9ba0c9f7d46a2880733f42ed7768d53aa96da5efd5b54dc"
+      },
+      "session": {
+        "dtype": "<U36",
+        "shape": [],
+        "sha256": "6c389e17dc6b02881b350c38c9829c5ff7f52761b634a32cef880c5705ae40dd"
+      },
+      "unit": {
+        "dtype": "<U2",
+        "shape": [],
+        "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+      },
+      "uv": {
+        "dtype": "<f4",
+        "shape": [
+          135704,
+          10
+        ],
+        "sha256": "b8871a23ec48ffc812aa330a04c71f5c77f2482d5d0961f561b5c2ab456b7453"
+      }
+    }
+  }
+}
