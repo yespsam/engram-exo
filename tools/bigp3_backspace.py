@@ -24,25 +24,35 @@ def receipt(raw):
 
 def read_states(path, expected_sha):
     import numpy as np
-    from pyedflib import EdfReader
-    if common.digest(path.read_bytes()) != expected_sha:
+    raw = path.read_bytes()
+    if common.digest(raw) != expected_sha:
         raise ValueError(f'Source checksum mismatch: {path}')
-    with EdfReader(str(path)) as f:
-        names = f.getSignalLabels()
-        grid, width = common.get_grid(names)
-        if len(names) != len(set(names)):
-            raise ValueError('Repeated EDF labels')
-        states = {}
-        rates = set()
-        for key in common.STATES:
-            ch = names.index(key)
-            if (f.getDigitalMinimum(ch), f.getDigitalMaximum(ch)) != (
-                    f.getPhysicalMinimum(ch), f.getPhysicalMaximum(ch)):
-                raise ValueError(f'Unexpected scaling of {key}')
-            states[key] = f.readSignal(ch, digital=True)
-            rates.add(f.getSampleFrequency(ch))
-    if len(rates) != 1 or len({len(v) for v in states.values()}) != 1:
+    count = int(raw[252:256])
+    header = int(raw[184:192])
+    duration = float(raw[244:252])
+    if (raw[:8].strip() != b'0' or not raw[192:236].startswith(b'EDF+C')
+            or header != 256*(count+1) or int(raw[236:244]) != 1 or duration <= 0):
+        raise ValueError('Expected the published single-record continuous EDF layout')
+
+    def fields(offset, width):
+        base = 256 + count*offset
+        return [raw[base+i*width:base+(i+1)*width].decode('ascii').strip() for i in range(count)]
+
+    names = fields(0, 16)
+    grid, width = common.get_grid(names)
+    sizes = [int(s) for s in fields(216, 8)]
+    if len(names) != len(set(names)) or min(sizes) <= 0 or header + 2*sum(sizes) != len(raw):
+        raise ValueError('Invalid signal labels, record length or sample count')
+    phys_min, phys_max, dig_min, dig_max = [fields(k, 8) for k in (104, 112, 120, 128)]
+    states = {}
+    for key in common.STATES:
+        ch = names.index(key)
+        if (float(phys_min[ch]), float(phys_max[ch])) != (int(dig_min[ch]), int(dig_max[ch])):
+            raise ValueError(f'Unexpected scaling of {key}')
+        states[key] = np.frombuffer(raw, dtype='<i2', count=sizes[ch], offset=header+2*sum(sizes[:ch]))
+    if len({len(v) for v in states.values()}) != 1:
         raise ValueError('Different state clocks')
+    hz = len(states['PhaseInSequence'])/duration
     blocks = common.phases(states['PhaseInSequence'])
     events = []
     for i, (phase, start, end) in enumerate(blocks):
@@ -63,7 +73,7 @@ def read_states(path, expected_sha):
         events.append(dict(samples=[start, end, stop], ids=ids, rows=rows, cols=cols,
                            id=common.one_symbol(ids, grid), coordinates=coords,
                            display_samples=int(display.sum()), override=values('FakeFeedback')))
-    return dict(grid=grid, width=width, hz=rates.pop(), events=events)
+    return dict(grid=grid, width=width, hz=hz, events=events)
 
 
 def extract(cache, out):
