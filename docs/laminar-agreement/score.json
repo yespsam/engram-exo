@@ -1,0 +1,750 @@
+{
+  "people": 14,
+  "attempts": 1655,
+  "references_paired": 1655,
+  "references_disagree": 19,
+  "expected": {
+    "total": {
+      "attempts": 1655,
+      "correct": 784,
+      "wrong": 145,
+      "retry": 602,
+      "unknown": 124,
+      "missing_reference": 0,
+      "delivered_missing_reference": 0,
+      "wrong_fraction": 0.15608180839612487,
+      "ten_flash_hits": {
+        "all_readable": {
+          "scored": 1531,
+          "eeg": 1234,
+          "eye": 847,
+          "pre": 731
+        },
+        "delivered": {
+          "scored": 929,
+          "eeg": 790,
+          "eye": 517,
+          "pre": 446
+        }
+      }
+    },
+    "by_person": {
+      "P01": {
+        "attempts": 120,
+        "correct": 65,
+        "wrong": 8,
+        "retry": 47,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1095890410958904,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 95,
+            "eye": 60,
+            "pre": 52
+          },
+          "delivered": {
+            "scored": 73,
+            "eeg": 66,
+            "eye": 33,
+            "pre": 35
+          }
+        }
+      },
+      "P02": {
+        "attempts": 120,
+        "correct": 90,
+        "wrong": 3,
+        "retry": 27,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.03225806451612903,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 109,
+            "eye": 61,
+            "pre": 49
+          },
+          "delivered": {
+            "scored": 93,
+            "eeg": 90,
+            "eye": 47,
+            "pre": 37
+          }
+        }
+      },
+      "P03": {
+        "attempts": 120,
+        "correct": 52,
+        "wrong": 12,
+        "retry": 56,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1875,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 90,
+            "eye": 73,
+            "pre": 67
+          },
+          "delivered": {
+            "scored": 64,
+            "eeg": 50,
+            "eye": 38,
+            "pre": 36
+          }
+        }
+      },
+      "P04": {
+        "attempts": 120,
+        "correct": 61,
+        "wrong": 12,
+        "retry": 47,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1643835616438356,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 91,
+            "eye": 61,
+            "pre": 57
+          },
+          "delivered": {
+            "scored": 73,
+            "eeg": 57,
+            "eye": 39,
+            "pre": 29
+          }
+        }
+      },
+      "P05": {
+        "attempts": 120,
+        "correct": 70,
+        "wrong": 13,
+        "retry": 37,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1566265060240964,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 102,
+            "eye": 76,
+            "pre": 58
+          },
+          "delivered": {
+            "scored": 83,
+            "eeg": 74,
+            "eye": 51,
+            "pre": 40
+          }
+        }
+      },
+      "P06": {
+        "attempts": 120,
+        "correct": 40,
+        "wrong": 22,
+        "retry": 58,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.3548387096774194,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 79,
+            "eye": 72,
+            "pre": 47
+          },
+          "delivered": {
+            "scored": 62,
+            "eeg": 41,
+            "eye": 37,
+            "pre": 22
+          }
+        }
+      },
+      "P07": {
+        "attempts": 120,
+        "correct": 74,
+        "wrong": 9,
+        "retry": 37,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.10843373493975904,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 104,
+            "eye": 66,
+            "pre": 60
+          },
+          "delivered": {
+            "scored": 83,
+            "eeg": 75,
+            "eye": 49,
+            "pre": 39
+          }
+        }
+      },
+      "P08": {
+        "attempts": 120,
+        "correct": 72,
+        "wrong": 10,
+        "retry": 38,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.12195121951219512,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 104,
+            "eye": 66,
+            "pre": 57
+          },
+          "delivered": {
+            "scored": 82,
+            "eeg": 73,
+            "eye": 43,
+            "pre": 39
+          }
+        }
+      },
+      "P09": {
+        "attempts": 120,
+        "correct": 58,
+        "wrong": 8,
+        "retry": 53,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.12121212121212122,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 119,
+            "eeg": 94,
+            "eye": 64,
+            "pre": 61
+          },
+          "delivered": {
+            "scored": 66,
+            "eeg": 55,
+            "eye": 37,
+            "pre": 37
+          }
+        }
+      },
+      "P10": {
+        "attempts": 120,
+        "correct": 50,
+        "wrong": 21,
+        "retry": 48,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.29577464788732394,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 119,
+            "eeg": 82,
+            "eye": 70,
+            "pre": 46
+          },
+          "delivered": {
+            "scored": 71,
+            "eeg": 53,
+            "eye": 44,
+            "pre": 29
+          }
+        }
+      },
+      "P11": {
+        "attempts": 95,
+        "correct": 43,
+        "wrong": 8,
+        "retry": 43,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1568627450980392,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 94,
+            "eeg": 79,
+            "eye": 52,
+            "pre": 50
+          },
+          "delivered": {
+            "scored": 51,
+            "eeg": 43,
+            "eye": 30,
+            "pre": 33
+          }
+        }
+      },
+      "P12": {
+        "attempts": 120,
+        "correct": 0,
+        "wrong": 0,
+        "retry": 0,
+        "unknown": 120,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": null,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 0,
+            "eeg": 0,
+            "eye": 0,
+            "pre": 0
+          },
+          "delivered": {
+            "scored": 0,
+            "eeg": 0,
+            "eye": 0,
+            "pre": 0
+          }
+        }
+      },
+      "P13": {
+        "attempts": 120,
+        "correct": 40,
+        "wrong": 15,
+        "retry": 64,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.2727272727272727,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 119,
+            "eeg": 95,
+            "eye": 60,
+            "pre": 65
+          },
+          "delivered": {
+            "scored": 55,
+            "eeg": 43,
+            "eye": 29,
+            "pre": 30
+          }
+        }
+      },
+      "P14": {
+        "attempts": 120,
+        "correct": 69,
+        "wrong": 4,
+        "retry": 47,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.0547945205479452,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 110,
+            "eye": 66,
+            "pre": 62
+          },
+          "delivered": {
+            "scored": 73,
+            "eeg": 70,
+            "eye": 40,
+            "pre": 40
+          }
+        }
+      }
+    },
+    "person_mean_wrong": {
+      "people": 13,
+      "mean": 0.1643809342216944,
+      "ci95": [
+        0.11738846981736685,
+        0.21582176163221928
+      ]
+    }
+  },
+  "intention": {
+    "total": {
+      "attempts": 1655,
+      "correct": 783,
+      "wrong": 146,
+      "retry": 602,
+      "unknown": 124,
+      "missing_reference": 0,
+      "delivered_missing_reference": 0,
+      "wrong_fraction": 0.15715823466092574,
+      "ten_flash_hits": {
+        "all_readable": {
+          "scored": 1531,
+          "eeg": 1231,
+          "eye": 850,
+          "pre": 726
+        },
+        "delivered": {
+          "scored": 929,
+          "eeg": 791,
+          "eye": 518,
+          "pre": 441
+        }
+      }
+    },
+    "by_person": {
+      "P01": {
+        "attempts": 120,
+        "correct": 65,
+        "wrong": 8,
+        "retry": 47,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1095890410958904,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 96,
+            "eye": 61,
+            "pre": 51
+          },
+          "delivered": {
+            "scored": 73,
+            "eeg": 66,
+            "eye": 33,
+            "pre": 35
+          }
+        }
+      },
+      "P02": {
+        "attempts": 120,
+        "correct": 89,
+        "wrong": 4,
+        "retry": 27,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.043010752688172046,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 108,
+            "eye": 60,
+            "pre": 48
+          },
+          "delivered": {
+            "scored": 93,
+            "eeg": 89,
+            "eye": 46,
+            "pre": 36
+          }
+        }
+      },
+      "P03": {
+        "attempts": 120,
+        "correct": 52,
+        "wrong": 12,
+        "retry": 56,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1875,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 90,
+            "eye": 73,
+            "pre": 67
+          },
+          "delivered": {
+            "scored": 64,
+            "eeg": 50,
+            "eye": 38,
+            "pre": 36
+          }
+        }
+      },
+      "P04": {
+        "attempts": 120,
+        "correct": 61,
+        "wrong": 12,
+        "retry": 47,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1643835616438356,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 91,
+            "eye": 61,
+            "pre": 57
+          },
+          "delivered": {
+            "scored": 73,
+            "eeg": 57,
+            "eye": 39,
+            "pre": 29
+          }
+        }
+      },
+      "P05": {
+        "attempts": 120,
+        "correct": 70,
+        "wrong": 13,
+        "retry": 37,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.1566265060240964,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 102,
+            "eye": 76,
+            "pre": 58
+          },
+          "delivered": {
+            "scored": 83,
+            "eeg": 74,
+            "eye": 51,
+            "pre": 40
+          }
+        }
+      },
+      "P06": {
+        "attempts": 120,
+        "correct": 40,
+        "wrong": 22,
+        "retry": 58,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.3548387096774194,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 79,
+            "eye": 72,
+            "pre": 47
+          },
+          "delivered": {
+            "scored": 62,
+            "eeg": 41,
+            "eye": 37,
+            "pre": 22
+          }
+        }
+      },
+      "P07": {
+        "attempts": 120,
+        "correct": 74,
+        "wrong": 9,
+        "retry": 37,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.10843373493975904,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 103,
+            "eye": 69,
+            "pre": 59
+          },
+          "delivered": {
+            "scored": 83,
+            "eeg": 75,
+            "eye": 51,
+            "pre": 37
+          }
+        }
+      },
+      "P08": {
+        "attempts": 120,
+        "correct": 72,
+        "wrong": 10,
+        "retry": 38,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.12195121951219512,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 103,
+            "eye": 67,
+            "pre": 58
+          },
+          "delivered": {
+            "scored": 82,
+            "eeg": 73,
+            "eye": 43,
+            "pre": 39
+          }
+        }
+      },
+      "P09": {
+        "attempts": 120,
+        "correct": 56,
+        "wrong": 10,
+        "retry": 53,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.15151515151515152,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 119,
+            "eeg": 94,
+            "eye": 64,
+            "pre": 59
+          },
+          "delivered": {
+            "scored": 66,
+            "eeg": 55,
+            "eye": 37,
+            "pre": 35
+          }
+        }
+      },
+      "P10": {
+        "attempts": 120,
+        "correct": 50,
+        "wrong": 21,
+        "retry": 48,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.29577464788732394,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 119,
+            "eeg": 81,
+            "eye": 69,
+            "pre": 47
+          },
+          "delivered": {
+            "scored": 71,
+            "eeg": 53,
+            "eye": 44,
+            "pre": 29
+          }
+        }
+      },
+      "P11": {
+        "attempts": 95,
+        "correct": 45,
+        "wrong": 6,
+        "retry": 43,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.11764705882352941,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 94,
+            "eeg": 80,
+            "eye": 51,
+            "pre": 49
+          },
+          "delivered": {
+            "scored": 51,
+            "eeg": 45,
+            "eye": 30,
+            "pre": 33
+          }
+        }
+      },
+      "P12": {
+        "attempts": 120,
+        "correct": 0,
+        "wrong": 0,
+        "retry": 0,
+        "unknown": 120,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": null,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 0,
+            "eeg": 0,
+            "eye": 0,
+            "pre": 0
+          },
+          "delivered": {
+            "scored": 0,
+            "eeg": 0,
+            "eye": 0,
+            "pre": 0
+          }
+        }
+      },
+      "P13": {
+        "attempts": 120,
+        "correct": 40,
+        "wrong": 15,
+        "retry": 64,
+        "unknown": 1,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.2727272727272727,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 119,
+            "eeg": 94,
+            "eye": 61,
+            "pre": 64
+          },
+          "delivered": {
+            "scored": 55,
+            "eeg": 43,
+            "eye": 29,
+            "pre": 30
+          }
+        }
+      },
+      "P14": {
+        "attempts": 120,
+        "correct": 69,
+        "wrong": 4,
+        "retry": 47,
+        "unknown": 0,
+        "missing_reference": 0,
+        "delivered_missing_reference": 0,
+        "wrong_fraction": 0.0547945205479452,
+        "ten_flash_hits": {
+          "all_readable": {
+            "scored": 120,
+            "eeg": 110,
+            "eye": 66,
+            "pre": 62
+          },
+          "delivered": {
+            "scored": 73,
+            "eeg": 70,
+            "eye": 40,
+            "pre": 40
+          }
+        }
+      }
+    },
+    "person_mean_wrong": {
+      "people": 13,
+      "mean": 0.1645224751601993,
+      "ci95": [
+        0.11826107967555767,
+        0.21569537898199004
+      ]
+    }
+  }
+}
