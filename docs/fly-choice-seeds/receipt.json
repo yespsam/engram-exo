@@ -1,0 +1,14 @@
+{
+  "sourceSha256": {
+    "site/community/fly-choice-v1.mjs": "93a218e47afd1fd17b2bf546663a9673212a5b878080d635ba9d95203a69a7bf",
+    "docs/FLY_CHOICE_SEEDS_PROTOCOL.md": "630661a377aebb6b014342e8eb51d61aba8abcb034d60d7c55c064f8cc2d7270",
+    "tools/fly_choice_seeds.mjs": "fceb49d5db14f714c17f5f6f89dbf9d24c69921c29347e4b1330e653577fa312",
+    "tools/fly_choice_seeds.py": "22d9ede6273ed83209a46fdf838fed25e3bb1d665a7bddb0a0ee2e2d0eb1bfba"
+  },
+  "fileSha256": {
+    "initial-decisions.jsonl": "58c7cb0cdaa7ab8c187dc5e1e3bc586591209a583967578c6d405930051c70e8",
+    "initial-references.jsonl": "65c6b2a766982478920fb1cde5884dc8301599e0d0ec7e752016a0685012980e",
+    "replication-decisions.jsonl": "875b80c57212907e423bba81e7098e9a4e5d2dd7ddfea1322071d65b3d774fab",
+    "replication-references.jsonl": "d714732409e532dd5d9fb063e85997078c86282dd5fda0ab19686f7fbaaa0352"
+  }
+}
