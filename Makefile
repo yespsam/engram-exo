@@ -29,6 +29,15 @@ simulated-paired-recall: | build
 	$(PYTHON) -m tools.simulated_paired_recall score $(RECALL_BENCH) $(RECALL_REF)/receipt.json
 	$(PYTHON) -m tools.simulated_paired_recall compare $(RECALL_BENCH) $(RECALL_REF)/results.json
 
+RETEST_BENCH = build/paired-recall-retest
+RETEST_REF = docs/paired-recall-retest
+
+.PHONY: simulated-paired-recall-retest
+simulated-paired-recall-retest: | build
+	$(PYTHON) -m tools.simulated_paired_recall prepare $(RETEST_BENCH) --retest
+	$(PYTHON) -m tools.simulated_paired_recall score $(RETEST_BENCH) $(RETEST_REF)/receipt.json --retest
+	$(PYTHON) -m tools.simulated_paired_recall compare $(RETEST_BENCH) $(RETEST_REF)/results.json
+
 INTERRUPTION_BENCH = build/paired-recall-interruption
 INTERRUPTION_REF = docs/paired-recall-interruption
 

@@ -1,6 +1,7 @@
 """Run and independently score the synthetic paired recall UI, receiver and file-SPI bench."""
 import argparse
 from array import array
+from dataclasses import dataclass
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -16,11 +17,23 @@ from source_memory.paired_send import groups
 from tools.active_send import save
 from tools.paired_packet_demo import CELLS, digest
 from tools.paired_recall_inputs import build_capture, capture_digests, load, verify_edges
-from tools.paired_recall_page import INTERVAL_MS, run_pages
+from tools.paired_recall_page import INTERVAL_MS, ROOT, STUDY_EPOCH, run_pages
 from tools.simulated_nor_bench import (OFF_NS, compare, disconnect, file_spi, fresh_bank, module,
                                        require, restore, succeeded)
 
-STAMP = "2000-01-02T09:00:00Z"
+
+@dataclass(frozen=True)
+class SessionPlan:
+    study_epoch: int
+    study_seed: int
+    recall_seed: int
+    noise_seed: int
+    timestamp: str
+
+
+INITIAL = SessionPlan(STUDY_EPOCH, 74101, 74201, 519, "2000-01-02T09:00:00Z")
+RETEST = SessionPlan(946972800000, 76101, 76201, 76103, "2000-01-05T09:00:00Z")
+INITIAL_STUDY = ROOT/"docs/paired-recall-retest/initial-study.json"
 EXPECTED = dict(zip(CELLS, (3, 3, 2, 2)))
 INPUTS = ("private/study.json", "private/key.json", "private/page-trace.json", "receiver/manifest.json",
           "blind/predictions.json", "blind/packets.asend.jsonl", "blind/waveform.exo")
@@ -37,12 +50,12 @@ def channels(predictions):
     return out
 
 
-def receiver(manifest, capture, pred, packets):
+def receiver(manifest, capture, pred, packets, timestamp=INITIAL.timestamp):
     return module("source_memory.paired_send", manifest, pred, "--capture", capture,
-                  "--packets", packets, "--policy", "ten", "--subject-id", "synthetic", "--timestamp-utc", STAMP)
+                  "--packets", packets, "--policy", "ten", "--subject-id", "synthetic", "--timestamp-utc", timestamp)
 
 
-def negative_markers(base, cap):
+def negative_markers(base, cap, timestamp):
     l, r = cap["green_left"], cap["green_right"]
     end = groups(l, r)[0][1]
     failures = {}
@@ -62,7 +75,7 @@ def negative_markers(base, cap):
                 bad["green_left"] = altered
             path, pred, packets = (tmp/(fault+s) for s in (".npz", ".json", ".jsonl"))
             np.savez_compressed(path, **bad)
-            result = receiver(base/"receiver/manifest.json", path, pred, packets)
+            result = receiver(base/"receiver/manifest.json", path, pred, packets, timestamp)
             message = result.stderr.decode().splitlines()[-1] if result.stderr else ""
             require(result.returncode != 0 and not result.stdout and not pred.exists() and not packets.exists()
                     and message.startswith("ValueError:") and any(s in message for s in ("interval", "marker")),
@@ -99,24 +112,41 @@ def negative_scores(base, files):
     return faults
 
 
-def prepare(base):
-    run_pages(base)
-    optics = build_capture(base)
+def study_pair(base):
+    # This protocol reference contains only the identity and digest of the initial study.
+    initial = load(INITIAL_STUDY)
+    study = load(base/"private/study.json")
+    current = dict(session=load(base/"receiver/manifest.json")["session"], study_id=study["study_id"],
+                   study_sha256=digest(base/"private/study.json"), completed_at=study["completed_at"])
+    for field in ("study_id", "study_sha256", "session"):
+        require(current[field] != initial[field], f"retest reused initial {field}")
+    require(current["completed_at"] == RETEST.study_epoch + 24_000 and
+            current["completed_at"]//86_400_000 > (initial["completed_at"]+INTERVAL_MS)//86_400_000,
+            "retest was not learned on the registered later day")
+    require(load(base/"private/page-trace.json")["study_sha256"] == current["study_sha256"],
+            "study differs from the file loaded on recall day")
+    return dict(initial=initial, retest=current)
+
+
+def prepare(base, plan=INITIAL):
+    run_pages(base, study_epoch=plan.study_epoch, study_seed=plan.study_seed, recall_seed=plan.recall_seed)
+    provenance = {"studies": study_pair(base)} if plan == RETEST else {}
+    optics = build_capture(base, seed=plan.noise_seed)
     blind = base/"blind"
     pred, packets = blind/"predictions.json", blind/FILES[1]
     manifest, capture = base/"receiver/manifest.json", base/"receiver/capture.npz"
-    pin = succeeded(receiver(manifest, capture, pred, packets)).stdout.decode().strip()
+    pin = succeeded(receiver(manifest, capture, pred, packets, plan.timestamp)).stdout.decode().strip()
     require(pin == digest(pred), "receiver digest differs from saved predictions")
     with np.load(capture, allow_pickle=False) as cap:
         idx = cap["channels"].tolist().index("P8")
         wave = Recording(0, "paired-recall:P8", 250, array("f", cap["uv"][:, idx]), [])
         atomic_write(blind/FILES[0], encode(wave))
-        bad = negative_markers(base, cap)
+        bad = negative_markers(base, cap, plan.timestamp)
     files = {n: digest(base/n) for n in INPUTS}
     bad.update(negative_scores(base, files))
     save(base/"receipt.json", dict(origin="synthetic", session=load(manifest)["session"],
          files=files, capture_arrays=capture_digests(capture), receiver_sha256=pin,
-         lane_sha256=channels(load(pred)), optics=optics, rejected=bad))
+         lane_sha256=channels(load(pred)), optics=optics, rejected=bad, **provenance))
 
 
 def verify_receipt(base, ref):
@@ -136,7 +166,7 @@ def grade(base, receipt, ledger):
                                        ledger, receipt["files"])).stdout)
 
 
-def check_trials(base, receipt):
+def check_trials(base, receipt, timestamp):
     key, pred = load(base/"private/key.json"), load(base/"blind/predictions.json")
     study = load(base/"private/study.json")
     actual = {r["word"]: r["studied"] for r in study["items"]}
@@ -157,22 +187,23 @@ def check_trials(base, receipt):
                 and r["report"] == (None if i == 10 else report) and r["send_end_ms"] < r["report_ms"]
                 and r["feedback_ms"] is None and p["decoded"] == (None if i == 11 else decoded),
                 f"implant disagrees on test {i+1}")
-        require(pkt["source"] == "synthetic_fixture" and pkt["intent_label"] == (p["decoded"] or "unknown"),
+        require(pkt["timestamp_utc"] == timestamp and pkt["source"] == "synthetic_fixture"
+                and pkt["intent_label"] == (p["decoded"] or "unknown"),
                 "cold packet direction or source mismatch")
         cells.append(dict(test=i+1, trial=r["trial"], result="missing_report" if i == 10 else
                           "missing_signal" if i == 11 else CELLS[cell]))
     return cells
 
 
-def power_cycle(base):
+def power_cycle(base, timestamp):
     blind = base/"blind"
     with TemporaryDirectory(dir=base) as tmp:
         folder = Path(tmp)
         image, device, cold = folder/"source.nor", fresh_bank(folder, "recall"), base/"cold.nor"
         wave, packets = blind/FILES[0], blind/FILES[1]
         manifest = folder/FILES[2]
-        atomic_write(manifest, manifest_bytes(wave.read_bytes(), packets.read_bytes(), STAMP))
-        succeeded(module("engram.packet_bank", "write", wave, packets, image, "--created-at", STAMP))
+        atomic_write(manifest, manifest_bytes(wave.read_bytes(), packets.read_bytes(), timestamp))
+        succeeded(module("engram.packet_bank", "write", wave, packets, image, "--created-at", timestamp))
         succeeded(file_spi("check-blank", None, device))
         succeeded(file_spi("write", image, device))
         with spi.file_chip(device, True) as model:
@@ -196,18 +227,21 @@ def power_cycle(base):
                     waveform_sha256=digest(wave), manifest_sha256=digest(manifest), packet_count=12)
 
 
-def score(base, ref):
+def score(base, ref, plan=INITIAL):
     receipt = verify_receipt(base, ref)
+    require(("studies" in receipt) == (plan == RETEST), "wrong session plan for this seal")
+    if plan == RETEST:
+        require(study_pair(base) == receipt["studies"], "study identities differ from seal")
     key = load(base/"private/key.json")
     with np.load(base/"receiver/capture.npz", allow_pickle=False) as cap:
         require(verify_edges(load(base/"receiver/manifest.json"), key, load(base/"private/page-trace.json"),
                              cap) == receipt["optics"], "optical audit differs from sealed capture")
     graded = grade(base, receipt, base/"blind"/FILES[1])
-    cases = check_trials(base, receipt)
+    cases = check_trials(base, receipt, plan.timestamp)
     require({k: graded[k] for k in CELLS} == EXPECTED and graded["missing"] == {"report": 1, "decoded": 1}
             and graded["complete"] == 10 and graded["retention_hours"] == INTERVAL_MS/3_600_000
             and all(r["scored"] == 10 for r in graded["paired_controls"].values()), "score differs from implant")
-    power = power_cycle(base)
+    power = power_cycle(base, plan.timestamp)
     require(power["off_ns"] >= OFF_NS and grade(base, receipt, base/"cold-packets.asend.jsonl") == graded,
             "cold packet score or power interval differs")
     save(base/"results.json", dict(passed=True, study_id=key["study_id"], studied_at=key["studied_at"],
@@ -228,12 +262,14 @@ if __name__ == "__main__":
     for name in ("prepare", "score", "compare"):
         sub = subs.add_parser(name)
         sub.add_argument("base", type=Path)
+        if name != "compare":
+            sub.add_argument("--retest", action="store_true", help="use the independent later study day")
         if name != "prepare":
             sub.add_argument("reference", type=Path)
     args = cli.parse_args()
     if args.stage == "prepare":
-        prepare(args.base)
+        prepare(args.base, RETEST if args.retest else INITIAL)
     elif args.stage == "score":
-        score(args.base, args.reference)
+        score(args.base, args.reference, RETEST if args.retest else INITIAL)
     else:
         compare_run(args.base, args.reference)

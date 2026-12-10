@@ -73,7 +73,7 @@ def verify_edges(log, key, trace, cap):
                 samples=len(cap["sample"]), rate_hz=250)
 
 
-def build_capture(base):
+def build_capture(base, *, seed=519):
     log = load(base/"receiver/manifest.json")
     key = load(base/"private/key.json")
     trace = load(base/"private/page-trace.json")
@@ -84,7 +84,7 @@ def build_capture(base):
         expected_report = None if i == 10 else ("left", "right")[int(intended)]
         require(r["report"] == expected_report, "planted button response differs")
         encoded.append(int(intended ^ (i % 4 in (1, 3))))
-    cap = synthetic_capture(log, encoded, missing=[CAL+TEST-1], seed=519)
+    cap = synthetic_capture(log, encoded, missing=[CAL+TEST-1], seed=seed)
     # The capture starts at recall start. Align the existing 60-trial fixture to
     # the first observed flash, then check every other edge independently.
     first = int(np.flatnonzero(cap["green_left"] | cap["green_right"])[0])

@@ -67,8 +67,8 @@ def chrome_binary():
     return executable or (str(mac) if mac.exists() else None)
 
 
-def learn_day(browser, url, study_path, errors):
-    day = open_day(browser, url, STUDY_EPOCH, 74101, errors)
+def learn_day(browser, url, study_path, errors, *, epoch=STUDY_EPOCH, seed=74101):
+    day = open_day(browser, url, epoch, seed, errors)
     click(day, "#learn")
     observed = {}
     for i in range(12):
@@ -95,16 +95,16 @@ def begin_recall(day, study_path, study_pin):
     click(day, "#recall")
 
 
-def run_pages(base):
+def run_pages(base, *, study_epoch=STUDY_EPOCH, study_seed=74101, recall_seed=74201):
     from playwright.sync_api import sync_playwright
     study_path, key_path = (base/"private"/name for name in ("study.json", "key.json"))
     manifest_path = base/"receiver/manifest.json"
     errors = []
     with page_url() as url, sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-        study, observed = learn_day(browser, url, study_path, errors)
+        study, observed = learn_day(browser, url, study_path, errors, epoch=study_epoch, seed=study_seed)
         study_pin = digest(study_path)
-        day = open_day(browser, url, study["completed_at"]+INTERVAL_MS, 74201, errors)
+        day = open_day(browser, url, study["completed_at"]+INTERVAL_MS, recall_seed, errors)
         begin_recall(day, study_path, study_pin)
         calibration, words = [], []
         for i in range(60):
