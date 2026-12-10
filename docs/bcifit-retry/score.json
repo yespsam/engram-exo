@@ -1,0 +1,40 @@
+{
+  "source_commit": "c380fbd437b80306e16f7ce4f7c89818924db152",
+  "runs": 283,
+  "participants": 5,
+  "rows": 245756,
+  "target_flashes": 5620,
+  "layouts": {
+    "MatrixCopyPhrase": {
+      "runs": 238,
+      "participants": 5,
+      "candidates": 84,
+      "runs_with_candidates": 68
+    },
+    "RSVPCopyPhrase": {
+      "runs": 45,
+      "participants": 4,
+      "candidates": 13,
+      "runs_with_candidates": 10
+    }
+  },
+  "ambiguous_samples": 1425,
+  "unmatched_table_rows": 0,
+  "unmatched_stimulus_markers": 0,
+  "unreviewed_event_labels": [
+    "bcipy_key_press_return",
+    "bcipy_key_press_space",
+    "event",
+    "inquiry_preview",
+    "preview"
+  ],
+  "other_marker_types": [],
+  "event_dictionary_key_sets": [
+    [
+      "StimulusPresentation",
+      "sample",
+      "trial_type",
+      "value"
+    ]
+  ]
+}
