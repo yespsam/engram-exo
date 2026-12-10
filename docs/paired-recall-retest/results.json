@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "study_id": "a0bb28e5-d3e5-42f0-8bef-61c76718875e",
+  "studied_at": 946972824000,
+  "recall_started_at": 947060124000,
+  "elapsed_ms": 87300000,
+  "score": {
+    "attempts": 12,
+    "complete": 10,
+    "missing": {
+      "report": 1,
+      "decoded": 1
+    },
+    "correct_recall_delivered": 3,
+    "correct_recall_misdelivered": 3,
+    "wrong_recall_delivered": 2,
+    "wrong_recall_changed_to_studied": 2,
+    "origin": "synthetic",
+    "session": "6a56ba6f-3697-4c39-8ba9-cd93d6b64c82",
+    "study_to_report": {
+      "hits": 6,
+      "scored": 11
+    },
+    "report_to_receiver": {
+      "hits": 5,
+      "scored": 10
+    },
+    "delivery_diagnostics": {
+      "by_reported_side": {
+        "left": {
+          "hits": 1,
+          "scored": 4
+        },
+        "right": {
+          "hits": 4,
+          "scored": 6
+        }
+      },
+      "balanced_accuracy": 0.4583333333333333,
+      "agreement_wilson95": [
+        0.23659309051256405,
+        0.763406909487436
+      ],
+      "fixed_margins_p_greater": 0.8333333333333334
+    },
+    "paired_controls": {
+      "eye": {
+        "scored": 10,
+        "hits": 7,
+        "eeg_only_correct": 0,
+        "control_only_correct": 2
+      },
+      "pre": {
+        "scored": 10,
+        "hits": 5,
+        "eeg_only_correct": 4,
+        "control_only_correct": 4
+      }
+    },
+    "retention_hours": 24.25,
+    "packet_status": {
+      "delivered": 11,
+      "unknown": 1
+    },
+    "model_version": "paired-ten-v1"
+  },
+  "trial_checks": [
+    {
+      "test": 1,
+      "trial": "a2a4448d-62b6-4160-a4e9-192e4bd5eaff",
+      "result": "correct_recall_delivered"
+    },
+    {
+      "test": 2,
+      "trial": "7a294924-a4e7-46ef-af97-67c102d90542",
+      "result": "correct_recall_misdelivered"
+    },
+    {
+      "test": 3,
+      "trial": "57a1d0e9-9264-4a9e-8c56-a77a6bb77161",
+      "result": "wrong_recall_delivered"
+    },
+    {
+      "test": 4,
+      "trial": "e1f1c16e-abb7-4576-ba32-d6d8a0808fa4",
+      "result": "wrong_recall_changed_to_studied"
+    },
+    {
+      "test": 5,
+      "trial": "0b8c0d0f-83c6-4418-bd7e-9e583dc2a6b0",
+      "result": "correct_recall_delivered"
+    },
+    {
+      "test": 6,
+      "trial": "289a28ab-2509-4305-86aa-8e60811fc3de",
+      "result": "correct_recall_misdelivered"
+    },
+    {
+      "test": 7,
+      "trial": "6c0efec3-62ec-4f02-b4c4-899493a09799",
+      "result": "wrong_recall_delivered"
+    },
+    {
+      "test": 8,
+      "trial": "3f275993-4eaa-44cf-8644-e16b44f6dbf6",
+      "result": "wrong_recall_changed_to_studied"
+    },
+    {
+      "test": 9,
+      "trial": "350d8555-2226-444b-8116-77c8fecc5adc",
+      "result": "correct_recall_delivered"
+    },
+    {
+      "test": 10,
+      "trial": "d587e256-f9ec-40e3-8db3-32cbdce9e4d3",
+      "result": "correct_recall_misdelivered"
+    },
+    {
+      "test": 11,
+      "trial": "da63bb99-5e1b-4ecc-bae4-ceb9bd8e176c",
+      "result": "missing_report"
+    },
+    {
+      "test": 12,
+      "trial": "684b8d7d-1178-4a28-a459-fa2184a4af47",
+      "result": "missing_signal"
+    }
+  ],
+  "power": {
+    "off_ns": 5000063333,
+    "off_transfer_refused": true,
+    "power_on_status": 0,
+    "power_on_jedec": "EF 40 15",
+    "cmp_exit": 0,
+    "image_sha256": "bd28c0bdca9df4043725092a867a256830c297dcccc15cbde8d230305050d1bc",
+    "packets_sha256": "fc0e77c62ea89665780fdcc90260523cab945fa527f5398384715cab675bad33",
+    "waveform_sha256": "90cead3b532e3ab82d0a6038667dc4a6e7538635e89edd4668b29ef47ff37a19",
+    "manifest_sha256": "d3db6030dcff9fed08284b5bddfcb656b45bb5201fa353d5e7a1b537c5e3a1ae",
+    "packet_count": 12
+  },
+  "receipt_sha256": "576aa824106fcf559f4f47c20ea228caed0d9e09f17d459488e2df78cb4d6f93"
+}

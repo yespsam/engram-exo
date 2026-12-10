@@ -36,6 +36,8 @@ jobs:
           EOF
       - name: Replay both interrupted sessions and compare the sealed score
         run: make PYTHON=python simulated-paired-recall-interruption
+      - name: Replay the independent retest and compare its published results
+        run: make PYTHON=python simulated-paired-recall-retest
 
   archive-experiments:
     strategy:

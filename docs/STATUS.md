@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## 新学习日的独立复测 · 待用户确认
+
+合成参与者在另一天重新学习 12 个词，24 小时 15 分后仅载入新学习文件。两场 study_id、学习文件 SHA-256 和回忆场次号均不同。先封存本场预测和两路对照，再评分。12 题中 10 题配对完整，四格符合预设的 3、3、2、2，缺报告和缺信号各 1 题。ASB0 中的 12 个包及 P8 波形经文件 SPI 模拟断电至少 5 秒后整片比对一致。参与者、回忆和 EEG 均为 synthetic，结论限于软件流程。`make simulated-paired-recall-retest` 可重放。[协议](PAIRED_RECALL_RETEST_PROTOCOL.md) · [两场学习摘要](paired-recall-retest/receipt.json) · [复测报告](PAIRED_RECALL_RETEST_RESULTS.md)
+
 ## 模拟隔日回忆中断审计 · 待用户确认
 
 两场均在第三道回忆题发送中中断，一场按 Esc，一场切到另一标签页。每场保留两次已确认尝试，盲清单及私下评分键均标为 interrupted，同一标签页刷新后重导出逐字节一致。封存后原接收端两次均以退出码 1 拒收，标准输出为空，没有预测或包，中断题完整交付为零。参与者、回忆与 EEG 为合成，结论限于软件流程。`make simulated-paired-recall-interruption` 可重放。[运行前协议](PAIRED_RECALL_INTERRUPTION_PROTOCOL.md) · [审计报告](PAIRED_RECALL_INTERRUPTION_RESULTS.md) · [逐场评分](paired-recall-interruption/score.json)
