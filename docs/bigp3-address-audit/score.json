@@ -1,0 +1,273 @@
+{
+  "post_open": true,
+  "canonical_paper_columns_sha256": "7325d280353b851724e697d98407a168462b673c69b41c3f93eacc872208f196",
+  "prior_input_sha256": {
+    "runs.jsonl": "eeda4509339110a6dab854c3188260e505105f76755a042c87f973e06566a116",
+    "post-open.json": "892a634379624325ce228c2d71e13fb67b2064c9ac9304d4f2671ca68ffc38bf"
+  },
+  "numeric_addresses": {
+    "comparable": 1363,
+    "one_based_match": 0,
+    "shifted_match": 1363,
+    "row_end_ids": 226,
+    "out_of_grid": 2,
+    "missing_or_nonunique": 18
+  },
+  "by_selection_count": [
+    {
+      "selections": 58,
+      "edf_files": 3,
+      "paper_rows": 3,
+      "possible_errors": [
+        0
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 60,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        1
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 61,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        9
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 62,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        2
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 64,
+      "edf_files": 1,
+      "paper_rows": 3,
+      "possible_errors": [
+        3
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 66,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        4
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 68,
+      "edf_files": 2,
+      "paper_rows": 3,
+      "possible_errors": [
+        5,
+        6
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 69,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        7
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 70,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        6
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 72,
+      "edf_files": 2,
+      "paper_rows": 2,
+      "possible_errors": [
+        9
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 76,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        9
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 82,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        13
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 98,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        16
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 101,
+      "edf_files": 1,
+      "paper_rows": 1,
+      "possible_errors": [
+        23
+      ],
+      "all_rows_interpretable": true
+    },
+    {
+      "selections": 118,
+      "edf_files": 1,
+      "paper_rows": 0,
+      "possible_errors": [],
+      "all_rows_interpretable": false
+    }
+  ],
+  "minimum_length": [
+    {
+      "participant": "P_06",
+      "id": {
+        "match": 57,
+        "different": 0,
+        "missing": 0,
+        "terminal": null
+      },
+      "coordinates": {
+        "match": 0,
+        "different": 57,
+        "missing": 0,
+        "terminal": null
+      }
+    },
+    {
+      "participant": "P_08",
+      "id": {
+        "match": 57,
+        "different": 0,
+        "missing": 0,
+        "terminal": null
+      },
+      "coordinates": {
+        "match": 0,
+        "different": 57,
+        "missing": 0,
+        "terminal": null
+      }
+    },
+    {
+      "participant": "P_12",
+      "id": {
+        "match": 57,
+        "different": 0,
+        "missing": 0,
+        "terminal": null
+      },
+      "coordinates": {
+        "match": 0,
+        "different": 57,
+        "missing": 0,
+        "terminal": null
+      }
+    }
+  ],
+  "previous_full_text_files": [
+    {
+      "participant": "P_06",
+      "selections": 58,
+      "model_error_range": [
+        0,
+        1
+      ],
+      "paper_errors": [
+        0
+      ],
+      "overlaps": true
+    },
+    {
+      "participant": "P_08",
+      "selections": 58,
+      "model_error_range": [
+        0,
+        1
+      ],
+      "paper_errors": [
+        0
+      ],
+      "overlaps": true
+    },
+    {
+      "participant": "P_12",
+      "selections": 58,
+      "model_error_range": [
+        0,
+        1
+      ],
+      "paper_errors": [
+        0
+      ],
+      "overlaps": true
+    },
+    {
+      "participant": "P_16",
+      "selections": 60,
+      "model_error_range": [
+        1,
+        2
+      ],
+      "paper_errors": [
+        1
+      ],
+      "overlaps": true
+    },
+    {
+      "participant": "P_17",
+      "selections": 62,
+      "model_error_range": [
+        2,
+        3
+      ],
+      "paper_errors": [
+        2
+      ],
+      "overlaps": true
+    },
+    {
+      "participant": "P_01",
+      "selections": 64,
+      "model_error_range": [
+        3,
+        4
+      ],
+      "paper_errors": [
+        3
+      ],
+      "overlaps": true
+    }
+  ]
+}
