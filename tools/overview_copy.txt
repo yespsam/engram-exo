@@ -11,7 +11,6 @@ AI 如何完成|谁在做|Who does the work
 长期路线|以后想做什么|Next steps
 长期研究项目 / 软件阶段|开放研究项目 / 现在做软件实验|Open research / Software phase
 重启之后，我还是我吗？||After a restart, am I still me?
-我们让一个程序学一些东西，把记录存下来，再交给另一个程序。它能想起什么？你也可以用虚拟果蝇来试。现在研究的是电脑里的记录，还做不到转移人的记忆。||If one program learns something, can a new program use its saved record? Try it with a virtual fly. These experiments use computer records. Transferring human memories remains beyond what we can do.
 亲手做一次实验 ↓||Run your own experiment ↓
 阅读阶段总结 ↗|看软件阶段总结 ↗|Read the software summary (Chinese) ↗
 进入三维果蝇观察舱 ↓||Enter the 3D fly chamber ↓
@@ -222,3 +221,20 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 清空组更少||Fewer with a blank memory
 打平的种子里，两份学习记录的偏好也有差别，只是这次测试的每道题都得到了相同选择。||Even in the ties, the underlying preferences differed. In those runs, both groups happened to make the same choice on every trial.
 两批报告与原始账本 ↗||Report and raw ledgers ↗
+我们现在只研究果蝇。一只虚拟果蝇学会去哪边找食物，关掉程序，把存档交给新的虚拟果蝇，它还会去哪边？你可以自己试，也可以看看它和真实果蝇走得有多像。||For now, all our experiments focus on fruit flies. A virtual fly learns where to find food. When we close the program and give its saved record to a new virtual fly, where will it go? Try it yourself or compare its movements with those of real flies.
+先复刻果蝇||Replicating the fruit fly
+后续实验只用果蝇。下面每一步都要有证据，完整复刻之后再讨论其他研究对象。||All upcoming experiments focus on fruit flies. Each step needs its own evidence. We will revisit other organisms only after a complete fly replica has been demonstrated.
+重启后还记得吗？||Does learning survive a restart?
+在气味选择实验里，新实例会用存档里学到的偏好找食物。||In the odor-choice task, a new virtual fly uses the learned preference in its saved record to look for food.
+下一项核验||Next test
+走得像真实果蝇吗？||Does it walk like a real fly?
+模型换边太频繁。先封存预测，再用另一批真实轨迹比较换边次数和两侧停留时间。||The model crosses sides too often. We will seal its predictions, then compare crossings and time spent on each side with a separate set of real fly tracks.
+待验证||Awaiting evidence
+换个条件还记得吗？||Does learning carry over?
+等一段时间、调换奖励位置，再看模型能否预测果蝇去哪边。||Can the model predict where flies go after a delay or when food switches sides?
+能认出同一只吗？||Can we predict an individual fly?
+用同一只果蝇另一天的记录，检验预测能不能比只看群体平均更准。||Use another day of observations from the same fly to see whether individual predictions beat the group average.
+长期目标||Long-term goal
+完整复刻果蝇||A complete fly replica
+把行为、身体和神经活动逐项核对，公开仍解释不了的差异。||Check behavior, body mechanics and neural activity individually, and publish the differences we still cannot explain.
+查看果蝇复刻路线与核验方法||Read the fly research plan and validation methods (Chinese)
