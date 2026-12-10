@@ -1,0 +1,177 @@
+{
+  "study_id": "e02d6d33-3583-4f47-aa48-b1b53eafc6ac",
+  "session": "5bdc9c08-d1d4-4422-9864-fabb6a6df49b",
+  "verdict": "unilateral_left",
+  "probes": [
+    {
+      "trial": "65f30cd2-f052-4641-b67f-ca523bf9b309",
+      "physical": "left",
+      "readings": {
+        "first": "left",
+        "last": "left"
+      },
+      "decoded": "left",
+      "status": "delivered"
+    },
+    {
+      "trial": "51793972-a645-42a7-af41-9203e8ffb411",
+      "physical": "right",
+      "readings": {
+        "first": "left",
+        "last": "left"
+      },
+      "decoded": "left",
+      "status": "delivered"
+    },
+    {
+      "trial": "e00949de-501f-45b1-9641-b366f10bd118",
+      "physical": "right",
+      "readings": {
+        "first": "left",
+        "last": "left"
+      },
+      "decoded": "left",
+      "status": "delivered"
+    },
+    {
+      "trial": "c30f1ba0-9864-469a-ae34-3e028e16f90f",
+      "physical": "left",
+      "readings": {
+        "first": "left",
+        "last": "left"
+      },
+      "decoded": "left",
+      "status": "delivered"
+    }
+  ],
+  "original_states": {
+    "delivered": 11,
+    "retry": 0,
+    "unknown": 1
+  },
+  "comparable": 10,
+  "opposite_trials": [
+    2,
+    8,
+    10
+  ],
+  "matching_deliveries": 7,
+  "missing_report": [
+    11
+  ],
+  "missing_signal": [
+    12
+  ],
+  "trials": [
+    {
+      "number": 1,
+      "trial": "993b46f7-bd47-417e-adce-d7e3b1745c6f",
+      "original_label": "right",
+      "status": "delivered",
+      "report": "right"
+    },
+    {
+      "number": 2,
+      "trial": "310eed81-d471-4c74-b419-0cea6429e450",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "right"
+    },
+    {
+      "number": 3,
+      "trial": "bd92cbc8-d506-4e43-b1c3-262f2dbd05a0",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "left"
+    },
+    {
+      "number": 4,
+      "trial": "387880f8-7b05-40ab-91b7-da98c5823ab5",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "left"
+    },
+    {
+      "number": 5,
+      "trial": "2cfba49e-f938-42dd-89af-b9397b722284",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "left"
+    },
+    {
+      "number": 6,
+      "trial": "b1ec6017-f3fc-4980-8af0-1a2a92b695f1",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "left"
+    },
+    {
+      "number": 7,
+      "trial": "0403a0ab-ef1c-47e3-acc1-1c2389f3f649",
+      "original_label": "right",
+      "status": "delivered",
+      "report": "right"
+    },
+    {
+      "number": 8,
+      "trial": "7cb431e6-3420-46c8-b7b6-84456406689e",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "right"
+    },
+    {
+      "number": 9,
+      "trial": "fc0d48ac-96c8-4c4d-9db2-993d648d52e9",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "left"
+    },
+    {
+      "number": 10,
+      "trial": "b3766165-b91b-4f1d-8fee-6a1ad266bd92",
+      "original_label": "left",
+      "status": "delivered",
+      "report": "right"
+    },
+    {
+      "number": 11,
+      "trial": "62e2dbdb-113b-4955-89d6-699bf52a70d7",
+      "original_label": "left",
+      "status": "delivered",
+      "report": null
+    },
+    {
+      "number": 12,
+      "trial": "b65373d8-fbaf-4f6a-b84b-8d43e56add99",
+      "original_label": "unknown",
+      "status": "unknown",
+      "report": "right"
+    }
+  ],
+  "power": {
+    "off_ns": 5005047917,
+    "off_transfer_refused": true,
+    "power_on_status": 0,
+    "power_on_jedec": "EF 40 15",
+    "cmp_exit": 0,
+    "image_sha256": "7854f2759ec461cf460ad44455730aa51fe52892c9133088d46cf072032cce23",
+    "packets_sha256": "211d3f95d87dd79bcf45331a6d91e55bb6d3bb72a171d82b351dd2d748e5e0e5",
+    "waveform_sha256": "7676756970d7221097907db6f9a72c095ceba90220f414748ebab9662335c79a",
+    "manifest_sha256": "b100b4ff75e9ecc2714de895d6a484a97b44c41fa48d71afa03d3428a88561c5",
+    "packet_count": 16
+  },
+  "segments": [
+    {
+      "first_sample": 0,
+      "samples": 156252,
+      "waveform_sha256": "2dbfc755023619e312e8397f8e2ae4913642511cb6442e23de4706dda4e9e320",
+      "packets_sha256": "f24d9290757de26efebb044afd257344278dff4c2c93d1694ae3c123f85f3a98"
+    },
+    {
+      "first_sample": 156252,
+      "samples": 10652,
+      "waveform_sha256": "19acc149513ad6a603d3b7d1fe34286975a4541a9af8737215176a7ecdc6c372",
+      "packets_sha256": "de234a90c97007f8372ced0fe21c3aee18bc296c132624e9ea15c7c7c4f994d5"
+    }
+  ]
+}

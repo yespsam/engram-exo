@@ -64,6 +64,24 @@ jobs:
             build/paired-reverse-replication/results.json
           if-no-files-found: error
 
+      - name: Replay the paired physical probes and verify public evidence
+        run: |
+          make PYTHON=python paired-bias-probe
+          # The scorer compares all six results.json files with a lower bound for elapsed power-off time.
+          git ls-files docs/paired-bias-probe | while IFS= read -r ref; do
+            case "$ref" in */results.json) continue ;; esac
+            cmp "$ref" "build/paired-bias-probe/${ref#docs/paired-bias-probe/}"
+          done
+      - name: Save the reproduced probe score and six cold archives
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-bias-probe
+          path: |
+            build/paired-bias-probe/score.json
+            build/paired-bias-probe/*/*/cold.nor
+            build/paired-bias-probe/*/*/cold-verification.json
+          if-no-files-found: error
+
   archive-experiments:
     strategy:
       fail-fast: false

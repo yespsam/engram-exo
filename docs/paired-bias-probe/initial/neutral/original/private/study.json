@@ -1,0 +1,55 @@
+{
+  "protocol": "exo-paired-send/1/study",
+  "study_id": "e02d6d33-3583-4f47-aa48-b1b53eafc6ac",
+  "items": [
+    {
+      "word": "书包",
+      "studied": "right"
+    },
+    {
+      "word": "茶壶",
+      "studied": "left"
+    },
+    {
+      "word": "杯子",
+      "studied": "right"
+    },
+    {
+      "word": "台灯",
+      "studied": "left"
+    },
+    {
+      "word": "剪刀",
+      "studied": "left"
+    },
+    {
+      "word": "邮票",
+      "studied": "left"
+    },
+    {
+      "word": "相机",
+      "studied": "right"
+    },
+    {
+      "word": "收音机",
+      "studied": "right"
+    },
+    {
+      "word": "铅笔",
+      "studied": "right"
+    },
+    {
+      "word": "雨伞",
+      "studied": "left"
+    },
+    {
+      "word": "手表",
+      "studied": "left"
+    },
+    {
+      "word": "钥匙",
+      "studied": "right"
+    }
+  ],
+  "completed_at": 947750424000
+}

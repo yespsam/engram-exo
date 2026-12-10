@@ -1,0 +1,211 @@
+{
+  "origin": "synthetic",
+  "batches": {
+    "initial": {
+      "arms": {
+        "neutral": {
+          "verdict": "not_unilateral",
+          "original_states": {
+            "delivered": 11,
+            "retry": 0,
+            "unknown": 1
+          },
+          "comparable": 10,
+          "opposite_trials": [],
+          "matching_deliveries": 10,
+          "missing_report": [
+            11
+          ],
+          "missing_signal": [
+            12
+          ]
+        },
+        "left": {
+          "verdict": "unilateral_left",
+          "original_states": {
+            "delivered": 11,
+            "retry": 0,
+            "unknown": 1
+          },
+          "comparable": 10,
+          "opposite_trials": [
+            2,
+            8,
+            10
+          ],
+          "matching_deliveries": 7,
+          "missing_report": [
+            11
+          ],
+          "missing_signal": [
+            12
+          ]
+        },
+        "right": {
+          "verdict": "unilateral_right",
+          "original_states": {
+            "delivered": 11,
+            "retry": 0,
+            "unknown": 1
+          },
+          "comparable": 10,
+          "opposite_trials": [
+            4,
+            6
+          ],
+          "matching_deliveries": 8,
+          "missing_report": [
+            11
+          ],
+          "missing_signal": [
+            12
+          ]
+        }
+      },
+      "matched_blocks": {
+        "original": {
+          "neutral/left": 60,
+          "neutral/right": 60,
+          "left/right": 60
+        },
+        "probe": {
+          "neutral/left": 4,
+          "neutral/right": 4,
+          "left/right": 4
+        }
+      },
+      "flags_as_predicted": true,
+      "opposites_only_in_flagged_arms": true,
+      "opposite_locations": [
+        {
+          "number": 2,
+          "arm": "left",
+          "verdict": "unilateral_left"
+        },
+        {
+          "number": 4,
+          "arm": "right",
+          "verdict": "unilateral_right"
+        },
+        {
+          "number": 6,
+          "arm": "right",
+          "verdict": "unilateral_right"
+        },
+        {
+          "number": 8,
+          "arm": "left",
+          "verdict": "unilateral_left"
+        },
+        {
+          "number": 10,
+          "arm": "left",
+          "verdict": "unilateral_left"
+        }
+      ]
+    },
+    "replication": {
+      "arms": {
+        "neutral": {
+          "verdict": "not_unilateral",
+          "original_states": {
+            "delivered": 11,
+            "retry": 0,
+            "unknown": 1
+          },
+          "comparable": 10,
+          "opposite_trials": [],
+          "matching_deliveries": 10,
+          "missing_report": [
+            11
+          ],
+          "missing_signal": [
+            12
+          ]
+        },
+        "left": {
+          "verdict": "unilateral_left",
+          "original_states": {
+            "delivered": 11,
+            "retry": 0,
+            "unknown": 1
+          },
+          "comparable": 10,
+          "opposite_trials": [
+            6,
+            10
+          ],
+          "matching_deliveries": 8,
+          "missing_report": [
+            11
+          ],
+          "missing_signal": [
+            12
+          ]
+        },
+        "right": {
+          "verdict": "unilateral_right",
+          "original_states": {
+            "delivered": 11,
+            "retry": 0,
+            "unknown": 1
+          },
+          "comparable": 10,
+          "opposite_trials": [
+            2,
+            4,
+            8
+          ],
+          "matching_deliveries": 7,
+          "missing_report": [
+            11
+          ],
+          "missing_signal": [
+            12
+          ]
+        }
+      },
+      "matched_blocks": {
+        "original": {
+          "neutral/left": 60,
+          "neutral/right": 60,
+          "left/right": 60
+        },
+        "probe": {
+          "neutral/left": 4,
+          "neutral/right": 4,
+          "left/right": 4
+        }
+      },
+      "flags_as_predicted": true,
+      "opposites_only_in_flagged_arms": true,
+      "opposite_locations": [
+        {
+          "number": 2,
+          "arm": "right",
+          "verdict": "unilateral_right"
+        },
+        {
+          "number": 4,
+          "arm": "right",
+          "verdict": "unilateral_right"
+        },
+        {
+          "number": 6,
+          "arm": "left",
+          "verdict": "unilateral_left"
+        },
+        {
+          "number": 8,
+          "arm": "right",
+          "verdict": "unilateral_right"
+        },
+        {
+          "number": 10,
+          "arm": "left",
+          "verdict": "unilateral_left"
+        }
+      ]
+    }
+  }
+}

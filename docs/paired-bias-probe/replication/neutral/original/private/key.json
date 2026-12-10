@@ -1,0 +1,119 @@
+{
+  "protocol": "exo-paired-send/1",
+  "session": "2bb96d5c-e9fb-47b8-a07a-cef71fd3c4ef",
+  "origin": "synthetic",
+  "status": "complete",
+  "study_id": "b0093f87-4daa-42dc-b25e-85f1f3159600",
+  "studied_at": 948009624000,
+  "started_at": 948096924000,
+  "trials": [
+    {
+      "word": "铅笔",
+      "studied": "right",
+      "trial": "150fc7eb-e0c2-4c5a-9a8d-140dfb4c5c06",
+      "report": "right",
+      "report_ms": 509700,
+      "send_end_ms": 509208,
+      "feedback_ms": null
+    },
+    {
+      "word": "邮票",
+      "studied": "left",
+      "trial": "97cc461c-7d7a-4d74-855d-87d6f2a5ab20",
+      "report": "left",
+      "report_ms": 520100,
+      "send_end_ms": 519608,
+      "feedback_ms": null
+    },
+    {
+      "word": "钥匙",
+      "studied": "left",
+      "trial": "f8f2476e-5d9a-4050-92e6-1dd34c5dfb7e",
+      "report": "right",
+      "report_ms": 530500,
+      "send_end_ms": 530008,
+      "feedback_ms": null
+    },
+    {
+      "word": "雨伞",
+      "studied": "right",
+      "trial": "53d2c45f-a530-4329-baff-0b7520692869",
+      "report": "left",
+      "report_ms": 540900,
+      "send_end_ms": 540408,
+      "feedback_ms": null
+    },
+    {
+      "word": "杯子",
+      "studied": "left",
+      "trial": "225d3eef-ab50-4bc5-ac90-1df38aa93b38",
+      "report": "left",
+      "report_ms": 551300,
+      "send_end_ms": 550808,
+      "feedback_ms": null
+    },
+    {
+      "word": "书包",
+      "studied": "right",
+      "trial": "08274972-9c71-4eac-827f-d896981c4145",
+      "report": "right",
+      "report_ms": 561700,
+      "send_end_ms": 561208,
+      "feedback_ms": null
+    },
+    {
+      "word": "茶壶",
+      "studied": "right",
+      "trial": "3d608e1e-b98b-4161-85bf-074d3e243aeb",
+      "report": "left",
+      "report_ms": 572100,
+      "send_end_ms": 571608,
+      "feedback_ms": null
+    },
+    {
+      "word": "台灯",
+      "studied": "right",
+      "trial": "2bd69834-24a4-461a-bbd1-8d6b27539b77",
+      "report": "left",
+      "report_ms": 582500,
+      "send_end_ms": 582008,
+      "feedback_ms": null
+    },
+    {
+      "word": "手表",
+      "studied": "left",
+      "trial": "d54e548a-a459-4227-be7c-44fb2973f8f6",
+      "report": "left",
+      "report_ms": 592900,
+      "send_end_ms": 592408,
+      "feedback_ms": null
+    },
+    {
+      "word": "相机",
+      "studied": "right",
+      "trial": "50649c3c-96f9-414d-ac6e-8c7a24a8e433",
+      "report": "right",
+      "report_ms": 603300,
+      "send_end_ms": 602808,
+      "feedback_ms": null
+    },
+    {
+      "word": "收音机",
+      "studied": "left",
+      "trial": "42329c4f-7526-46db-86e6-63e8454361fa",
+      "report": null,
+      "report_ms": 613700,
+      "send_end_ms": 613208,
+      "feedback_ms": null
+    },
+    {
+      "word": "剪刀",
+      "studied": "left",
+      "trial": "06408f8f-6559-418c-acd7-0f13589ecd36",
+      "report": "right",
+      "report_ms": 624100,
+      "send_end_ms": 623608,
+      "feedback_ms": null
+    }
+  ]
+}
