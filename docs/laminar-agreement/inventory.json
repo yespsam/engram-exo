@@ -1,0 +1,86 @@
+{
+  "P01": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "8fcb36a48c9b81ab050659d273992536b97ab9febd086c4fbee970e78cd0a96d",
+    "blind_sha256": "bb7070ad8745dd0008bbb303b08311889111b45d7cb2eb61874ed9dbde2dafef"
+  },
+  "P02": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "bfd685c6b62fc2852f87692bd15f185ddb0f5bc8c818a18e5240133b6e4de165",
+    "blind_sha256": "e5d554eb1728f212e6f85410a359142b890939d77e8c692aaa8d719fae1ea7af"
+  },
+  "P03": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "3d0d65c7cbbbafb7c4449013d84cadc871d5d32b553c452a6ddd92c6af47c2be",
+    "blind_sha256": "8febd067dfbb90e15da8a152185004c945a1b2cc1aee2f5e23746a704b4a8edf"
+  },
+  "P04": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "2ed26786b500ad1027cca28aed55d02b9e00d2185ea686b1ad7f1eef7c86ed89",
+    "blind_sha256": "64bcf5dcd4dff81c04227cf614f8adfca2919d1a299d6b23279faed6aae1d56f"
+  },
+  "P05": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "b4db30f68b92c95ce4114cf6e3e26419a3ebce929c7a901a5cb219dd58fe6b4f",
+    "blind_sha256": "aa882f02c0ee4825aa2e2e57ad385ebc789e417db4c6efb3116f0a1776b2de31"
+  },
+  "P06": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "1b636809480ba4fb8ed7d9e31b26d836c6f7bd6478eae142411290e91426ef9b",
+    "blind_sha256": "1c988bf07dc3bac377e2aa81ba28879446df9d82ed647341531760b2e6e47d84"
+  },
+  "P07": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "781182ad6d3e0666814f991397aa2c2bf751be298b5ff74dd89be52e70b35a96",
+    "blind_sha256": "3551a6c8054487779a31f190ffd81938b4182679c3200524aac4ba4ba97ffb84"
+  },
+  "P08": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "7c36e975674ab5a607870ca2ed8d0f7f1f0b8cf617a64d572915c30db387f629",
+    "blind_sha256": "dc903ceae09095215d51ebfdc94fd2d4563819a6dcc63c4f7112d94e4e1bc0fa"
+  },
+  "P09": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "040275e812f506401a6925a3bee3063889081fdcf0b751487eeef22d0b272ff7",
+    "blind_sha256": "1d3ce6b6024983771c53f98cf0f6448460bc846aea9f25b9b935aca9f2d15c71"
+  },
+  "P10": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "87a5ea55f9b806abfba5ab4e0a3731120d694d2946f475e360103fe3799a1b8e",
+    "blind_sha256": "e6218bf0b5d07a71147c26662245a7b4b19c734c4ef711422a85117e22b4cbce"
+  },
+  "P11": {
+    "trials_in_file": 119,
+    "calibration_issue": null,
+    "mat_sha256": "9a48114f742f7b4bd0018b70ae766dc3641e4c1fcc731ccb00f3d57de91861b4",
+    "blind_sha256": "b8e31e5a1b67451bc8ce62210352df4720fab15eac9741e45d0d48da75514dce"
+  },
+  "P12": {
+    "trials_in_file": 144,
+    "calibration_issue": "calibration_trial_6: Invalid physical flash count",
+    "mat_sha256": "4df1a352881bc1ca0b1e6d5abd5ea169647b1ec672c1444cee44bc66aef71b9b",
+    "blind_sha256": "1a3bd11d3c23e658ec490e34d69dfcaa404a5787823983493813548cb6541d88"
+  },
+  "P13": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "b3573e7f8cc09053c111003058092d050b3b94751f2b43ee1de9f54f7be8080a",
+    "blind_sha256": "ddc8004bba1910b1f12beeaf1a8bb8814ea88b5cfa0c82f5eca52169565b30fa"
+  },
+  "P14": {
+    "trials_in_file": 144,
+    "calibration_issue": null,
+    "mat_sha256": "f471795e81567c3ed4052060b7de98fafd6899c12e07f748c567b097dca35ed6",
+    "blind_sha256": "03a1f806ec63d72fb82d38537fbf81b1b210b44a8ef3ec4b1bbc4e5078bba88b"
+  }
+}
