@@ -26,6 +26,14 @@ jobs:
           PY
       - name: Replay the browser session, cold read and published comparison
         run: make PYTHON=python simulated-paired-recall
+      - name: Allow the standalone Chromium sandbox on the Ubuntu runner
+        run: |
+          sudo apparmor_parser -r <<EOF
+          abi <abi/4.0>,
+          profile engram-playwright "$CHROME_BIN" flags=(unconfined) {
+            userns,
+          }
+          EOF
       - name: Replay both interrupted sessions and compare the sealed score
         run: make PYTHON=python simulated-paired-recall-interruption
 
