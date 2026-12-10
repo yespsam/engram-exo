@@ -29,6 +29,15 @@ simulated-paired-recall: | build
 	$(PYTHON) -m tools.simulated_paired_recall score $(RECALL_BENCH) $(RECALL_REF)/receipt.json
 	$(PYTHON) -m tools.simulated_paired_recall compare $(RECALL_BENCH) $(RECALL_REF)/results.json
 
+INTERRUPTION_BENCH = build/paired-recall-interruption
+INTERRUPTION_REF = docs/paired-recall-interruption
+
+.PHONY: simulated-paired-recall-interruption
+simulated-paired-recall-interruption: | build
+	$(PYTHON) -m tools.paired_recall_interruption prepare $(INTERRUPTION_BENCH)
+	$(PYTHON) -m tools.paired_recall_interruption score $(INTERRUPTION_BENCH) $(INTERRUPTION_REF)/receipt.json
+	cmp $(INTERRUPTION_BENCH)/score.json $(INTERRUPTION_REF)/score.json
+
 .PHONY: simulated-nor-bench
 simulated-nor-bench: demo active-packet-demo
 	$(PYTHON) -m unittest discover -s tests -p 'test_packet_bank.py' -v
