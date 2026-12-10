@@ -1,0 +1,147 @@
+{
+  "model": "fly-choice/v1",
+  "origin": "synthetic_project_experiment",
+  "batches": {
+    "initial": {
+      "seeds": 256,
+      "trialsPerSeed": 32,
+      "meanA": {
+        "original": 21.99609375,
+        "swap": 10.10546875,
+        "empty": 16.21484375
+      },
+      "positive": 247,
+      "tied": 9,
+      "negative": 0,
+      "atLeastFive": 176,
+      "meanDelta": 6.109375,
+      "medianDelta": 6.0,
+      "minDelta": 0,
+      "maxDelta": 15,
+      "aToB": 0,
+      "bToA": 1564,
+      "bySwapWeight": {
+        "negative": {
+          "positive": 247,
+          "zero": 8,
+          "negative": 0
+        },
+        "zero": {
+          "positive": 0,
+          "zero": 0,
+          "negative": 0
+        },
+        "positive": {
+          "positive": 0,
+          "zero": 1,
+          "negative": 0
+        }
+      },
+      "ties": {
+        "equalThresholds": 0,
+        "noDrawInGap": 9
+      },
+      "firstTie": {
+        "noDrawInGap": {
+          "seed": 1057120874,
+          "weight": -147,
+          "swapA": 16,
+          "lowInclusive": 28652,
+          "highExclusive": 32768
+        }
+      },
+      "reversedSeeds": [],
+      "deltaHistogram": {
+        "0": 9,
+        "1": 13,
+        "2": 9,
+        "3": 34,
+        "4": 15,
+        "5": 36,
+        "6": 28,
+        "7": 27,
+        "8": 26,
+        "9": 22,
+        "10": 7,
+        "11": 14,
+        "12": 9,
+        "13": 4,
+        "14": 1,
+        "15": 2
+      },
+      "majorityPositive": true,
+      "majorityAtLeastFive": true
+    },
+    "replication": {
+      "seeds": 256,
+      "trialsPerSeed": 32,
+      "meanA": {
+        "original": 21.59765625,
+        "swap": 10.01953125,
+        "empty": 15.78515625
+      },
+      "positive": 248,
+      "tied": 8,
+      "negative": 0,
+      "atLeastFive": 167,
+      "meanDelta": 5.765625,
+      "medianDelta": 6.0,
+      "minDelta": 0,
+      "maxDelta": 14,
+      "aToB": 0,
+      "bToA": 1476,
+      "bySwapWeight": {
+        "negative": {
+          "positive": 248,
+          "zero": 7,
+          "negative": 0
+        },
+        "zero": {
+          "positive": 0,
+          "zero": 0,
+          "negative": 0
+        },
+        "positive": {
+          "positive": 0,
+          "zero": 1,
+          "negative": 0
+        }
+      },
+      "ties": {
+        "equalThresholds": 0,
+        "noDrawInGap": 8
+      },
+      "firstTie": {
+        "noDrawInGap": {
+          "seed": 2416489648,
+          "weight": -52,
+          "swapA": 18,
+          "lowInclusive": 31312,
+          "highExclusive": 32768
+        }
+      },
+      "reversedSeeds": [],
+      "deltaHistogram": {
+        "0": 8,
+        "1": 12,
+        "2": 14,
+        "3": 26,
+        "4": 29,
+        "5": 37,
+        "6": 38,
+        "7": 22,
+        "8": 16,
+        "9": 21,
+        "10": 17,
+        "11": 9,
+        "12": 4,
+        "13": 1,
+        "14": 2
+      },
+      "majorityPositive": true,
+      "majorityAtLeastFive": true
+    }
+  },
+  "bothMajorityPositive": true,
+  "bothMajorityAtLeastFive": true
+}
