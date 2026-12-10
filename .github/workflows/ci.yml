@@ -52,6 +52,18 @@ jobs:
             build/paired-reverse-audit/results.json
           if-no-files-found: error
 
+      - name: Replay the independent reverse-code replication
+        run: make PYTHON=python paired-reverse-replication
+      - name: Save the verified replication cold archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: paired-reverse-replication-cold
+          path: |
+            build/paired-reverse-replication/cold.nor
+            build/paired-reverse-replication/cold-verification.json
+            build/paired-reverse-replication/results.json
+          if-no-files-found: error
+
   archive-experiments:
     strategy:
       fail-fast: false
