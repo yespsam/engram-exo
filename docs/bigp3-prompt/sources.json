@@ -1,0 +1,434 @@
+{
+  "bigP3BCI-data/StudyQ/Q_01/SE001/Test/Grey-to-Color/Q_01_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "7b432d566185beea8c3a28d5d54669bfa4e0dbd92a00687ac29c17922d641a2b"
+  },
+  "bigP3BCI-data/StudyQ/Q_01/SE002/Test/Grey-to-White/Q_01_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "427b4ec9088cfac34cbd1ee90b6081372b6f41d3e97ab8067293ad793e742574"
+  },
+  "bigP3BCI-data/StudyQ/Q_01/SE003/Test/ColorIntensification/Q_01_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 4992822,
+    "sha256": "efe86ce529c185daccde4e0b0aca337274e3353287075457fe378dfb587fb07b"
+  },
+  "bigP3BCI-data/StudyQ/Q_02/SE001/Test/Grey-to-White/Q_02_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "880f504e3d0430b41e4003df2e78adf0a4f59b61225e0576a471173cc65359e5"
+  },
+  "bigP3BCI-data/StudyQ/Q_02/SE002/Test/ColorIntensification/Q_02_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "04c693bbd63c22069abfab314129c1e6aa8bfef3d63832917a5070ae812b3655"
+  },
+  "bigP3BCI-data/StudyQ/Q_02/SE003/Test/Grey-to-Color/Q_02_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "a9904a88f8898130ebb6df7c2aaf740de169393f0f1510a5dcfd03abe31f7a6b"
+  },
+  "bigP3BCI-data/StudyQ/Q_03/SE001/Test/Grey-to-White/Q_03_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "c880de8c9e8181d2fa31dab750b36b64cf8bc01c3a1f59c4e0073c77fc591e83"
+  },
+  "bigP3BCI-data/StudyQ/Q_03/SE002/Test/ColorIntensification/Q_03_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "8b1c0925a97c2b03ae94cdb087318c78b58bb6cbefce0e34210c5f7a0661f1c3"
+  },
+  "bigP3BCI-data/StudyQ/Q_03/SE003/Test/Grey-to-Color/Q_03_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "0104b4c32dc804c2061cf5a518490857e74232acc8da8912809617b905f92e29"
+  },
+  "bigP3BCI-data/StudyQ/Q_04/SE001/Test/Grey-to-White/Q_04_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4d9ce95289f0bb9ee5ff009bb000034f123d8a372cfcb3d2f6225a67489b65e7"
+  },
+  "bigP3BCI-data/StudyQ/Q_04/SE002/Test/Grey-to-Color/Q_04_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 4992822,
+    "sha256": "eda38b322af186be1e6710953913c73b452c1027822bb8aaa51018ccb0f79b4e"
+  },
+  "bigP3BCI-data/StudyQ/Q_04/SE003/Test/ColorIntensification/Q_04_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 4992822,
+    "sha256": "8b6ade38a8955ec70ca3b134fc57fd3b09f8a5ba7d5658b270df9c07df526606"
+  },
+  "bigP3BCI-data/StudyQ/Q_05/SE001/Test/ColorIntensification/Q_05_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "58dfb19856d2bac81001dd3933c22975ecbfd4b51a566c8bd745d343b10a24e1"
+  },
+  "bigP3BCI-data/StudyQ/Q_05/SE002/Test/Grey-to-Color/Q_05_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "f956c26c0c64e06ae61bdaa2742e901c4a84dc9e8908a3f5614897df9f888208"
+  },
+  "bigP3BCI-data/StudyQ/Q_05/SE003/Test/Grey-to-White/Q_05_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 4379958,
+    "sha256": "41d5bd4744e70296d022001b86cea15575fa7d7d8f06811b0fe7b6dbef9618bc"
+  },
+  "bigP3BCI-data/StudyQ/Q_06/SE001/Test/ColorIntensification/Q_06_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "d2db16efa373e80c6229690a2436cecd8008de5f327bb40006c209029cb94cba"
+  },
+  "bigP3BCI-data/StudyQ/Q_06/SE002/Test/Grey-to-Color/Q_06_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 4992822,
+    "sha256": "36b9c49492773b0b57ae2220c4c36582dd516084bbaa2bef199a0f2070100ec3"
+  },
+  "bigP3BCI-data/StudyQ/Q_06/SE003/Test/Grey-to-White/Q_06_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "a5e90f3258f6d014d47f27afb078790ad1a9754dfb5545d860c1d6881805ae85"
+  },
+  "bigP3BCI-data/StudyQ/Q_07/SE001/Test/Grey-to-Color/Q_07_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "193f576f67db0a6dbb62de730cfca2ba61f1ecd7fa009128daae1341c79d7044"
+  },
+  "bigP3BCI-data/StudyQ/Q_07/SE002/Test/ColorIntensification/Q_07_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "6ef33b81186295dc9448f0cf71264b3ad02a28f30afb3bc0c590beda6c0b5642"
+  },
+  "bigP3BCI-data/StudyQ/Q_07/SE003/Test/Grey-to-White/Q_07_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "316b0aceba79cb6b650c8fa47220652bd6ebebf6fa0a866819ba14d50ed5a590"
+  },
+  "bigP3BCI-data/StudyQ/Q_08/SE001/Test/Grey-to-Color/Q_08_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "f0859d14c6930b0f3742f8584aac7e20a7b9eb253bbce0a94103aae19d7eb0de"
+  },
+  "bigP3BCI-data/StudyQ/Q_08/SE002/Test/Grey-to-White/Q_08_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "7ef9382020dd5b914a9c83b26a2b88cfc973e95dc8178dc5a3d15bcc8b7cc5d1"
+  },
+  "bigP3BCI-data/StudyQ/Q_08/SE003/Test/ColorIntensification/Q_08_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "467e9b9d0d93a3f96857b946a0a38be608029eafd20131c87d4cd1b1c1281255"
+  },
+  "bigP3BCI-data/StudyQ/Q_09/SE001/Test/ColorIntensification/Q_09_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "80b5b30249c9c97c355780206cfe2c3e2301f5496766599bee147a8202e2223a"
+  },
+  "bigP3BCI-data/StudyQ/Q_09/SE002/Test/Grey-to-White/Q_09_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "0393b243b3b721da85e6a485424cddca8a9efdb0504a54099c2a99696b05c153"
+  },
+  "bigP3BCI-data/StudyQ/Q_09/SE003/Test/Grey-to-Color/Q_09_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "dc087ec715bc64ea4675f7975661824efb7d08d10f278dee130d17b4dbde7ca6"
+  },
+  "bigP3BCI-data/StudyQ/Q_10/SE001/Test/Grey-to-White/Q_10_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "c63b0b73317aadb5514e43fefa6ba199d1befa4894c6b3e3fe94fe6d8bfe12ac"
+  },
+  "bigP3BCI-data/StudyQ/Q_10/SE002/Test/ColorIntensification/Q_10_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "6b7f7dd3a66736602985c3cd8db1de22e92e24d0de34a551e6995165b2785d7e"
+  },
+  "bigP3BCI-data/StudyQ/Q_10/SE003/Test/Grey-to-Color/Q_10_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "1687d3ceb2b05e2fa9c8a3fefdb0905e31d7f57f2495bfdab9cec50e36d9e101"
+  },
+  "bigP3BCI-data/StudyQ/Q_11/SE001/Test/Grey-to-Color/Q_11_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "87f6949e2d86152a7be7ce1c07e30bc404877a337b1f5508a31e96700081cebf"
+  },
+  "bigP3BCI-data/StudyQ/Q_11/SE002/Test/ColorIntensification/Q_11_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "dce61513c082a9b88e92559fa1013a2a1f7f4c3187a1a0eb49cca7c2374a9413"
+  },
+  "bigP3BCI-data/StudyQ/Q_11/SE003/Test/Grey-to-White/Q_11_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "edb5a2c9cdb904eff16b99dc45e4f5cd4319ddc5e114526438743f313ed823f9"
+  },
+  "bigP3BCI-data/StudyQ/Q_12/SE001/Test/Grey-to-White/Q_12_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "debcee59c6822ed1bfc19cc2b72c6bfa054842d4b29904cfcd0a824687f86581"
+  },
+  "bigP3BCI-data/StudyQ/Q_12/SE002/Test/Grey-to-Color/Q_12_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "63e389589dbef250004edf59f71823237b3ec470f64d97401c3f12b80b762166"
+  },
+  "bigP3BCI-data/StudyQ/Q_12/SE003/Test/ColorIntensification/Q_12_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4a1e0c5170691d2dd31aed384bcd8787ad15a2df2760af2cc3b17c442ed8b8d2"
+  },
+  "bigP3BCI-data/StudyQ/Q_13/SE001/Test/Grey-to-White/Q_13_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "05b22f7efdae3d3c624ac28682c99943167609c9bc61739786b3a63d5f256233"
+  },
+  "bigP3BCI-data/StudyQ/Q_13/SE002/Test/Grey-to-Color/Q_13_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 4379958,
+    "sha256": "a09f91178aa8d9eff3e1e42ce3861774df894febfbaf0a42edd994c361f5a0aa"
+  },
+  "bigP3BCI-data/StudyQ/Q_13/SE003/Test/ColorIntensification/Q_13_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "f6b3d4275fc771577d92d03afa41d478ec13f99ce86018a490ba7a4cc60f8a7d"
+  },
+  "bigP3BCI-data/StudyQ/Q_14/SE001/Test/Grey-to-Color/Q_14_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "cc5e4055114bcea56da348391e6b50f14e3da1e7cff5e026935856de66798dac"
+  },
+  "bigP3BCI-data/StudyQ/Q_14/SE002/Test/Grey-to-White/Q_14_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "028a376f0e11943aebf130dbc03a5b75eb6482283bf7dc554d9097ca0de4e6f3"
+  },
+  "bigP3BCI-data/StudyQ/Q_14/SE003/Test/ColorIntensification/Q_14_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "51da559c354b4e5ef90c51143bf65cce807e4c62e4f9af96ab8611bfd88343c4"
+  },
+  "bigP3BCI-data/StudyQ/Q_15/SE001/Test/ColorIntensification/Q_15_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "781ab589f4ec21722504bc87ae3243bf12ad8dccd16a07fb023fee23e7dc286b"
+  },
+  "bigP3BCI-data/StudyQ/Q_15/SE002/Test/Grey-to-Color/Q_15_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "2248bffb4bfbb708e361845f06fac0797b2144622c95b65ba147a327e43ffef4"
+  },
+  "bigP3BCI-data/StudyQ/Q_15/SE003/Test/Grey-to-White/Q_15_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "42533dee3550ca6155d18001178bc71e884aad73827e8228e0123692762bf00f"
+  },
+  "bigP3BCI-data/StudyQ/Q_16/SE001/Test/Grey-to-Color/Q_16_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "83c23930f38a10ebb52217f19fc2a285bfd1514d5f35f19d72db9d6229466244"
+  },
+  "bigP3BCI-data/StudyQ/Q_16/SE002/Test/ColorIntensification/Q_16_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "36d5fdcd8e38f1d8f239115fea3540b83f66693ebabaec093607d6276f72f0ea"
+  },
+  "bigP3BCI-data/StudyQ/Q_16/SE003/Test/Grey-to-White/Q_16_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "2cca534aa0feb16d0687404f0da03a1b8d3060070b7a548d50f7eded100e33a6"
+  },
+  "bigP3BCI-data/StudyQ/Q_17/SE001/Test/Grey-to-Color/Q_17_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "d8b021431bb05bed9bae5579f2cd497e0f08ef32457cdf4632b85d24824c41c6"
+  },
+  "bigP3BCI-data/StudyQ/Q_17/SE002/Test/Grey-to-White/Q_17_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "a952619f68ea0cad80973eff089689eb7509485e77d4f275197eae86fcf2655e"
+  },
+  "bigP3BCI-data/StudyQ/Q_17/SE003/Test/ColorIntensification/Q_17_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "85ce471bef4d9ebeb383a825c8beb899a6807d533920c01bb8d0fbb5e82227ea"
+  },
+  "bigP3BCI-data/StudyQ/Q_18/SE001/Test/ColorIntensification/Q_18_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "fff3b08ef40662899b6e817f0a98a958da990697cf1068bdbc1a0499f945dba1"
+  },
+  "bigP3BCI-data/StudyQ/Q_18/SE002/Test/Grey-to-Color/Q_18_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4ee06eacc5cf32e477b4360f70c764906f21388bc2e1375901a3528affe2dc5b"
+  },
+  "bigP3BCI-data/StudyQ/Q_18/SE003/Test/Grey-to-White/Q_18_SE003_Grey-to-White_Test07.edf": {
+    "bytes": 6218550,
+    "sha256": "e61ae45da08730f5956db6badeff2deb74f7a36662a3597464c790ac2a544643"
+  },
+  "bigP3BCI-data/StudyQ/Q_19/SE001/Test/Grey-to-White/Q_19_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "2c40335e61c2d5c35b3b5e325df38a02792e0f4310340995fd14228390427373"
+  },
+  "bigP3BCI-data/StudyQ/Q_19/SE002/Test/ColorIntensification/Q_19_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "0011b8e27b0e3cb1e424fa991b1a548d0ead1149bfdc5e45917ec0539da5fcc7"
+  },
+  "bigP3BCI-data/StudyQ/Q_19/SE003/Test/Grey-to-Color/Q_19_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "bc9e578fa757a9a924331cacb84b2645208e11ff80e4397fc0ea4fa48304c30d"
+  },
+  "bigP3BCI-data/StudyQ/Q_20/SE001/Test/Grey-to-White/Q_20_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "ff185650a2f7007a66f65f60376c82b3bc05911b3504b5ef201525dfdd81f93d"
+  },
+  "bigP3BCI-data/StudyQ/Q_20/SE002/Test/ColorIntensification/Q_20_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4a580dc3ce69b78618573db7910b1d62d4c096d22d4dbd1f3d93b22762647785"
+  },
+  "bigP3BCI-data/StudyQ/Q_20/SE003/Test/Grey-to-Color/Q_20_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "08b119492d541c2753ab87c1d3b39e8d66ef16708d6af7bcb0530e83862d9f9f"
+  },
+  "bigP3BCI-data/StudyQ/Q_21/SE001/Test/ColorIntensification/Q_21_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "c9c56aa544e10f6d6268e024dbdee4202d0e6c6de8245dcbf6c44e0f15f0e136"
+  },
+  "bigP3BCI-data/StudyQ/Q_21/SE002/Test/Grey-to-Color/Q_21_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "4f243fa3452c13cf4fcd29fa6fa170a1338f9b031463152286605e764971c316"
+  },
+  "bigP3BCI-data/StudyQ/Q_21/SE003/Test/Grey-to-White/Q_21_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "dcbfc06691a5aa8e707528b5d254671a03c3cc5a87a90af9226dfb2f71b384ed"
+  },
+  "bigP3BCI-data/StudyQ/Q_22/SE001/Test/Grey-to-White/Q_22_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "7330e847c5b542711889ad1545fd9af9ddbbd91901876264fa4ed7b0eec46a9a"
+  },
+  "bigP3BCI-data/StudyQ/Q_22/SE002/Test/ColorIntensification/Q_22_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "bfac6de29885a2a58e582543b686d0a7f3a18c099854959e7d5a211f4e2b0632"
+  },
+  "bigP3BCI-data/StudyQ/Q_22/SE003/Test/Grey-to-Color/Q_22_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "3ea16c6f19346055a82ab52eee0eea72374bf063cffdb9cce00232d8b8ee69b3"
+  },
+  "bigP3BCI-data/StudyQ/Q_23/SE001/Test/Grey-to-White/Q_23_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "b3e40ecff429355126b2bbb89b61738dfef9cca3dcfc72d189829fbd9128bafc"
+  },
+  "bigP3BCI-data/StudyQ/Q_23/SE002/Test/Grey-to-Color/Q_23_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "d5aee2b4b07918470a88f73d3d62198b4d8e81ef36b3c4c6a0de6b1ec5eb13c5"
+  },
+  "bigP3BCI-data/StudyQ/Q_23/SE003/Test/ColorIntensification/Q_23_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "7ea4e08a1ac9915e0bd99e46bfa5113b336f9b07d0d6557fdd426e07b43d4521"
+  },
+  "bigP3BCI-data/StudyQ/Q_24/SE001/Test/Grey-to-Color/Q_24_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "61dcc252fa8259a1a8b75d4b665ae06a98fe01a9f042d34f39646e4df4f999f8"
+  },
+  "bigP3BCI-data/StudyQ/Q_24/SE002/Test/ColorIntensification/Q_24_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "07d304aea7f3f66ee74fb7436ab18a74887bcb569337d90e871be80617c8b4cd"
+  },
+  "bigP3BCI-data/StudyQ/Q_24/SE003/Test/Grey-to-White/Q_24_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "198e3d45b5d1cf3c3711a7306822b908912533ca56c197540a8f7afa1709c021"
+  },
+  "bigP3BCI-data/StudyQ/Q_25/SE001/Test/Grey-to-Color/Q_25_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "b1fb20c1e50005852b336e509a68e417e0720f2fedd7473a3bf5ab4a9ac19156"
+  },
+  "bigP3BCI-data/StudyQ/Q_25/SE002/Test/Grey-to-White/Q_25_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "08d7565380fac428f4ad6a95f74c8137c213a9eb81a265fe15737d1872ede989"
+  },
+  "bigP3BCI-data/StudyQ/Q_25/SE003/Test/ColorIntensification/Q_25_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4c6eb84018029e4cee3eaa078fcd16866644df2f7a004187e1566bce03e801b1"
+  },
+  "bigP3BCI-data/StudyQ/Q_26/SE001/Test/ColorIntensification/Q_26_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "b609ec8aca2f8285a14579dc260c163eb1a05b72a4b85bdc80f070b7f7078abb"
+  },
+  "bigP3BCI-data/StudyQ/Q_26/SE002/Test/Grey-to-White/Q_26_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "ee4b25998ceca38e27e7afc160d83a39f3b25b343c1c1659ec470d0815252afd"
+  },
+  "bigP3BCI-data/StudyQ/Q_26/SE003/Test/Grey-to-Color/Q_26_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "c136d16b55bde89fa8c7147c9ecd500547f7a974b4a4cc27b1a9482c8e50c8f3"
+  },
+  "bigP3BCI-data/StudyQ/Q_27/SE001/Test/ColorIntensification/Q_27_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "673d17b64bb75e5c6110058e6da4487b4632d754bb523724c5f83cff7e238330"
+  },
+  "bigP3BCI-data/StudyQ/Q_27/SE002/Test/Grey-to-Color/Q_27_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 6218550,
+    "sha256": "e2439807caef002fd25f5a5c863875e9c43263b2dd80b6e163995e154f13cdc3"
+  },
+  "bigP3BCI-data/StudyQ/Q_27/SE003/Test/Grey-to-White/Q_27_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 6831414,
+    "sha256": "b297863f14bee599bf4d3cc2f7ce413671bfa34f7e9877b65d4ed4d44f6e65c6"
+  },
+  "bigP3BCI-data/StudyQ/Q_28/SE001/Test/Grey-to-White/Q_28_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "369f0e3ea0489fa11faf9e03ebb2bd02af606a4fcf54fe442a6469acc446a6b9"
+  },
+  "bigP3BCI-data/StudyQ/Q_28/SE002/Test/ColorIntensification/Q_28_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "178f8b3e5c2a4d82e05f4963d84e79c448bad063beb262ff29564ae2a02d46c9"
+  },
+  "bigP3BCI-data/StudyQ/Q_28/SE003/Test/Grey-to-Color/Q_28_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "41ecdc47f052a79c2f336cc3e79c695dd262f789c522ccc912ca20598570a14c"
+  },
+  "bigP3BCI-data/StudyQ/Q_29/SE001/Test/Grey-to-Color/Q_29_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "fc9ff4029decba3415fb43b8fd0816ce6c625166f8d17d45fd7300fbf7bb02c7"
+  },
+  "bigP3BCI-data/StudyQ/Q_29/SE002/Test/ColorIntensification/Q_29_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "aadd56e1c2e91989cae54243766f219b9e0d81c1da1c705c7b3f1ca131552f62"
+  },
+  "bigP3BCI-data/StudyQ/Q_29/SE003/Test/Grey-to-White/Q_29_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "0ccaa3e4c238a9032c5d439f9242263a220853672ef2abd02fa92a2710db104e"
+  },
+  "bigP3BCI-data/StudyQ/Q_30/SE001/Test/Grey-to-Color/Q_30_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "01c274bfabefb5e028ca110c9b9d629f929c9e70e900e36d7d3d490d01ac3fe7"
+  },
+  "bigP3BCI-data/StudyQ/Q_30/SE001/Test/Grey-to-White/Q_30_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "a641a7586e8276312575eff905c315e2a488bfef2de204beb8d294f804dce35f"
+  },
+  "bigP3BCI-data/StudyQ/Q_30/SE003/Test/ColorIntensification/Q_30_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "38e46e544ca4b4eccd2ab179563013bea53d7a68c8e6adbf744e8cbac30d2ecc"
+  },
+  "bigP3BCI-data/StudyQ/Q_31/SE001/Test/ColorIntensification/Q_31_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "5f9c30ecb3bd0e2afac21efc829009e9f241a0679ea0b816fc405eb50fc28e35"
+  },
+  "bigP3BCI-data/StudyQ/Q_31/SE002/Test/Grey-to-White/Q_31_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "b6ac0abe9c3e7a2ced89228aa3f635ab7c1ab860df42a2c4bfbd27b941750c53"
+  },
+  "bigP3BCI-data/StudyQ/Q_31/SE003/Test/Grey-to-Color/Q_31_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "92a0f52e802c3d7e989958420c25f53bce1ef958f0fac790c2ea483c1dc20922"
+  },
+  "bigP3BCI-data/StudyQ/Q_32/SE001/Test/Grey-to-White/Q_32_SE001_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "3c00d85569126e6ea1f816bdcbe172bae9fd9f15ac98d3ae9b1c88b4b2aaa6a8"
+  },
+  "bigP3BCI-data/StudyQ/Q_32/SE002/Test/ColorIntensification/Q_32_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4aa975287f81e454b989204e8c46122571ea2640d4e66061c8b6f21040df106e"
+  },
+  "bigP3BCI-data/StudyQ/Q_32/SE003/Test/Grey-to-Color/Q_32_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "a29082aabc0c5b44a9a2fa27ee60615ed98d82bc7fbd8c341c0cc247afd06bac"
+  },
+  "bigP3BCI-data/StudyQ/Q_33/SE001/Test/ColorIntensification/Q_33_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "47a0c1fb6b64b49923dd46abc076c8596b7bce724eef219de836974d2e375ac4"
+  },
+  "bigP3BCI-data/StudyQ/Q_33/SE002/Test/Grey-to-White/Q_33_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "4e177810c2487c2c7ebc89d865cd0d229b647e7ada27b94d775606e799953fdb"
+  },
+  "bigP3BCI-data/StudyQ/Q_33/SE003/Test/Grey-to-Color/Q_33_SE003_Grey-to-Color_Test06.edf": {
+    "bytes": 8057142,
+    "sha256": "096368fc8501f13d45badf495fed45f913fd23ddf31c3d536fb8c8055b4ccefc"
+  },
+  "bigP3BCI-data/StudyQ/Q_34/SE001/Test/ColorIntensification/Q_34_SE001_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "69cced98f4fbdd0ae0a22b654192858aae3353feabf1f56cd72f18396d7971a0"
+  },
+  "bigP3BCI-data/StudyQ/Q_34/SE002/Test/Grey-to-Color/Q_34_SE002_Grey-to-Color_Test06.edf": {
+    "bytes": 4992822,
+    "sha256": "a8bf3c4b79b285be7dd2b48935cf7d22b79b4bfbb578f2d8e822bcb33b3d64cf"
+  },
+  "bigP3BCI-data/StudyQ/Q_34/SE003/Test/Grey-to-White/Q_34_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 4992822,
+    "sha256": "bfb24889672c61153f8287d108d6f168af83b08679c685b283dc27f093f272ca"
+  },
+  "bigP3BCI-data/StudyQ/Q_35/SE001/Test/Grey-to-Color/Q_35_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 7444278,
+    "sha256": "5a1ec371ae68b1cbae1cd6d00d6a22d55da017442f95ee38535ba01cd75de794"
+  },
+  "bigP3BCI-data/StudyQ/Q_35/SE002/Test/ColorIntensification/Q_35_SE002_ColorIntensification_Test06.edf": {
+    "bytes": 4379958,
+    "sha256": "f2b5e05e5fd27902111806d98f0448ef6ba604753d4a90e251b7cb42c4d7753b"
+  },
+  "bigP3BCI-data/StudyQ/Q_35/SE003/Test/Grey-to-White/Q_35_SE003_Grey-to-White_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "f64ecfd1c54a7552a07c1b805b4f7b94fd66b7c00b96f38fb5f9a932bd8ed3e1"
+  },
+  "bigP3BCI-data/StudyQ/Q_36/SE001/Test/Grey-to-Color/Q_36_SE001_Grey-to-Color_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "2818a3404dc0ae973820468c4965a4a8c890d7f3f01ee14b436e39adbcf5c8d1"
+  },
+  "bigP3BCI-data/StudyQ/Q_36/SE002/Test/Grey-to-White/Q_36_SE002_Grey-to-White_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "7bd7c80fad9c2f98dbea075eed560f934915f093708101dea8458cb36450452e"
+  },
+  "bigP3BCI-data/StudyQ/Q_36/SE003/Test/ColorIntensification/Q_36_SE003_ColorIntensification_Test06.edf": {
+    "bytes": 5605686,
+    "sha256": "44393cf9cf38c4b2eb4182f151697444512b3e19ea239d5ea13b36453a0f9509"
+  }
+}
