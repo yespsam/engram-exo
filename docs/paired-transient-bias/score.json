@@ -1,0 +1,2333 @@
+{
+  "origin": "synthetic",
+  "study_id": "9eb28296-21ac-4dca-a102-a3144705fb66",
+  "session": "9b4ee157-3272-4179-b7bd-4aa9400433ea",
+  "receipts": {
+    "original": "809075873f8d6dd41d156cb1cd2a46551a216ca5a581ae14f9df9415bc3fed91",
+    "paired": "817a307124e233aff6f9dfe867a38998ce6ea0ed798f55e362dd49f047afe8b3"
+  },
+  "trajectories": {
+    "normal": {
+      "original_bias": 0,
+      "probe_bias": 0,
+      "counts": {
+        "hit": {},
+        "miss": {},
+        "false_alarm": {},
+        "quiet": {
+          "correct": 10,
+          "unassessable": 2
+        },
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "quiet"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "unassessable",
+          "channel": "quiet"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "quiet"
+        }
+      ]
+    },
+    "persistent_left": {
+      "original_bias": -5,
+      "probe_bias": -5,
+      "counts": {
+        "hit": {
+          "wrong": 7,
+          "correct": 3,
+          "unassessable": 2
+        },
+        "miss": {},
+        "false_alarm": {},
+        "quiet": {},
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "unassessable",
+          "channel": "hit"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "hit"
+        }
+      ]
+    },
+    "persistent_right": {
+      "original_bias": 5,
+      "probe_bias": 5,
+      "counts": {
+        "hit": {
+          "correct": 7,
+          "wrong": 3,
+          "unassessable": 2
+        },
+        "miss": {},
+        "false_alarm": {},
+        "quiet": {},
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "wrong",
+          "channel": "hit"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "hit"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "unassessable",
+          "channel": "hit"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "hit"
+        }
+      ]
+    },
+    "early_left": {
+      "original_bias": -5,
+      "probe_bias": 0,
+      "counts": {
+        "hit": {},
+        "miss": {
+          "wrong": 7,
+          "correct": 3,
+          "unassessable": 2
+        },
+        "false_alarm": {},
+        "quiet": {},
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "unassessable",
+          "channel": "miss"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "miss"
+        }
+      ]
+    },
+    "early_right": {
+      "original_bias": 5,
+      "probe_bias": 0,
+      "counts": {
+        "hit": {},
+        "miss": {
+          "correct": 7,
+          "wrong": 3,
+          "unassessable": 2
+        },
+        "false_alarm": {},
+        "quiet": {},
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "wrong",
+          "channel": "miss"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "miss"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "unassessable",
+          "channel": "miss"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "correct",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "miss"
+        }
+      ]
+    },
+    "late_left": {
+      "original_bias": 0,
+      "probe_bias": -5,
+      "counts": {
+        "hit": {},
+        "miss": {},
+        "false_alarm": {
+          "correct": 10,
+          "unassessable": 2
+        },
+        "quiet": {},
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_left",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "unassessable",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "left",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "left",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_left",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "false_alarm"
+        }
+      ]
+    },
+    "late_right": {
+      "original_bias": 0,
+      "probe_bias": 5,
+      "counts": {
+        "hit": {},
+        "miss": {},
+        "false_alarm": {
+          "correct": 10,
+          "unassessable": 2
+        },
+        "quiet": {},
+        "indeterminate": {}
+      },
+      "trials": [
+        {
+          "number": 1,
+          "original_trial": "e5a00c41-8794-44a8-82e7-1cac8f2a5952",
+          "probes": [
+            {
+              "trial": "f2c4e1e2-cd2a-4cdd-924a-b191ad3e016a",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "90c886db-e6b0-40e7-81c0-914fe9c8c513",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 2,
+          "original_trial": "01665ad9-b6b4-48d6-b352-521d149fdf6a",
+          "probes": [
+            {
+              "trial": "28570b6a-48b4-44d5-9ddb-b42c30683a16",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "401af43b-debd-4230-9a2d-30089611b327",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 3,
+          "original_trial": "41c9ff55-cd4d-47bc-bc22-252204ad49b5",
+          "probes": [
+            {
+              "trial": "6bd88367-0834-44ee-ad9c-35c5463ebe6d",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "e67f4fd9-bf65-44bf-8b56-cd41ef7243ae",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 4,
+          "original_trial": "67aa14c9-7e65-4cc7-b4a5-cd6f9cb554ff",
+          "probes": [
+            {
+              "trial": "753c0197-e99b-42c9-8c82-6ae442e63a9b",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "666037ec-0089-4268-bad8-c0e7bd0e67f1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 5,
+          "original_trial": "cb6320e1-69d8-45b0-9075-b67715d11564",
+          "probes": [
+            {
+              "trial": "c0aa7c82-73dc-4e1a-b8f5-e75d25e411aa",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "24fbe88b-5724-4805-8862-bb905f803a7c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 6,
+          "original_trial": "775b113f-af95-4e0c-9a6d-8b00d93d9ad8",
+          "probes": [
+            {
+              "trial": "ae733ca1-a096-473d-9e1c-642ec390379f",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "05e25217-f5c8-4d1b-9ab9-ade1bb7d8644",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 7,
+          "original_trial": "896c0140-9cbc-455e-9d7a-93cd5fce47f5",
+          "probes": [
+            {
+              "trial": "2b54faa6-5754-45a6-a3aa-e2a66a90f46c",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "35fc1c18-d325-487f-90df-dce37ffead81",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 8,
+          "original_trial": "908d7f8d-8cbd-473d-b948-6d45348db343",
+          "probes": [
+            {
+              "trial": "329d27ee-b516-4db2-8f3c-ee7f51640347",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "fd011d07-33ed-4993-bef5-38d549b56d28",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "left",
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 9,
+          "original_trial": "1d91488d-0043-4309-9a5f-0a59042e3cd3",
+          "probes": [
+            {
+              "trial": "bd8c0e4f-4c5c-4638-b9e8-508d3fab3ad7",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "14d03f17-d898-4ad3-bb81-933e6a6a4b36",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 10,
+          "original_trial": "7885449d-34ae-4e3e-baa7-33678cb581c8",
+          "probes": [
+            {
+              "trial": "a51ca86d-4847-4801-adf3-d06b460bfd46",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "205ffdad-2321-4b37-8798-aa865b662c43",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "delivered",
+          "original_label": "right",
+          "delivery": "correct",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 11,
+          "original_trial": "b0876b11-f84c-40f8-adde-d535eed53f26",
+          "probes": [
+            {
+              "trial": "6eb81bce-a770-482e-b155-55a4043f3af6",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "4372602e-6ed2-41e7-a6cf-d390c7805b6d",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": false,
+          "classification": "unilateral_right",
+          "report": null,
+          "original_status": "delivered",
+          "original_label": "left",
+          "delivery": "unassessable",
+          "channel": "false_alarm"
+        },
+        {
+          "number": 12,
+          "original_trial": "06060b08-289f-46de-9891-72c979504764",
+          "probes": [
+            {
+              "trial": "f797810f-4b00-4f83-8b87-504a5f5665f8",
+              "cue": "left",
+              "label": "right",
+              "status": "delivered"
+            },
+            {
+              "trial": "ed350bed-7466-403d-9110-363087e00de1",
+              "cue": "right",
+              "label": "right",
+              "status": "delivered"
+            }
+          ],
+          "first_reversed": true,
+          "classification": "unilateral_right",
+          "report": "right",
+          "original_status": "unknown",
+          "original_label": "unknown",
+          "delivery": "unassessable",
+          "channel": "false_alarm"
+        }
+      ]
+    }
+  },
+  "identical_probe_pairs": [
+    {
+      "a": "normal",
+      "b": "early_left",
+      "cells": {
+        "a_correct_b_wrong": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          9,
+          10
+        ],
+        "a_wrong_b_correct": [],
+        "both_correct": [
+          5,
+          6,
+          8
+        ],
+        "both_wrong": [],
+        "unassessable": [
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "a": "normal",
+      "b": "early_right",
+      "cells": {
+        "a_correct_b_wrong": [
+          5,
+          6,
+          8
+        ],
+        "a_wrong_b_correct": [],
+        "both_correct": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          9,
+          10
+        ],
+        "both_wrong": [],
+        "unassessable": [
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "a": "persistent_left",
+      "b": "late_left",
+      "cells": {
+        "a_correct_b_wrong": [],
+        "a_wrong_b_correct": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          9,
+          10
+        ],
+        "both_correct": [
+          5,
+          6,
+          8
+        ],
+        "both_wrong": [],
+        "unassessable": [
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "a": "persistent_right",
+      "b": "late_right",
+      "cells": {
+        "a_correct_b_wrong": [],
+        "a_wrong_b_correct": [
+          5,
+          6,
+          8
+        ],
+        "both_correct": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          9,
+          10
+        ],
+        "both_wrong": [],
+        "unassessable": [
+          11,
+          12
+        ]
+      }
+    }
+  ]
+}
