@@ -28,15 +28,14 @@ def rows(path):
     return [json.loads(line) for line in path.read_bytes().splitlines()]
 
 
-def walk(memory, a_side, seed):
-    """Count twice the frames near A; a tie contributes one half-frame."""
+def walk_sides(memory, a_side, seed):
+    """Yield 2 near A, 0 near B and 1 at equal distance, one observation per step."""
     rng = random.Random(seed)
     values = [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
     ports = (0.60 * a_side, -0.60 * a_side)
     diffusion = math.sqrt(2 * 0.08 * DT)
-    counts = [0] * 6
     x = y = 0.
-    for step in range(STEPS):
+    for _ in range(STEPS):
         gx = gy = 0.
         for port, value in zip(ports, values):
             dx = port - x
@@ -48,7 +47,14 @@ def walk(memory, a_side, seed):
         radius = math.hypot(x, y)
         if radius > 1:
             x, y = x / radius, y / radius
-        counts[step // WINDOW] += 1 if x == 0 else 2 * int(x * a_side > 0)
+        yield 1 if x == 0 else 2 * int(x * a_side > 0)
+
+
+def walk(memory, a_side, seed):
+    """Count twice the frames near A; a tie contributes one half-frame."""
+    counts = [0] * 6
+    for step, side in enumerate(walk_sides(memory, a_side, seed)):
+        counts[step // WINDOW] += side
     return counts
 
 

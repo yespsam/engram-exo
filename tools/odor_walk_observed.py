@@ -15,7 +15,7 @@ SHA = '7eb320804ef56b6a4e62e6d76ac9325d9b8c9f4e78c34ebf04655d5e47b2ffdb'
 MEMBER = 'Supplementary_data_SocialForaging_Sehdev2019_final.csv'
 
 
-def observed(path):
+def read_recordings(path):
     if sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError('Unexpected source ZIP')
     starts, recordings = {}, defaultdict(dict)
@@ -46,19 +46,33 @@ def observed(path):
                 slots[frame] = None  # Inconsistent positions cannot yield a unique observation.
     if not recordings:
         raise ValueError(f'No single-fly test records in {dict(phases)}')
+    return starts, recordings, phases
+
+
+def minute_sides(slots, start_frame):
+    """Yield 2 near CS+, 0 near CS-, 1 for a tie and None for missing coordinates."""
+    for frame in range(start_frame, start_frame + 900):
+        point = slots.get(frame)
+        if point is None or 'NA' in point:
+            yield None
+            continue
+        x,y,px,py,mx,my = map(float, point)
+        if not all(map(math.isfinite,(x,y,px,py,mx,my))) or (px,py)==(mx,my):
+            yield None
+            continue
+        dp,dm = (x-px)**2+(y-py)**2, (x-mx)**2+(y-my)**2
+        yield 1 if dp == dm else 2 * int(dp < dm)
+
+
+def observed(path):
+    starts, recordings, phases = read_recordings(path)
     units = []
     for (video, arena), slots in sorted(recordings.items()):
         valid, near = [0]*6, [0.]*6
-        for frame, point in slots.items():
-            window = (frame-starts[video]) // 150
-            if not 0 <= window < 6 or point is None or 'NA' in point:
-                continue
-            x,y,px,py,mx,my = map(float, point)
-            if not all(map(math.isfinite,(x,y,px,py,mx,my))) or (px,py)==(mx,my):
-                continue
-            dp,dm = (x-px)**2+(y-py)**2, (x-mx)**2+(y-my)**2
-            near[window] += 0.5 if dp==dm else int(dp<dm)
-            valid[window] += 1
+        for i, side in enumerate(minute_sides(slots, starts[video])):
+            if side is not None:
+                valid[i // 150] += 1
+                near[i // 150] += side / 2
         windows = [2*n/v-1 if v>=75 else None for n,v in zip(near,valid)]
         pi = 2*sum(near)/sum(valid)-1 if None not in windows else None
         units.append(dict(video=video, arena=arena, start_frame=starts[video], valid=valid,

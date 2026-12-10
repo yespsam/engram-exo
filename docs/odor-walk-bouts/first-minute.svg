@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="403.2pt" viewBox="0 0 720 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2
+L 720 403.2
+L 720 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 100.8 162.361756
+L 712.8 162.361756
+L 712.8 44.352
+L 100.8 44.352
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5cfb703c12)">
+    <image xlink:href="data:image/png;base64,
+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" id="image25a810c172" width="900" height="64" transform="matrix(0.68 0 0 1.843902 100.8 44.352)" style="image-rendering:crisp-edges;image-rendering:pixelated"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m2157f55ff8" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2157f55ff8" x="100.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="202.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="304.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="406.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="508.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="610.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="712.8" y="162.361756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="text_1">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(37.8 101.806878)">模拟 · 初测</text>
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(69.21875 112.106878)">64 条</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 100.8 293.795122
+L 712.8 293.795122
+L 712.8 175.785366
+L 100.8 175.785366
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p4b715aeed1)">
+    <image xlink:href="data:image/png;base64,
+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" id="imagebf190044ee" width="900" height="64" transform="matrix(0.68 0 0 1.843902 100.8 175.785366)" style="image-rendering:crisp-edges;image-rendering:pixelated"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="100.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="202.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="304.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="406.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="508.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="610.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="712.8" y="293.795122" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="text_2">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(37.8 233.240244)">模拟 · 复验</text>
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(69.21875 243.540244)">64 条</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 100.8 358.848
+L 712.8 358.848
+L 712.8 307.218732
+L 100.8 307.218732
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p362f445d9b)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAA4QAAAAcCAYAAAA5k3GIAAACBElEQVR4nO3dy03DQBAA0ASlA6giBdADFXBHQjTAHVEGogJEAfRAAZFoAYkWgAMXDgFiGe/OzL7XQCx/5rPrjNcn1xcfKwBgMefvx6uHo7cyv1PR7vKs9yHAj7b3T84Oi1lrCGlBomUkEjdQkVwehzzT167YAlKzhrDaiQO+SEoAAHmtX18evTI6geIXAACoQkNId5psAADoY6MYh1z2vX7tOYbYDJWJw19YyEy+ZwmGygAQQrVCvVrhFuX6ZDyvUc4dQLdXRjMGb4AWFIrTyCeAeEpL2wH6GDuEAACQmMVF5thkvulG6NgBAKqKUlNmr13VxMxhyijNLRm0RksskUlOwNIix/y/YqABYdBe5JjRk4YQgINo8gGgHg0hKVQqRK1OQX+VYgoAzGGoDCT5vhgAAIQYKjOKUXdyrJxPoxkEACArDeEvNEYAEFf0hVt1BJCBhhAASCd6M5jlGBmDxQnCDZVxU0Jd/lMJAJCHKaOUZwGC76zY13xeXFcAmNEQZi0ARi1MXC+yUrSzBDERkHNiEZdzsUMIAEB5mhTYz1CZfyLI2P0B8hG7gam87cKwH6Z38wP0pXkBALrtECpEAADisFgPNG0Ilwo6Gk0qkZwBIDa1J3QcKuMBjMl34wAAYEymjAIAAAexwVNP6obw9u55dXN12vswACCt1sWdV+sBVqF8AoTWzRFwXUjZAAAAAElFTkSuQmCC" id="image8bd5a16270" width="900" height="28" transform="matrix(0.68 0 0 1.843902 100.8 307.218732)" style="image-rendering:crisp-edges;image-rendering:pixelated"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_15">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="100.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="100.8" y="374.448" transform="rotate(-0 100.8 374.448)">0</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="202.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="202.8" y="374.448" transform="rotate(-0 202.8 374.448)">10</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="304.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="304.8" y="374.448" transform="rotate(-0 304.8 374.448)">20</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="406.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="406.8" y="374.448" transform="rotate(-0 406.8 374.448)">30</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="508.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="508.8" y="374.448" transform="rotate(-0 508.8 374.448)">40</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="610.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="610.8" y="374.448" transform="rotate(-0 610.8 374.448)">50</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m2157f55ff8" x="712.8" y="358.848" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="712.8" y="374.448" transform="rotate(-0 712.8 374.448)">60</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="406.8" y="388.448" transform="rotate(-0 406.8 388.448)">测试时间（秒）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(52.8 331.483366)">真实单蝇</text>
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(69.21875 341.783366)">28 条</text>
+    </g>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="patch_5">
+    <path d="M 248 17.6
+L 268 17.6
+L 268 10.6
+L 248 10.6
+z
+" style="fill: #147462"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="276" y="17.6" transform="rotate(-0 276 17.6)">高奖励侧</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 336 17.6
+L 356 17.6
+L 356 10.6
+L 336 10.6
+z
+" style="fill: #ead9ab"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="364" y="17.6" transform="rotate(-0 364 17.6)">低奖励侧</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 424 17.6
+L 444 17.6
+L 444 10.6
+L 424 10.6
+z
+" style="fill: #6b7275"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Heiti SC', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="452" y="17.6" transform="rotate(-0 452 17.6)">缺测</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5cfb703c12">
+   <rect x="100.8" y="44.352" width="612" height="118.009756"/>
+  </clipPath>
+  <clipPath id="p4b715aeed1">
+   <rect x="100.8" y="175.785366" width="612" height="118.009756"/>
+  </clipPath>
+  <clipPath id="p362f445d9b">
+   <rect x="100.8" y="307.218732" width="612" height="51.629268"/>
+  </clipPath>
+ </defs>
+</svg>
