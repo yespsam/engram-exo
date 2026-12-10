@@ -9,7 +9,9 @@
   <title>ENGRAM//EXO · 项目总览</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fly-chamber.css">
   <script defer src="./overview.js"></script>
+  <script type="module" src="./fly-chamber.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
@@ -29,7 +31,7 @@
           <p class="question">重启之后，我还是我吗？</p>
           <p class="intro">旧实例退出后，新实例能认领哪些经历？还能找回当时记录的感受吗？本阶段检验软件预编码记录的交接，不涉及生物意义上的脑到脑记忆转移。</p>
           <div class="hero-actions"><a class="primary" href="#progress">查看研究进展 ↓</a><a class="secondary" href="https://github.com/yespsam/engram-exo/blob/2b49240ea415fb00966c9d4f97ab256630b1ad11/docs/SOFTWARE_STAGE_SUMMARY.md">阅读阶段总结 ↗</a></div>
-          <a class="fly-entry" href="#fly-lab">查看虚拟果蝇实验状态 ↓</a>
+          <a class="fly-entry" href="#fly-lab">进入三维果蝇观察舱 ↓</a>
           <a class="hero-credit" href="#workflow">Codex 实现 <span> / </span> AI 代码审查 <span> / </span> 用户确认关口</a>
         </div>
       <!-- bench:begin -->
@@ -70,7 +72,30 @@
     </section>
 
     <section class="shell section fly-lab" id="fly-lab" aria-labelledby="fly-title">
-      <div class="section-head"><h2 id="fly-title">虚拟果蝇实验状态</h2></div>
+      <div class="chamber-title"><div><small lang="en">ENGRAM//EXO &nbsp; / &nbsp; VIRTUAL LAB</small>
+        <h2 id="fly-title">量子观察舱</h2></div><a href="#fly-results">实验状态与评分 ↓</a></div>
+      <article id="fly-chamber" aria-label="虚拟果蝇三维实验舱">
+        <div class="chamber-screen">
+          <img class="chamber-poster" src="./fly-chamber.webp" loading="lazy" alt="三维舱静帧，放大的虚拟果蝇位于两个气味源之间">
+          <canvas id="fly-world" tabindex="0" aria-label="三维果蝇培养皿。方向键旋转，加减键缩放。"></canvas>
+          <span class="port-label" data-port="a" hidden>A <b>高奖励侧</b></span><span class="port-label" data-port="b" hidden>B <b>低奖励侧</b></span>
+          <div class="scene-tag"><i></i>虚拟果蝇 <span>/</span> 封存轨迹回放</div>
+          <div class="pose-meter" hidden><span>平面坐标</span><output id="fly-xy"></output></div>
+          <div class="camera-tools" hidden><button data-camera="orbit" aria-pressed="true">全舱</button><button data-camera="macro" aria-pressed="false">追踪果蝇</button></div>
+          <div class="lens-tools" hidden><button data-lens="out" aria-label="缩小">−</button><button data-lens="in" aria-label="放大">＋</button><button data-lens="reset">复位</button><button data-lens="screen">全屏</button></div>
+          <p class="scene-fallback" role="status">正在载入三维场景…</p>
+          <noscript><style>.scene-fallback[role=status]{display:none}</style><p class="scene-fallback">请启用 JavaScript 查看三维回放。逐帧记录和评分见下方。</p></noscript>
+        </div>
+        <div class="chamber-transport">
+          <button class="scene-play" hidden>播放</button>
+          <div class="fly-clock" hidden><label for="fly-frame">回放时刻</label>
+            <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
+            <output for="fly-frame"></output></div>
+          <label class="rule-control" hidden>运动规则<select id="fly-rule"><option value="baseline">原规则</option><option value="candidate">候选规则</option></select></label>
+        </div>
+        <div class="chamber-caption"><span>初测第一对 · 气味 A · 自己档</span><p>平面位置按原种子重建，逐帧核对奖励侧。虫体放大展示，步态、舱体与光效为示意。</p></div>
+      </article>
+      <div class="section-head fly-results" id="fly-results"><h3>虚拟果蝇实验状态</h3></div>
       <!-- fly:begin -->
       <div class="fly-columns">
         <article class="fly-current"><div class="fly-state"><strong>已评分</strong><span>待用户确认</span></div>
@@ -90,9 +115,7 @@
       <figure class="fly-trace"><figcaption>一只虚拟果蝇的首分钟</figcaption>
         <p>初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。</p>
         <div class="fly-strip"><span>原规则</span><div class="fly-runs" role="img" aria-label="原规则，高奖励侧占时 99.0%"><i class="side-2" data-frames="99" style="flex-grow:99"></i><i class="side-0" data-frames="4" style="flex-grow:4"></i><i class="side-2" data-frames="348" style="flex-grow:348"></i><i class="side-0" data-frames="5" style="flex-grow:5"></i><i class="side-2" data-frames="444" style="flex-grow:444"></i></div></div><div class="fly-strip"><span>候选规则</span><div class="fly-runs" role="img" aria-label="候选规则，高奖励侧占时 55.9%"><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="56" style="flex-grow:56"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i><i class="side-0" data-frames="37" style="flex-grow:37"></i><i class="side-2" data-frames="10" style="flex-grow:10"></i><i class="side-0" data-frames="23" style="flex-grow:23"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="34" style="flex-grow:34"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="27" style="flex-grow:27"></i><i class="side-0" data-frames="35" style="flex-grow:35"></i><i class="side-2" data-frames="44" style="flex-grow:44"></i><i class="side-0" data-frames="34" style="flex-grow:34"></i><i class="side-2" data-frames="62" style="flex-grow:62"></i><i class="side-0" data-frames="14" style="flex-grow:14"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="18" style="flex-grow:18"></i><i class="side-2" data-frames="53" style="flex-grow:53"></i><i class="side-0" data-frames="8" style="flex-grow:8"></i><i class="side-2" data-frames="112" style="flex-grow:112"></i><i class="side-0" data-frames="120" style="flex-grow:120"></i><i class="side-2" data-frames="37" style="flex-grow:37"></i><i class="side-0" data-frames="33" style="flex-grow:33"></i><i class="side-2" data-frames="87" style="flex-grow:87"></i><i class="side-0" data-frames="7" style="flex-grow:7"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i></div></div>
-        <div class="fly-clock" hidden><label for="fly-frame">查看时刻</label>
-          <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
-          <output for="fly-frame"></output></div></figure>
+        </figure>
       <!-- fly:end -->
     </section>
 

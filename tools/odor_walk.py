@@ -34,8 +34,8 @@ def gaussian_steps(seed):
         yield rng.gauss(0, 1), rng.gauss(0, 1)
 
 
-def walk_sides(memory, a_side, seed, *, steps=None):
-    """Yield 2 near A, 0 near B and 1 at equal distance, one observation per step."""
+def walk_positions(memory, a_side, seed, *, steps=None):
+    """Yield planar sample positions in the unit-radius arena."""
     steps = gaussian_steps(seed) if steps is None else iter(steps)
     values = [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
     ports = (0.60 * a_side, -0.60 * a_side)
@@ -54,6 +54,12 @@ def walk_sides(memory, a_side, seed, *, steps=None):
         radius = math.hypot(x, y)
         if radius > 1:
             x, y = x / radius, y / radius
+        yield x, y
+
+
+def walk_sides(memory, a_side, seed, *, steps=None):
+    """Yield 2 near A, 0 near B and 1 at equal distance, one observation per step."""
+    for x, _ in walk_positions(memory, a_side, seed, steps=steps):
         yield 1 if x == 0 else 2 * int(x * a_side > 0)
 
 

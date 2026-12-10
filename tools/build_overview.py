@@ -178,9 +178,7 @@ def build_fly_trace():
     return f'''<figure class="fly-trace"><figcaption>一只虚拟果蝇的首分钟</figcaption>
         <p>初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。</p>
         {"".join(strips)}
-        <div class="fly-clock" hidden><label for="fly-frame">查看时刻</label>
-          <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
-          <output for="fly-frame"></output></div></figure>'''
+        </figure>'''
 
 
 def build_fly():

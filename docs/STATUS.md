@@ -14,6 +14,8 @@
 
 [运行前协议](ODOR_HEADING_PROTOCOL.md) · [两批结果](ODOR_HEADING_RESULTS.md) · [评分 JSON](odor-heading/score.json) · [封存回执](odor-heading/receipts.json) · [公开实验状态](https://yespsam.github.io/engram-exo/#fly-lab)
 
+**三维回放 · 待用户确认。** 量子观察舱展示初测第一对、目标气味 A 的自己档。原规则和候选规则各回放首分钟。平面坐标从封存输入的权重和运动种子重建，导出时逐帧比对已封存的奖励侧。可用全舱或追踪视角观察同一帧。三维虫体、步态和光效用于展示。研究环境中运行 `python -m tools.build_fly_scene --check` 可复核网页所用坐标。[打开观察舱](https://yespsam.github.io/engram-exo/#fly-lab)
+
 ## 虚拟果蝇气味偏好的冷归档交接 · 待用户确认
 
 两批二维行走模拟均达到预先登记的交接门槛。训练实例退出后，新身体读自己的权重归档，初测和复验分别约 87.0%、87.9% 的时间靠近旧实例更常遇到食物的气味。换成对侧档案时，偏好随档案反转。公开单蝇数据在相同空间指标上约为 65.8%，模拟偏好明显更强。真实数据只用于行为对照。[逐组结果及个体差异](ODOR_WALK_HANDOFF_RESULTS.md) · [评分 JSON](odor-walk-handoff/score.json)

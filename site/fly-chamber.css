@@ -1,0 +1,55 @@
+.chamber-title { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1.15rem }
+.chamber-title small, .scene-tag, .pose-meter { font-family:ui-monospace,SFMono-Regular,Consolas,monospace }
+.chamber-title small { font-size:.72rem; letter-spacing:.15em; color:#8abeb6 }
+.chamber-title h2 { margin:.32rem 0 0; font-size:clamp(2rem,4.2vw,4rem); font-weight:620; letter-spacing:.02em; line-height:1.15 }
+.chamber-title a { color:var(--mint); font-size:.9rem; text-underline-offset:.3em }
+#fly-chamber { border:1px solid #3b555b; background:#0d161b; border-radius:.6rem; overflow:hidden; color:#e4eeec }
+#fly-chamber [hidden] { display:none }
+.chamber-screen { isolation:isolate; overflow:hidden; position:relative; width:100%; height:clamp(24rem,57vw,38rem); background:radial-gradient(ellipse at 50% 62%,#233940,#0b171f 72%) }
+#fly-world { position:absolute; inset:0; width:100%; height:100%; cursor:grab; touch-action:none; display:block }
+#fly-world:active { cursor:grabbing }
+#fly-world:focus-visible { outline:2px solid #b4eadc; outline-offset:-4px }
+.chamber-screen::after { content:""; position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 0 3rem #02101944; border-top:1px solid #85d6cc24 }
+.scene-tag,.pose-meter,.camera-tools,.lens-tools,.port-label,.scene-fallback { position:absolute; z-index:1 }
+.scene-tag,.pose-meter,.port-label { pointer-events:none }
+.scene-tag { top:1.4rem; left:1.5rem; display:flex; align-items:center; gap:.55rem; color:#e4f4f0; font-size:.82rem; letter-spacing:.035em }
+.scene-tag i { width:.48rem; height:.48rem; border-radius:50%; background:#83e7cd; box-shadow:0 0 10px #63ddc8 }
+.scene-tag span { color:#64958c }.pose-meter { right:1.5rem; top:1.3rem; text-align:right; font-size:.73rem; background:#0a141acc; border-right:2px solid #69acaa; padding:.22rem .58rem }
+.pose-meter span { display:block; color:#94aaa9 }.pose-meter output { display:block; white-space:pre; font-size:.8rem; font-variant-numeric:tabular-nums; color:#c9e5df }
+.port-label { color:#b4fbe5; border-left:2px solid currentColor; letter-spacing:.03em; padding:.05rem .4rem; background:#071319d9; font:600 .8rem/1.6 ui-monospace,monospace; transform:translate(12px,-135%) }
+.port-label b { font-size:.70rem; font-weight:450 }.port-label[data-port=b] { color:#f1c99f }
+#fly-chamber button,#fly-chamber select { font:inherit; cursor:pointer; color:inherit; border:1px solid #476067; background:#111e25; border-radius:.28rem; padding:.4rem .8rem }
+#fly-chamber button:hover,#fly-chamber button:focus-visible,#fly-chamber select:focus-visible { border-color:#a6d8ce; color:#d4fff1 }
+.camera-tools,.lens-tools { bottom:1rem; display:flex; background:#09151ceb; border:1px solid #3d555c; border-radius:.35rem; padding:.16rem; font-size:.81rem }
+.camera-tools { left:1.35rem }.lens-tools { right:1.35rem }
+#fly-chamber .camera-tools button,#fly-chamber .lens-tools button { min-height:2.2rem; background:transparent; border:1px solid transparent }
+#fly-chamber .camera-tools button[aria-pressed=true] { background:#21463f; border-color:#527e70; color:#c4f7e5 }
+.scene-fallback { top:44%; width:100%; text-align:center; padding-inline:1rem; color:#d9eae8; pointer-events:none; background:#101d24e0 }
+.chamber-transport { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem 1.2rem; border-top:1px solid #3d5459; padding:.85rem 1.3rem; background:#111d22 }
+#fly-chamber .scene-play { min-width:5.3rem; min-height:2.65rem; font-size:.90rem; font-weight:650; background:#aadfcb; border-color:#aadfcb; color:#102621 }
+#fly-chamber .scene-play:hover { color:#102621; background:#c7f7e3 }
+.chamber-transport .fly-clock { flex:1 1 15rem; margin:0; display:grid; grid-template-columns:auto 1fr; gap:.12rem .75rem; align-items:center }
+.chamber-transport .fly-clock label,.rule-control { color:#a7b9b8; font-size:.76rem }.chamber-transport .fly-clock input { width:100%; min-width:4rem }
+.chamber-transport .fly-clock output { grid-column:2; font: .76rem/1.25 ui-monospace,monospace; color:#d5e2dd }
+.rule-control { display:flex; gap:.6rem; align-items:center }.rule-control select { min-height:2.4rem }
+.chamber-caption { display:flex; gap:.35rem 1rem; flex-wrap:wrap; align-items:baseline; padding:.55rem 1.3rem .7rem; background:#101b1f; border-top:1px solid #2c4044; color:#9bb0af; font-size:.79rem }
+.chamber-caption p { margin:0 }.chamber-caption span { color:#c4d5d1 }
+.fly-results { margin-top:2rem }.fly-results h3 { font-size:1.35rem; margin:0 }
+#fly-chamber:fullscreen, #fly-chamber.expanded { display:flex; flex-direction:column; border-radius:0 }
+#fly-chamber.expanded { position:fixed; inset:0; z-index:100; height:100dvh }
+#fly-chamber:fullscreen .chamber-screen,#fly-chamber.expanded .chamber-screen { flex:1; height:auto }
+@media(max-width:650px) {
+  .chamber-screen { height:clamp(21rem,100vw,28rem) }.scene-tag { top:.8rem; left:.8rem; font-size:.71rem; gap:.32rem }
+  .pose-meter { top:.65rem; right:.7rem; font-size:.62rem }.pose-meter output { font-size:.64rem }
+  .camera-tools,.lens-tools { bottom:.65rem; font-size:.72rem }.camera-tools { left:.55rem }.lens-tools { right:.55rem }
+  #fly-chamber .camera-tools button,#fly-chamber .lens-tools button { padding:.3rem .42rem }
+  .chamber-transport { padding:.7rem; gap:.55rem }.chamber-transport .fly-clock { flex-basis:10rem; display:flex }
+  .chamber-transport .fly-clock label { position:absolute; clip-path:inset(100%) }
+  .chamber-transport .fly-clock output { font-size:.66rem }.chamber-caption { padding:.55rem .75rem; display:block; line-height:1.6 }
+  .rule-control { width:100%; justify-content:flex-end }.rule-control select { min-height:2rem }
+  .port-label { transform:translate(5px,-135%); font-size:.69rem }.port-label b { font-size:.59rem }
+}
+.port-label[data-port=b] { transform:translate(-88%,20%); border-left:0; border-right:2px solid currentColor }
+.chamber-poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center }
+.chamber-screen:not(.has-world) canvas { opacity:0 }
+.has-world .chamber-poster { visibility:hidden }
