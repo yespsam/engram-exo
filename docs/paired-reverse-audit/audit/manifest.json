@@ -1,0 +1,68 @@
+{
+  "protocol": "exo-paired-send/1",
+  "session": "bb23f961-a085-4df7-8837-5144fea155f4",
+  "origin": "synthetic",
+  "status": "complete",
+  "trials": [
+    {
+      "trial": "9e8ba1c9-01e6-43f2-8899-57b283560bd8",
+      "green_left": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "trial": "2608af23-6fe2-4056-9cb2-d112bd0610c4",
+      "green_left": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "trial": "07268212-dde7-4aab-91d5-965cf54875d1",
+      "green_left": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "trial": "54513c62-6897-44d5-8d9f-13f4b202d15c",
+      "green_left": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}
