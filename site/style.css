@@ -24,11 +24,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .mast-inner { min-height: 4.5rem; gap: 2.55rem }
 .brand, .wordmark { font: 700 1.12rem/1 var(--mono); letter-spacing: -.04em }
 .brand { gap: .8rem; margin-right: auto }
-.logo { position: relative; width: 1.7rem; height: 1.9rem; color: var(--mint) }
-.logo b { position: absolute; width: 1.16rem; height: .64rem; border: 1.5px solid currentColor; left: .25rem; transform: rotate(-27deg) skewX(29deg); background: var(--bg) }
-.logo b:first-child { top: 1.02rem }
-.logo b:nth-child(2) { top: .7rem }
-.logo b:last-child { top: .38rem; background: var(--mint) }
 nav { gap: 2rem }
 nav a, .repo { font-size: .9rem; color: #c5d2d0 }
 nav a:hover, .footer a:hover, .text-link:hover { color: var(--mint); text-decoration: underline; text-underline-offset: 5px }

@@ -1,0 +1,202 @@
+ENGRAM//EXO · 项目总览|ENGRAM//EXO · 开放实验室|ENGRAM//EXO · Open Laboratory
+ENGRAM//EXO 长期研究项目总览。查看软件归档链路、实验判定、可核对的证据与长期路线。|在 ENGRAM//EXO 观察虚拟果蝇，自己做对照实验，查看公开记录和项目进展。|Watch a virtual fly, run a paired experiment and explore public records from ENGRAM//EXO.
+ENGRAM//EXO 首页||ENGRAM//EXO home
+跳到正文||Skip to content
+项目导航||Project navigation
+一起做实验||Participate
+果蝇实验|观察果蝇|Fly chamber
+传输链路|记录怎么保存|How saving works
+进展看板|研究进展|Results
+AI 如何完成|谁在做|Who does the work
+长期路线|以后想做什么|Next steps
+长期研究项目 / 软件阶段|开放研究项目 / 现在做软件实验|Open research / Software phase
+重启之后，我还是我吗？||After a restart, am I still me?
+我们让一个程序学一些东西，把记录存下来，再交给另一个程序。它能想起什么？你也可以用虚拟果蝇来试。现在研究的是电脑里的记录，还做不到转移人的记忆。||If one program learns something, can a new program use its saved record? Try it with a virtual fly. These experiments use computer records. Transferring human memories remains beyond what we can do.
+亲手做一次实验 ↓||Run your own experiment ↓
+阅读阶段总结 ↗|看软件阶段总结 ↗|Read the software summary (Chinese) ↗
+进入三维果蝇观察舱 ↓||Enter the 3D fly chamber ↓
+Codex 实现|Codex 写代码|Built by Codex
+AI 代码审查|AI 检查代码|AI code review
+用户确认关口|用户确认每一步|User sign-off
+EXO1 断电回放|模拟断电后，记录还在吗？|Do the records survive a simulated power cut?
+台架记录 ↗|看测试记录 ↗|Bench report ↗
+原始冷读件|重新打开的原文件|Reopened original
+整片比对一致|整片比对一致|Every byte matches
+翻位副本|改动了一位的副本|Copy with one bit flipped
+读端拒读 · 无输出|读端拒读 · 无输出|Reader refused · no output
+写入镜像|把记录写进去|Write the data
+重新上电|重新通电|Restore power
+整片比对|逐个字节核对|Compare every byte
+冷读完成 · 断电时长|重新读完 · 模拟断电时长|Readback complete · power-off time
+暂停||Pause
+重播||Replay
+这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。|这里用软件模拟芯片。断电后还能保存数据，是模拟器的设定；真实芯片还要另外测。|The simulated chip keeps its data by design. Testing what a physical chip retains requires hardware.
+逐场 JSON ↗|查看原始数据 ↗|View raw data ↗
+模拟台架回放步骤||Steps in the simulated power test
+记录的模拟断电时长||Recorded power-off time
+量子观察舱||Quantum observation chamber
+自己做实验 ↓||Run an experiment ↓
+看实验结果 ↓||See results ↓
+虚拟果蝇三维实验舱||Virtual fly in a 3D chamber
+三维舱静帧，放大的虚拟果蝇位于两个气味源之间||Still view of a magnified virtual fly between two odor sources
+三维果蝇培养皿。方向键旋转，加减键缩放。||3D fly dish. Rotate with the arrow keys. Zoom with plus and minus.
+高奖励侧|常找到食物|More food
+低奖励侧|少找到食物|Less food
+虚拟果蝇||Virtual fly
+封存轨迹回放|保存下来的行走路线|Recorded walk
+平面坐标|当前位置|Position
+全舱||Whole dish
+追踪果蝇|跟着果蝇看|Follow fly
+缩小||Zoom out
+放大||Zoom in
+复位||Reset
+全屏||Full screen
+正在载入三维场景…||Loading 3D scene…
+请启用 JavaScript 查看三维回放。逐帧记录和评分见下方。||Enable JavaScript for the 3D replay. The results and frame records are below.
+播放||Play
+回放时刻||Replay time
+运动规则|走路方式|Walking rule
+原规则|原来的走法|Original
+候选规则|新试的走法|Alternative
+初测第一对 · 气味 A · 自己档|第一批第一对 · 气味 A · 用自己的学习记录|First pair, first batch · Odor A · Own learning record
+平面位置按原种子重建，逐帧核对奖励侧。虫体放大展示，步态、舱体与光效为示意。|我们用原来的随机种子重画路线，核对了每一帧靠近哪一边。虫体放大了，动作和灯光帮助观察。|The original seed recreates the path. We checked the fly’s side at every frame. The model is magnified; its gait and lighting are illustrative.
+虚拟果蝇实验状态|这次果蝇实验的结果|Results of the fly study
+已评分|已评分|Scored
+待用户确认||Awaiting user confirmation
+探索方向持续性|让果蝇沿一个方向多走一会儿|What if the fly keeps its heading longer?
+延长探索方向后，两批在气味两侧的典型停留都更接近实测，但换边更频繁，换档后的气味偏好也偏弱。两批均未达到采用门槛，继续使用原行走规则。|新走法让果蝇每次停留的时间更像真实果蝇，但它换边更频繁。换一份学习记录后，对气味的偏好也太弱。两批都没过关，继续用原来的走法。|With the new rule, stays on each side were closer to those of real flies. But crossings increased and preference after a memory swap was too weak. Neither batch met the criteria. The original rule stays in use.
+两批结果 ↗||Both batches ↗
+评分 JSON ↗|看评分数据 ↗|Score data ↗
+运行前协议 ↗|实验前定下的规则 ↗|Preregistered rules ↗
+封存回执 ↗|核对封存文件 ↗|Verify sealed files ↗
+自己档与真实单蝇 · 首分钟|用自己的学习记录走一分钟，和真实果蝇比一比|First minute with own memory, compared with real flies
+来源||Group
+高奖励侧占时|在食物较多一侧的时间占比|Time on higher-food side
+平均换边次数||Mean crossings
+初测 · 原规则|第一批 · 原走法|First batch · Original
+初测 · 候选|第一批 · 新走法|First batch · Alternative
+复验 · 原规则|第二批 · 原走法|Second batch · Original
+复验 · 候选|第二批 · 新走法|Second batch · Alternative
+真实单蝇参照|真实果蝇|Observed flies
+冷归档交接 ↗|换学习记录的实验 ↗|Archive handoff ↗
+逐帧图与实测对照 ↗|和实测路线比一比 ↗|Frame-by-frame comparison ↗
+一只虚拟果蝇的首分钟|这只果蝇第一分钟走在哪边？|Which side did this fly visit in its first minute?
+初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。|绿色是靠近食物较多的一边，沙色是靠近另一边。|Mint marks the higher-food side; sand marks the lower-food side.
+一起做果蝇实验||Run a fly experiment
+如果一只虚拟果蝇学会了找食物，换掉它的学习记录，它还会去同一边吗？选一种改动，看看它的选择。||A virtual fly has learned where to find food. Will it still choose the same odor if you change what it remembers? Pick one change and try it.
+看大家的记录 ↓||Browse public runs ↓
+你想改什么？||What would you like to change?
+换一份学习记录||Swap memories
+换成另一只果蝇的记录，它更常在气味 B 找到食物。||Use a second fly’s memory. It found food more often at odor B.
+清空学习记录||Erase the memory
+让第二只果蝇从零开始，看看它还偏不偏爱 A。||Give the second fly a blank record. Does it still favor A?
+只学一半||Halve the training
+让第二只果蝇只记得前半段训练。||Give the second fly only the first half of its training history.
+每种气味练几次||Training rounds per odor
+随机种子||Random seed
+换个种子||New seed
+种子相同、条件相同，就能重做出同一份数据。点下面的按钮会公开保存匿名参与编号、设置和每次选择。||The same settings and seed reproduce the same choices. Running publishes a pseudonymous participant code, your settings and all trial choices.
+运行并公开保存||Run and publish
+果蝇选了几次 A？||How often did the fly choose A?
+这是另一个小模拟：两组拿到同样的随机机会，各选 32 次。比一比哪组更常选 A。||This is a separate choice simulation. Both groups get the same random opportunities over 32 choices. Which group picks A more often?
+原来的记录||Original memory
+改动后的记录||Changed memory
+每格是一次选择。薄荷绿表示 A，沙色表示 B。||Each square is a choice. Mint is A; sand is B.
+打开永久记录||Open permanent record
+下载原始数据||Download raw data
+运行一次，或从下方打开一份公开记录。||Run an experiment or open a public record below.
+大家的实验记录||Public experiments
+每一份都有独立编号。打开后可以查看条件、逐次选择和校验值，也可以在自己的浏览器里重做。||Each run has its own ID. Open it to see the settings, individual choices and checksum. Your browser checks the result by repeating it.
+查看公开记录||Load public records
+请启用 JavaScript 来运行社区实验。||Enable JavaScript to run a community experiment.
+暂停光点||Pause the moving dot
+主动发送出包|把主动发送的指令打成包|Pack the sender’s instruction
+EXO1 存档|把记录存成文件|Save the record to a file
+波形与旁路包|波形和指令包|Waveform and packets
+文件 SPI|用文件模拟写入接口|Simulate the write interface
+写入接口|模拟 SPI 接口|File-based SPI
+软件 NOR|写进模拟芯片|Write to a simulated chip
+持久化镜像|保存整片数据|NOR image
+断电或重开后冷读|重新打开再读|Reopen and read
+模拟断电 / 进程重开|模拟断电或重启程序|Simulated power cycle or process restart
+下游读包|让下一个程序读指令|Read the instruction
+核验后使用|先核对，再使用|Verify before use
+按运行前门槛登记结论，逐项保留审查状态与证据。|每次都先定好怎样算通过，再做实验。点开一项就能看数字和原始记录。|We set the pass criteria before each experiment. Open a result to see the figures and source records.
+全部||All
+通过||Passed
+未通过||Did not pass
+待设备||Waiting for equipment
+筛选研究进展||Filter results
+软件冷归档恢复|重启后读回保存的记录|Read saved records after restart
+逐字段恢复的历史包|完整读回的旧数据包|Historic packets recovered in full
+原因与证据|为什么这样判？|Why this result?
+写进程退出后，新进程从文件 SPI 恢复|写数据的程序退出后，新程序读回了|After the writer exited, a new process recovered
+个历史包和|个旧包和|historic packets and
+个合成包，逐字段和整片字节均相符。|个模拟包。每项内容和整片数据都对得上。|synthetic packets. Every field and byte matched.
+归档中的经历认领|认出记录里的经历|Recognize experiences in a saved record
+初测 · 认领 / 自有事件|第一批 · 认出的经历 / 自己的经历|First batch · Recognized / own events
+复验|第二批|Second batch
+完整归档中自有事件认领数为初测|记录完整时，第一批认出了|With complete archives, the first batch recognized
+、复验|，第二批认出了|and the second
+。互换档案后，回答随内容改变。撤去独立来源关联后，具名原主人不可判定。|。交换记录后，回答也跟着变。拿掉来源线索，就分不出原主人是谁。|. Answers followed the swapped record. Without the independent source link, the original owner could not be named.
+模拟断电台架|在电脑里模拟断电|Simulate a power cut
+符合预定条件的模拟场景|达到要求的模拟场景|Scenarios meeting the criteria
+个场景符合预定条件。正常断电后整片相同，中途断电的残缺镜像被拒读。断电后数据保留是模型设定，不是对真实芯片的测量。|个场景达到要求。写完再断电，数据完整；写到一半断电，程序拒绝读取残缺文件。能断电保存是模拟器的设定。|scenarios passed. A completed write survived the simulated cut; an interrupted write was rejected. Retention is a rule of the simulator.
+事件与感受绑定|把事件和当时的感受配对|Match an event to its recorded feeling
+初测 · 感受相反|第一批 · 感受答反了|First batch · Opposite feeling
+原定上限||Preregistered limit
+打乱配对后，在事件答对且给出感受的访问中，感受相反的比例为初测|打乱配对后，只看事件答对、也给了感受的题。感受答反的比例，第一批是|After shuffling the pairs, we counted opposite feelings among correct events with a feeling answer. The first batch had
+。两批均超过原定|。两批都超过了原定的|. Both exceeded the original
+上限。逐条核对显示，通道已经传错本次访问的感受槽位。|上限。逐条核对后发现，传来的感受本身就错了。|limit. The transmitted feeling value was already wrong.
+错绑归因|查错记录|Error analysis
+归属与感受联合测试|一起问「是不是自己的经历」和「当时什么感受」|Test recognition and feeling together
+初测 · 认领改变|第一批 · 认领答案变了|First batch · Recognition answers changed
+原门槛要求打乱感受后认领逐题不变。发生变化的认领答案为初测|原要求是打乱感受后，每一题的认领回答都不变。实际变了的，第一批有|Shuffling feelings was supposed to leave every recognition answer unchanged. The first batch had changes in
+。感受与事件字段共用|。感受和事件共用|. Events and feelings shared
+次复测预算，这些变化都发生在事件字段的复测选择改变之处。初测缺失档保留位置的感受相反率为|次重试机会。哪些事件得到重试发生了变化，认领跟着变。第一批删去部分感受后，剩下的记录里有|retries. Every changed recognition answer came from an event with a changed retry allocation. Among retained feelings in the first batch’s missing-data condition,
+，超过原定|答反了，超过原定|were opposite, beyond the original
+保真上限。|上限。|fidelity limit.
+实体 W25Q16JV 断电逐字节比对|给真实芯片断电，再逐个字节检查|Power-cycle a physical W25Q16JV and compare every byte
+待实测的整片容量|待测芯片容量|Chip capacity to test
+待专用芯片、转接板和 SPI 主机到位，才能断开全部供电并逐字节比对。目前只有软件台架记录。|还缺芯片、转接板和读写设备。设备到齐后才能真断电，再检查所有数据。|We need the chip, adapter and SPI host before cutting physical power and comparing every byte.
+同一人的隔日回忆与实时主动发送|让同一个人隔天回想，再主动发送|Have the same person recall and actively send the next day
+待设备及实采条件|等设备和实际采集条件|Waiting for equipment and a real session
+现有回放中的记忆回忆试次|已有真人回忆试次|Human recall trials available
+待同步采集设备及经授权的实采场次。现有 JSON 记录了公开通信数据的回放，尚无同一试次的隔日回忆实采结果。|需要同步采集设备和获得同意的真人实验。现有公开数据只回放了通信，没测到同一个人隔天回想再发送。|This requires synchronized equipment and a consented session. The public data replay communication; they contain no corresponding next-day human recall trial.
+研究文档|实验报告|Study report
+结果 JSON|原始评分数据|Score data
+提交记录||Commit
+模拟参照 JSON|模拟对照数据|Simulation data
+回放参照 JSON|回放数据|Replay data
+Codex 负责实现，审查助手负责代码审查，用户确认每一道审查关口。|Codex 写代码，审查助手检查代码，用户决定每一步能否确认。|Codex writes the code. A review assistant checks it. The user signs off at each review stage.
+交付把握度实验|一次实验是怎么做完的|One experiment from start to review
+实现||Implementation
+先写协议|先写实验规则|Set the rules first
+在校准前登记分组、对照和推进条件。|先定好怎么分组、跟谁比、怎样算过关。|Set the groups, comparisons and pass criteria before calibration.
+锁定代码|固定这版程序|Lock the code
+固定把握度计算和盲评逻辑。|固定计算方法，评分前先把答案藏起来。|Fix the confidence calculation and the blinded scoring procedure.
+冻结风险阈值|定下左右两边的判断线|Fix the left and right thresholds
+冻结校准后的左右风险阈值，再生成测试场次。|先固定左右两边校准后的判断线，再生成测试。|Set the calibrated thresholds before generating test sessions.
+封存|保存并封存|Seal the records
+两批盲读决策与独立参照分别封存。|两批回答和用来对照的答案分开保存。|Seal the two batches of blind decisions separately from the references.
+评分||Score
+开封后按登记门槛分别报告两批结果。|打开答案，按原先的规则分别给两批评分。|Open the references, then score each batch against the original criteria.
+审查补充||Review follow-up
+审查||Review
+这一提交让 CI 上传复算的评分文件，同时修改了接收端偏移结果的说明。|这次修改让自动检查上传重算的评分文件，也改清楚了接收端偏移实验的说明。|This commit made CI upload the recalculated scores and clarified the receiver-offset report.
+查看 GitHub 仓库 ↗||View the GitHub repository ↗
+长期路线图|接下来想做什么|Where the project is headed
+软件检查通过 · 待用户确认||Software checks passed · Awaiting user confirmation
+软件雏形|最早的软件版本|Software prototype
+闭合主动发送、归档和冷读链路。|把主动发送、保存和重开读取串起来。|Connect active sending, storage and readback after restart.
+检查正常冷读和编程中断后的拒读。|看写完能否读回，写到一半能否认出残缺文件。|Check that complete writes read back and interrupted writes are rejected.
+实体芯片|真实芯片|Physical chip
+切断实物全部供电，再做整片比对。|彻底断电，再看看整片数据还一样不一样。|Cut all physical power, then compare the entire chip.
+待实采条件|等真人实验条件|Waiting for real sessions
+真人采集|真人主动发送|Human active sending
+同一参与者隔日回忆，实时主动发送。|让同一个人隔天回想，在现场主动发送。|Have the same participant recall on another day and send in real time.
+长期问题||Long-term question
+第一人称身份|换了载体，还是同一个「我」吗？|Would it still be me?
+换载体后，延续与副本能否区分？目前没有可判定的实验结果。|怎样分清「我延续了」和「有了一个和我一样的副本」？目前没有能判定的实验结果。|Could an experiment distinguish continuing as yourself from creating an identical copy? We have no result that decides this.
+查看主体连续性的判据|看我们怎样判断这个问题|Read the identity criteria
+回到顶部||Back to top

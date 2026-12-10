@@ -8,6 +8,8 @@ import re
 import struct
 import zlib
 
+from tools.overview_language import localized
+
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 PAGE = ROOT / "site/index.html"
@@ -269,7 +271,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="fail if the bench or evidence cards need a refresh")
     args = parser.parse_args()
-    page = PAGE.read_text(encoding="utf-8")
+    page = Path(__file__).with_name("overview_template.html").read_text(encoding="utf-8")
     rendered = page
     for name, build in (("bench", build_bench), ("fly", build_fly), ("evidence", build_board)):
         start, end = f"<!-- {name}:begin -->\n", f"\n      <!-- {name}:end -->"
@@ -278,7 +280,10 @@ if __name__ == "__main__":
         before, rest = rendered.split(start)
         _, after = rest.split(end)
         rendered = before + start + build() + end + after
-    if args.check and rendered != page:
-        parser.exit(1, "site/index.html differs from the published sources\n")
-    if rendered != page:
-        PAGE.write_text(rendered, encoding="utf-8")
+    for en, path in ((False, PAGE), (True, PAGE.with_name("en.html"))):
+        version = localized(rendered, en)
+        if path.exists() and path.read_text(encoding="utf-8") == version:
+            continue
+        if args.check:
+            parser.exit(1, f"{path.name} differs from the published sources\n")
+        path.write_text(version, encoding="utf-8")

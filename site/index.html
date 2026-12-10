@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b1012">
-  <meta name="description" content="ENGRAM//EXO 长期研究项目总览。查看软件归档链路、实验判定、可核对的证据与长期路线。">
-  <title>ENGRAM//EXO · 项目总览</title>
-  <link rel="icon" href="data:,">
+  <meta name="description" content="在 ENGRAM//EXO 观察虚拟果蝇，自己做对照实验，查看公开记录和项目进展。">
+  <title>ENGRAM//EXO · 开放实验室</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="./index.html">
+  <link rel="alternate" hreflang="en" href="./en.html">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./fly-chamber.css">
+  <link rel="stylesheet" href="./community/community.css">
+  <script type="module" src="./community/lab.mjs"></script>
   <script defer src="./overview.js"></script>
   <script type="module" src="./fly-chamber.js"></script>
 </head>
@@ -17,8 +21,9 @@
   <a class="skip" href="#main">跳到正文</a>
   <header class="mast">
     <div class="shell mast-inner">
-      <a class="brand" href="#top" aria-label="ENGRAM//EXO 首页"><i class="logo" aria-hidden="true"><b></b><b></b><b></b></i><span>ENGRAM<em>//</em>EXO</span></a>
-      <nav aria-label="项目导航"><a href="#fly-lab">果蝇实验</a><a href="#pipeline">传输链路</a><a href="#progress">进展看板</a><a href="#workflow">AI 如何完成</a><a href="#roadmap">长期路线</a></nav>
+      <a class="brand" href="#top" aria-label="ENGRAM//EXO 首页"><img class="brand-mark" src="./mark.svg" alt="" width="45" height="40"><span>ENGRAM<em>//</em>EXO</span></a>
+      <nav aria-label="项目导航"><a href="#community">一起做实验</a><a href="#fly-lab">观察果蝇</a><a href="#pipeline">记录怎么保存</a><a href="#progress">研究进展</a><a href="#workflow">谁在做</a><a href="#roadmap">以后想做什么</a></nav>
+      <a class="language-switch" href="./en.html" lang="en" hreflang="en">English</a>
       <a class="repo" href="https://github.com/yespsam/engram-exo"><span class="branch-icon" aria-hidden="true">⑂</span> GitHub</a>
     </div>
   </header>
@@ -26,21 +31,21 @@
     <section class="hero" aria-labelledby="project">
       <div class="shell hero-inner">
         <div class="hero-copy">
-          <span class="phase"><i aria-hidden="true"></i>长期研究项目 / 软件阶段</span>
-          <h1 id="project">ENGRAM<em>//</em>EXO</h1>
+          <span class="phase"><i aria-hidden="true"></i>开放研究项目 / 现在做软件实验</span>
+          <h1 id="project"><img class="hero-mark" src="./mark.svg" alt="">ENGRAM<em>//</em>EXO</h1>
           <p class="question">重启之后，我还是我吗？</p>
-          <p class="intro">旧实例退出后，新实例能认领哪些经历？还能找回当时记录的感受吗？本阶段检验软件预编码记录的交接，不涉及生物意义上的脑到脑记忆转移。</p>
-          <div class="hero-actions"><a class="primary" href="#progress">查看研究进展 ↓</a><a class="secondary" href="https://github.com/yespsam/engram-exo/blob/2b49240ea415fb00966c9d4f97ab256630b1ad11/docs/SOFTWARE_STAGE_SUMMARY.md">阅读阶段总结 ↗</a></div>
+          <p class="intro">我们让一个程序学一些东西，把记录存下来，再交给另一个程序。它能想起什么？你也可以用虚拟果蝇来试。现在研究的是电脑里的记录，还做不到转移人的记忆。</p>
+          <div class="hero-actions"><a class="primary" href="#community">亲手做一次实验 ↓</a><a class="secondary" href="https://github.com/yespsam/engram-exo/blob/2b49240ea415fb00966c9d4f97ab256630b1ad11/docs/SOFTWARE_STAGE_SUMMARY.md">看软件阶段总结 ↗</a></div>
           <a class="fly-entry" href="#fly-lab">进入三维果蝇观察舱 ↓</a>
-          <a class="hero-credit" href="#workflow">Codex 实现 <span> / </span> AI 代码审查 <span> / </span> 用户确认关口</a>
+          <a class="hero-credit" href="#workflow">Codex 写代码 <span> / </span> AI 检查代码 <span> / </span> 用户确认每一步</a>
         </div>
       <!-- bench:begin -->
         <section class="bench" aria-labelledby="bench-title" data-stage="3" data-off-ns="5002597625">
-          <div class="bench-heading"><h2 id="bench-title">EXO1 断电回放</h2><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/SIMULATED_NOR_BENCH.md">台架记录 ↗</a></div>
+          <div class="bench-heading"><h2 id="bench-title">模拟断电后，记录还在吗？</h2><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/SIMULATED_NOR_BENCH.md">看测试记录 ↗</a></div>
           <div class="bench-screen">
             <div class="instrument-id"><span>FILE SPI / W25Q16JV</span><span>JEDEC EF 40 15</span></div>
             <div class="lanes"><div class="lane intact">
-              <h3>原始冷读件</h3>
+              <h3>重新打开的原文件</h3>
               <div class="chip-field">
                 <div class="package" aria-hidden="true"><div class="die"><b>EXO1</b><i class="memory-array"></i></div></div>
                 <strong class="verdict">整片比对一致</strong>
@@ -48,24 +53,24 @@
               <code class="hash" title="SHA-256 · 360e267015fcb8331b9343756d3d3223b732dfe1ff461dee2edaa428039e4c29"><i aria-hidden="true" style="--digest:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQAAAAA3iMLMAAAAOUlEQVR4nGMw42NQK2AQ/cOww5hBejKDcylDri2DkTLDdiOG+w8Z/rsxyL5j0LvFsESDgXkeg48mACqMDR9uHRIuAAAAAElFTkSuQmCC)"></i>360e267015fc…</code>
               <small class="readout">cmp = 0</small>
             </div><div class="lane flipped">
-              <h3>翻位副本</h3>
+              <h3>改动了一位的副本</h3>
               <div class="chip-field">
                 <div class="package" aria-hidden="true"><div class="die"><b>EXO1</b><i class="memory-array"></i></div></div>
                 <strong class="verdict">读端拒读 · 无输出</strong>
               </div>
               <code class="hash" title="SHA-256 · 26f5e8d7061d08d7806307f7eb752e20c224a5bf3c934a0e6e246baee33f26a7"><i aria-hidden="true" style="--digest:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQAAAAA3iMLMAAAAOUlEQVR4nGNQ+8rw4joDmywDx3WGhmQG9u8Mr0sZ9BQYDqkwLN3PYDOZwYuPIU+FIXsdw2N7BrXlAGfCDneBY/y4AAAAAElFTkSuQmCC)"></i>26f5e8d7061d…</code>
-              <small class="readout">退出 1 / stdout 0 B</small>
+              <small class="readout">退出码 1 / 输出 0 字节</small>
             </div></div>
-            <p class="plot-key">图案为 SHA-256 摘要位图 · 副本翻转字节偏移 64 的一位</p>
+            <p class="plot-key">图案为 SHA-256 摘要位图。副本只改了一个位，字节偏移为 64。</p>
           </div>
           <ol class="steps" aria-label="模拟台架回放步骤">
-            <li>写入镜像</li><li>断电 ≥ 5 s</li><li>重新上电</li><li>整片比对</li>
+            <li>把记录写进去</li><li>模拟断电至少 5 秒</li><li>重新通电</li><li>逐个字节核对</li>
           </ol>
-          <div class="playbar"><span class="stage-text" role="status">冷读完成 · 断电时长</span>
+          <div class="playbar"><span class="stage-text" role="status">重新读完 · 模拟断电时长</span>
             <span class="clock" aria-label="记录的模拟断电时长">5.002598 s</span>
           </div>
           <div class="play-controls" hidden><button type="button" class="play-toggle">暂停</button><button type="button" class="replay">重播</button></div>
-          <p class="bench-note">这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。<a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json">逐场 JSON ↗</a></p>
+          <p class="bench-note">这里用软件模拟芯片。断电后还能保存数据，是模拟器的设定；真实芯片还要另外测。<a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json">查看原始数据 ↗</a></p>
         </section>
       <!-- bench:end -->
       </div>
@@ -73,15 +78,15 @@
 
     <section class="shell section fly-lab" id="fly-lab" aria-labelledby="fly-title">
       <div class="chamber-title"><div><small lang="en">ENGRAM//EXO &nbsp; / &nbsp; VIRTUAL LAB</small>
-        <h2 id="fly-title">量子观察舱</h2></div><a href="#fly-results">实验状态与评分 ↓</a></div>
+        <h2 id="fly-title">量子观察舱</h2></div><div class="chamber-jumps"><a href="#community">自己做实验 ↓</a><a href="#fly-results">看实验结果 ↓</a></div></div>
       <article id="fly-chamber" aria-label="虚拟果蝇三维实验舱">
         <div class="chamber-screen">
           <img class="chamber-poster" src="./fly-chamber.webp" loading="lazy" alt="三维舱静帧，放大的虚拟果蝇位于两个气味源之间">
           <canvas id="fly-world" tabindex="0" aria-label="三维果蝇培养皿。方向键旋转，加减键缩放。"></canvas>
-          <span class="port-label" data-port="a" hidden>A <b>高奖励侧</b></span><span class="port-label" data-port="b" hidden>B <b>低奖励侧</b></span>
-          <div class="scene-tag"><i></i>虚拟果蝇 <span>/</span> 封存轨迹回放</div>
-          <div class="pose-meter" hidden><span>平面坐标</span><output id="fly-xy"></output></div>
-          <div class="camera-tools" hidden><button data-camera="orbit" aria-pressed="true">全舱</button><button data-camera="macro" aria-pressed="false">追踪果蝇</button></div>
+          <span class="port-label" data-port="a" hidden>A <b>常找到食物</b></span><span class="port-label" data-port="b" hidden>B <b>少找到食物</b></span>
+          <div class="scene-tag"><i></i>虚拟果蝇 <span>/</span> 保存下来的行走路线</div>
+          <div class="pose-meter" hidden><span>当前位置</span><output id="fly-xy"></output></div>
+          <div class="camera-tools" hidden><button data-camera="orbit" aria-pressed="true">全舱</button><button data-camera="macro" aria-pressed="false">跟着果蝇看</button></div>
           <div class="lens-tools" hidden><button data-lens="out" aria-label="缩小">−</button><button data-lens="in" aria-label="放大">＋</button><button data-lens="reset">复位</button><button data-lens="screen">全屏</button></div>
           <p class="scene-fallback" role="status">正在载入三维场景…</p>
           <noscript><style>.scene-fallback[role=status]{display:none}</style><p class="scene-fallback">请启用 JavaScript 查看三维回放。逐帧记录和评分见下方。</p></noscript>
@@ -91,50 +96,87 @@
           <div class="fly-clock" hidden><label for="fly-frame">回放时刻</label>
             <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
             <output for="fly-frame"></output></div>
-          <label class="rule-control" hidden>运动规则<select id="fly-rule"><option value="baseline">原规则</option><option value="candidate">候选规则</option></select></label>
+          <label class="rule-control" hidden>走路方式<select id="fly-rule"><option value="baseline">原来的走法</option><option value="candidate">新试的走法</option></select></label>
         </div>
-        <div class="chamber-caption"><span>初测第一对 · 气味 A · 自己档</span><p>平面位置按原种子重建，逐帧核对奖励侧。虫体放大展示，步态、舱体与光效为示意。</p></div>
+        <div class="chamber-caption"><span>第一批第一对 · 气味 A · 用自己的学习记录</span><p>我们用原来的随机种子重画路线，核对了每一帧靠近哪一边。虫体放大了，动作和灯光帮助观察。</p></div>
       </article>
-      <div class="section-head fly-results" id="fly-results"><h3>虚拟果蝇实验状态</h3></div>
+      <div class="section-head fly-results" id="fly-results"><h3>这次果蝇实验的结果</h3></div>
       <!-- fly:begin -->
       <div class="fly-columns">
         <article class="fly-current"><div class="fly-state"><strong>已评分</strong><span>待用户确认</span></div>
-          <h3>探索方向持续性</h3><p>延长探索方向后，两批在气味两侧的典型停留都更接近实测，但换边更频繁，换档后的气味偏好也偏弱。两批均未达到采用门槛，继续使用原行走规则。</p>
+          <h3>让果蝇沿一个方向多走一会儿</h3><p>新走法让果蝇每次停留的时间更像真实果蝇，但它换边更频繁。换一份学习记录后，对气味的偏好也太弱。两批都没过关，继续用原来的走法。</p>
           <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_HEADING_RESULTS.md">两批结果 ↗</a>
-            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/odor-heading/score.json">评分 JSON ↗</a>
-            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_HEADING_PROTOCOL.md">运行前协议 ↗</a>
-            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/odor-heading/receipts.json">封存回执 ↗</a></div>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/odor-heading/score.json">看评分数据 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_HEADING_PROTOCOL.md">实验前定下的规则 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/odor-heading/receipts.json">核对封存文件 ↗</a></div>
         </article>
-        <div class="fly-baseline"><table><caption>自己档与真实单蝇 · 首分钟</caption>
-          <thead><tr><th scope="col">来源</th><th scope="col">高奖励侧占时</th><th scope="col">平均换边次数</th></tr></thead>
-          <tbody><tr><th scope="row">初测 · 原规则</th><td>87.0%</td><td>20.97</td></tr><tr><th scope="row">初测 · 候选</th><td>55.0%</td><td>26.12</td></tr><tr><th scope="row">复验 · 原规则</th><td>87.9%</td><td>18.88</td></tr><tr><th scope="row">复验 · 候选</th><td>54.7%</td><td>24.11</td></tr><tr><th scope="row">真实单蝇参照</th><td>65.8%</td><td>2.71</td></tr></tbody></table>
-          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_WALK_HANDOFF_RESULTS.md">冷归档交接 ↗</a>
-            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_WALK_BOUT_RESULTS.md">逐帧图与实测对照 ↗</a></div>
+        <div class="fly-baseline"><table><caption>用自己的学习记录走一分钟，和真实果蝇比一比</caption>
+          <thead><tr><th scope="col">来源</th><th scope="col">在食物较多一侧的时间占比</th><th scope="col">平均换边次数</th></tr></thead>
+          <tbody><tr><th scope="row">第一批 · 原走法</th><td>87.0%</td><td>20.97</td></tr><tr><th scope="row">第一批 · 新走法</th><td>55.0%</td><td>26.12</td></tr><tr><th scope="row">第二批 · 原走法</th><td>87.9%</td><td>18.88</td></tr><tr><th scope="row">第二批 · 新走法</th><td>54.7%</td><td>24.11</td></tr><tr><th scope="row">真实果蝇</th><td>65.8%</td><td>2.71</td></tr></tbody></table>
+          <div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_WALK_HANDOFF_RESULTS.md">换学习记录的实验 ↗</a>
+            <a href="https://github.com/yespsam/engram-exo/blob/24bc31050455d6be0dfc51e07973a1772724ff0a/docs/ODOR_WALK_BOUT_RESULTS.md">和实测路线比一比 ↗</a></div>
         </div>
       </div>
-      <figure class="fly-trace"><figcaption>一只虚拟果蝇的首分钟</figcaption>
-        <p>初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。</p>
-        <div class="fly-strip"><span>原规则</span><div class="fly-runs" role="img" aria-label="原规则，高奖励侧占时 99.0%"><i class="side-2" data-frames="99" style="flex-grow:99"></i><i class="side-0" data-frames="4" style="flex-grow:4"></i><i class="side-2" data-frames="348" style="flex-grow:348"></i><i class="side-0" data-frames="5" style="flex-grow:5"></i><i class="side-2" data-frames="444" style="flex-grow:444"></i></div></div><div class="fly-strip"><span>候选规则</span><div class="fly-runs" role="img" aria-label="候选规则，高奖励侧占时 55.9%"><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="56" style="flex-grow:56"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i><i class="side-0" data-frames="37" style="flex-grow:37"></i><i class="side-2" data-frames="10" style="flex-grow:10"></i><i class="side-0" data-frames="23" style="flex-grow:23"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="34" style="flex-grow:34"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="27" style="flex-grow:27"></i><i class="side-0" data-frames="35" style="flex-grow:35"></i><i class="side-2" data-frames="44" style="flex-grow:44"></i><i class="side-0" data-frames="34" style="flex-grow:34"></i><i class="side-2" data-frames="62" style="flex-grow:62"></i><i class="side-0" data-frames="14" style="flex-grow:14"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="18" style="flex-grow:18"></i><i class="side-2" data-frames="53" style="flex-grow:53"></i><i class="side-0" data-frames="8" style="flex-grow:8"></i><i class="side-2" data-frames="112" style="flex-grow:112"></i><i class="side-0" data-frames="120" style="flex-grow:120"></i><i class="side-2" data-frames="37" style="flex-grow:37"></i><i class="side-0" data-frames="33" style="flex-grow:33"></i><i class="side-2" data-frames="87" style="flex-grow:87"></i><i class="side-0" data-frames="7" style="flex-grow:7"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i></div></div>
+      <figure class="fly-trace"><figcaption>这只果蝇第一分钟走在哪边？</figcaption>
+        <p>绿色是靠近食物较多的一边，沙色是靠近另一边。</p>
+        <div class="fly-strip"><span>原来的走法</span><div class="fly-runs" role="img" aria-label="原来的走法，在食物较多的一边度过 99.0% 的时间"><i class="side-2" data-frames="99" style="flex-grow:99"></i><i class="side-0" data-frames="4" style="flex-grow:4"></i><i class="side-2" data-frames="348" style="flex-grow:348"></i><i class="side-0" data-frames="5" style="flex-grow:5"></i><i class="side-2" data-frames="444" style="flex-grow:444"></i></div></div><div class="fly-strip"><span>新试的走法</span><div class="fly-runs" role="img" aria-label="新试的走法，在食物较多的一边度过 55.9% 的时间"><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="56" style="flex-grow:56"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i><i class="side-0" data-frames="37" style="flex-grow:37"></i><i class="side-2" data-frames="10" style="flex-grow:10"></i><i class="side-0" data-frames="23" style="flex-grow:23"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="34" style="flex-grow:34"></i><i class="side-0" data-frames="6" style="flex-grow:6"></i><i class="side-2" data-frames="27" style="flex-grow:27"></i><i class="side-0" data-frames="35" style="flex-grow:35"></i><i class="side-2" data-frames="44" style="flex-grow:44"></i><i class="side-0" data-frames="34" style="flex-grow:34"></i><i class="side-2" data-frames="62" style="flex-grow:62"></i><i class="side-0" data-frames="14" style="flex-grow:14"></i><i class="side-2" data-frames="1" style="flex-grow:1"></i><i class="side-0" data-frames="18" style="flex-grow:18"></i><i class="side-2" data-frames="53" style="flex-grow:53"></i><i class="side-0" data-frames="8" style="flex-grow:8"></i><i class="side-2" data-frames="112" style="flex-grow:112"></i><i class="side-0" data-frames="120" style="flex-grow:120"></i><i class="side-2" data-frames="37" style="flex-grow:37"></i><i class="side-0" data-frames="33" style="flex-grow:33"></i><i class="side-2" data-frames="87" style="flex-grow:87"></i><i class="side-0" data-frames="7" style="flex-grow:7"></i><i class="side-2" data-frames="17" style="flex-grow:17"></i></div></div>
         </figure>
       <!-- fly:end -->
     </section>
 
+    <section class="shell section community" id="community" aria-labelledby="community-title">
+      <div class="community-head"><div><h2 id="community-title">一起做果蝇实验</h2>
+        <p>如果一只虚拟果蝇学会了找食物，换掉它的学习记录，它还会去同一边吗？选一种改动，看看它的选择。</p></div>
+        <a href="#public-runs">看大家的记录 ↓</a></div>
+      <div class="community-grid">
+        <form id="run-form">
+          <fieldset><legend>你想改什么？</legend>
+            <label><input type="radio" name="condition" value="swap" checked><span>换一份学习记录<small>换成另一只果蝇的记录，它更常在气味 B 找到食物。</small></span></label>
+            <label><input type="radio" name="condition" value="empty"><span>清空学习记录<small>让第二只果蝇从零开始，看看它还偏不偏爱 A。</small></span></label>
+            <label><input type="radio" name="condition" value="short"><span>只学一半<small>让第二只果蝇只记得前半段训练。</small></span></label>
+          </fieldset>
+          <div class="run-settings"><label>每种气味练几次<select name="training"><option>8</option><option selected>16</option><option>32</option></select></label>
+            <label>随机种子<input name="seed" type="number" min="0" max="4294967295" step="1" required></label>
+            <button type="button" id="new-seed">换个种子</button></div>
+          <p class="form-note">种子相同、条件相同，就能重做出同一份数据。点下面的按钮会公开保存匿名参与编号、设置和每次选择。</p>
+          <button class="primary run-button" type="submit">运行并公开保存</button>
+          <p id="run-feedback" role="status"></p>
+        </form>
+        <article class="choice-result"><h3>果蝇选了几次 A？</h3>
+          <p>这是另一个小模拟：两组拿到同样的随机机会，各选 32 次。比一比哪组更常选 A。</p>
+          <div id="run-result" hidden>
+            <div class="choice-line"><span>原来的记录</span><strong id="own-count"></strong><div id="own-dots" class="choice-dots"></div></div>
+            <div class="choice-line"><span>改动后的记录</span><strong id="alt-count"></strong><div id="alt-dots" class="choice-dots"></div></div>
+            <p>每格是一次选择。薄荷绿表示 A，沙色表示 B。</p>
+            <p id="run-details"></p>
+            <div class="community-links"><a id="record-link" hidden>打开永久记录</a>
+            <button type="button" id="export-run">下载原始数据</button></div>
+          </div><p id="result-empty">运行一次，或从下方打开一份公开记录。</p>
+        </article>
+      </div>
+      <div class="community-register" id="public-runs"><h3>大家的实验记录</h3>
+        <p>每一份都有独立编号。打开后可以查看条件、逐次选择和校验值，也可以在自己的浏览器里重做。</p>
+        <div id="list-message" role="status"></div><ol id="public-list"></ol>
+        <button type="button" id="load-runs">查看公开记录</button></div>
+      <noscript><p>请启用 JavaScript 来运行社区实验。</p></noscript>
+    </section>
+
     <section class="shell section flow-section" id="pipeline" aria-labelledby="flow-title">
-      <div class="section-head"><h2 id="flow-title">传输链路</h2><span class="subhead" lang="en">SIGNAL PATH</span><button type="button" class="flow-toggle" hidden>暂停光点</button></div>
+      <div class="section-head"><h2 id="flow-title">记录怎么保存</h2><span class="subhead" lang="en">SIGNAL PATH</span><button type="button" class="flow-toggle" hidden>暂停光点</button></div>
       <div class="flow-track"><span class="pulse" aria-hidden="true" hidden></span>
       <ol class="flow">
-        <li><span class="node n-packet" aria-hidden="true"><i></i></span><strong>主动发送出包</strong><small>ASEND</small></li>
-        <li><span class="node n-stack" aria-hidden="true"><i></i></span><strong>EXO1 存档</strong><small>波形与旁路包</small></li>
-        <li><span class="node n-bus" aria-hidden="true"><i></i></span><strong>文件 SPI</strong><small>写入接口</small></li>
-        <li><span class="node n-chip" aria-hidden="true"><i></i></span><strong>软件 NOR</strong><small>持久化镜像</small></li>
-        <li><span class="node n-read" aria-hidden="true"><i></i></span><strong>断电或重开后冷读</strong><small>模拟断电 / 进程重开</small></li>
-        <li><span class="node n-out" aria-hidden="true"><i></i></span><strong>下游读包</strong><small>核验后使用</small></li>
+        <li><span class="node n-packet" aria-hidden="true"><i></i></span><strong>把主动发送的指令打成包</strong><small>ASEND</small></li>
+        <li><span class="node n-stack" aria-hidden="true"><i></i></span><strong>把记录存成文件</strong><small>波形和指令包</small></li>
+        <li><span class="node n-bus" aria-hidden="true"><i></i></span><strong>用文件模拟写入接口</strong><small>模拟 SPI 接口</small></li>
+        <li><span class="node n-chip" aria-hidden="true"><i></i></span><strong>写进模拟芯片</strong><small>保存整片数据</small></li>
+        <li><span class="node n-read" aria-hidden="true"><i></i></span><strong>重新打开再读</strong><small>模拟断电或重启程序</small></li>
+        <li><span class="node n-out" aria-hidden="true"><i></i></span><strong>让下一个程序读指令</strong><small>先核对，再使用</small></li>
       </ol></div>
     </section>
 
     <section class="shell section board" id="progress" aria-labelledby="board-title">
-      <div class="section-head"><h2 id="board-title">进展看板</h2><span class="subhead" lang="en">RESEARCH STATUS</span></div>
-      <div class="board-tools"><p>按运行前门槛登记结论，逐项保留审查状态与证据。</p>
+      <div class="section-head"><h2 id="board-title">研究进展</h2><span class="subhead" lang="en">RESEARCH STATUS</span></div>
+      <div class="board-tools"><p>每次都先定好怎样算通过，再做实验。点开一项就能看数字和原始记录。</p>
         <div class="filters" role="group" aria-label="筛选研究进展" hidden>
           <button type="button" data-filter="all" aria-pressed="true">全部</button>
           <button type="button" data-filter="pass" aria-pressed="false">通过</button>
@@ -146,50 +188,50 @@
       <!-- evidence:begin -->
       <section class="group" data-group="pass" aria-labelledby="group-pass">
         <h3 id="group-pass">通过</h3><div>
-        <article class="record"><h4>软件冷归档恢复</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>逐字段恢复的历史包</dt><dd>6,117</dd></div></dl><details><summary>原因与证据</summary><p>写进程退出后，新进程从文件 SPI 恢复 <strong>6,117</strong> 个历史包和 <strong>12</strong> 个合成包，逐字段和整片字节均相符。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/80ce03a9b978b92c008b54a3c8595d69b7859910/docs/ACTIVE_SEND_ARCHIVE.md" aria-label="软件冷归档恢复 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/80ce03a9b978b92c008b54a3c8595d69b7859910/docs/active-send-archive-acceptance.json" aria-label="软件冷归档恢复 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910" aria-label="软件冷归档恢复 · 提交记录">提交记录</a></div></details></article>
-        <article class="record"><h4>归档中的经历认领</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>初测 · 认领 / 自有事件</dt><dd>444/1,024</dd></div><div><dt>复验</dt><dd>446/1,024</dd></div></dl><details><summary>原因与证据</summary><p>完整归档中自有事件认领数为初测 <strong>444/1,024</strong>、复验 <strong>446/1,024</strong>。互换档案后，回答随内容改变。撤去独立来源关联后，具名原主人不可判定。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/5349405b227675d0f46e7d47f2c0fcdfb86f141a/docs/ARCHIVE_OWNERSHIP_RESULTS.md" aria-label="归档中的经历认领 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/5349405b227675d0f46e7d47f2c0fcdfb86f141a/docs/archive-ownership/score.json" aria-label="归档中的经历认领 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/5349405b227675d0f46e7d47f2c0fcdfb86f141a" aria-label="归档中的经历认领 · 提交记录">提交记录</a></div></details></article>
-        <article class="record"><h4>模拟断电台架</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>符合预定条件的模拟场景</dt><dd>13</dd></div></dl><details><summary>原因与证据</summary><p><strong>13</strong> 个场景符合预定条件。正常断电后整片相同，中途断电的残缺镜像被拒读。断电后数据保留是模型设定，不是对真实芯片的测量。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/SIMULATED_NOR_BENCH.md" aria-label="模拟断电台架 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json" aria-label="模拟断电台架 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/4e50173d303f9b6bc8e3437f8964dded97bd15ae" aria-label="模拟断电台架 · 提交记录">提交记录</a></div></details></article>
+        <article class="record"><h4>重启后读回保存的记录</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>完整读回的旧数据包</dt><dd>6,117</dd></div></dl><details><summary>为什么这样判？</summary><p>写数据的程序退出后，新程序读回了 <strong>6,117</strong> 个旧包和 <strong>12</strong> 个模拟包。每项内容和整片数据都对得上。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/80ce03a9b978b92c008b54a3c8595d69b7859910/docs/ACTIVE_SEND_ARCHIVE.md" aria-label="重启后读回保存的记录 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/80ce03a9b978b92c008b54a3c8595d69b7859910/docs/active-send-archive-acceptance.json" aria-label="重启后读回保存的记录 · 原始评分数据">原始评分数据</a><a href="https://github.com/yespsam/engram-exo/commit/80ce03a9b978b92c008b54a3c8595d69b7859910" aria-label="重启后读回保存的记录 · 提交记录">提交记录</a></div></details></article>
+        <article class="record"><h4>认出记录里的经历</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>第一批 · 认出的经历 / 自己的经历</dt><dd>444/1,024</dd></div><div><dt>第二批</dt><dd>446/1,024</dd></div></dl><details><summary>为什么这样判？</summary><p>记录完整时，第一批认出了 <strong>444/1,024</strong>，第二批认出了 <strong>446/1,024</strong>。交换记录后，回答也跟着变。拿掉来源线索，就分不出原主人是谁。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/5349405b227675d0f46e7d47f2c0fcdfb86f141a/docs/ARCHIVE_OWNERSHIP_RESULTS.md" aria-label="认出记录里的经历 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/5349405b227675d0f46e7d47f2c0fcdfb86f141a/docs/archive-ownership/score.json" aria-label="认出记录里的经历 · 原始评分数据">原始评分数据</a><a href="https://github.com/yespsam/engram-exo/commit/5349405b227675d0f46e7d47f2c0fcdfb86f141a" aria-label="认出记录里的经历 · 提交记录">提交记录</a></div></details></article>
+        <article class="record"><h4>在电脑里模拟断电</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>达到要求的模拟场景</dt><dd>13</dd></div></dl><details><summary>为什么这样判？</summary><p><strong>13</strong> 个场景达到要求。写完再断电，数据完整；写到一半断电，程序拒绝读取残缺文件。能断电保存是模拟器的设定。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/SIMULATED_NOR_BENCH.md" aria-label="在电脑里模拟断电 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json" aria-label="在电脑里模拟断电 · 原始评分数据">原始评分数据</a><a href="https://github.com/yespsam/engram-exo/commit/4e50173d303f9b6bc8e3437f8964dded97bd15ae" aria-label="在电脑里模拟断电 · 提交记录">提交记录</a></div></details></article>
         </div>
       </section>
       <section class="group" data-group="fail" aria-labelledby="group-fail">
         <h3 id="group-fail">未通过</h3><div>
-        <article class="record"><h4>事件与感受绑定</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>初测 · 感受相反</dt><dd>27/239（11.30%）</dd></div><div><dt>原定上限</dt><dd>10%</dd></div></dl><details><summary>原因与证据</summary><p>打乱配对后，在事件答对且给出感受的访问中，感受相反的比例为初测 <strong>27/239（11.30%）</strong>、复验 <strong>23/225（10.22%）</strong>。两批均超过原定 <strong>10%</strong> 上限。逐条核对显示，通道已经传错本次访问的感受槽位。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/62bbb52ae2a5480a928ef1d411b58ddf4107ab50/docs/EVENT_AFFECT_BINDING_RESULTS.md" aria-label="事件与感受绑定 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/62bbb52ae2a5480a928ef1d411b58ddf4107ab50/docs/event-affect-binding/score.json" aria-label="事件与感受绑定 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/62bbb52ae2a5480a928ef1d411b58ddf4107ab50" aria-label="事件与感受绑定 · 提交记录">提交记录</a><a href="https://github.com/yespsam/engram-exo/blob/92bf659eaabead7e0b6c7c0f529ae6063f411cd7/docs/EVENT_AFFECT_BINDING_ATTRIBUTION.md" aria-label="事件与感受绑定 · 错绑归因">错绑归因</a></div></details></article>
-        <article class="record"><h4>归属与感受联合测试</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>初测 · 认领改变</dt><dd>10/2,048</dd></div><div><dt>复验</dt><dd>17/2,048</dd></div></dl><details><summary>原因与证据</summary><p>原门槛要求打乱感受后认领逐题不变。发生变化的认领答案为初测 <strong>10/2,048</strong>、复验 <strong>17/2,048</strong>。感受与事件字段共用 <strong>64</strong> 次复测预算，这些变化都发生在事件字段的复测选择改变之处。初测缺失档保留位置的感受相反率为 <strong>25/207（12.08%）</strong>，超过原定 <strong>10%</strong> 保真上限。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4250e13beea4982d99aa64cdb4767a9cba0156fc/docs/JOINT_HANDOFF_RESULTS.md" aria-label="归属与感受联合测试 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/4250e13beea4982d99aa64cdb4767a9cba0156fc/docs/joint-handoff/score.json" aria-label="归属与感受联合测试 · 结果 JSON">结果 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/4250e13beea4982d99aa64cdb4767a9cba0156fc" aria-label="归属与感受联合测试 · 提交记录">提交记录</a></div></details></article>
+        <article class="record"><h4>把事件和当时的感受配对</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>第一批 · 感受答反了</dt><dd>27/239（11.30%）</dd></div><div><dt>原定上限</dt><dd>10%</dd></div></dl><details><summary>为什么这样判？</summary><p>打乱配对后，只看事件答对、也给了感受的题。感受答反的比例，第一批是 <strong>27/239（11.30%）</strong>，第二批认出了 <strong>23/225（10.22%）</strong>。两批都超过了原定的 <strong>10%</strong> 上限。逐条核对后发现，传来的感受本身就错了。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/62bbb52ae2a5480a928ef1d411b58ddf4107ab50/docs/EVENT_AFFECT_BINDING_RESULTS.md" aria-label="把事件和当时的感受配对 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/62bbb52ae2a5480a928ef1d411b58ddf4107ab50/docs/event-affect-binding/score.json" aria-label="把事件和当时的感受配对 · 原始评分数据">原始评分数据</a><a href="https://github.com/yespsam/engram-exo/commit/62bbb52ae2a5480a928ef1d411b58ddf4107ab50" aria-label="把事件和当时的感受配对 · 提交记录">提交记录</a><a href="https://github.com/yespsam/engram-exo/blob/92bf659eaabead7e0b6c7c0f529ae6063f411cd7/docs/EVENT_AFFECT_BINDING_ATTRIBUTION.md" aria-label="把事件和当时的感受配对 · 查错记录">查错记录</a></div></details></article>
+        <article class="record"><h4>一起问「是不是自己的经历」和「当时什么感受」</h4><span class="review">待用户确认</span><dl class="metrics"><div><dt>第一批 · 认领答案变了</dt><dd>10/2,048</dd></div><div><dt>第二批</dt><dd>17/2,048</dd></div></dl><details><summary>为什么这样判？</summary><p>原要求是打乱感受后，每一题的认领回答都不变。实际变了的，第一批有 <strong>10/2,048</strong>，第二批认出了 <strong>17/2,048</strong>。感受和事件共用 <strong>64</strong> 次重试机会。哪些事件得到重试发生了变化，认领跟着变。第一批删去部分感受后，剩下的记录里有 <strong>25/207（12.08%）</strong>答反了，超过原定 <strong>10%</strong> 上限。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4250e13beea4982d99aa64cdb4767a9cba0156fc/docs/JOINT_HANDOFF_RESULTS.md" aria-label="一起问「是不是自己的经历」和「当时什么感受」 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/4250e13beea4982d99aa64cdb4767a9cba0156fc/docs/joint-handoff/score.json" aria-label="一起问「是不是自己的经历」和「当时什么感受」 · 原始评分数据">原始评分数据</a><a href="https://github.com/yespsam/engram-exo/commit/4250e13beea4982d99aa64cdb4767a9cba0156fc" aria-label="一起问「是不是自己的经历」和「当时什么感受」 · 提交记录">提交记录</a></div></details></article>
         </div>
       </section>
       <section class="group" data-group="wait" aria-labelledby="group-wait">
         <h3 id="group-wait">待设备</h3><div>
-        <article class="record"><h4>实体 W25Q16JV 断电逐字节比对</h4><span class="review">待设备</span><dl class="metrics"><div><dt>待实测的整片容量</dt><dd>2 MiB</dd></div></dl><details><summary>原因与证据</summary><p>待专用芯片、转接板和 SPI 主机到位，才能断开全部供电并逐字节比对。目前只有软件台架记录。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/NOR_BENCH.md" aria-label="实体 W25Q16JV 断电逐字节比对 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json" aria-label="实体 W25Q16JV 断电逐字节比对 · 模拟参照 JSON">模拟参照 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/4e50173d303f9b6bc8e3437f8964dded97bd15ae" aria-label="实体 W25Q16JV 断电逐字节比对 · 提交记录">提交记录</a></div></details></article>
-        <article class="record"><h4>同一人的隔日回忆与实时主动发送</h4><span class="review">待设备及实采条件</span><dl class="metrics"><div><dt>现有回放中的记忆回忆试次</dt><dd>0</dd></div></dl><details><summary>原因与证据</summary><p>待同步采集设备及经授权的实采场次。现有 JSON 记录了公开通信数据的回放，尚无同一试次的隔日回忆实采结果。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/1dc35817d65c927a184d742211b02dc594780feb/docs/PAIRED_MEMORY.md" aria-label="同一人的隔日回忆与实时主动发送 · 研究文档">研究文档</a><a href="https://github.com/yespsam/engram-exo/blob/1dc35817d65c927a184d742211b02dc594780feb/docs/paired-send-replay.json" aria-label="同一人的隔日回忆与实时主动发送 · 回放参照 JSON">回放参照 JSON</a><a href="https://github.com/yespsam/engram-exo/commit/1dc35817d65c927a184d742211b02dc594780feb" aria-label="同一人的隔日回忆与实时主动发送 · 提交记录">提交记录</a></div></details></article>
+        <article class="record"><h4>给真实芯片断电，再逐个字节检查</h4><span class="review">待设备</span><dl class="metrics"><div><dt>待测芯片容量</dt><dd>2 MiB</dd></div></dl><details><summary>为什么这样判？</summary><p>还缺芯片、转接板和读写设备。设备到齐后才能真断电，再检查所有数据。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/NOR_BENCH.md" aria-label="给真实芯片断电，再逐个字节检查 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/simulated-nor-bench-results.json" aria-label="给真实芯片断电，再逐个字节检查 · 模拟对照数据">模拟对照数据</a><a href="https://github.com/yespsam/engram-exo/commit/4e50173d303f9b6bc8e3437f8964dded97bd15ae" aria-label="给真实芯片断电，再逐个字节检查 · 提交记录">提交记录</a></div></details></article>
+        <article class="record"><h4>让同一个人隔天回想，再主动发送</h4><span class="review">等设备和实际采集条件</span><dl class="metrics"><div><dt>已有真人回忆试次</dt><dd>0</dd></div></dl><details><summary>为什么这样判？</summary><p>需要同步采集设备和获得同意的真人实验。现有公开数据只回放了通信，没测到同一个人隔天回想再发送。</p><div class="evidence"><a href="https://github.com/yespsam/engram-exo/blob/1dc35817d65c927a184d742211b02dc594780feb/docs/PAIRED_MEMORY.md" aria-label="让同一个人隔天回想，再主动发送 · 实验报告">实验报告</a><a href="https://github.com/yespsam/engram-exo/blob/1dc35817d65c927a184d742211b02dc594780feb/docs/paired-send-replay.json" aria-label="让同一个人隔天回想，再主动发送 · 回放数据">回放数据</a><a href="https://github.com/yespsam/engram-exo/commit/1dc35817d65c927a184d742211b02dc594780feb" aria-label="让同一个人隔天回想，再主动发送 · 提交记录">提交记录</a></div></details></article>
         </div>
       </section>
       <!-- evidence:end -->
     </section>
 
     <section class="shell section workflow" id="workflow" aria-labelledby="team-title">
-      <div class="section-head"><h2 id="team-title">AI 如何完成</h2><span class="subhead" lang="en">COMMIT HISTORY</span></div>
-      <p class="byline">Codex 负责实现，审查助手负责代码审查，用户确认每一道审查关口。</p>
-      <div class="workflow-head"><h3>交付把握度实验</h3><span class="review">待用户确认</span></div>
+      <div class="section-head"><h2 id="team-title">谁在做</h2><span class="subhead" lang="en">COMMIT HISTORY</span></div>
+      <p class="byline">Codex 写代码，审查助手检查代码，用户决定每一步能否确认。</p>
+      <div class="workflow-head"><h3>一次实验是怎么做完的</h3><span class="review">待用户确认</span></div>
       <ol class="commits">
-        <li><small>实现</small><h4>先写协议</h4><p>在校准前登记分组、对照和推进条件。</p><a href="https://github.com/yespsam/engram-exo/commit/c33a3502c8556107e626336207b5c536aa111d86">c33a350 ↗</a></li>
-        <li><small>实现</small><h4>锁定代码</h4><p>固定把握度计算和盲评逻辑。</p><a href="https://github.com/yespsam/engram-exo/commit/3ab61792aeb1e69ef83091ddb0709f66179f842d">3ab6179 ↗</a></li>
-        <li><small>实现</small><h4>冻结风险阈值</h4><p>冻结校准后的左右风险阈值，再生成测试场次。</p><a href="https://github.com/yespsam/engram-exo/commit/37de6f05a9ffdc172525206823b8dd44e8e5f9ae">37de6f0 ↗</a></li>
-        <li><small>实现</small><h4>封存</h4><p>两批盲读决策与独立参照分别封存。</p><a href="https://github.com/yespsam/engram-exo/commit/60b7f53b7baae34cd49ab3147df0816223d212b4">60b7f53 ↗</a></li>
-        <li><small>实现</small><h4>评分</h4><p>开封后按登记门槛分别报告两批结果。</p><a href="https://github.com/yespsam/engram-exo/commit/853b4ce93f09478ad4597267588642274fe4a1dd">853b4ce ↗</a></li>
-        <li class="audit"><small>审查补充</small><h4>审查</h4><p>这一提交让 CI 上传复算的评分文件，同时修改了接收端偏移结果的说明。</p><a href="https://github.com/yespsam/engram-exo/commit/471ff16467cd021193fadba4c34deb01f433c5f7">471ff16 ↗</a></li>
+        <li><small>实现</small><h4>先写实验规则</h4><p>先定好怎么分组、跟谁比、怎样算过关。</p><a href="https://github.com/yespsam/engram-exo/commit/c33a3502c8556107e626336207b5c536aa111d86">c33a350 ↗</a></li>
+        <li><small>实现</small><h4>固定这版程序</h4><p>固定计算方法，评分前先把答案藏起来。</p><a href="https://github.com/yespsam/engram-exo/commit/3ab61792aeb1e69ef83091ddb0709f66179f842d">3ab6179 ↗</a></li>
+        <li><small>实现</small><h4>定下左右两边的判断线</h4><p>先固定左右两边校准后的判断线，再生成测试。</p><a href="https://github.com/yespsam/engram-exo/commit/37de6f05a9ffdc172525206823b8dd44e8e5f9ae">37de6f0 ↗</a></li>
+        <li><small>实现</small><h4>保存并封存</h4><p>两批回答和用来对照的答案分开保存。</p><a href="https://github.com/yespsam/engram-exo/commit/60b7f53b7baae34cd49ab3147df0816223d212b4">60b7f53 ↗</a></li>
+        <li><small>实现</small><h4>评分</h4><p>打开答案，按原先的规则分别给两批评分。</p><a href="https://github.com/yespsam/engram-exo/commit/853b4ce93f09478ad4597267588642274fe4a1dd">853b4ce ↗</a></li>
+        <li class="audit"><small>审查补充</small><h4>审查</h4><p>这次修改让自动检查上传重算的评分文件，也改清楚了接收端偏移实验的说明。</p><a href="https://github.com/yespsam/engram-exo/commit/471ff16467cd021193fadba4c34deb01f433c5f7">471ff16 ↗</a></li>
       </ol>
       <a class="text-link" href="https://github.com/yespsam/engram-exo">查看 GitHub 仓库 ↗</a>
     </section>
     <section class="shell section timeline" id="roadmap" aria-labelledby="road-title">
-      <div class="section-head"><h2 id="road-title">长期路线图</h2><span class="subhead" lang="en">ROADMAP</span></div>
+      <div class="section-head"><h2 id="road-title">接下来想做什么</h2><span class="subhead" lang="en">ROADMAP</span></div>
       <ol class="road">
-        <li class="reached"><span>软件检查通过 · 待用户确认</span><h3>软件雏形</h3><p>闭合主动发送、归档和冷读链路。</p></li>
-        <li class="reached"><span>软件检查通过 · 待用户确认</span><h3>模拟断电台架</h3><p>检查正常冷读和编程中断后的拒读。</p></li>
-        <li><span>待设备</span><h3>实体芯片</h3><p>切断实物全部供电，再做整片比对。</p></li>
-        <li><span>待实采条件</span><h3>真人采集</h3><p>同一参与者隔日回忆，实时主动发送。</p></li>
-        <li><span>长期问题</span><h3>第一人称身份</h3><p>换载体后，延续与副本能否区分？目前没有可判定的实验结果。</p></li>
+        <li class="reached"><span>软件检查通过 · 待用户确认</span><h3>最早的软件版本</h3><p>把主动发送、保存和重开读取串起来。</p></li>
+        <li class="reached"><span>软件检查通过 · 待用户确认</span><h3>在电脑里模拟断电</h3><p>看写完能否读回，写到一半能否认出残缺文件。</p></li>
+        <li><span>待设备</span><h3>真实芯片</h3><p>彻底断电，再看看整片数据还一样不一样。</p></li>
+        <li><span>等真人实验条件</span><h3>真人主动发送</h3><p>让同一个人隔天回想，在现场主动发送。</p></li>
+        <li><span>长期问题</span><h3>换了载体，还是同一个「我」吗？</h3><p>怎样分清「我延续了」和「有了一个和我一样的副本」？目前没有能判定的实验结果。</p></li>
       </ol>
-      <a class="text-link" href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/IDENTITY_EVIDENCE.md">查看主体连续性的判据</a>
+      <a class="text-link" href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/IDENTITY_EVIDENCE.md">看我们怎样判断这个问题</a>
     </section>
   </main>
   <footer class="shell footer"><span class="wordmark">ENGRAM<em>//</em>EXO</span><a href="#top">回到顶部</a></footer>

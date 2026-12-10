@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## 公众果蝇实验台 · 待用户确认
+
+现在可以用中文或英文选择实验条件，运行虚拟果蝇的选择实验，并按编号查回匿名参与记录、设置、逐次选择和校验值。服务器核对后入库，打开记录时浏览器重做一次。公众数据和项目原有的封存实验分开展示。[实验说明与接口](COMMUNITY_FLY.md) · [中文](https://yespsam.github.io/engram-exo/#community) · [English](https://yespsam.github.io/engram-exo/en.html#community)
+
 ## 虚拟果蝇探索方向持续性 · 待用户确认
 
 实验阶段：已评分

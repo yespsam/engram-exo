@@ -1,3 +1,4 @@
+const word = (zh,en) => document.documentElement.lang === "en" ? en : zh;
 const chamber=document.querySelector("#fly-chamber");
 const canvas=document.querySelector("#fly-world");
 const screen=canvas.parentElement;
@@ -21,7 +22,7 @@ function redraw(){
 }
 function setPlaying(value) {
   playing=value;
-  play.textContent=value?"暂停":state.frame===Number(slider.max)?"重播":"播放";
+  play.textContent=value?word("暂停","Pause"):state.frame===Number(slider.max)?word("重播","Replay"):word("播放","Play");
   lastTick=null;
   if(!value){cancelAnimationFrame(request);request=0;}
   else schedule();
@@ -61,7 +62,7 @@ function zoom(factor){state.range=clamp(state.range*factor,.52,1.8);redraw();}
 function reset(){Object.assign(state,cameraHome);syncView(false);}
 function updateScreenLabel(){
   const active=document.fullscreenElement===chamber||chamber.classList.contains("expanded");
-  lens.querySelector('[data-lens="screen"]').textContent=active?"退出":"全屏";
+  lens.querySelector('[data-lens="screen"]').textContent=active?word("退出","Exit"):word("全屏","Full screen");
   redraw();
 }
 async function toggleScreen(){
@@ -76,7 +77,7 @@ async function toggleScreen(){
 
 slider.addEventListener("input",()=>{
   state.frame=Number(slider.value);
-  if(!playing) play.textContent=state.frame===Number(slider.max)?"重播":"播放";
+  if(!playing) play.textContent=state.frame===Number(slider.max)?word("重播","Replay"):word("播放","Play");
   redraw();
 });
 slider.addEventListener("pointerdown",()=>setPlaying(false));
@@ -131,7 +132,7 @@ function unavailable(){
   setPlaying(false);ready=false;paint=null;screen.classList.remove("has-world");
   for(const el of [play,cameraTools,lens,rule.parentElement,screen.querySelector(".pose-meter"),...screen.querySelectorAll("[data-port]")]) el.hidden=true;
   feedback.hidden=false;
-  feedback.textContent="当前显示三维静帧。仍可拖动时间轴，查看奖励侧记录。";
+  feedback.textContent=word("当前显示三维静帧。仍可拖动时间轴，查看奖励侧记录。","Showing a still image. Use the timeline to see which side the fly visited.");
 }
 async function start(){
   if(starting||ready)return;

@@ -16,3 +16,6 @@ __pycache__/
 *-epochs.json
 *-human-recall*.json
 *-location-probe.json
+
+community-api/.netlify/
+community-api/node_modules/

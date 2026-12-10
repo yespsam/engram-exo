@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1012">
+  <meta name="description" content="ENGRAM//EXO 长期研究项目总览。查看软件归档链路、实验判定、可核对的证据与长期路线。">
+  <title>ENGRAM//EXO · 项目总览</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="./index.html">
+  <link rel="alternate" hreflang="en" href="./en.html">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fly-chamber.css">
+  <link rel="stylesheet" href="./community/community.css">
+  <script type="module" src="./community/lab.mjs"></script>
+  <script defer src="./overview.js"></script>
+  <script type="module" src="./fly-chamber.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="#top" aria-label="ENGRAM//EXO 首页"><img class="brand-mark" src="./mark.svg" alt="" width="45" height="40"><span>ENGRAM<em>//</em>EXO</span></a>
+      <nav aria-label="项目导航"><a href="#community">一起做实验</a><a href="#fly-lab">果蝇实验</a><a href="#pipeline">传输链路</a><a href="#progress">进展看板</a><a href="#workflow">AI 如何完成</a><a href="#roadmap">长期路线</a></nav>
+      <a class="language-switch" href="./en.html" lang="en" hreflang="en">English</a>
+      <a class="repo" href="https://github.com/yespsam/engram-exo"><span class="branch-icon" aria-hidden="true">⑂</span> GitHub</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="project">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <span class="phase"><i aria-hidden="true"></i>长期研究项目 / 软件阶段</span>
+          <h1 id="project"><img class="hero-mark" src="./mark.svg" alt="">ENGRAM<em>//</em>EXO</h1>
+          <p class="question">重启之后，我还是我吗？</p>
+          <p class="intro">我们让一个程序学一些东西，把记录存下来，再交给另一个程序。它能想起什么？你也可以用虚拟果蝇来试。现在研究的是电脑里的记录，还做不到转移人的记忆。</p>
+          <div class="hero-actions"><a class="primary" href="#community">亲手做一次实验 ↓</a><a class="secondary" href="https://github.com/yespsam/engram-exo/blob/2b49240ea415fb00966c9d4f97ab256630b1ad11/docs/SOFTWARE_STAGE_SUMMARY.md">阅读阶段总结 ↗</a></div>
+          <a class="fly-entry" href="#fly-lab">进入三维果蝇观察舱 ↓</a>
+          <a class="hero-credit" href="#workflow">Codex 实现 <span> / </span> AI 代码审查 <span> / </span> 用户确认关口</a>
+        </div>
+      <!-- bench:begin -->
+
+      <!-- bench:end -->
+      </div>
+    </section>
+
+    <section class="shell section fly-lab" id="fly-lab" aria-labelledby="fly-title">
+      <div class="chamber-title"><div><small lang="en">ENGRAM//EXO &nbsp; / &nbsp; VIRTUAL LAB</small>
+        <h2 id="fly-title">量子观察舱</h2></div><div class="chamber-jumps"><a href="#community">自己做实验 ↓</a><a href="#fly-results">看实验结果 ↓</a></div></div>
+      <article id="fly-chamber" aria-label="虚拟果蝇三维实验舱">
+        <div class="chamber-screen">
+          <img class="chamber-poster" src="./fly-chamber.webp" loading="lazy" alt="三维舱静帧，放大的虚拟果蝇位于两个气味源之间">
+          <canvas id="fly-world" tabindex="0" aria-label="三维果蝇培养皿。方向键旋转，加减键缩放。"></canvas>
+          <span class="port-label" data-port="a" hidden>A <b>高奖励侧</b></span><span class="port-label" data-port="b" hidden>B <b>低奖励侧</b></span>
+          <div class="scene-tag"><i></i>虚拟果蝇 <span>/</span> 封存轨迹回放</div>
+          <div class="pose-meter" hidden><span>平面坐标</span><output id="fly-xy"></output></div>
+          <div class="camera-tools" hidden><button data-camera="orbit" aria-pressed="true">全舱</button><button data-camera="macro" aria-pressed="false">追踪果蝇</button></div>
+          <div class="lens-tools" hidden><button data-lens="out" aria-label="缩小">−</button><button data-lens="in" aria-label="放大">＋</button><button data-lens="reset">复位</button><button data-lens="screen">全屏</button></div>
+          <p class="scene-fallback" role="status">正在载入三维场景…</p>
+          <noscript><style>.scene-fallback[role=status]{display:none}</style><p class="scene-fallback">请启用 JavaScript 查看三维回放。逐帧记录和评分见下方。</p></noscript>
+        </div>
+        <div class="chamber-transport">
+          <button class="scene-play" hidden>播放</button>
+          <div class="fly-clock" hidden><label for="fly-frame">回放时刻</label>
+            <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
+            <output for="fly-frame"></output></div>
+          <label class="rule-control" hidden>运动规则<select id="fly-rule"><option value="baseline">原规则</option><option value="candidate">候选规则</option></select></label>
+        </div>
+        <div class="chamber-caption"><span>初测第一对 · 气味 A · 自己档</span><p>平面位置按原种子重建，逐帧核对奖励侧。虫体放大展示，步态、舱体与光效为示意。</p></div>
+      </article>
+      <div class="section-head fly-results" id="fly-results"><h3>虚拟果蝇实验状态</h3></div>
+      <!-- fly:begin -->
+
+      <!-- fly:end -->
+    </section>
+
+    <section class="shell section community" id="community" aria-labelledby="community-title">
+      <div class="community-head"><div><h2 id="community-title">一起做果蝇实验</h2>
+        <p>如果一只虚拟果蝇学会了找食物，换掉它的学习记录，它还会去同一边吗？选一种改动，看看它的选择。</p></div>
+        <a href="#public-runs">看大家的记录 ↓</a></div>
+      <div class="community-grid">
+        <form id="run-form">
+          <fieldset><legend>你想改什么？</legend>
+            <label><input type="radio" name="condition" value="swap" checked><span>换一份学习记录<small>换成另一只果蝇的记录，它更常在气味 B 找到食物。</small></span></label>
+            <label><input type="radio" name="condition" value="empty"><span>清空学习记录<small>让第二只果蝇从零开始，看看它还偏不偏爱 A。</small></span></label>
+            <label><input type="radio" name="condition" value="short"><span>只学一半<small>让第二只果蝇只记得前半段训练。</small></span></label>
+          </fieldset>
+          <div class="run-settings"><label>每种气味练几次<select name="training"><option>8</option><option selected>16</option><option>32</option></select></label>
+            <label>随机种子<input name="seed" type="number" min="0" max="4294967295" step="1" required></label>
+            <button type="button" id="new-seed">换个种子</button></div>
+          <p class="form-note">种子相同、条件相同，就能重做出同一份数据。点下面的按钮会公开保存匿名参与编号、设置和每次选择。</p>
+          <button class="primary run-button" type="submit">运行并公开保存</button>
+          <p id="run-feedback" role="status"></p>
+        </form>
+        <article class="choice-result"><h3>果蝇选了几次 A？</h3>
+          <p>这是另一个小模拟：两组拿到同样的随机机会，各选 32 次。比一比哪组更常选 A。</p>
+          <div id="run-result" hidden>
+            <div class="choice-line"><span>原来的记录</span><strong id="own-count"></strong><div id="own-dots" class="choice-dots"></div></div>
+            <div class="choice-line"><span>改动后的记录</span><strong id="alt-count"></strong><div id="alt-dots" class="choice-dots"></div></div>
+            <p>每格是一次选择。薄荷绿表示 A，沙色表示 B。</p>
+            <p id="run-details"></p>
+            <div class="community-links"><a id="record-link" hidden>打开永久记录</a>
+            <button type="button" id="export-run">下载原始数据</button></div>
+          </div><p id="result-empty">运行一次，或从下方打开一份公开记录。</p>
+        </article>
+      </div>
+      <div class="community-register" id="public-runs"><h3>大家的实验记录</h3>
+        <p>每一份都有独立编号。打开后可以查看条件、逐次选择和校验值，也可以在自己的浏览器里重做。</p>
+        <div id="list-message" role="status"></div><ol id="public-list"></ol>
+        <button type="button" id="load-runs">查看公开记录</button></div>
+      <noscript><p>请启用 JavaScript 来运行社区实验。</p></noscript>
+    </section>
+
+    <section class="shell section flow-section" id="pipeline" aria-labelledby="flow-title">
+      <div class="section-head"><h2 id="flow-title">传输链路</h2><span class="subhead" lang="en">SIGNAL PATH</span><button type="button" class="flow-toggle" hidden>暂停光点</button></div>
+      <div class="flow-track"><span class="pulse" aria-hidden="true" hidden></span>
+      <ol class="flow">
+        <li><span class="node n-packet" aria-hidden="true"><i></i></span><strong>主动发送出包</strong><small>ASEND</small></li>
+        <li><span class="node n-stack" aria-hidden="true"><i></i></span><strong>EXO1 存档</strong><small>波形与旁路包</small></li>
+        <li><span class="node n-bus" aria-hidden="true"><i></i></span><strong>文件 SPI</strong><small>写入接口</small></li>
+        <li><span class="node n-chip" aria-hidden="true"><i></i></span><strong>软件 NOR</strong><small>持久化镜像</small></li>
+        <li><span class="node n-read" aria-hidden="true"><i></i></span><strong>断电或重开后冷读</strong><small>模拟断电 / 进程重开</small></li>
+        <li><span class="node n-out" aria-hidden="true"><i></i></span><strong>下游读包</strong><small>核验后使用</small></li>
+      </ol></div>
+    </section>
+
+    <section class="shell section board" id="progress" aria-labelledby="board-title">
+      <div class="section-head"><h2 id="board-title">进展看板</h2><span class="subhead" lang="en">RESEARCH STATUS</span></div>
+      <div class="board-tools"><p>按运行前门槛登记结论，逐项保留审查状态与证据。</p>
+        <div class="filters" role="group" aria-label="筛选研究进展" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="pass" aria-pressed="false">通过</button>
+          <button type="button" data-filter="fail" aria-pressed="false">未通过</button>
+          <button type="button" data-filter="wait" aria-pressed="false">待设备</button>
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" id="filter-status"></p>
+      <!-- evidence:begin -->
+
+      <!-- evidence:end -->
+    </section>
+
+    <section class="shell section workflow" id="workflow" aria-labelledby="team-title">
+      <div class="section-head"><h2 id="team-title">AI 如何完成</h2><span class="subhead" lang="en">COMMIT HISTORY</span></div>
+      <p class="byline">Codex 负责实现，审查助手负责代码审查，用户确认每一道审查关口。</p>
+      <div class="workflow-head"><h3>交付把握度实验</h3><span class="review">待用户确认</span></div>
+      <ol class="commits">
+        <li><small>实现</small><h4>先写协议</h4><p>在校准前登记分组、对照和推进条件。</p><a href="https://github.com/yespsam/engram-exo/commit/c33a3502c8556107e626336207b5c536aa111d86">c33a350 ↗</a></li>
+        <li><small>实现</small><h4>锁定代码</h4><p>固定把握度计算和盲评逻辑。</p><a href="https://github.com/yespsam/engram-exo/commit/3ab61792aeb1e69ef83091ddb0709f66179f842d">3ab6179 ↗</a></li>
+        <li><small>实现</small><h4>冻结风险阈值</h4><p>冻结校准后的左右风险阈值，再生成测试场次。</p><a href="https://github.com/yespsam/engram-exo/commit/37de6f05a9ffdc172525206823b8dd44e8e5f9ae">37de6f0 ↗</a></li>
+        <li><small>实现</small><h4>封存</h4><p>两批盲读决策与独立参照分别封存。</p><a href="https://github.com/yespsam/engram-exo/commit/60b7f53b7baae34cd49ab3147df0816223d212b4">60b7f53 ↗</a></li>
+        <li><small>实现</small><h4>评分</h4><p>开封后按登记门槛分别报告两批结果。</p><a href="https://github.com/yespsam/engram-exo/commit/853b4ce93f09478ad4597267588642274fe4a1dd">853b4ce ↗</a></li>
+        <li class="audit"><small>审查补充</small><h4>审查</h4><p>这一提交让 CI 上传复算的评分文件，同时修改了接收端偏移结果的说明。</p><a href="https://github.com/yespsam/engram-exo/commit/471ff16467cd021193fadba4c34deb01f433c5f7">471ff16 ↗</a></li>
+      </ol>
+      <a class="text-link" href="https://github.com/yespsam/engram-exo">查看 GitHub 仓库 ↗</a>
+    </section>
+    <section class="shell section timeline" id="roadmap" aria-labelledby="road-title">
+      <div class="section-head"><h2 id="road-title">长期路线图</h2><span class="subhead" lang="en">ROADMAP</span></div>
+      <ol class="road">
+        <li class="reached"><span>软件检查通过 · 待用户确认</span><h3>软件雏形</h3><p>闭合主动发送、归档和冷读链路。</p></li>
+        <li class="reached"><span>软件检查通过 · 待用户确认</span><h3>模拟断电台架</h3><p>检查正常冷读和编程中断后的拒读。</p></li>
+        <li><span>待设备</span><h3>实体芯片</h3><p>切断实物全部供电，再做整片比对。</p></li>
+        <li><span>待实采条件</span><h3>真人采集</h3><p>同一参与者隔日回忆，实时主动发送。</p></li>
+        <li><span>长期问题</span><h3>第一人称身份</h3><p>换载体后，延续与副本能否区分？目前没有可判定的实验结果。</p></li>
+      </ol>
+      <a class="text-link" href="https://github.com/yespsam/engram-exo/blob/4e50173d303f9b6bc8e3437f8964dded97bd15ae/docs/IDENTITY_EVIDENCE.md">查看主体连续性的判据</a>
+    </section>
+  </main>
+  <footer class="shell footer"><span class="wordmark">ENGRAM<em>//</em>EXO</span><a href="#top">回到顶部</a></footer>
+</body>
+</html>

@@ -1,3 +1,5 @@
+const english = document.documentElement.lang === "en";
+const textForPage = (zh, en) => english ? en : zh;
 const controls = document.querySelector(".filters");
 const buttons = controls.querySelectorAll("button");
 const groups = document.querySelectorAll("#progress [data-group]");
@@ -13,7 +15,7 @@ for (const button of buttons) {
     for (const option of buttons) {
       option.setAttribute("aria-pressed", String(option === button));
     }
-    feedback.textContent = selected === "all" ? "已显示全部研究进展。" : "正在显示" + button.textContent + "项目。";
+    feedback.textContent = selected === "all" ? textForPage("已显示全部研究进展。","Showing all results.") : textForPage("正在显示","Showing: ") + button.textContent;
   });
 }
 
@@ -30,7 +32,7 @@ function mountBench() {
   const offMs = Number(bench.dataset.offNs) / 1e6;
   // Write and power-on holds set the presentation pace. Only the off interval is timed in the bench record.
   const holds = [1450, offMs, 1250];
-  const messages = ["写入 EXO1 镜像", "模拟断电中", "重新上电 · 冷读", "冷读完成 · 断电时长"];
+  const messages = english ? ["Writing EXO1 data", "Simulated power cut", "Power restored · reading", "Readback complete · power-off time"] : ["把记录写进去", "模拟断电中", "重新通电，再读一次", "重新读完 · 模拟断电时长"];
   let stage = 3;
   let elapsed = 0;
   let paused = false;
@@ -48,12 +50,12 @@ function mountBench() {
       if (index === stage) step.setAttribute("aria-current", "step");
       else step.removeAttribute("aria-current");
     });
-    status.textContent = messages[stage] + (paused ? "（已暂停）" : "");
+    status.textContent = messages[stage] + (paused ? textForPage("（已暂停）"," (paused)") : "");
     clock.textContent = stage >= 2 ? (offMs / 1000).toFixed(6) + " s" : "";
     updateClock();
     controls.hidden = motionPreference.matches;
     toggle.disabled = stage === 3;
-    toggle.textContent = stage === 3 ? "已完成" : paused ? "继续" : "暂停";
+    toggle.textContent = stage === 3 ? textForPage("已完成","Complete") : paused ? textForPage("继续","Resume") : textForPage("暂停","Pause");
   }
 
   function stopClock() {
@@ -138,7 +140,7 @@ function mountFlow() {
     paused = !paused;
     if (paused) animation.pause();
     else animation.play();
-    button.textContent = paused ? "继续光点" : "暂停光点";
+    button.textContent = paused ? textForPage("继续光点","Resume the dot") : textForPage("暂停光点","Pause the dot");
   });
   motionPreference.addEventListener("change", layout);
   new ResizeObserver(layout).observe(track);
@@ -155,13 +157,13 @@ function mountFlyTrace() {
   const output = clock.querySelector("output");
   const tracks = Array.from(document.querySelectorAll(".fly-runs"), strip =>
     Array.from(strip.children).flatMap(block => Array(Number(block.dataset.frames)).fill(
-      block.classList.contains("side-2") ? "高奖励侧" : block.classList.contains("side-0") ? "低奖励侧" : "等距"
+      block.classList.contains("side-2") ? textForPage("高奖励侧","higher-food side") : block.classList.contains("side-0") ? textForPage("低奖励侧","lower-food side") : textForPage("等距","equidistant")
     ))
   );
   function showFrame() {
     const frame = Number(slider.value);
-    const time = (frame / 15).toFixed(2) + " 秒";
-    output.value = time + " · 原规则 " + tracks[0][frame] + " · 候选 " + tracks[1][frame];
+    const time = (frame / 15).toFixed(2) + textForPage(" 秒"," s");
+    output.value = time + textForPage(" · 原规则 "," · Original: ") + tracks[0][frame] + textForPage(" · 候选 "," · Alternative: ") + tracks[1][frame];
     slider.setAttribute("aria-valuetext", output.value);
   }
   slider.addEventListener("input", showFrame);
