@@ -1,0 +1,42 @@
+{
+  "origin": "synthetic",
+  "session": "b1b4133f-e730-41a9-9e01-56280a17a55b",
+  "files": {
+    "private/study.json": "a992ddebe9e4e81ad158be0a9d59c40b411136b81895d59fb1c705e9e13495b9",
+    "private/key.json": "a73bfee18210e8125793f9e9d33b87de93d593f98410aa5008eaff7f5c7c476d",
+    "private/page-trace.json": "e8aa863e31aef9e1ab45b95bfe0b608a636e2c2767bec263e40156f8519c9913",
+    "receiver/manifest.json": "1a12d3261643f784145ee7e08777c86ede5f3efb089f5dc70ee5283c31863376",
+    "receiver/capture.npz": "6d98765d5fa57f6428079cf6cb71fbb699577908cc9e691ac30552c623400cf9",
+    "blind/predictions.json": "ea6288fcff790bd1b1c9013b239a8f637f8ce3fb7a7c64294f8717be14147d9f",
+    "blind/packets.asend.jsonl": "8e621162f685865c829d33299a835c84804e362407bf2b96c0d0c7357c604a69",
+    "blind/waveform.exo": "fc2930e2c84adcda133049cdcc8865eba92f9eea639d2f186f21ef79cf946ea3"
+  },
+  "receiver_sha256": "ea6288fcff790bd1b1c9013b239a8f637f8ce3fb7a7c64294f8717be14147d9f",
+  "lane_sha256": {
+    "eeg": "14e4386250acaaa22f7d55310fe0e99bacbee7cf65b69777abd5f2962f788719",
+    "eye": "ab23b2ca612f467e8e6247df6c5716f949a3738daf6a979ef1f485017d895fd9",
+    "pre": "7ee0200077f865464ad6db82b8ebc0c2bdd8dcbbd755bbe932247735fc9d80d0"
+  },
+  "optics": {
+    "flashes": 600,
+    "dual_ends": 60,
+    "pulse_width_samples": 63,
+    "interflash_samples": 215,
+    "last_flash_to_end_samples": 215,
+    "end_rise_skew_samples": 1,
+    "samples": 156252,
+    "rate_hz": 250
+  },
+  "rejected": {
+    "end_skew_4": {
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "ValueError: Unexpected interval between flashes"
+    },
+    "extra_pulse": {
+      "exit": 1,
+      "stdout_bytes": 0,
+      "diagnostic": "ValueError: Missing final confirmation marker"
+    }
+  }
+}

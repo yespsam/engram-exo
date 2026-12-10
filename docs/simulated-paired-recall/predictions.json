@@ -1,0 +1,104 @@
+{
+  "protocol": "exo-paired-send/1",
+  "session": "b1b4133f-e730-41a9-9e01-56280a17a55b",
+  "origin": "synthetic",
+  "status": "complete",
+  "trials": [
+    {
+      "trial": "0f3e64e2-2882-4785-ad10-3e84dd42e6e7",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      }
+    },
+    {
+      "trial": "51d90757-5d35-4e2a-be8d-69bc4a415ba0",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      }
+    },
+    {
+      "trial": "94f35bd8-ead3-493e-8213-a190eb384c63",
+      "decoded": "right",
+      "controls": {
+        "eye": "right",
+        "pre": "right"
+      }
+    },
+    {
+      "trial": "a5d6d423-a566-4169-aa86-3beb3ef8f4a8",
+      "decoded": "right",
+      "controls": {
+        "eye": "right",
+        "pre": "right"
+      }
+    },
+    {
+      "trial": "2230b63c-a2f9-457d-8dcf-67c7fa828ece",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "right"
+      }
+    },
+    {
+      "trial": "2e51e373-0d86-4469-9be2-1fcfdc1f9c6e",
+      "decoded": "left",
+      "controls": {
+        "eye": "right",
+        "pre": "left"
+      }
+    },
+    {
+      "trial": "44d3b114-d503-484c-9b0d-2cb1944cbb6d",
+      "decoded": "left",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      }
+    },
+    {
+      "trial": "e9a69572-f817-44e1-b2b7-fdca62d2d5db",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      }
+    },
+    {
+      "trial": "9cfe935d-7e44-4b23-961d-bd9b6d2c59a2",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      }
+    },
+    {
+      "trial": "75717a08-2d91-4e4b-8958-df0fd87a49ae",
+      "decoded": "left",
+      "controls": {
+        "eye": "left",
+        "pre": "left"
+      }
+    },
+    {
+      "trial": "a627ee8b-44d7-4273-a76a-977d73b277db",
+      "decoded": "right",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      }
+    },
+    {
+      "trial": "2288b122-91b1-4aad-8b3c-15dbe025cdae",
+      "decoded": null,
+      "controls": {
+        "eye": null,
+        "pre": null
+      }
+    }
+  ]
+}
