@@ -1,8 +1,14 @@
 import unittest
 
-from tools.paired_two_probes import classify
+try:
+    from tools.paired_two_probes import classify
+except ModuleNotFoundError as exc:
+    if exc.name not in {'numpy', 'scipy'}:
+        raise
+    classify = None
 
 
+@unittest.skipIf(classify is None, 'requires research dependencies')
 class OppositeProbeTests(unittest.TestCase):
     def test_balanced_orders(self):
         for cues in (['left','right'], ['right','left']):
