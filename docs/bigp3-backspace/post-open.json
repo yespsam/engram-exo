@@ -1,0 +1,835 @@
+{
+  "post_open": true,
+  "last_selection_ids": {
+    "unavailable": 18,
+    "Sleep": 1
+  },
+  "addresses": {
+    "id": {
+      "whole_text_then_missing_last": [
+        "P_01",
+        "P_06",
+        "P_08",
+        "P_12",
+        "P_16",
+        "P_17"
+      ],
+      "matched_subset": {
+        "files": 6,
+        "files_with_first_error": 3,
+        "files_with_observed_retry": 3,
+        "first_error_positions": 5,
+        "observed_first_retries": 5,
+        "corrected": 5,
+        "not_corrected": 0,
+        "no_return": 0,
+        "no_observed_next": 0,
+        "corrected_fraction": 1.0
+      },
+      "all_traceable_prefixes": {
+        "files": 19,
+        "files_with_first_error": 12,
+        "files_with_observed_retry": 11,
+        "first_error_positions": 27,
+        "observed_first_retries": 26,
+        "corrected": 24,
+        "not_corrected": 2,
+        "no_return": 1,
+        "no_observed_next": 0,
+        "corrected_fraction": 0.9230769230769231
+      },
+      "stop_reasons": {
+        "unresolved_address": 6,
+        "unmodelled_key_Home": 1,
+        "unmodelled_key_Ret": 1,
+        "unmodelled_key_EC": 1,
+        "unmodelled_key_Shft": 1,
+        "unmodelled_key_PgUp": 1,
+        "unmodelled_key_F2": 1,
+        "unmodelled_key_Alt": 2,
+        "unmodelled_key_DnAw": 1,
+        "unmodelled_key_Pause": 2,
+        "unmodelled_key_email": 1,
+        "unmodelled_key_UpAw": 1
+      },
+      "runs": [
+        {
+          "participant": "P_01",
+          "text_then_missing": true,
+          "stop": "unresolved_address",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before dinner.",
+          "episodes": [
+            {
+              "position": 12,
+              "target": " ",
+              "wrong_trial": 12,
+              "first_key": "D",
+              "outcome": "corrected",
+              "backspace_trial": 13,
+              "next_trial": 14,
+              "next_key": "Sp"
+            },
+            {
+              "position": 14,
+              "target": "o",
+              "wrong_trial": 16,
+              "first_key": "Prd",
+              "outcome": "corrected",
+              "backspace_trial": 17,
+              "next_trial": 18,
+              "next_key": "O"
+            },
+            {
+              "position": 57,
+              "target": ".",
+              "wrong_trial": 61,
+              "first_key": "J",
+              "outcome": "corrected",
+              "backspace_trial": 62,
+              "next_trial": 63,
+              "next_key": "Prd"
+            }
+          ]
+        },
+        {
+          "participant": "P_02",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Home",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water befov",
+          "episodes": [
+            {
+              "position": 48,
+              "target": "r",
+              "wrong_trial": 48,
+              "first_key": "V",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_03",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "please wash your hands with soap and",
+          "episodes": [
+            {
+              "position": 7,
+              "target": " ",
+              "wrong_trial": 7,
+              "first_key": "G",
+              "outcome": "corrected",
+              "backspace_trial": 8,
+              "next_trial": 9,
+              "next_key": "Sp"
+            },
+            {
+              "position": 22,
+              "target": "s",
+              "wrong_trial": 24,
+              "first_key": "B",
+              "outcome": "corrected",
+              "backspace_trial": 25,
+              "next_trial": 26,
+              "next_key": "S"
+            }
+          ]
+        },
+        {
+          "participant": "P_04",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_EC",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water be",
+          "episodes": [
+            {
+              "position": 20,
+              "target": "n",
+              "wrong_trial": 20,
+              "first_key": "C",
+              "outcome": "corrected",
+              "backspace_trial": 21,
+              "next_trial": 22,
+              "next_key": "N"
+            },
+            {
+              "position": 25,
+              "target": "i",
+              "wrong_trial": 27,
+              "first_key": "J",
+              "outcome": "corrected",
+              "backspace_trial": 28,
+              "next_trial": 29,
+              "next_key": "I"
+            },
+            {
+              "position": 32,
+              "target": "p",
+              "wrong_trial": 36,
+              "first_key": "0",
+              "outcome": "corrected",
+              "backspace_trial": 37,
+              "next_trial": 38,
+              "next_key": "P"
+            },
+            {
+              "position": 37,
+              "target": " ",
+              "wrong_trial": 43,
+              "first_key": "D",
+              "outcome": "not_corrected",
+              "backspace_trial": 44,
+              "next_trial": 45,
+              "next_key": "Y"
+            }
+          ]
+        },
+        {
+          "participant": "P_05",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Shft",
+          "complete": false,
+          "final_text": "please wash your hands w",
+          "episodes": [
+            {
+              "position": 18,
+              "target": "h",
+              "wrong_trial": 18,
+              "first_key": "U",
+              "outcome": "corrected",
+              "backspace_trial": 19,
+              "next_trial": 20,
+              "next_key": "H"
+            },
+            {
+              "position": 23,
+              "target": " ",
+              "wrong_trial": 25,
+              "first_key": "D",
+              "outcome": "corrected",
+              "backspace_trial": 26,
+              "next_trial": 27,
+              "next_key": "Sp"
+            }
+          ]
+        },
+        {
+          "participant": "P_06",
+          "text_then_missing": true,
+          "stop": "unresolved_address",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before dinner.",
+          "episodes": []
+        },
+        {
+          "participant": "P_07",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_PgUp",
+          "complete": false,
+          "final_text": "please was",
+          "episodes": []
+        },
+        {
+          "participant": "P_08",
+          "text_then_missing": true,
+          "stop": "unresolved_address",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before dinner.",
+          "episodes": []
+        },
+        {
+          "participant": "P_09",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_F2",
+          "complete": false,
+          "final_text": "please wash your",
+          "episodes": [
+            {
+              "position": 4,
+              "target": "a",
+              "wrong_trial": 4,
+              "first_key": "'",
+              "outcome": "corrected",
+              "backspace_trial": 5,
+              "next_trial": 6,
+              "next_key": "A"
+            },
+            {
+              "position": 7,
+              "target": " ",
+              "wrong_trial": 9,
+              "first_key": "2",
+              "outcome": "corrected",
+              "backspace_trial": 10,
+              "next_trial": 11,
+              "next_key": "Sp"
+            }
+          ]
+        },
+        {
+          "participant": "P_10",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Alt",
+          "complete": false,
+          "final_text": "please wash your ha",
+          "episodes": []
+        },
+        {
+          "participant": "P_11",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_DnAw",
+          "complete": false,
+          "final_text": "please wash your ",
+          "episodes": []
+        },
+        {
+          "participant": "P_12",
+          "text_then_missing": true,
+          "stop": "unresolved_address",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before dinner.",
+          "episodes": []
+        },
+        {
+          "participant": "P_13",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Pause",
+          "complete": false,
+          "final_text": "please wash y",
+          "episodes": [
+            {
+              "position": 7,
+              "target": " ",
+              "wrong_trial": 7,
+              "first_key": "=",
+              "outcome": "corrected",
+              "backspace_trial": 8,
+              "next_trial": 9,
+              "next_key": "Sp"
+            },
+            {
+              "position": 12,
+              "target": " ",
+              "wrong_trial": 14,
+              "first_key": "/",
+              "outcome": "corrected",
+              "backspace_trial": 15,
+              "next_trial": 16,
+              "next_key": "Sp"
+            }
+          ]
+        },
+        {
+          "participant": "P_14",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Alt",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before din",
+          "episodes": [
+            {
+              "position": 5,
+              "target": "s",
+              "wrong_trial": 5,
+              "first_key": "C",
+              "outcome": "corrected",
+              "backspace_trial": 6,
+              "next_trial": 7,
+              "next_key": "S"
+            },
+            {
+              "position": 29,
+              "target": "s",
+              "wrong_trial": 31,
+              "first_key": "R",
+              "outcome": "corrected",
+              "backspace_trial": 36,
+              "next_trial": 37,
+              "next_key": "S"
+            },
+            {
+              "position": 37,
+              "target": " ",
+              "wrong_trial": 45,
+              "first_key": "A",
+              "outcome": "corrected",
+              "backspace_trial": 46,
+              "next_trial": 47,
+              "next_key": "Sp"
+            }
+          ]
+        },
+        {
+          "participant": "P_15",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_email",
+          "complete": false,
+          "final_text": "please wash y",
+          "episodes": [
+            {
+              "position": 7,
+              "target": " ",
+              "wrong_trial": 7,
+              "first_key": "O",
+              "outcome": "corrected",
+              "backspace_trial": 10,
+              "next_trial": 11,
+              "next_key": "Sp"
+            },
+            {
+              "position": 12,
+              "target": " ",
+              "wrong_trial": 16,
+              "first_key": "V",
+              "outcome": "corrected",
+              "backspace_trial": 17,
+              "next_trial": 18,
+              "next_key": "Sp"
+            },
+            {
+              "position": 13,
+              "target": "y",
+              "wrong_trial": 19,
+              "first_key": "Prd",
+              "outcome": "not_corrected",
+              "backspace_trial": 24,
+              "next_trial": 25,
+              "next_key": "T"
+            }
+          ]
+        },
+        {
+          "participant": "P_16",
+          "text_then_missing": true,
+          "stop": "unresolved_address",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before dinner.",
+          "episodes": [
+            {
+              "position": 4,
+              "target": "a",
+              "wrong_trial": 4,
+              "first_key": "6",
+              "outcome": "corrected",
+              "backspace_trial": 5,
+              "next_trial": 6,
+              "next_key": "A"
+            }
+          ]
+        },
+        {
+          "participant": "P_17",
+          "text_then_missing": true,
+          "stop": "unresolved_address",
+          "complete": false,
+          "final_text": "please wash your hands with soap and water before dinner.",
+          "episodes": [
+            {
+              "position": 57,
+              "target": ".",
+              "wrong_trial": 57,
+              "first_key": "T",
+              "outcome": "corrected",
+              "backspace_trial": 58,
+              "next_trial": 59,
+              "next_key": "Prd"
+            }
+          ]
+        },
+        {
+          "participant": "P_18",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_UpAw",
+          "complete": false,
+          "final_text": "please wash your hands with soap and w",
+          "episodes": [
+            {
+              "position": 28,
+              "target": " ",
+              "wrong_trial": 28,
+              "first_key": "E",
+              "outcome": "corrected",
+              "backspace_trial": 29,
+              "next_trial": 30,
+              "next_key": "Sp"
+            },
+            {
+              "position": 30,
+              "target": "o",
+              "wrong_trial": 32,
+              "first_key": "2",
+              "outcome": "corrected",
+              "backspace_trial": 33,
+              "next_trial": 34,
+              "next_key": "O"
+            },
+            {
+              "position": 32,
+              "target": "p",
+              "wrong_trial": 36,
+              "first_key": "W",
+              "outcome": "corrected",
+              "backspace_trial": 37,
+              "next_trial": 38,
+              "next_key": "P"
+            }
+          ]
+        },
+        {
+          "participant": "P_19",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Pause",
+          "complete": false,
+          "final_text": "pl",
+          "episodes": []
+        }
+      ]
+    },
+    "coordinates": {
+      "whole_text_then_missing_last": [],
+      "matched_subset": {
+        "files": 0,
+        "files_with_first_error": 0,
+        "files_with_observed_retry": 0,
+        "first_error_positions": 0,
+        "observed_first_retries": 0,
+        "corrected": 0,
+        "not_corrected": 0,
+        "no_return": 0,
+        "no_observed_next": 0,
+        "corrected_fraction": null
+      },
+      "all_traceable_prefixes": {
+        "files": 19,
+        "files_with_first_error": 19,
+        "files_with_observed_retry": 0,
+        "first_error_positions": 19,
+        "observed_first_retries": 0,
+        "corrected": 0,
+        "not_corrected": 0,
+        "no_return": 19,
+        "no_observed_next": 0,
+        "corrected_fraction": null
+      },
+      "stop_reasons": {
+        "unmodelled_key_Ret": 8,
+        "unmodelled_key_UpAw": 1,
+        "unmodelled_key_Esc": 1,
+        "unmodelled_key_Save": 1,
+        "unmodelled_key_Shft": 1,
+        "unmodelled_key_F2": 1,
+        "unmodelled_key_Ctrl": 2,
+        "unmodelled_key_Del": 2,
+        "unmodelled_key_PgDn": 1,
+        "unmodelled_key_Caps": 1
+      },
+      "runs": [
+        {
+          "participant": "P_01",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtf1xbtie?1z",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_02",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_UpAw",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1iboet1xjui1tpbq1boe1xbufs1cfgpw",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_03",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtfh?1xbti1zpvs1iboec?t1xjui1tpbq1bou??1xbufs1cfgpsf1ejoofs",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_04",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Esc",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1ibd?oet1xk?jui1tpb.?q1boee?z?1xbufs1cf",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_05",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Save",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1v?iboete?1x",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_06",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1iboet1xjui1tpbq1boe1xbufs1cfgpsf1ejoofs",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_07",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Shft",
+          "complete": false,
+          "final_text": "qmfbtf1xbt",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_08",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1iboet1xjui1tpbq1boe1xbufs1cfgpsf1ejoofs",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_09",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_F2",
+          "complete": false,
+          "final_text": "qmf",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_10",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ctrl",
+          "complete": false,
+          "final_text": "qmfbt?tf1xbti1zpvs1ib",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_11",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Del",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_12",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1iboet1xjui1tpbq1boe1xbufs1cfgpsf1ejoofs",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_13",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Del",
+          "complete": false,
+          "final_text": "qmfbtf",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_14",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ctrl",
+          "complete": false,
+          "final_text": "qmfbd?tf1xbti1zpvs1iboet1xjui1sph???tpbq1boeb?1xbufs1cfgpsf1ejo",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_15",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtfpn??1xbtiw?1",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_16",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmf7?btf1xbti1zpvs1iboet1xjui1tpbq1boe1xbufs1cfgpsf1ejoofs",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_17",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Ret",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1iboet1xjui1tpbq1boe1xbufs1cfgpsf1ejoofsu?",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_18",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_PgDn",
+          "complete": false,
+          "final_text": "qmfbtf1xbti1zpvs1iboet1xjuif?1t3?pbx?q1boe1x",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        },
+        {
+          "participant": "P_19",
+          "text_then_missing": false,
+          "stop": "unmodelled_key_Caps",
+          "complete": false,
+          "final_text": "qm",
+          "episodes": [
+            {
+              "position": 1,
+              "target": "p",
+              "wrong_trial": 1,
+              "first_key": "Q",
+              "outcome": "no_return"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

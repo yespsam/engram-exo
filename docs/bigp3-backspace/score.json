@@ -1,0 +1,246 @@
+{
+  "whole_sentence_matches": {
+    "id": [],
+    "coordinates": []
+  },
+  "totals": {
+    "trials": 1381,
+    "different_address": 1363,
+    "display_enabled": 1381
+  },
+  "all_files": {
+    "files": 19,
+    "files_with_first_error": 0,
+    "files_with_observed_retry": 0,
+    "first_error_positions": 0,
+    "observed_first_retries": 0,
+    "corrected": 0,
+    "not_corrected": 0,
+    "no_return": 0,
+    "no_observed_next": 0,
+    "corrected_fraction": null
+  },
+  "complete_files": {
+    "files": 0,
+    "files_with_first_error": 0,
+    "files_with_observed_retry": 0,
+    "first_error_positions": 0,
+    "observed_first_retries": 0,
+    "corrected": 0,
+    "not_corrected": 0,
+    "no_return": 0,
+    "no_observed_next": 0,
+    "corrected_fraction": null
+  },
+  "runs": [
+    {
+      "participant": "P_01",
+      "field": "agreement_only",
+      "trials": 64,
+      "display_enabled": 64,
+      "different_address": 63,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_02",
+      "field": "agreement_only",
+      "trials": 72,
+      "display_enabled": 72,
+      "different_address": 71,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_03",
+      "field": "agreement_only",
+      "trials": 66,
+      "display_enabled": 66,
+      "different_address": 65,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_04",
+      "field": "agreement_only",
+      "trials": 76,
+      "display_enabled": 76,
+      "different_address": 75,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_05",
+      "field": "agreement_only",
+      "trials": 69,
+      "display_enabled": 69,
+      "different_address": 68,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_06",
+      "field": "agreement_only",
+      "trials": 58,
+      "display_enabled": 58,
+      "different_address": 57,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_07",
+      "field": "agreement_only",
+      "trials": 61,
+      "display_enabled": 61,
+      "different_address": 60,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_08",
+      "field": "agreement_only",
+      "trials": 58,
+      "display_enabled": 58,
+      "different_address": 57,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_09",
+      "field": "agreement_only",
+      "trials": 101,
+      "display_enabled": 101,
+      "different_address": 100,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_10",
+      "field": "agreement_only",
+      "trials": 72,
+      "display_enabled": 72,
+      "different_address": 71,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_11",
+      "field": "agreement_only",
+      "trials": 118,
+      "display_enabled": 118,
+      "different_address": 117,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_12",
+      "field": "agreement_only",
+      "trials": 58,
+      "display_enabled": 58,
+      "different_address": 57,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_13",
+      "field": "agreement_only",
+      "trials": 68,
+      "display_enabled": 68,
+      "different_address": 67,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_14",
+      "field": "agreement_only",
+      "trials": 70,
+      "display_enabled": 70,
+      "different_address": 70,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_15",
+      "field": "agreement_only",
+      "trials": 98,
+      "display_enabled": 98,
+      "different_address": 97,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_16",
+      "field": "agreement_only",
+      "trials": 60,
+      "display_enabled": 60,
+      "different_address": 59,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_17",
+      "field": "agreement_only",
+      "trials": 62,
+      "display_enabled": 62,
+      "different_address": 61,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_18",
+      "field": "agreement_only",
+      "trials": 68,
+      "display_enabled": 68,
+      "different_address": 67,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    },
+    {
+      "participant": "P_19",
+      "field": "agreement_only",
+      "trials": 82,
+      "display_enabled": 82,
+      "different_address": 81,
+      "stop": "unresolved_address",
+      "complete": false,
+      "final_text": "",
+      "episodes": []
+    }
+  ]
+}
