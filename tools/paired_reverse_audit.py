@@ -184,8 +184,8 @@ def check_physical_pairs(first, audit, links, reports, noise_seed):
     return measured
 
 
-def archive(base, plan):
-    first, audit = base/"original", base/"audit"
+def archive(base, plan, followup="audit"):
+    first, audit = base/"original", base/followup
     a, b = (decode((f/WAVE).read_bytes()) for f in (first, audit))
     require((a.source, a.rate, a.label) == (b.source, b.rate, b.label) and not a.events and not b.events,
             "incompatible P8 segments")

@@ -26,6 +26,7 @@ class AuditSchedule:
     noise_seed: int
     audit_seed: int
     public: Path
+    even_bias: int = 5
 
     @property
     def epoch(self):
@@ -77,7 +78,7 @@ def verify_markers(log, edges, cap):
         require(pulse_intervals(cap[name]) == expected, "marker differs from page")
 
 
-def acquire(folder, row_numbers, bits, *, reverse, noise_seed):
+def acquire(folder, row_numbers, bits, *, reverse, noise_seed, even_bias=5, probe=False):
     log = load(folder/"receiver/manifest.json")
     require(log["origin"] == "synthetic" and len(log["trials"]) == len(row_numbers) == len(bits),
             "invalid capture schedule")
@@ -87,7 +88,7 @@ def acquire(folder, row_numbers, bits, *, reverse, noise_seed):
     blocks = {k: [] for k in SIGNALS}
     for row, number, intended in zip(log["trials"], row_numbers, bits):
         test = number-CAL+1
-        bias = 5 if test > 0 and test % 2 == 0 else 0
+        bias = even_bias if probe or (test > 0 and test % 2 == 0) else 0
         physical = intended ^ int(reverse)
         cap = synthetic_capture(dict(log, trials=[row]), [physical], missing=[0] if test == 12 else [],
                                 seed=noise_seed+number, right_bias=bias)
@@ -111,7 +112,7 @@ def collect_original(folder, plan):
     require(study["completed_at"] == plan.epoch+24_000 and len(set(words)) == len(words) == 12, "wrong study day")
     save(folder/"private/prompts.json", words)
     bits = TRAIN.tolist()+[intention(locations[w], i) for i, w in enumerate(words, 1)]
-    acquire(folder, range(CAL+12), bits, reverse=False, noise_seed=plan.noise_seed)
+    acquire(folder, range(CAL+12), bits, reverse=False, noise_seed=plan.noise_seed, even_bias=plan.even_bias)
 
 
 def collect_checks(first, folder, selection, plan):

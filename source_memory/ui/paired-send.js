@@ -89,10 +89,21 @@ function showSymbols(greenLeft) {
 function end(status, reason) {
   generation++; busy = false; showSymbols(null);
   run.status = status; checkpoint();
+  $("key").hidden = Boolean(run.probe);
   $("outcome").textContent = status === "complete" ? "本场已完成" : "本场已中断";
   $("reason").textContent = reason; screen("end");
 }
-function calibrationCount() { return run.reverse ? 0 : 48; }
+function calibrationCount() { return run.reverse || run.probe ? 0 : 48; }
+
+// New instructed transmissions in the synthetic bench. No learning file or recall report is used.
+function startPhysicalProbes(session, directions) {
+  if (run?.status === "in_progress" || !session || !Array.isArray(directions) ||
+      directions.length !== 4 || directions.filter(x=>x==="left").length !== 2 ||
+      directions.filter(x=>x==="right").length !== 2) throw Error("Invalid probe schedule");
+  run = {protocol, session, origin:"synthetic", status:"in_progress", probe:true,
+         rows:directions.map(physical=>({physical, trial:crypto.randomUUID(), green_left:pattern()}))};
+  index = 0; checkpoint(); rest();
+}
 
 // A synthetic follow-up uses the same send/confirm/export controls as the original run.
 function startReverseAudit(session, schedule) {
@@ -116,6 +127,13 @@ function rest() {
   const row = run.rows[index];
   $("session-label").hidden = index !== 0 || run.origin !== "recorded";
   $("session-label").textContent = "采集场次号 " + run.session;
+  if (run.probe) {
+    $("progress").textContent = "物理方向探针 " + (index+1) + " / " + run.rows.length;
+    $("prompt").textContent = row.physical === "left" ? "请发送物理左" : "请发送物理右";
+    $("guide").textContent = "按屏幕给出的方向发送。";
+    action("开始发送", send);
+    return;
+  }
   const cal = calibrationCount();
   $("progress").textContent = index < cal ? "校准 " + (index+1) + " / 48" :
     (run.reverse ? "反向抽查 " : "回忆 ") + (index-cal+1) + " / " + (run.rows.length-cal);
@@ -158,7 +176,7 @@ async function send() {
   lamps(true,true); await after(250);
   if (token !== generation) return;
   lamps(false,false);
-  if (index < calibrationCount()) { next(); return; }
+  if (run.probe || index < calibrationCount()) { next(); return; }
   $("prompt").textContent = row.word;
   $("guide").textContent = "请单独确认：你刚才想发送的物品位置是哪一边？";
   for (const [label, side] of [["左边","left"],["右边","right"],["无法确认",null]]) {
@@ -168,7 +186,7 @@ async function send() {
 function next() {
   index++; checkpoint();
   if (index < run.rows.length) rest();
-  else end("complete","盲测清单和评分键应分别保管。离线接收端只读取盲测清单和同步采集的脑电。");
+  else end("complete",run.probe ? "探针已完成，可导出盲显示清单。" : "盲测清单和评分键应分别保管。离线接收端只读取盲测清单和同步采集的脑电。");
 }
 function stop() {
   if (run?.status === "in_progress") end("interrupted","可导出已记录的尝试。下一场使用新的场次编号。");

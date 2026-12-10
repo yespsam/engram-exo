@@ -52,6 +52,15 @@ paired-reverse-audit paired-reverse-replication: | build
 	$(PYTHON) -m tools.paired_reverse_audit score $(reverse_directory) $(reverse_options)
 	$(PYTHON) -m tools.paired_reverse_audit compare $(reverse_directory) $(reverse_options)
 
+BIAS_DIRECTION_BENCH = build/paired-bias-probe
+
+.PHONY: paired-bias-probe
+paired-bias-probe: | build
+	$(PYTHON) -m tools.paired_bias_direction original $(BIAS_DIRECTION_BENCH)
+	$(PYTHON) -m tools.paired_bias_direction probe $(BIAS_DIRECTION_BENCH)
+	$(PYTHON) -m tools.paired_bias_direction score $(BIAS_DIRECTION_BENCH)
+	$(PYTHON) -m tools.paired_bias_direction compare $(BIAS_DIRECTION_BENCH)
+
 AGREEMENT_BENCH = build/paired-recall-agreement
 
 .PHONY: paired-recall-agreement
