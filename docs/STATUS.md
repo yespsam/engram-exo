@@ -8,11 +8,11 @@
 
 ## 虚拟果蝇探索方向持续性 · 待用户确认
 
-实验阶段：方案已锁定
+实验阶段：已评分
 
-实验摘要：在原学习权重上延长探索方向的保持时间，比较换边、两侧停留及换档后的气味偏好。
+实验摘要：延长探索方向后，两批在气味两侧的典型停留都更接近实测，但换边更频繁，换档后的气味偏好也偏弱。两批均未达到采用门槛，继续使用原行走规则。
 
-[运行前协议](ODOR_HEADING_PROTOCOL.md) · [公开实验状态](https://yespsam.github.io/engram-exo/#fly-lab)
+[运行前协议](ODOR_HEADING_PROTOCOL.md) · [两批结果](ODOR_HEADING_RESULTS.md) · [评分 JSON](odor-heading/score.json) · [封存回执](odor-heading/receipts.json) · [公开实验状态](https://yespsam.github.io/engram-exo/#fly-lab)
 
 ## 虚拟果蝇气味偏好的冷归档交接 · 待用户确认
 
