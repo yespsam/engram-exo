@@ -1,0 +1,718 @@
+{
+  "batches": {
+    "initial": {
+      "attempts": 16,
+      "directions": {
+        "correct": 11,
+        "reversed": 1,
+        "unknown": 4
+      },
+      "actions": {
+        "near": {
+          "retrieved": 11,
+          "wrong_tray": 1,
+          "missed_grip": 0,
+          "abstained": 4
+        },
+        "far": {
+          "retrieved": 11,
+          "wrong_tray": 1,
+          "missed_grip": 0,
+          "abstained": 4
+        }
+      },
+      "by_original_reason": {
+        "no_retest": {
+          "attempts": 5,
+          "directions": {
+            "correct": 2,
+            "reversed": 1,
+            "unknown": 2
+          },
+          "actions": {
+            "near": {
+              "retrieved": 2,
+              "wrong_tray": 1,
+              "missed_grip": 0,
+              "abstained": 2
+            },
+            "far": {
+              "retrieved": 2,
+              "wrong_tray": 1,
+              "missed_grip": 0,
+              "abstained": 2
+            }
+          }
+        },
+        "no_direction_on_either_attempt": {
+          "attempts": 11,
+          "directions": {
+            "correct": 9,
+            "reversed": 0,
+            "unknown": 2
+          },
+          "actions": {
+            "near": {
+              "retrieved": 9,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 2
+            },
+            "far": {
+              "retrieved": 9,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 2
+            }
+          }
+        },
+        "opposite_delivered_directions": {
+          "attempts": 0,
+          "directions": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 0
+          },
+          "actions": {
+            "near": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 0
+            },
+            "far": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 0
+            }
+          }
+        }
+      },
+      "all_photo_slots": {
+        "near": {
+          "original": {
+            "retrieved": 62,
+            "wrong_tray": 13,
+            "missed_grip": 13,
+            "abstained": 16
+          },
+          "with_extra": {
+            "retrieved": 73,
+            "wrong_tray": 14,
+            "missed_grip": 13,
+            "abstained": 4
+          },
+          "reaches": 100,
+          "within_original_wrong_tray_limit": true
+        },
+        "far": {
+          "original": {
+            "retrieved": 62,
+            "wrong_tray": 13,
+            "missed_grip": 13,
+            "abstained": 16
+          },
+          "with_extra": {
+            "retrieved": 73,
+            "wrong_tray": 14,
+            "missed_grip": 13,
+            "abstained": 4
+          },
+          "reaches": 100,
+          "within_original_wrong_tray_limit": true
+        }
+      },
+      "rows": [
+        {
+          "world": "A",
+          "slot": 5,
+          "photo_id": 535842,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 21,
+          "photo_id": 123074,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 52,
+          "photo_id": 169682,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 54,
+          "photo_id": 181475,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 88,
+          "photo_id": 304858,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 89,
+          "photo_id": 213453,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 113,
+          "photo_id": 313071,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 133,
+          "photo_id": 525721,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 37,
+          "photo_id": 78260,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 49,
+          "photo_id": 546379,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 52,
+          "photo_id": 169682,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 54,
+          "photo_id": 181475,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 62,
+          "photo_id": 344955,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 88,
+          "photo_id": 304858,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "L",
+          "direction": "reversed",
+          "near": "wrong_tray",
+          "far": "wrong_tray"
+        },
+        {
+          "world": "B",
+          "slot": 118,
+          "photo_id": 410331,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 166,
+          "photo_id": 320832,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        }
+      ]
+    },
+    "replication": {
+      "attempts": 26,
+      "directions": {
+        "correct": 16,
+        "reversed": 0,
+        "unknown": 10
+      },
+      "actions": {
+        "near": {
+          "retrieved": 14,
+          "wrong_tray": 0,
+          "missed_grip": 2,
+          "abstained": 10
+        },
+        "far": {
+          "retrieved": 14,
+          "wrong_tray": 0,
+          "missed_grip": 2,
+          "abstained": 10
+        }
+      },
+      "by_original_reason": {
+        "no_retest": {
+          "attempts": 12,
+          "directions": {
+            "correct": 8,
+            "reversed": 0,
+            "unknown": 4
+          },
+          "actions": {
+            "near": {
+              "retrieved": 8,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 4
+            },
+            "far": {
+              "retrieved": 8,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 4
+            }
+          }
+        },
+        "no_direction_on_either_attempt": {
+          "attempts": 14,
+          "directions": {
+            "correct": 8,
+            "reversed": 0,
+            "unknown": 6
+          },
+          "actions": {
+            "near": {
+              "retrieved": 6,
+              "wrong_tray": 0,
+              "missed_grip": 2,
+              "abstained": 6
+            },
+            "far": {
+              "retrieved": 6,
+              "wrong_tray": 0,
+              "missed_grip": 2,
+              "abstained": 6
+            }
+          }
+        },
+        "opposite_delivered_directions": {
+          "attempts": 0,
+          "directions": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 0
+          },
+          "actions": {
+            "near": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 0
+            },
+            "far": {
+              "retrieved": 0,
+              "wrong_tray": 0,
+              "missed_grip": 0,
+              "abstained": 0
+            }
+          }
+        }
+      },
+      "all_photo_slots": {
+        "near": {
+          "original": {
+            "retrieved": 63,
+            "wrong_tray": 6,
+            "missed_grip": 9,
+            "abstained": 26
+          },
+          "with_extra": {
+            "retrieved": 77,
+            "wrong_tray": 6,
+            "missed_grip": 11,
+            "abstained": 10
+          },
+          "reaches": 94,
+          "within_original_wrong_tray_limit": true
+        },
+        "far": {
+          "original": {
+            "retrieved": 63,
+            "wrong_tray": 6,
+            "missed_grip": 9,
+            "abstained": 26
+          },
+          "with_extra": {
+            "retrieved": 77,
+            "wrong_tray": 6,
+            "missed_grip": 11,
+            "abstained": 10
+          },
+          "reaches": 94,
+          "within_original_wrong_tray_limit": true
+        }
+      },
+      "rows": [
+        {
+          "world": "A",
+          "slot": 11,
+          "photo_id": 517049,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 24,
+          "photo_id": 290076,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 72,
+          "photo_id": 503567,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 81,
+          "photo_id": 141040,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 84,
+          "photo_id": 557888,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 85,
+          "photo_id": 326947,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 121,
+          "photo_id": 383594,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 122,
+          "photo_id": 307238,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "L",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 133,
+          "photo_id": 581040,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "missed_grip",
+          "far": "missed_grip"
+        },
+        {
+          "world": "A",
+          "slot": 138,
+          "photo_id": 418196,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 178,
+          "photo_id": 302678,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "A",
+          "slot": 184,
+          "photo_id": 115866,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "A",
+          "slot": 189,
+          "photo_id": 502581,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "missed_grip",
+          "far": "missed_grip"
+        },
+        {
+          "world": "B",
+          "slot": 11,
+          "photo_id": 517049,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 24,
+          "photo_id": 290076,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 40,
+          "photo_id": 152273,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 55,
+          "photo_id": 190826,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 72,
+          "photo_id": 503567,
+          "original_reason": "no_retest",
+          "sent": "L",
+          "read": "L",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 77,
+          "photo_id": 23451,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 84,
+          "photo_id": 557888,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 85,
+          "photo_id": 326947,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 124,
+          "photo_id": 462803,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 144,
+          "photo_id": 407173,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        },
+        {
+          "world": "B",
+          "slot": 162,
+          "photo_id": 520405,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "L",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 170,
+          "photo_id": 16757,
+          "original_reason": "no_direction_on_either_attempt",
+          "sent": "R",
+          "read": "?",
+          "direction": "unknown",
+          "near": "abstained",
+          "far": "abstained"
+        },
+        {
+          "world": "B",
+          "slot": 184,
+          "photo_id": 115866,
+          "original_reason": "no_retest",
+          "sent": "R",
+          "read": "R",
+          "direction": "correct",
+          "near": "retrieved",
+          "far": "retrieved"
+        }
+      ]
+    }
+  }
+}
