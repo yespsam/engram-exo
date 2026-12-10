@@ -38,6 +38,16 @@ simulated-paired-recall-retest: | build
 	$(PYTHON) -m tools.simulated_paired_recall score $(RETEST_BENCH) $(RETEST_REF)/receipt.json --retest
 	$(PYTHON) -m tools.simulated_paired_recall compare $(RETEST_BENCH) $(RETEST_REF)/results.json
 
+REVERSE_AUDIT_BENCH = build/paired-reverse-audit
+
+.PHONY: paired-reverse-audit
+paired-reverse-audit: | build
+	$(PYTHON) -m tools.paired_reverse_audit original $(REVERSE_AUDIT_BENCH)
+	$(PYTHON) -m tools.paired_reverse_audit select $(REVERSE_AUDIT_BENCH)
+	$(PYTHON) -m tools.paired_reverse_audit audit $(REVERSE_AUDIT_BENCH)
+	$(PYTHON) -m tools.paired_reverse_audit score $(REVERSE_AUDIT_BENCH)
+	$(PYTHON) -m tools.paired_reverse_audit compare $(REVERSE_AUDIT_BENCH)
+
 AGREEMENT_BENCH = build/paired-recall-agreement
 
 .PHONY: paired-recall-agreement

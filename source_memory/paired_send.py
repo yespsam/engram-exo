@@ -19,14 +19,14 @@ TEST = 12
 LEADS = [lead for pair in CHANNELS for lead in pair] + ["HEOG", "VEOG"]
 
 
-def manifest_rows(log):
+def manifest_rows(log, *, test_count=TEST):
     if (set(log) != {"protocol", "session", "origin", "status", "trials"} or log["protocol"] != SCHEMA
             or not isinstance(log["session"], str) or not log["session"] or log["status"] != "complete"
             or log["origin"] not in ("recorded", "behavior_only", "synthetic")):
         raise ValueError("Invalid or interrupted blind display log")
     rows = log["trials"]
-    if len(rows) != CAL + TEST or len({r["trial"] for r in rows}) != len(rows):
-        raise ValueError("Expected 48 calibration codes and 12 distinct memory trials")
+    if not 1 <= test_count <= TEST or len(rows) != CAL + test_count or len({r["trial"] for r in rows}) != len(rows):
+        raise ValueError(f"Expected 48 calibration codes and {test_count} distinct memory trials")
     for row in rows:
         if set(row) != {"trial", "green_left"} or not isinstance(row["trial"], str) or not row["trial"]:
             raise ValueError("Unexpected trial fields or ID in blind display log")
@@ -70,8 +70,8 @@ def groups(left, right):
     return batches
 
 
-def blind_predict(log, capture=None, *, agreement=False):
-    rows = manifest_rows(log)
+def blind_predict(log, capture=None, *, agreement=False, test_count=TEST):
+    rows = manifest_rows(log, test_count=test_count)
     tests = rows[CAL:]
     result = dict(protocol=SCHEMA, session=log["session"], origin=log["origin"], status=log["status"],
                   trials=[dict(trial=r["trial"], decoded=None, controls={"eye": None, "pre": None})

@@ -95,7 +95,7 @@ def begin_recall(day, study_path, study_pin):
     click(day, "#recall")
 
 
-def run_pages(base, *, study_epoch=STUDY_EPOCH, study_seed=74101, recall_seed=74201):
+def collect_pages(base, *, study_epoch=STUDY_EPOCH, study_seed=74101, recall_seed=74201):
     from playwright.sync_api import sync_playwright
     study_path, key_path = (base/"private"/name for name in ("study.json", "key.json"))
     manifest_path = base/"receiver/manifest.json"
@@ -131,8 +131,14 @@ def run_pages(base, *, study_epoch=STUDY_EPOCH, study_seed=74101, recall_seed=74
         download(day, "#key", key_path)
         browser.close()
     require(not errors, f"browser reported errors: {errors}")
-    key = json.loads(key_path.read_bytes())
-    manifest = json.loads(manifest_path.read_bytes())
+    save(base/"private/page-trace.json", dict(study_sha256=study_pin, calibration=calibration, edges=edges))
+    return study, observed, words
+
+
+def run_pages(base, **schedule):
+    study, observed, words = collect_pages(base, **schedule)
+    key = json.loads((base/"private/key.json").read_bytes())
+    manifest = json.loads((base/"receiver/manifest.json").read_bytes())
     require(study["study_id"] == key["study_id"] and key["studied_at"] == study["completed_at"]
             and key["started_at"]-key["studied_at"] == INTERVAL_MS, "study or next-day interval differs")
     require([r["word"] for r in key["trials"]] == words and set(words) == set(observed), "recall order differs")
@@ -141,4 +147,3 @@ def run_pages(base, *, study_epoch=STUDY_EPOCH, study_seed=74101, recall_seed=74
     for i, row in enumerate(key["trials"]):
         require(row["studied"] == observed[row["word"]] and row["report_ms"] > row["send_end_ms"]
                 and row["feedback_ms"] is None, "report timing or studied position differs")
-    save(base/"private/page-trace.json", dict(study_sha256=study_pin, calibration=calibration, edges=edges))

@@ -10,7 +10,7 @@ from tools.active_send import TRAIN, save
 from tools.paired_memory_score import grade
 
 
-def synthetic_capture(log, encoded, missing=(), conflict_trial=None, *, seed=519, strength=3):
+def synthetic_capture(log, encoded, missing=(), conflict_trial=None, *, seed=519, strength=3, right_bias=0):
     if log["origin"] != "synthetic" or len(encoded) != len(log["trials"]):
         raise ValueError("Fixtures require an explicitly synthetic session")
     rng = np.random.default_rng(seed)
@@ -31,8 +31,9 @@ def synthetic_capture(log, encoded, missing=(), conflict_trial=None, *, seed=519
             amplitude = (2*int(bit)-1) * (2*side-1)
             if at in inverted:
                 amplitude = -amplitude
-            uv[at+45:at+75, :8:2] += strength*amplitude
-            uv[at+45:at+75, 1:8:2] -= strength*amplitude
+            response = strength*amplitude + right_bias*(2*side-1)
+            uv[at+45:at+75, :8:2] += response
+            uv[at+45:at+75, 1:8:2] -= response
         end = int(starts[-1]) + 215
         left[end:end+63] = 1
         right[end+1:end+64] = 1

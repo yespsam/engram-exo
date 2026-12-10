@@ -195,7 +195,7 @@ def check_trials(base, receipt, timestamp):
     return cells
 
 
-def power_cycle(base, timestamp):
+def power_cycle(base, timestamp, *, packet_count=12):
     blind = base/"blind"
     with TemporaryDirectory(dir=base) as tmp:
         folder = Path(tmp)
@@ -213,7 +213,7 @@ def power_cycle(base, timestamp):
         comparison = compare(image, cold, 0)
         verify = json.loads(succeeded(module("engram", "packet-verify", cold, "--sidecar", packets,
                                             "--manifest", manifest)).stdout)
-        require(verify["verified"] and verify["layout"] == "ASB0" and verify["packet_count"] == 12
+        require(verify["verified"] and verify["layout"] == "ASB0" and verify["packet_count"] == packet_count
                 and verify["waveform_sha256"] == digest(wave) and verify["packets_sha256"] == digest(packets),
                 "cold ASB0 packet verification failed")
         # The public CLI deliberately creates its export in a new directory.
@@ -224,7 +224,7 @@ def power_cycle(base, timestamp):
         save(base/"cold-verification.json", verify)
         atomic_write(base/"cold-packets.asend.jsonl", (restored/FILES[1]).read_bytes())
         return dict(**power, cmp_exit=comparison, image_sha256=digest(cold), packets_sha256=digest(packets),
-                    waveform_sha256=digest(wave), manifest_sha256=digest(manifest), packet_count=12)
+                    waveform_sha256=digest(wave), manifest_sha256=digest(manifest), packet_count=verify["packet_count"])
 
 
 def score(base, ref, plan=INITIAL):

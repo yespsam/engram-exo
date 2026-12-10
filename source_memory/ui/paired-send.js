@@ -92,14 +92,36 @@ function end(status, reason) {
   $("outcome").textContent = status === "complete" ? "本场已完成" : "本场已中断";
   $("reason").textContent = reason; screen("end");
 }
+function calibrationCount() { return run.reverse ? 0 : 48; }
+
+// A synthetic follow-up uses the same send/confirm/export controls as the original run.
+function startReverseAudit(session, schedule) {
+  if (!validStudy(learning) || run?.status === "in_progress" || !session ||
+      !Array.isArray(schedule) || schedule.length !== 4 ||
+      new Set(schedule.map(x => x.word)).size !== schedule.length) throw Error("Invalid audit schedule");
+  const rows = schedule.map(({word, green_left}) => {
+    const item = learning.items.find(x => x.word === word);
+    if (!item || !Array.isArray(green_left) || green_left.length !== 10 ||
+        green_left.filter(x => x === 1).length !== 5 || green_left.filter(x => x === 0).length !== 5)
+      throw Error("Invalid audit presentation");
+    return {...item, trial:crypto.randomUUID(), green_left, report:null, report_ms:null,
+            send_end_ms:null, feedback_ms:null};
+  });
+  run = {protocol, session, study_id:learning.study_id, studied_at:learning.completed_at,
+         started_at:Date.now(), origin:"synthetic", status:"in_progress", reverse:true, rows};
+  index = 0; checkpoint(); rest();
+}
 function rest() {
   busy = false; showSymbols(null); screen("trial"); $("actions").replaceChildren();
   const row = run.rows[index];
   $("session-label").hidden = index !== 0 || run.origin !== "recorded";
   $("session-label").textContent = "采集场次号 " + run.session;
-  $("progress").textContent = index < 48 ? "校准 " + (index+1) + " / 48" : "回忆 " + (index-47) + " / 12";
-  $("prompt").textContent = index < 48 ? (index < 24 ? "请发送「是」" : "请发送「否」") : row.word;
-  $("guide").textContent = (index < 48 ? "" : "这个物品原来在右边吗？先回想。") +
+  const cal = calibrationCount();
+  $("progress").textContent = index < cal ? "校准 " + (index+1) + " / 48" :
+    (run.reverse ? "反向抽查 " : "回忆 ") + (index-cal+1) + " / " + (run.rows.length-cal);
+  $("prompt").textContent = index < cal ? (index < 24 ? "请发送「是」" : "请发送「否」") : row.word;
+  const side = run.reverse ? "左" : "右";
+  $("guide").textContent = (index < cal ? "" : "这个物品原来在"+side+"边吗？先回想。") +
     "注视中央，回答「是」时注意绿色 +，回答「否」时注意红色 ×。两种符号会交换位置。";
   action("开始发送", send);
 }
@@ -136,7 +158,7 @@ async function send() {
   lamps(true,true); await after(250);
   if (token !== generation) return;
   lamps(false,false);
-  if (index < 48) { next(); return; }
+  if (index < calibrationCount()) { next(); return; }
   $("prompt").textContent = row.word;
   $("guide").textContent = "请单独确认：你刚才想发送的物品位置是哪一边？";
   for (const [label, side] of [["左边","left"],["右边","right"],["无法确认",null]]) {
@@ -159,7 +181,7 @@ $("manifest").onclick = () => download(run.session+"-manifest.json",
 $("key").onclick = () => download(run.session+"-key.json",
   {protocol,session:run.session,origin:run.origin,status:run.status,study_id:run.study_id,
    studied_at:run.studied_at,started_at:run.started_at,
-   trials:run.rows.slice(48).map(({green_left,...row})=>row)});
+   trials:run.rows.slice(calibrationCount()).map(({green_left,...row})=>row)});
 try {
   const saved = JSON.parse(sessionStorage.getItem(storeKey));
   if (saved?.protocol === protocol && Array.isArray(saved.rows)) {

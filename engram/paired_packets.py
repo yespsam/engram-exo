@@ -26,12 +26,12 @@ def readout(row, policy):
     return ("unknown", "unknown") if direction is None else (direction, "delivered")
 
 
-def paired_sidecar(blind, subject_id, timestamp_utc, policy):
+def paired_sidecar(blind, subject_id, timestamp_utc, policy, *, test_count=12):
     if (set(blind) != {"protocol", "session", "origin", "status", "trials"}
             or blind["protocol"] != "exo-paired-send/1" or blind["status"] != "complete"
             or blind["origin"] not in ("recorded", "synthetic", "behavior_only")
-            or len(blind["trials"]) != 12):
-        raise ValueError("expected a completed 12-trial blind paired-send ledger")
+            or not 1 <= test_count <= 12 or len(blind["trials"]) != test_count):
+        raise ValueError(f"expected a completed {test_count}-trial blind paired-send ledger")
     packets = []
     for row in blind["trials"]:
         if not {"trial", "decoded"} <= row.keys() <= {"trial", "decoded", "controls", "readings"}:
