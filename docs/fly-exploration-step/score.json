@@ -1,0 +1,643 @@
+{
+  "origin": "synthetic",
+  "noise_multiplier": 0.5,
+  "depth": 0.25,
+  "historical": {
+    "returned_shallow": 0.5357142857142857,
+    "reached_depth": 2.142857142857143,
+    "censored": 0.03571428571428571,
+    "n": 28,
+    "crossings": 2.7142857142857144,
+    "occupancy": 0.6577853798187205,
+    "zero_crossings": 1
+  },
+  "batches": {
+    "initial": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 20.96875,
+          "occupancy": 0.8699652777777778,
+          "returned_shallow": 10.734375,
+          "reached_depth": 10.234375,
+          "censored": 0
+        },
+        "candidate": {
+          "n": 64,
+          "zero_crossings": 29,
+          "crossings": 1.890625,
+          "occupancy": 0.9701736111111111,
+          "returned_shallow": 1.0625,
+          "reached_depth": 0.828125,
+          "censored": 0
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 10.198660714285714,
+          "reached_depth": 8.091517857142858,
+          "occupancy": 0.21217989795905723
+        },
+        "candidate": {
+          "returned_shallow": 0.5267857142857143,
+          "reached_depth": 1.3147321428571428,
+          "occupancy": 0.3123882312923906
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7688888888888888,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.6587500000000001,
+                    0.7854166666666667,
+                    0.9233333333333333,
+                    0.76875,
+                    0.8066666666666666,
+                    0.6704166666666667
+                  ]
+                },
+                "own": {
+                  "mean": 0.7530555555555556,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.5541666666666667,
+                    0.805,
+                    0.7545833333333333,
+                    0.8416666666666667,
+                    0.865,
+                    0.6979166666666666
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7268055555555556,
+                  "nonpositive": 30,
+                  "windows": [
+                    -0.6333333333333333,
+                    -0.72125,
+                    -0.79125,
+                    -0.7479166666666667,
+                    -0.7375,
+                    -0.7295833333333334
+                  ]
+                },
+                "empty": {
+                  "mean": 0.01833333333333334,
+                  "nonpositive": 16,
+                  "windows": [
+                    0.02541666666666667,
+                    -0.09958333333333333,
+                    -0.06041666666666666,
+                    -0.005000000000000001,
+                    0.16541666666666666,
+                    0.08416666666666665
+                  ]
+                }
+              },
+              "own_minus_source": -0.015833333333333255,
+              "median_absolute_individual_difference": 0.09888888888888886,
+              "max_absolute_individual_difference": 0.5155555555555555,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6763194444444445,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.5145833333333334,
+                    0.76,
+                    0.6579166666666667,
+                    0.5745833333333333,
+                    0.69625,
+                    0.8545833333333334
+                  ]
+                },
+                "own": {
+                  "mean": 0.7268055555555556,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.6333333333333333,
+                    0.72125,
+                    0.79125,
+                    0.7479166666666667,
+                    0.7375,
+                    0.7295833333333334
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7530555555555556,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.5541666666666667,
+                    -0.805,
+                    -0.7545833333333333,
+                    -0.8416666666666667,
+                    -0.865,
+                    -0.6979166666666666
+                  ]
+                },
+                "empty": {
+                  "mean": -0.01833333333333334,
+                  "nonpositive": 16,
+                  "windows": [
+                    -0.02541666666666667,
+                    0.09958333333333333,
+                    0.06041666666666666,
+                    0.005000000000000001,
+                    -0.16541666666666666,
+                    -0.08416666666666665
+                  ]
+                }
+              },
+              "own_minus_source": 0.05048611111111112,
+              "median_absolute_individual_difference": 0.15111111111111108,
+              "max_absolute_individual_difference": 0.7022222222222222,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "candidate": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.9238888888888889,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.86375,
+                    0.9375,
+                    0.9375,
+                    0.9375,
+                    0.9316666666666666,
+                    0.9354166666666667
+                  ]
+                },
+                "own": {
+                  "mean": 0.9388194444444444,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.9066666666666666,
+                    0.9645833333333333,
+                    0.9533333333333334,
+                    0.9333333333333333,
+                    0.9375,
+                    0.9375
+                  ]
+                },
+                "swap": {
+                  "mean": -0.941875,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.80375,
+                    -0.8916666666666667,
+                    -0.9829166666666667,
+                    -1.0,
+                    -0.9975,
+                    -0.9754166666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 6.944444444444633e-05,
+                  "nonpositive": 17,
+                  "windows": [
+                    0.02333333333333333,
+                    -0.029999999999999995,
+                    -0.05166666666666667,
+                    -0.048333333333333325,
+                    0.09875,
+                    0.008333333333333325
+                  ]
+                }
+              },
+              "own_minus_source": 0.014930555555555558,
+              "median_absolute_individual_difference": 0.005555555555555591,
+              "max_absolute_individual_difference": 0.6955555555555555,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.9698611111111111,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.9320833333333334,
+                    0.9991666666666666,
+                    0.945,
+                    0.9470833333333333,
+                    0.9958333333333333,
+                    1.0
+                  ]
+                },
+                "own": {
+                  "mean": 0.941875,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.80375,
+                    0.8916666666666667,
+                    0.9829166666666667,
+                    1.0,
+                    0.9975,
+                    0.9754166666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.9388194444444444,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.9066666666666666,
+                    -0.9645833333333333,
+                    -0.9533333333333334,
+                    -0.9333333333333333,
+                    -0.9375,
+                    -0.9375
+                  ]
+                },
+                "empty": {
+                  "mean": -6.944444444444633e-05,
+                  "nonpositive": 15,
+                  "windows": [
+                    -0.02333333333333333,
+                    0.029999999999999995,
+                    0.05166666666666667,
+                    0.048333333333333325,
+                    -0.09875,
+                    -0.008333333333333325
+                  ]
+                }
+              },
+              "own_minus_source": -0.027986111111111045,
+              "median_absolute_individual_difference": 0.00666666666666671,
+              "max_absolute_individual_difference": 0.6955555555555555,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        }
+      },
+      "checks": {
+        "shallow_closer": true,
+        "deep_closer": true,
+        "occupancy_no_worse": false,
+        "handoff": true
+      },
+      "passed": false
+    },
+    "replication": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 18.875,
+          "occupancy": 0.8791666666666667,
+          "returned_shallow": 9.59375,
+          "reached_depth": 9.25,
+          "censored": 0.03125
+        },
+        "candidate": {
+          "n": 64,
+          "zero_crossings": 33,
+          "crossings": 1.25,
+          "occupancy": 0.99453125,
+          "returned_shallow": 0.703125,
+          "reached_depth": 0.546875,
+          "censored": 0
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 9.058035714285714,
+          "reached_depth": 7.107142857142858,
+          "occupancy": 0.2213812868479461
+        },
+        "candidate": {
+          "returned_shallow": 0.1674107142857143,
+          "reached_depth": 1.5959821428571428,
+          "occupancy": 0.33674587018127944
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7899305555555556,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.7566666666666667,
+                    0.85,
+                    0.7791666666666667,
+                    0.82875,
+                    0.8150000000000001,
+                    0.71
+                  ]
+                },
+                "own": {
+                  "mean": 0.790625,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.7958333333333333,
+                    0.825,
+                    0.8608333333333333,
+                    0.7991666666666667,
+                    0.74875,
+                    0.7141666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7260416666666667,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.6616666666666666,
+                    -0.6866666666666666,
+                    -0.7570833333333333,
+                    -0.6716666666666666,
+                    -0.7683333333333333,
+                    -0.8108333333333333
+                  ]
+                },
+                "empty": {
+                  "mean": 0.01986111111111111,
+                  "nonpositive": 15,
+                  "windows": [
+                    0.26958333333333334,
+                    0.13541666666666666,
+                    -0.14625,
+                    -0.040000000000000015,
+                    -0.032083333333333325,
+                    -0.06749999999999999
+                  ]
+                }
+              },
+              "own_minus_source": 0.000694444444444442,
+              "median_absolute_individual_difference": 0.0733333333333333,
+              "max_absolute_individual_difference": 0.8511111111111112,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7934027777777778,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.78625,
+                    0.8133333333333334,
+                    0.7583333333333333,
+                    0.8666666666666667,
+                    0.7358333333333333,
+                    0.8
+                  ]
+                },
+                "own": {
+                  "mean": 0.7260416666666667,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.6616666666666666,
+                    0.6866666666666666,
+                    0.7570833333333333,
+                    0.6716666666666666,
+                    0.7683333333333333,
+                    0.8108333333333333
+                  ]
+                },
+                "swap": {
+                  "mean": -0.790625,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.7958333333333333,
+                    -0.825,
+                    -0.8608333333333333,
+                    -0.7991666666666667,
+                    -0.74875,
+                    -0.7141666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": -0.01986111111111111,
+                  "nonpositive": 17,
+                  "windows": [
+                    -0.26958333333333334,
+                    -0.13541666666666666,
+                    0.14625,
+                    0.040000000000000015,
+                    0.032083333333333325,
+                    0.06749999999999999
+                  ]
+                }
+              },
+              "own_minus_source": -0.0673611111111111,
+              "median_absolute_individual_difference": 0.11333333333333333,
+              "max_absolute_individual_difference": 0.9466666666666667,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "candidate": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.9969444444444444,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.9816666666666667,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "own": {
+                  "mean": 0.9815972222222222,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.8895833333333333,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "swap": {
+                  "mean": -0.9965277777777778,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.9791666666666666,
+                    -1.0,
+                    -1.0,
+                    -1.0,
+                    -1.0,
+                    -1.0
+                  ]
+                },
+                "empty": {
+                  "mean": 0.08798611111111111,
+                  "nonpositive": 12,
+                  "windows": [
+                    0.20249999999999999,
+                    0.32166666666666666,
+                    0.010833333333333334,
+                    0.04625,
+                    -0.0025000000000000057,
+                    -0.050833333333333335
+                  ]
+                }
+              },
+              "own_minus_source": -0.015347222222222179,
+              "median_absolute_individual_difference": 0.0022222222222222365,
+              "max_absolute_individual_difference": 0.2666666666666666,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.9913888888888889,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.9525,
+                    1.0,
+                    0.9958333333333333,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "own": {
+                  "mean": 0.9965277777777778,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.9791666666666666,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                "swap": {
+                  "mean": -0.9815972222222222,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.8895833333333333,
+                    -1.0,
+                    -1.0,
+                    -1.0,
+                    -1.0,
+                    -1.0
+                  ]
+                },
+                "empty": {
+                  "mean": -0.08798611111111111,
+                  "nonpositive": 20,
+                  "windows": [
+                    -0.20249999999999999,
+                    -0.32166666666666666,
+                    -0.010833333333333334,
+                    -0.04625,
+                    0.0025000000000000057,
+                    0.050833333333333335
+                  ]
+                }
+              },
+              "own_minus_source": 0.005138888888888915,
+              "median_absolute_individual_difference": 0.0022222222222222365,
+              "max_absolute_individual_difference": 0.1844444444444444,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        }
+      },
+      "checks": {
+        "shallow_closer": true,
+        "deep_closer": true,
+        "occupancy_no_worse": false,
+        "handoff": true
+      },
+      "passed": false
+    }
+  },
+  "qualifies_for_fresh_histories": false
+}
