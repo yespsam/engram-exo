@@ -34,15 +34,22 @@ def gaussian_steps(seed):
         yield rng.gauss(0, 1), rng.gauss(0, 1)
 
 
-def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=None):
-    """Yield one position per step; an optional radius limits each port's drift separately."""
+def odor_values(memory):
+    return [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
+
+
+def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=None, dt_at_position=None):
+    """Advance once per observed frame, optionally selecting model time from the current position."""
     steps = gaussian_steps(seed) if steps is None else iter(steps)
-    values = [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
+    values = odor_values(memory)
     ports = (0.60 * a_side, -0.60 * a_side)
     diffusion = math.sqrt(2 * 0.08 * step_dt)
     radius_squared = None if odor_radius is None else odor_radius**2
     x = y = 0.
     for _ in range(STEPS):
+        if dt_at_position is not None:
+            step_dt = dt_at_position(x, y)
+            diffusion = math.sqrt(2 * 0.08 * step_dt)
         gx = gy = 0.
         for port, value in zip(ports, values):
             dx = port - x
