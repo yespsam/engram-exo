@@ -1,0 +1,290 @@
+{
+  "original_sha256": "70d46b036ca860ebbe8d019118de03e3f20438e9ef9489a15c3a95c59be2bf37",
+  "groups": [
+    {
+      "path": "fly_behavior/PAPERFIGURE_oct_vs_mch_persistence/190123_isokh11_f_0_3_24_hour_pref/flies_01_to_10_00_hour-processed.mat",
+      "sha256": "8da28f24374820a8f9726a57f19ecf7c79d7c0f91d79462ca17e487d65991c36",
+      "slots": [
+        {
+          "slot": 1,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 2,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 3,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 4,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 5,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 6,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 7,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 8,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 9,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 10,
+          "same": [],
+          "flipped": []
+        }
+      ]
+    },
+    {
+      "path": "fly_behavior/PAPERFIGURE_oct_vs_mch_persistence/190124_isokh11_f_0_3_24_hour_pref/flies_01_to_15_00_hour-processed.mat",
+      "sha256": "00d9ccc2593520ca381496d67d48502bc933cccf9548988d944b4a4d9a908894",
+      "slots": [
+        {
+          "slot": 1,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 2,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 3,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 4,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 5,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 6,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 7,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 8,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 9,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 10,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 11,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 12,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 13,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 14,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 15,
+          "same": [],
+          "flipped": []
+        }
+      ]
+    },
+    {
+      "path": "fly_behavior/PAPERFIGURE_oct_vs_mch_persistence/190125_isokh11_f_0_3_24_hour_pref/flies_01_to_15_00_hour-processed.mat",
+      "sha256": "7998f208a7388d74c70b5fda2062d29cc61883e7207050739c55be5ab358fe0b",
+      "slots": [
+        {
+          "slot": 1,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 2,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 3,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 4,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 5,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 6,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 7,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 8,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 9,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 10,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 11,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 12,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 13,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 14,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 15,
+          "same": [],
+          "flipped": []
+        }
+      ]
+    },
+    {
+      "path": "fly_behavior/PAPERFIGURE_oct_vs_mch_persistence/190125_isokh11_f_0_3_24_hour_pref/flies_16_to_27_00_hour-processed.mat",
+      "sha256": "b024fbd4133bde6b4f692351583c8d5be82af1b8aa52e0c106f3a718d55e15f1",
+      "slots": [
+        {
+          "slot": 1,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 2,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 3,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 4,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 5,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 6,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 7,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 8,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 9,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 10,
+          "same": [],
+          "flipped": []
+        },
+        {
+          "slot": 11,
+          "same": [],
+          "flipped": []
+        }
+      ]
+    }
+  ],
+  "candidate_slots": 51,
+  "valid": 51,
+  "missing": 0,
+  "same_hits": 0,
+  "flipped_hits": 0,
+  "either_hits": 0
+}

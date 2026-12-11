@@ -243,3 +243,4 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 昨天能预测今天吗？||Can yesterday predict today?
 直接照用一只果蝇昨天的气味偏好，平均误差比用其他果蝇的均值大。各取一半更准。||Using a fly’s odor preference from yesterday gave a larger average error than using the other flies’ mean. An equal blend was more accurate in this cohort.
 看隔日预测结果||See next-day predictions (Chinese)
+隔日复验：第二批是否用了不同的果蝇？||Next-day replication: did the second study test different flies? (Chinese)
