@@ -1,0 +1,442 @@
+{
+  "origin": "synthetic",
+  "master_seeds": {
+    "initial": 982451653,
+    "replication": 961748941
+  },
+  "history_audit": {
+    "older_distinct_walk_seeds": 128,
+    "fresh_distinct_walk_seeds": {
+      "initial": 64,
+      "replication": 64
+    },
+    "overlapping_walk_seeds": 0,
+    "distinct_training_ledgers": 4
+  },
+  "historical": {
+    "returned_shallow": 0.5357142857142857,
+    "reached_depth": 2.142857142857143,
+    "censored": 0.03571428571428571,
+    "n": 28,
+    "crossings": 2.7142857142857144,
+    "occupancy": 0.6577853798187205,
+    "zero_crossings": 1
+  },
+  "batches": {
+    "initial": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 19.75,
+          "occupancy": 0.8877430555555555,
+          "returned_shallow": 9.796875,
+          "reached_depth": 9.875,
+          "censored": 0.078125,
+          "path_length": 116.86893410882813
+        },
+        "noise_only": {
+          "n": 64,
+          "zero_crossings": 29,
+          "crossings": 1.15625,
+          "occupancy": 0.9971354166666667,
+          "returned_shallow": 0.546875,
+          "reached_depth": 0.609375,
+          "censored": 0,
+          "path_length": 59.892022006421875
+        },
+        "slow_clock": {
+          "n": 64,
+          "zero_crossings": 5,
+          "crossings": 12.515625,
+          "occupancy": 0.8487152777777778,
+          "returned_shallow": 8.484375,
+          "reached_depth": 4,
+          "censored": 0.03125,
+          "path_length": 57.98995942209375
+        }
+      },
+      "path_length_ratio": 0.9682418038228167,
+      "occupancy_pairs": {
+        "lower": 59,
+        "equal": 5,
+        "higher": 0
+      },
+      "mechanism_checks": {
+        "both_shorter": true,
+        "similar_length": true,
+        "lower_occupancy": true
+      },
+      "mechanism_passed": true,
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 9.261160714285714,
+          "reached_depth": 7.732142857142858,
+          "occupancy": 0.229957675736835
+        },
+        "noise_only": {
+          "returned_shallow": 0.011160714285714302,
+          "reached_depth": 1.5334821428571428,
+          "occupancy": 0.3393500368479462
+        },
+        "slow_clock": {
+          "returned_shallow": 7.948660714285714,
+          "reached_depth": 1.8571428571428572,
+          "occupancy": 0.19092989795905724
+        }
+      },
+      "candidate_checks": {
+        "shallow_closer": true,
+        "deep_closer": true,
+        "occupancy_no_worse": true,
+        "handoff": false
+      },
+      "candidate_passed": false,
+      "empty_matches": 64,
+      "handoff": {
+        "groups": {
+          "A": {
+            "conditions": {
+              "source": {
+                "mean": 0.7908333333333334,
+                "nonpositive": 3,
+                "windows": [
+                  0.6583333333333333,
+                  0.7008333333333333,
+                  0.78,
+                  0.9270833333333334,
+                  0.8745833333333334,
+                  0.8041666666666667
+                ]
+              },
+              "own": {
+                "mean": 0.6075,
+                "nonpositive": 3,
+                "windows": [
+                  0.39708333333333334,
+                  0.5625,
+                  0.6695833333333333,
+                  0.7633333333333333,
+                  0.67375,
+                  0.57875
+                ]
+              },
+              "swap": {
+                "mean": -0.7873611111111111,
+                "nonpositive": 30,
+                "windows": [
+                  -0.70625,
+                  -0.8070833333333334,
+                  -0.84,
+                  -0.8004166666666667,
+                  -0.7858333333333334,
+                  -0.7845833333333333
+                ]
+              },
+              "empty": {
+                "mean": -0.2145138888888889,
+                "nonpositive": 24,
+                "windows": [
+                  -0.26666666666666666,
+                  -0.23875,
+                  -0.2425,
+                  -0.27791666666666665,
+                  -0.11458333333333334,
+                  -0.14666666666666667
+                ]
+              }
+            },
+            "own_minus_source": -0.18333333333333335,
+            "median_absolute_individual_difference": 0.2155555555555555,
+            "max_absolute_individual_difference": 1.4755555555555557,
+            "swap_matches": 32,
+            "gates": {
+              "learned": true,
+              "retained": true,
+              "close": false,
+              "empty": false,
+              "swapped": true,
+              "follows_other": true
+            },
+            "passed": false
+          },
+          "B": {
+            "conditions": {
+              "source": {
+                "mean": 0.7773611111111111,
+                "nonpositive": 1,
+                "windows": [
+                  0.45416666666666666,
+                  0.6420833333333333,
+                  0.8225,
+                  0.925,
+                  0.9029166666666667,
+                  0.9175
+                ]
+              },
+              "own": {
+                "mean": 0.7873611111111111,
+                "nonpositive": 2,
+                "windows": [
+                  0.70625,
+                  0.8070833333333334,
+                  0.84,
+                  0.8004166666666667,
+                  0.7858333333333334,
+                  0.7845833333333333
+                ]
+              },
+              "swap": {
+                "mean": -0.6075,
+                "nonpositive": 29,
+                "windows": [
+                  -0.39708333333333334,
+                  -0.5625,
+                  -0.6695833333333333,
+                  -0.7633333333333333,
+                  -0.67375,
+                  -0.57875
+                ]
+              },
+              "empty": {
+                "mean": 0.2145138888888889,
+                "nonpositive": 8,
+                "windows": [
+                  0.26666666666666666,
+                  0.23875,
+                  0.2425,
+                  0.27791666666666665,
+                  0.11458333333333334,
+                  0.14666666666666667
+                ]
+              }
+            },
+            "own_minus_source": 0.010000000000000009,
+            "median_absolute_individual_difference": 0.08555555555555555,
+            "max_absolute_individual_difference": 1.3688888888888888,
+            "swap_matches": 32,
+            "gates": {
+              "learned": true,
+              "retained": true,
+              "close": true,
+              "empty": false,
+              "swapped": true,
+              "follows_other": true
+            },
+            "passed": false
+          }
+        },
+        "passed": false
+      }
+    },
+    "replication": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 19.1875,
+          "occupancy": 0.88,
+          "returned_shallow": 9.59375,
+          "reached_depth": 9.578125,
+          "censored": 0.015625,
+          "path_length": 115.88393844148437
+        },
+        "noise_only": {
+          "n": 64,
+          "zero_crossings": 36,
+          "crossings": 2.09375,
+          "occupancy": 0.9769965277777778,
+          "returned_shallow": 1.3125,
+          "reached_depth": 0.75,
+          "censored": 0.03125,
+          "path_length": 59.34889597896875
+        },
+        "slow_clock": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 15.34375,
+          "occupancy": 0.8830729166666667,
+          "returned_shallow": 10.59375,
+          "reached_depth": 4.6875,
+          "censored": 0.0625,
+          "path_length": 57.669479444375
+        }
+      },
+      "path_length_ratio": 0.9717026491075945,
+      "occupancy_pairs": {
+        "lower": 62,
+        "equal": 1,
+        "higher": 1
+      },
+      "mechanism_checks": {
+        "both_shorter": true,
+        "similar_length": true,
+        "lower_occupancy": true
+      },
+      "mechanism_passed": true,
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 9.058035714285714,
+          "reached_depth": 7.435267857142858,
+          "occupancy": 0.22221462018127947
+        },
+        "noise_only": {
+          "returned_shallow": 0.7767857142857143,
+          "reached_depth": 1.3928571428571428,
+          "occupancy": 0.31921114795905725
+        },
+        "slow_clock": {
+          "returned_shallow": 10.058035714285714,
+          "reached_depth": 2.544642857142857,
+          "occupancy": 0.2252875368479461
+        }
+      },
+      "candidate_checks": {
+        "shallow_closer": false,
+        "deep_closer": true,
+        "occupancy_no_worse": false,
+        "handoff": false
+      },
+      "candidate_passed": false,
+      "empty_matches": 64,
+      "handoff": {
+        "groups": {
+          "A": {
+            "conditions": {
+              "source": {
+                "mean": 0.7170138888888888,
+                "nonpositive": 2,
+                "windows": [
+                  0.48625,
+                  0.80875,
+                  0.7870833333333334,
+                  0.7379166666666667,
+                  0.7370833333333333,
+                  0.745
+                ]
+              },
+              "own": {
+                "mean": 0.8371527777777777,
+                "nonpositive": 0,
+                "windows": [
+                  0.7558333333333334,
+                  0.8725,
+                  0.7425,
+                  0.8545833333333334,
+                  0.8804166666666666,
+                  0.9170833333333334
+                ]
+              },
+              "swap": {
+                "mean": -0.6951388888888889,
+                "nonpositive": 30,
+                "windows": [
+                  -0.485,
+                  -0.6829166666666666,
+                  -0.7075,
+                  -0.6479166666666667,
+                  -0.8179166666666666,
+                  -0.8295833333333333
+                ]
+              },
+              "empty": {
+                "mean": 0.10854166666666666,
+                "nonpositive": 13,
+                "windows": [
+                  0.08625,
+                  0.14458333333333334,
+                  0.08333333333333334,
+                  0.13666666666666666,
+                  0.08166666666666667,
+                  0.11875
+                ]
+              }
+            },
+            "own_minus_source": 0.1201388888888889,
+            "median_absolute_individual_difference": 0.1166666666666667,
+            "max_absolute_individual_difference": 1.3288888888888888,
+            "swap_matches": 32,
+            "gates": {
+              "learned": true,
+              "retained": true,
+              "close": false,
+              "empty": true,
+              "swapped": true,
+              "follows_other": true
+            },
+            "passed": false
+          },
+          "B": {
+            "conditions": {
+              "source": {
+                "mean": 0.7384027777777777,
+                "nonpositive": 2,
+                "windows": [
+                  0.6179166666666667,
+                  0.6866666666666666,
+                  0.6545833333333333,
+                  0.7816666666666666,
+                  0.8254166666666667,
+                  0.8641666666666666
+                ]
+              },
+              "own": {
+                "mean": 0.6951388888888889,
+                "nonpositive": 2,
+                "windows": [
+                  0.485,
+                  0.6829166666666666,
+                  0.7075,
+                  0.6479166666666667,
+                  0.8179166666666666,
+                  0.8295833333333333
+                ]
+              },
+              "swap": {
+                "mean": -0.8371527777777777,
+                "nonpositive": 32,
+                "windows": [
+                  -0.7558333333333334,
+                  -0.8725,
+                  -0.7425,
+                  -0.8545833333333334,
+                  -0.8804166666666666,
+                  -0.9170833333333334
+                ]
+              },
+              "empty": {
+                "mean": -0.10854166666666666,
+                "nonpositive": 19,
+                "windows": [
+                  -0.08625,
+                  -0.14458333333333334,
+                  -0.08333333333333334,
+                  -0.13666666666666666,
+                  -0.08166666666666667,
+                  -0.11875
+                ]
+              }
+            },
+            "own_minus_source": -0.04326388888888888,
+            "median_absolute_individual_difference": 0.1466666666666666,
+            "max_absolute_individual_difference": 1.3288888888888888,
+            "swap_matches": 32,
+            "gates": {
+              "learned": true,
+              "retained": true,
+              "close": true,
+              "empty": true,
+              "swapped": true,
+              "follows_other": true
+            },
+            "passed": true
+          }
+        },
+        "passed": false
+      }
+    }
+  },
+  "mechanism_replicated": true,
+  "behavior_and_handoff_replicated": false,
+  "fresh_replication_passed": false
+}
