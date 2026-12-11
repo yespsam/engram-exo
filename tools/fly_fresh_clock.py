@@ -38,7 +38,7 @@ def cold_memory(base, digest):
     return Memory.load(raw)
 
 
-def observe(base, stage):
+def observe(base, stage, track_fn=rule_tracks):
     records = []
     if stage == 'blind':
         banks = {}
@@ -48,19 +48,19 @@ def observe(base, stage):
             key = r['archive']
             if key not in banks:
                 banks[key] = cold_memory(base, key)
-            states, lengths = rule_tracks(banks[key], r['a_side'], r['seed'])
+            states, lengths = track_fn(banks[key], r['a_side'], r['seed'])
             records.append(dict(token=r['token'], states=states, path_length=lengths))
     else:
         for r in rows(base/'training.jsonl'):
-            states, lengths = rule_tracks(learn(r), -r['train_a_side'], r['source_seed'])
+            states, lengths = track_fn(learn(r), -r['train_a_side'], r['source_seed'])
             records.append(dict(pair=r['pair'], target=r['target'], states=states, path_length=lengths))
     write_rows(base/(stage+'.jsonl'), records)
 
 
-def manifest(dest):
-    return dict(master_seeds=SEEDS, historical_score=PRIOR_SCORE,
+def manifest(dest, seeds=SEEDS):
+    return dict(master_seeds=seeds, historical_score=PRIOR_SCORE,
                 batches={b:{n:sha256((dest/b/(n+'.jsonl')).read_bytes()).hexdigest() for n in FILES}
-                         for b in SEEDS})
+                         for b in seeds})
 
 
 def history_seeds(base):
