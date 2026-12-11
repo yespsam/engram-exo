@@ -1,0 +1,16 @@
+{
+  "initial": {
+    "original_receipt": "5883c86895f501b1724c05fb0648a21b76c3644e391c6918c0f252a36b03ea78",
+    "files": {
+      "source.jsonl": "608ec8d4c16ca2c463076c6c5cd9e817a3ebdb8b96457bdfc25995a0e4bd971e",
+      "blind.jsonl": "57aca429b1db9e62a466ec5b64b170bd51035f4474e189f8b2f4167edbe68386"
+    }
+  },
+  "replication": {
+    "original_receipt": "6e7406d6a93c802512fe1266e091ada447740ce897c0bbd783547ab90d2cd714",
+    "files": {
+      "source.jsonl": "2b7416af6a4f3efee03619164461f55151f0067162aafc88e44a8c1237d17d48",
+      "blind.jsonl": "4838ca727ca963c583087910549264fe66c8a71012b00fdca00893c68740487f"
+    }
+  }
+}
