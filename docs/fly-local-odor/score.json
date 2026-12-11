@@ -1,0 +1,3525 @@
+{
+  "origin": "synthetic",
+  "master_seeds": {
+    "initial": 2750193467,
+    "replication": 2816037593
+  },
+  "historical": {
+    "returned_shallow": 0.5357142857142857,
+    "reached_depth": 2.142857142857143,
+    "censored": 0.03571428571428571,
+    "n": 28,
+    "crossings": 2.7142857142857144,
+    "occupancy": 0.6577853798187205,
+    "zero_crossings": 1
+  },
+  "batches": {
+    "initial": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 16.140625,
+          "occupancy": 0.8959548611111111,
+          "returned_shallow": 7.921875,
+          "reached_depth": 8.1875,
+          "censored": 0.03125
+        },
+        "local_odor": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 32.640625,
+          "occupancy": 0.6378125,
+          "returned_shallow": 17.890625,
+          "reached_depth": 14.6875,
+          "censored": 0.0625
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 7.386160714285714,
+          "reached_depth": 6.044642857142858,
+          "occupancy": 0.23816948129239057
+        },
+        "local_odor": {
+          "returned_shallow": 17.354910714285715,
+          "reached_depth": 12.544642857142858,
+          "occupancy": 0.019972879818720535
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7764583333333334,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7270833333333333,
+                    0.7633333333333333,
+                    0.8083333333333333,
+                    0.885,
+                    0.7262500000000001,
+                    0.74875
+                  ]
+                },
+                "own": {
+                  "mean": 0.7852083333333333,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.5575,
+                    0.7433333333333333,
+                    0.8933333333333333,
+                    0.9008333333333334,
+                    0.765,
+                    0.85125
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7986111111111112,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.7420833333333333,
+                    -0.8095833333333333,
+                    -0.7279166666666667,
+                    -0.8595833333333334,
+                    -0.8554166666666667,
+                    -0.7970833333333334
+                  ]
+                },
+                "empty": {
+                  "mean": -0.006458333333333331,
+                  "nonpositive": 16,
+                  "windows": [
+                    0.022500000000000003,
+                    -0.005416666666666663,
+                    0.032916666666666664,
+                    -0.027916666666666663,
+                    -0.010416666666666664,
+                    -0.05041666666666666
+                  ]
+                }
+              },
+              "own_minus_source": 0.008749999999999925,
+              "median_absolute_individual_difference": 0.11888888888888882,
+              "max_absolute_individual_difference": 1.0866666666666667,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.785625,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.7495833333333334,
+                    0.7254166666666667,
+                    0.7725,
+                    0.8608333333333333,
+                    0.80125,
+                    0.8041666666666667
+                  ]
+                },
+                "own": {
+                  "mean": 0.7986111111111112,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7420833333333333,
+                    0.8095833333333333,
+                    0.7279166666666667,
+                    0.8595833333333334,
+                    0.8554166666666667,
+                    0.7970833333333334
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7852083333333333,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.5575,
+                    -0.7433333333333333,
+                    -0.8933333333333333,
+                    -0.9008333333333334,
+                    -0.765,
+                    -0.85125
+                  ]
+                },
+                "empty": {
+                  "mean": 0.006458333333333331,
+                  "nonpositive": 16,
+                  "windows": [
+                    -0.022500000000000003,
+                    0.005416666666666663,
+                    -0.032916666666666664,
+                    0.027916666666666663,
+                    0.010416666666666664,
+                    0.05041666666666666
+                  ]
+                }
+              },
+              "own_minus_source": 0.012986111111111143,
+              "median_absolute_individual_difference": 0.1077777777777778,
+              "max_absolute_individual_difference": 1.1866666666666668,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "local_odor": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.2988194444444444,
+                  "nonpositive": 5,
+                  "windows": [
+                    0.31666666666666665,
+                    0.2795833333333333,
+                    0.24375,
+                    0.5379166666666667,
+                    0.30125,
+                    0.11375
+                  ]
+                },
+                "own": {
+                  "mean": 0.30256944444444445,
+                  "nonpositive": 5,
+                  "windows": [
+                    0.17,
+                    0.2825,
+                    0.3275,
+                    0.33666666666666667,
+                    0.33208333333333334,
+                    0.3666666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.24868055555555554,
+                  "nonpositive": 24,
+                  "windows": [
+                    -0.18458333333333332,
+                    -0.25916666666666666,
+                    -0.09541666666666666,
+                    -0.22666666666666668,
+                    -0.3875,
+                    -0.33875
+                  ]
+                },
+                "empty": {
+                  "mean": -0.006458333333333331,
+                  "nonpositive": 16,
+                  "windows": [
+                    0.022500000000000003,
+                    -0.005416666666666663,
+                    0.032916666666666664,
+                    -0.027916666666666663,
+                    -0.010416666666666664,
+                    -0.05041666666666666
+                  ]
+                }
+              },
+              "own_minus_source": 0.003750000000000031,
+              "median_absolute_individual_difference": 0.38222222222222224,
+              "max_absolute_individual_difference": 1.442222222222222,
+              "swap_matches": 32,
+              "gates": {
+                "learned": false,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": false,
+                "follows_other": true
+              },
+              "passed": false
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.24208333333333334,
+                  "nonpositive": 10,
+                  "windows": [
+                    0.09375000000000001,
+                    0.17958333333333332,
+                    0.29458333333333336,
+                    0.27375,
+                    0.20041666666666666,
+                    0.41041666666666665
+                  ]
+                },
+                "own": {
+                  "mean": 0.24868055555555554,
+                  "nonpositive": 8,
+                  "windows": [
+                    0.18458333333333332,
+                    0.25916666666666666,
+                    0.09541666666666666,
+                    0.22666666666666668,
+                    0.3875,
+                    0.33875
+                  ]
+                },
+                "swap": {
+                  "mean": -0.30256944444444445,
+                  "nonpositive": 27,
+                  "windows": [
+                    -0.17,
+                    -0.2825,
+                    -0.3275,
+                    -0.33666666666666667,
+                    -0.33208333333333334,
+                    -0.3666666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 0.006458333333333331,
+                  "nonpositive": 16,
+                  "windows": [
+                    -0.022500000000000003,
+                    0.005416666666666663,
+                    -0.032916666666666664,
+                    0.027916666666666663,
+                    0.010416666666666664,
+                    0.05041666666666666
+                  ]
+                }
+              },
+              "own_minus_source": 0.006597222222222199,
+              "median_absolute_individual_difference": 0.30777777777777776,
+              "max_absolute_individual_difference": 1.4111111111111112,
+              "swap_matches": 32,
+              "gates": {
+                "learned": false,
+                "retained": false,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": false
+            }
+          },
+          "passed": false
+        }
+      },
+      "checks": {
+        "shallow_closer": false,
+        "deep_closer": false,
+        "occupancy_no_worse": true,
+        "handoff": false
+      },
+      "passed": false,
+      "durations": {
+        "baseline": {
+          "short": 404,
+          "longer": 103,
+          "returned_shallow": 507
+        },
+        "local_odor": {
+          "short": 913,
+          "longer": 232,
+          "returned_shallow": 1145
+        }
+      },
+      "individuals": [
+        {
+          "id": "00-A",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.93,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 19,
+            "occupancy": 0.74,
+            "returned_shallow": 11,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "delta": 3
+        },
+        {
+          "id": "00-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.94,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 39,
+            "occupancy": 0.4666666666666667,
+            "returned_shallow": 22,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 18,
+            "longer": 4
+          },
+          "delta": 15
+        },
+        {
+          "id": "01-A",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9044444444444445,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 54,
+            "occupancy": 0.6688888888888889,
+            "returned_shallow": 29,
+            "reached_depth": 25,
+            "censored": 0,
+            "short": 22,
+            "longer": 7
+          },
+          "delta": 20
+        },
+        {
+          "id": "01-B",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.9177777777777778,
+            "returned_shallow": 15,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 14,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 54,
+            "occupancy": 0.4811111111111111,
+            "returned_shallow": 25,
+            "reached_depth": 29,
+            "censored": 0,
+            "short": 21,
+            "longer": 4
+          },
+          "delta": 10
+        },
+        {
+          "id": "02-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 12,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 11,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 20,
+            "occupancy": 0.8355555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "delta": -1
+        },
+        {
+          "id": "02-B",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.8755555555555555,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 31,
+            "occupancy": 0.5377777777777778,
+            "returned_shallow": 15,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 14,
+            "longer": 1
+          },
+          "delta": 7
+        },
+        {
+          "id": "03-A",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 45,
+            "occupancy": 0.6988888888888889,
+            "returned_shallow": 30,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 26,
+            "longer": 4
+          },
+          "delta": 27
+        },
+        {
+          "id": "03-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9211111111111111,
+            "returned_shallow": 7,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 36,
+            "occupancy": 0.73,
+            "returned_shallow": 23,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 19,
+            "longer": 4
+          },
+          "delta": 16
+        },
+        {
+          "id": "04-A",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.7977777777777778,
+            "returned_shallow": 7,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 60,
+            "occupancy": 0.5511111111111111,
+            "returned_shallow": 36,
+            "reached_depth": 24,
+            "censored": 0,
+            "short": 28,
+            "longer": 8
+          },
+          "delta": 29
+        },
+        {
+          "id": "04-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9155555555555556,
+            "returned_shallow": 4,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 56,
+            "occupancy": 0.7122222222222222,
+            "returned_shallow": 36,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 28,
+            "longer": 8
+          },
+          "delta": 32
+        },
+        {
+          "id": "05-A",
+          "baseline": {
+            "crossings": 25,
+            "occupancy": 0.8811111111111111,
+            "returned_shallow": 10,
+            "reached_depth": 14,
+            "censored": 1,
+            "short": 8,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 31,
+            "occupancy": 0.8822222222222222,
+            "returned_shallow": 17,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 11,
+            "longer": 6
+          },
+          "delta": 7
+        },
+        {
+          "id": "05-B",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.29777777777777775,
+            "returned_shallow": 13,
+            "reached_depth": 23,
+            "censored": 0,
+            "short": 10,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 41,
+            "occupancy": 0.14333333333333334,
+            "returned_shallow": 24,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 20,
+            "longer": 4
+          },
+          "delta": 11
+        },
+        {
+          "id": "06-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.8466666666666667,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 41,
+            "occupancy": 0.4766666666666667,
+            "returned_shallow": 21,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 16,
+            "longer": 5
+          },
+          "delta": 15
+        },
+        {
+          "id": "06-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 10,
+            "occupancy": 0.8744444444444445,
+            "returned_shallow": 3,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "delta": -1
+        },
+        {
+          "id": "07-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.8533333333333334,
+            "returned_shallow": 2,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 15,
+            "occupancy": 0.7077777777777777,
+            "returned_shallow": 6,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "delta": 4
+        },
+        {
+          "id": "07-B",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 23,
+            "occupancy": 0.5477777777777778,
+            "returned_shallow": 9,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": 3
+        },
+        {
+          "id": "08-A",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.8166666666666667,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 9,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 49,
+            "occupancy": 0.5244444444444445,
+            "returned_shallow": 27,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 21,
+            "longer": 6
+          },
+          "delta": 18
+        },
+        {
+          "id": "08-B",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 20,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 12,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "delta": 11
+        },
+        {
+          "id": "09-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.6833333333333333,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 25,
+            "occupancy": 0.51,
+            "returned_shallow": 10,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 7,
+            "longer": 3
+          },
+          "delta": 7
+        },
+        {
+          "id": "09-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 11,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 31,
+            "occupancy": 0.5388888888888889,
+            "returned_shallow": 18,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 15,
+            "longer": 3
+          },
+          "delta": 7
+        },
+        {
+          "id": "10-A",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9366666666666666,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 19,
+            "occupancy": 0.8033333333333333,
+            "returned_shallow": 7,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "delta": -2
+        },
+        {
+          "id": "10-B",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.8622222222222222,
+            "returned_shallow": 10,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 47,
+            "occupancy": 0.5822222222222222,
+            "returned_shallow": 30,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 23,
+            "longer": 7
+          },
+          "delta": 20
+        },
+        {
+          "id": "11-A",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 20,
+            "occupancy": 0.6611111111111111,
+            "returned_shallow": 8,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "delta": 3
+        },
+        {
+          "id": "11-B",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.9744444444444444,
+            "returned_shallow": 11,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 11,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 21,
+            "occupancy": 0.5555555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "12-A",
+          "baseline": {
+            "crossings": 31,
+            "occupancy": 0.7655555555555555,
+            "returned_shallow": 18,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 12,
+            "longer": 6
+          },
+          "local_odor": {
+            "crossings": 38,
+            "occupancy": 0.69,
+            "returned_shallow": 22,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 19,
+            "longer": 3
+          },
+          "delta": 4
+        },
+        {
+          "id": "12-B",
+          "baseline": {
+            "crossings": 52,
+            "occupancy": 0.7944444444444444,
+            "returned_shallow": 29,
+            "reached_depth": 23,
+            "censored": 0,
+            "short": 21,
+            "longer": 8
+          },
+          "local_odor": {
+            "crossings": 54,
+            "occupancy": 0.3977777777777778,
+            "returned_shallow": 30,
+            "reached_depth": 24,
+            "censored": 0,
+            "short": 23,
+            "longer": 7
+          },
+          "delta": 1
+        },
+        {
+          "id": "13-A",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.4922222222222222,
+            "returned_shallow": 15,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 14,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 18,
+            "occupancy": 0.05444444444444444,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": -6
+        },
+        {
+          "id": "13-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 10,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": 1
+        },
+        {
+          "id": "14-A",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.8722222222222222,
+            "returned_shallow": 18,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 15,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 41,
+            "occupancy": 0.6244444444444445,
+            "returned_shallow": 25,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 18,
+            "longer": 7
+          },
+          "delta": 7
+        },
+        {
+          "id": "14-B",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.7155555555555555,
+            "returned_shallow": 13,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 29,
+            "occupancy": 0.40444444444444444,
+            "returned_shallow": 16,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 12,
+            "longer": 4
+          },
+          "delta": 3
+        },
+        {
+          "id": "15-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.98,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 62,
+            "occupancy": 0.6177777777777778,
+            "returned_shallow": 35,
+            "reached_depth": 26,
+            "censored": 1,
+            "short": 25,
+            "longer": 10
+          },
+          "delta": 31
+        },
+        {
+          "id": "15-B",
+          "baseline": {
+            "crossings": 2,
+            "occupancy": 0.9988888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.8344444444444444,
+            "returned_shallow": 15,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 11,
+            "longer": 4
+          },
+          "delta": 14
+        },
+        {
+          "id": "16-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9733333333333334,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 9,
+            "occupancy": 0.94,
+            "returned_shallow": 2,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "delta": -1
+        },
+        {
+          "id": "16-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.86,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 24,
+            "occupancy": 0.6855555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "delta": 2
+        },
+        {
+          "id": "17-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.8788888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 28,
+            "occupancy": 0.8333333333333334,
+            "returned_shallow": 20,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 17,
+            "longer": 3
+          },
+          "delta": 12
+        },
+        {
+          "id": "17-B",
+          "baseline": {
+            "crossings": 35,
+            "occupancy": 0.8511111111111112,
+            "returned_shallow": 19,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 17,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 28,
+            "occupancy": 0.43333333333333335,
+            "returned_shallow": 13,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "delta": -6
+        },
+        {
+          "id": "18-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 8,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.86,
+            "returned_shallow": 18,
+            "reached_depth": 11,
+            "censored": 1,
+            "short": 16,
+            "longer": 2
+          },
+          "delta": 10
+        },
+        {
+          "id": "18-B",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.8711111111111111,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 11,
+            "occupancy": 0.6111111111111112,
+            "returned_shallow": 5,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "delta": 3
+        },
+        {
+          "id": "19-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9477777777777778,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 12,
+            "occupancy": 0.5222222222222223,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": -2
+        },
+        {
+          "id": "19-B",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.7877777777777778,
+            "returned_shallow": 13,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 28,
+            "occupancy": 0.6222222222222222,
+            "returned_shallow": 13,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "20-A",
+          "baseline": {
+            "crossings": 27,
+            "occupancy": 0.9011111111111111,
+            "returned_shallow": 13,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 12,
+            "occupancy": 0.5522222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": -9
+        },
+        {
+          "id": "20-B",
+          "baseline": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 12,
+            "occupancy": 0.7022222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": 6
+        },
+        {
+          "id": "21-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9533333333333334,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 37,
+            "occupancy": 0.62,
+            "returned_shallow": 16,
+            "reached_depth": 20,
+            "censored": 1,
+            "short": 15,
+            "longer": 1
+          },
+          "delta": 8
+        },
+        {
+          "id": "21-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 35,
+            "occupancy": 0.7577777777777778,
+            "returned_shallow": 20,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 18,
+            "longer": 2
+          },
+          "delta": 16
+        },
+        {
+          "id": "22-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 14,
+            "occupancy": 0.8233333333333334,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 1,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": 3
+        },
+        {
+          "id": "22-B",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 55,
+            "occupancy": 0.6855555555555556,
+            "returned_shallow": 29,
+            "reached_depth": 26,
+            "censored": 0,
+            "short": 27,
+            "longer": 2
+          },
+          "delta": 26
+        },
+        {
+          "id": "23-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 12,
+            "occupancy": 0.7333333333333333,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "delta": 3
+        },
+        {
+          "id": "23-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 7,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 50,
+            "occupancy": 0.7088888888888889,
+            "returned_shallow": 34,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 24,
+            "longer": 10
+          },
+          "delta": 27
+        },
+        {
+          "id": "24-A",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.8511111111111112,
+            "returned_shallow": 11,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 68,
+            "occupancy": 0.35333333333333333,
+            "returned_shallow": 42,
+            "reached_depth": 26,
+            "censored": 0,
+            "short": 31,
+            "longer": 11
+          },
+          "delta": 31
+        },
+        {
+          "id": "24-B",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 50,
+            "occupancy": 0.8388888888888889,
+            "returned_shallow": 32,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 22,
+            "longer": 10
+          },
+          "delta": 27
+        },
+        {
+          "id": "25-A",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.9488888888888889,
+            "returned_shallow": 7,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 29,
+            "occupancy": 0.6711111111111111,
+            "returned_shallow": 16,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 11,
+            "longer": 5
+          },
+          "delta": 9
+        },
+        {
+          "id": "25-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 39,
+            "occupancy": 0.5722222222222222,
+            "returned_shallow": 20,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 14,
+            "longer": 6
+          },
+          "delta": 15
+        },
+        {
+          "id": "26-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9722222222222222,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 38,
+            "occupancy": 0.7122222222222222,
+            "returned_shallow": 17,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 16,
+            "longer": 1
+          },
+          "delta": 9
+        },
+        {
+          "id": "26-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 47,
+            "occupancy": 0.6833333333333333,
+            "returned_shallow": 26,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 23,
+            "longer": 3
+          },
+          "delta": 22
+        },
+        {
+          "id": "27-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 4,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": -1
+        },
+        {
+          "id": "27-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.8455555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 26,
+            "occupancy": 0.6022222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 8,
+            "longer": 4
+          },
+          "delta": 9
+        },
+        {
+          "id": "28-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9655555555555555,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 24,
+            "occupancy": 0.7377777777777778,
+            "returned_shallow": 14,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 13,
+            "longer": 1
+          },
+          "delta": 6
+        },
+        {
+          "id": "28-B",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9166666666666666,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 55,
+            "occupancy": 0.4211111111111111,
+            "returned_shallow": 32,
+            "reached_depth": 23,
+            "censored": 0,
+            "short": 26,
+            "longer": 6
+          },
+          "delta": 28
+        },
+        {
+          "id": "29-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.8766666666666667,
+            "returned_shallow": 5,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 26,
+            "occupancy": 0.25555555555555554,
+            "returned_shallow": 13,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "delta": 8
+        },
+        {
+          "id": "29-B",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9822222222222222,
+            "returned_shallow": 7,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 15,
+            "occupancy": 0.9011111111111111,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "delta": 1
+        },
+        {
+          "id": "30-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.6533333333333333,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 37,
+            "occupancy": 0.45555555555555555,
+            "returned_shallow": 16,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 11,
+            "longer": 5
+          },
+          "delta": 12
+        },
+        {
+          "id": "30-B",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.7911111111111111,
+            "returned_shallow": 8,
+            "reached_depth": 14,
+            "censored": 1,
+            "short": 5,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 43,
+            "occupancy": 0.6188888888888889,
+            "returned_shallow": 28,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 21,
+            "longer": 7
+          },
+          "delta": 20
+        },
+        {
+          "id": "31-A",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 12,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 9,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 50,
+            "occupancy": 0.73,
+            "returned_shallow": 31,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 26,
+            "longer": 5
+          },
+          "delta": 19
+        },
+        {
+          "id": "31-B",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.8766666666666667,
+            "returned_shallow": 23,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 19,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 52,
+            "occupancy": 0.38222222222222224,
+            "returned_shallow": 32,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 24,
+            "longer": 8
+          },
+          "delta": 9
+        }
+      ],
+      "increases": {
+        "ids": [
+          "04-B",
+          "15-A",
+          "24-A"
+        ],
+        "subtotal": 94,
+        "remainder": 544
+      },
+      "decreases": {
+        "ids": [
+          "20-A",
+          "13-A",
+          "17-B"
+        ],
+        "subtotal": -21,
+        "remainder": 659
+      }
+    },
+    "replication": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 21.578125,
+          "occupancy": 0.8900347222222222,
+          "returned_shallow": 11.4375,
+          "reached_depth": 10.0625,
+          "censored": 0.078125
+        },
+        "local_odor": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 27.578125,
+          "occupancy": 0.6280729166666666,
+          "returned_shallow": 14.265625,
+          "reached_depth": 13.265625,
+          "censored": 0.046875
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 10.901785714285714,
+          "reached_depth": 7.919642857142858,
+          "occupancy": 0.2322493424035017
+        },
+        "local_odor": {
+          "returned_shallow": 13.729910714285714,
+          "reached_depth": 11.122767857142858,
+          "occupancy": 0.029712463152053892
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.769375,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.72875,
+                    0.7991666666666667,
+                    0.74,
+                    0.7683333333333333,
+                    0.8041666666666667,
+                    0.7758333333333334
+                  ]
+                },
+                "own": {
+                  "mean": 0.73875,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7308333333333333,
+                    0.8404166666666667,
+                    0.7220833333333333,
+                    0.8075,
+                    0.6891666666666667,
+                    0.6425
+                  ]
+                },
+                "swap": {
+                  "mean": -0.821388888888889,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.745,
+                    -0.8004166666666667,
+                    -0.79625,
+                    -0.82625,
+                    -0.86625,
+                    -0.8941666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": -0.08291666666666667,
+                  "nonpositive": 19,
+                  "windows": [
+                    -0.12416666666666666,
+                    -0.13166666666666665,
+                    -0.018333333333333326,
+                    0.10749999999999998,
+                    -0.02166666666666666,
+                    -0.3091666666666667
+                  ]
+                }
+              },
+              "own_minus_source": -0.030625000000000013,
+              "median_absolute_individual_difference": 0.14222222222222225,
+              "max_absolute_individual_difference": 1.3555555555555556,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.8038194444444444,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6545833333333333,
+                    0.80875,
+                    0.8366666666666667,
+                    0.8145833333333333,
+                    0.8633333333333333,
+                    0.845
+                  ]
+                },
+                "own": {
+                  "mean": 0.821388888888889,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.745,
+                    0.8004166666666667,
+                    0.79625,
+                    0.82625,
+                    0.86625,
+                    0.8941666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.73875,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.7308333333333333,
+                    -0.8404166666666667,
+                    -0.7220833333333333,
+                    -0.8075,
+                    -0.6891666666666667,
+                    -0.6425
+                  ]
+                },
+                "empty": {
+                  "mean": 0.08291666666666667,
+                  "nonpositive": 13,
+                  "windows": [
+                    0.12416666666666666,
+                    0.13166666666666665,
+                    0.018333333333333326,
+                    -0.10749999999999998,
+                    0.02166666666666666,
+                    0.3091666666666667
+                  ]
+                }
+              },
+              "own_minus_source": 0.017569444444444526,
+              "median_absolute_individual_difference": 0.0788888888888889,
+              "max_absolute_individual_difference": 0.5,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "local_odor": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.3090277777777778,
+                  "nonpositive": 4,
+                  "windows": [
+                    0.3620833333333333,
+                    0.40499999999999997,
+                    0.19666666666666666,
+                    0.26666666666666666,
+                    0.21333333333333335,
+                    0.41041666666666665
+                  ]
+                },
+                "own": {
+                  "mean": 0.19784722222222223,
+                  "nonpositive": 11,
+                  "windows": [
+                    0.12833333333333333,
+                    0.1745833333333333,
+                    0.22833333333333333,
+                    0.435,
+                    0.24833333333333335,
+                    -0.02749999999999999
+                  ]
+                },
+                "swap": {
+                  "mean": -0.31444444444444447,
+                  "nonpositive": 26,
+                  "windows": [
+                    -0.21708333333333332,
+                    -0.35333333333333333,
+                    -0.3525,
+                    -0.21041666666666667,
+                    -0.225,
+                    -0.5283333333333333
+                  ]
+                },
+                "empty": {
+                  "mean": -0.08291666666666667,
+                  "nonpositive": 19,
+                  "windows": [
+                    -0.12416666666666666,
+                    -0.13166666666666665,
+                    -0.018333333333333326,
+                    0.10749999999999998,
+                    -0.02166666666666666,
+                    -0.3091666666666667
+                  ]
+                }
+              },
+              "own_minus_source": -0.11118055555555556,
+              "median_absolute_individual_difference": 0.27111111111111114,
+              "max_absolute_individual_difference": 1.1644444444444444,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": false,
+                "close": false,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": false
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.2229861111111111,
+                  "nonpositive": 9,
+                  "windows": [
+                    -0.022916666666666655,
+                    0.09250000000000001,
+                    0.3204166666666667,
+                    0.3545833333333333,
+                    0.33875,
+                    0.25458333333333333
+                  ]
+                },
+                "own": {
+                  "mean": 0.31444444444444447,
+                  "nonpositive": 6,
+                  "windows": [
+                    0.21708333333333332,
+                    0.35333333333333333,
+                    0.3525,
+                    0.21041666666666667,
+                    0.225,
+                    0.5283333333333333
+                  ]
+                },
+                "swap": {
+                  "mean": -0.19784722222222223,
+                  "nonpositive": 21,
+                  "windows": [
+                    -0.12833333333333333,
+                    -0.1745833333333333,
+                    -0.22833333333333333,
+                    -0.435,
+                    -0.24833333333333335,
+                    0.02749999999999999
+                  ]
+                },
+                "empty": {
+                  "mean": 0.08291666666666667,
+                  "nonpositive": 13,
+                  "windows": [
+                    0.12416666666666666,
+                    0.13166666666666665,
+                    0.018333333333333326,
+                    -0.10749999999999998,
+                    0.02166666666666666,
+                    0.3091666666666667
+                  ]
+                }
+              },
+              "own_minus_source": 0.09145833333333336,
+              "median_absolute_individual_difference": 0.4,
+              "max_absolute_individual_difference": 0.9733333333333334,
+              "swap_matches": 32,
+              "gates": {
+                "learned": false,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": false,
+                "follows_other": true
+              },
+              "passed": false
+            }
+          },
+          "passed": false
+        }
+      },
+      "checks": {
+        "shallow_closer": false,
+        "deep_closer": false,
+        "occupancy_no_worse": true,
+        "handoff": false
+      },
+      "passed": false,
+      "durations": {
+        "baseline": {
+          "short": 569,
+          "longer": 163,
+          "returned_shallow": 732
+        },
+        "local_odor": {
+          "short": 711,
+          "longer": 202,
+          "returned_shallow": 913
+        }
+      },
+      "individuals": [
+        {
+          "id": "00-A",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.9311111111111111,
+            "returned_shallow": 16,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 10,
+            "longer": 6
+          },
+          "local_odor": {
+            "crossings": 18,
+            "occupancy": 0.8455555555555555,
+            "returned_shallow": 11,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "delta": -5
+        },
+        {
+          "id": "00-B",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.7888888888888889,
+            "returned_shallow": 21,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 15,
+            "longer": 6
+          },
+          "local_odor": {
+            "crossings": 36,
+            "occupancy": 0.26555555555555554,
+            "returned_shallow": 18,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 14,
+            "longer": 4
+          },
+          "delta": -3
+        },
+        {
+          "id": "01-A",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.8822222222222222,
+            "returned_shallow": 8,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.7522222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "delta": 3
+        },
+        {
+          "id": "01-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9233333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 33,
+            "occupancy": 0.6988888888888889,
+            "returned_shallow": 14,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "delta": 6
+        },
+        {
+          "id": "02-A",
+          "baseline": {
+            "crossings": 32,
+            "occupancy": 0.8188888888888889,
+            "returned_shallow": 17,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 13,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 23,
+            "occupancy": 0.37666666666666665,
+            "returned_shallow": 14,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 12,
+            "longer": 2
+          },
+          "delta": -3
+        },
+        {
+          "id": "02-B",
+          "baseline": {
+            "crossings": 39,
+            "occupancy": 0.7633333333333333,
+            "returned_shallow": 18,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 15,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 11,
+            "occupancy": 0.67,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -14
+        },
+        {
+          "id": "03-A",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 26,
+            "occupancy": 0.4577777777777778,
+            "returned_shallow": 14,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 5
+          },
+          "delta": 9
+        },
+        {
+          "id": "03-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9711111111111111,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 22,
+            "occupancy": 0.7522222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "delta": 4
+        },
+        {
+          "id": "04-A",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.27666666666666667,
+            "returned_shallow": 19,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 13,
+            "longer": 6
+          },
+          "local_odor": {
+            "crossings": 17,
+            "occupancy": 0.1988888888888889,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "delta": -10
+        },
+        {
+          "id": "04-B",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.8888888888888888,
+            "returned_shallow": 19,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 13,
+            "longer": 6
+          },
+          "local_odor": {
+            "crossings": 15,
+            "occupancy": 0.8244444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 8,
+            "longer": 0
+          },
+          "delta": -11
+        },
+        {
+          "id": "05-A",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 32,
+            "occupancy": 0.65,
+            "returned_shallow": 18,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 15,
+            "longer": 3
+          },
+          "delta": 16
+        },
+        {
+          "id": "05-B",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9555555555555556,
+            "returned_shallow": 5,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 40,
+            "occupancy": 0.6377777777777778,
+            "returned_shallow": 25,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 22,
+            "longer": 3
+          },
+          "delta": 20
+        },
+        {
+          "id": "06-A",
+          "baseline": {
+            "crossings": 27,
+            "occupancy": 0.8688888888888889,
+            "returned_shallow": 16,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 7,
+            "occupancy": 0.6377777777777778,
+            "returned_shallow": 0,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": -16
+        },
+        {
+          "id": "06-B",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.7755555555555556,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 11,
+            "occupancy": 0.7544444444444445,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "delta": -2
+        },
+        {
+          "id": "07-A",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.8955555555555555,
+            "returned_shallow": 0,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 11,
+            "occupancy": 0.8722222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": 4
+        },
+        {
+          "id": "07-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.8511111111111112,
+            "returned_shallow": 6,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 21,
+            "occupancy": 0.14555555555555555,
+            "returned_shallow": 11,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "delta": 5
+        },
+        {
+          "id": "08-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9522222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 26,
+            "occupancy": 0.7966666666666666,
+            "returned_shallow": 15,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 12,
+            "longer": 3
+          },
+          "delta": 11
+        },
+        {
+          "id": "08-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9733333333333334,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.51,
+            "returned_shallow": 13,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "delta": 4
+        },
+        {
+          "id": "09-A",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.9211111111111111,
+            "returned_shallow": 19,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 17,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.7177777777777777,
+            "returned_shallow": 14,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 6,
+            "longer": 8
+          },
+          "delta": -5
+        },
+        {
+          "id": "09-B",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.9455555555555556,
+            "returned_shallow": 17,
+            "reached_depth": 10,
+            "censored": 1,
+            "short": 12,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 16,
+            "occupancy": 0.55,
+            "returned_shallow": 6,
+            "reached_depth": 9,
+            "censored": 1,
+            "short": 4,
+            "longer": 2
+          },
+          "delta": -11
+        },
+        {
+          "id": "10-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.8333333333333334,
+            "returned_shallow": 7,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 44,
+            "occupancy": 0.5777777777777777,
+            "returned_shallow": 28,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 20,
+            "longer": 8
+          },
+          "delta": 21
+        },
+        {
+          "id": "10-B",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 3,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 7,
+            "occupancy": 0.9822222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 3
+          },
+          "delta": 1
+        },
+        {
+          "id": "11-A",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.8277777777777777,
+            "returned_shallow": 16,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 40,
+            "occupancy": 0.3622222222222222,
+            "returned_shallow": 24,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 18,
+            "longer": 6
+          },
+          "delta": 8
+        },
+        {
+          "id": "11-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 12,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 21,
+            "occupancy": 0.9277777777777778,
+            "returned_shallow": 10,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 10,
+            "longer": 0
+          },
+          "delta": -2
+        },
+        {
+          "id": "12-A",
+          "baseline": {
+            "crossings": 42,
+            "occupancy": 0.9122222222222223,
+            "returned_shallow": 28,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 19,
+            "longer": 9
+          },
+          "local_odor": {
+            "crossings": 32,
+            "occupancy": 0.15666666666666668,
+            "returned_shallow": 14,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "delta": -14
+        },
+        {
+          "id": "12-B",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 15,
+            "occupancy": 0.9511111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "delta": 5
+        },
+        {
+          "id": "13-A",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 13,
+            "occupancy": 0.9211111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": 3
+        },
+        {
+          "id": "13-B",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.91,
+            "returned_shallow": 5,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 13,
+            "occupancy": 0.2477777777777778,
+            "returned_shallow": 5,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "14-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 22,
+            "occupancy": 0.93,
+            "returned_shallow": 11,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 11,
+            "longer": 0
+          },
+          "delta": 6
+        },
+        {
+          "id": "14-B",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.8277777777777777,
+            "returned_shallow": 9,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 22,
+            "occupancy": 0.19111111111111112,
+            "returned_shallow": 10,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 1
+          },
+          "delta": 1
+        },
+        {
+          "id": "15-A",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.8055555555555556,
+            "returned_shallow": 18,
+            "reached_depth": 14,
+            "censored": 1,
+            "short": 13,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 47,
+            "occupancy": 0.40444444444444444,
+            "returned_shallow": 29,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 21,
+            "longer": 8
+          },
+          "delta": 11
+        },
+        {
+          "id": "15-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 17,
+            "occupancy": 0.9088888888888889,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 9,
+            "longer": 0
+          },
+          "delta": 5
+        },
+        {
+          "id": "16-A",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9211111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 17,
+            "occupancy": 0.8255555555555556,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "delta": 3
+        },
+        {
+          "id": "16-B",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.8988888888888888,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 21,
+            "occupancy": 0.8144444444444444,
+            "returned_shallow": 13,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "delta": 10
+        },
+        {
+          "id": "17-A",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.8577777777777778,
+            "returned_shallow": 11,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 38,
+            "occupancy": 0.7666666666666667,
+            "returned_shallow": 24,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 17,
+            "longer": 7
+          },
+          "delta": 13
+        },
+        {
+          "id": "17-B",
+          "baseline": {
+            "crossings": 35,
+            "occupancy": 0.7811111111111111,
+            "returned_shallow": 16,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 33,
+            "occupancy": 0.59,
+            "returned_shallow": 17,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 11,
+            "longer": 6
+          },
+          "delta": 1
+        },
+        {
+          "id": "18-A",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 27,
+            "occupancy": 0.74,
+            "returned_shallow": 13,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "delta": 11
+        },
+        {
+          "id": "18-B",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.6044444444444445,
+            "returned_shallow": 13,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 8,
+            "longer": 5
+          },
+          "delta": 5
+        },
+        {
+          "id": "19-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 26,
+            "occupancy": 0.6377777777777778,
+            "returned_shallow": 14,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "delta": 8
+        },
+        {
+          "id": "19-B",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 25,
+            "occupancy": 0.78,
+            "returned_shallow": 16,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "delta": 14
+        },
+        {
+          "id": "20-A",
+          "baseline": {
+            "crossings": 37,
+            "occupancy": 0.9077777777777778,
+            "returned_shallow": 22,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 17,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.2411111111111111,
+            "returned_shallow": 19,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 16,
+            "longer": 3
+          },
+          "delta": -3
+        },
+        {
+          "id": "20-B",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9755555555555555,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 20,
+            "occupancy": 0.9077777777777778,
+            "returned_shallow": 16,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "delta": 11
+        },
+        {
+          "id": "21-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9066666666666666,
+            "returned_shallow": 9,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 25,
+            "occupancy": 0.7366666666666667,
+            "returned_shallow": 14,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "delta": 5
+        },
+        {
+          "id": "21-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 9,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 28,
+            "occupancy": 0.7688888888888888,
+            "returned_shallow": 12,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "delta": 3
+        },
+        {
+          "id": "22-A",
+          "baseline": {
+            "crossings": 39,
+            "occupancy": 0.8977777777777778,
+            "returned_shallow": 23,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 20,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 31,
+            "occupancy": 0.45444444444444443,
+            "returned_shallow": 16,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 11,
+            "longer": 5
+          },
+          "delta": -7
+        },
+        {
+          "id": "22-B",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.8688888888888889,
+            "returned_shallow": 13,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 31,
+            "occupancy": 0.6688888888888889,
+            "returned_shallow": 17,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 14,
+            "longer": 3
+          },
+          "delta": 4
+        },
+        {
+          "id": "23-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 24,
+            "occupancy": 0.6233333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "23-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 7,
+            "occupancy": 0.7177777777777777,
+            "returned_shallow": 1,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": -4
+        },
+        {
+          "id": "24-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9166666666666666,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 51,
+            "occupancy": 0.6166666666666667,
+            "returned_shallow": 31,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 29,
+            "longer": 2
+          },
+          "delta": 27
+        },
+        {
+          "id": "24-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 27,
+            "occupancy": 0.7855555555555556,
+            "returned_shallow": 13,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 10,
+            "longer": 3
+          },
+          "delta": 8
+        },
+        {
+          "id": "25-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 7,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 11,
+            "occupancy": 0.8877777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "25-B",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9744444444444444,
+            "returned_shallow": 15,
+            "reached_depth": 4,
+            "censored": 1,
+            "short": 10,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 37,
+            "occupancy": 0.2777777777777778,
+            "returned_shallow": 23,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 18,
+            "longer": 5
+          },
+          "delta": 8
+        },
+        {
+          "id": "26-A",
+          "baseline": {
+            "crossings": 59,
+            "occupancy": 0.5533333333333333,
+            "returned_shallow": 28,
+            "reached_depth": 30,
+            "censored": 1,
+            "short": 22,
+            "longer": 6
+          },
+          "local_odor": {
+            "crossings": 54,
+            "occupancy": 0.2644444444444444,
+            "returned_shallow": 27,
+            "reached_depth": 27,
+            "censored": 0,
+            "short": 22,
+            "longer": 5
+          },
+          "delta": -1
+        },
+        {
+          "id": "26-B",
+          "baseline": {
+            "crossings": 38,
+            "occupancy": 0.9011111111111111,
+            "returned_shallow": 25,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 21,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 58,
+            "occupancy": 0.7844444444444445,
+            "returned_shallow": 33,
+            "reached_depth": 25,
+            "censored": 0,
+            "short": 26,
+            "longer": 7
+          },
+          "delta": 8
+        },
+        {
+          "id": "27-A",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.8822222222222222,
+            "returned_shallow": 18,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 15,
+            "longer": 3
+          },
+          "local_odor": {
+            "crossings": 37,
+            "occupancy": 0.33666666666666667,
+            "returned_shallow": 20,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 17,
+            "longer": 3
+          },
+          "delta": 2
+        },
+        {
+          "id": "27-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9655555555555555,
+            "returned_shallow": 10,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 11,
+            "occupancy": 0.9288888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "delta": -6
+        },
+        {
+          "id": "28-A",
+          "baseline": {
+            "crossings": 41,
+            "occupancy": 0.8788888888888889,
+            "returned_shallow": 22,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 17,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 45,
+            "occupancy": 0.48777777777777775,
+            "returned_shallow": 20,
+            "reached_depth": 25,
+            "censored": 0,
+            "short": 15,
+            "longer": 5
+          },
+          "delta": -2
+        },
+        {
+          "id": "28-B",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 1,
+            "short": 8,
+            "longer": 1
+          },
+          "local_odor": {
+            "crossings": 39,
+            "occupancy": 0.6955555555555556,
+            "returned_shallow": 24,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 18,
+            "longer": 6
+          },
+          "delta": 15
+        },
+        {
+          "id": "29-A",
+          "baseline": {
+            "crossings": 44,
+            "occupancy": 0.6,
+            "returned_shallow": 20,
+            "reached_depth": 24,
+            "censored": 0,
+            "short": 16,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 37,
+            "occupancy": 0.5688888888888889,
+            "returned_shallow": 14,
+            "reached_depth": 22,
+            "censored": 1,
+            "short": 12,
+            "longer": 2
+          },
+          "delta": -6
+        },
+        {
+          "id": "29-B",
+          "baseline": {
+            "crossings": 39,
+            "occupancy": 0.5966666666666667,
+            "returned_shallow": 17,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 13,
+            "longer": 4
+          },
+          "local_odor": {
+            "crossings": 49,
+            "occupancy": 0.48333333333333334,
+            "returned_shallow": 24,
+            "reached_depth": 24,
+            "censored": 1,
+            "short": 21,
+            "longer": 3
+          },
+          "delta": 7
+        },
+        {
+          "id": "30-A",
+          "baseline": {
+            "crossings": 44,
+            "occupancy": 0.7877777777777778,
+            "returned_shallow": 23,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 18,
+            "longer": 5
+          },
+          "local_odor": {
+            "crossings": 44,
+            "occupancy": 0.5388888888888889,
+            "returned_shallow": 23,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 15,
+            "longer": 8
+          },
+          "delta": 0
+        },
+        {
+          "id": "30-B",
+          "baseline": {
+            "crossings": 50,
+            "occupancy": 0.8388888888888889,
+            "returned_shallow": 34,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 27,
+            "longer": 7
+          },
+          "local_odor": {
+            "crossings": 38,
+            "occupancy": 0.6144444444444445,
+            "returned_shallow": 17,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 13,
+            "longer": 4
+          },
+          "delta": -17
+        },
+        {
+          "id": "31-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9233333333333333,
+            "returned_shallow": 12,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "local_odor": {
+            "crossings": 36,
+            "occupancy": 0.7811111111111111,
+            "returned_shallow": 21,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 17,
+            "longer": 4
+          },
+          "delta": 9
+        },
+        {
+          "id": "31-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "local_odor": {
+            "crossings": 30,
+            "occupancy": 0.5911111111111111,
+            "returned_shallow": 14,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 8,
+            "longer": 6
+          },
+          "delta": 11
+        }
+      ],
+      "increases": {
+        "ids": [
+          "24-A",
+          "10-A",
+          "05-B"
+        ],
+        "subtotal": 68,
+        "remainder": 113
+      },
+      "decreases": {
+        "ids": [
+          "30-B",
+          "06-A",
+          "02-B"
+        ],
+        "subtotal": -47,
+        "remainder": 228
+      }
+    }
+  },
+  "passed": false
+}
