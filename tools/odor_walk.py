@@ -38,14 +38,16 @@ def odor_values(memory):
     return [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
 
 
-def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=None, dt_at_position=None):
-    """Advance once per observed frame, optionally selecting model time from the current position."""
+def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=None, dt_at_position=None,
+                   step_inertia=False):
+    """Advance one observed frame at a time, projecting each move onto the unit disk."""
     steps = gaussian_steps(seed) if steps is None else iter(steps)
     values = odor_values(memory)
     ports = (0.60 * a_side, -0.60 * a_side)
     diffusion = math.sqrt(2 * 0.08 * step_dt)
     radius_squared = None if odor_radius is None else odor_radius**2
     x = y = 0.
+    last_dx = last_dy = 0.
     for _ in range(STEPS):
         if dt_at_position is not None:
             step_dt = dt_at_position(x, y)
@@ -60,11 +62,18 @@ def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=
             gx += strength * dx
             gy -= strength * y
         nx, ny = next(steps)
-        x += 0.55 * step_dt * gx + diffusion * nx
-        y += 0.55 * step_dt * gy + diffusion * ny
+        dx = 0.55 * step_dt * gx + diffusion * nx
+        dy = 0.55 * step_dt * gy + diffusion * ny
+        if step_inertia:
+            start_x, start_y = x, y
+            dx, dy = (dx + last_dx) / 2, (dy + last_dy) / 2
+        x += dx
+        y += dy
         radius = math.hypot(x, y)
         if radius > 1:
             x, y = x / radius, y / radius
+        if step_inertia:
+            last_dx, last_dy = x - start_x, y - start_y
         yield x, y
 
 
