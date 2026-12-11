@@ -1,0 +1,1334 @@
+{
+  "primary_depth": 0.25,
+  "groups": {
+    "initial": {
+      "n": 64,
+      "crossings": 1342,
+      "totals": {
+        "0.125": {
+          "returned_shallow": 444,
+          "reached_depth": 898,
+          "censored": 0
+        },
+        "0.25": {
+          "returned_shallow": 687,
+          "reached_depth": 655,
+          "censored": 0
+        },
+        "0.5": {
+          "returned_shallow": 875,
+          "reached_depth": 465,
+          "censored": 2
+        }
+      },
+      "primary_units": [
+        {
+          "pair": 0,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 1,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "pair": 0,
+          "target": "B",
+          "crossings": 33,
+          "returned_shallow": 14,
+          "reached_depth": 19,
+          "censored": 0
+        },
+        {
+          "pair": 1,
+          "target": "A",
+          "crossings": 46,
+          "returned_shallow": 22,
+          "reached_depth": 24,
+          "censored": 0
+        },
+        {
+          "pair": 1,
+          "target": "B",
+          "crossings": 19,
+          "returned_shallow": 9,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 2,
+          "target": "A",
+          "crossings": 8,
+          "returned_shallow": 3,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 2,
+          "target": "B",
+          "crossings": 23,
+          "returned_shallow": 11,
+          "reached_depth": 12,
+          "censored": 0
+        },
+        {
+          "pair": 3,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 2,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 3,
+          "target": "B",
+          "crossings": 18,
+          "returned_shallow": 7,
+          "reached_depth": 11,
+          "censored": 0
+        },
+        {
+          "pair": 4,
+          "target": "A",
+          "crossings": 32,
+          "returned_shallow": 15,
+          "reached_depth": 17,
+          "censored": 0
+        },
+        {
+          "pair": 4,
+          "target": "B",
+          "crossings": 28,
+          "returned_shallow": 13,
+          "reached_depth": 15,
+          "censored": 0
+        },
+        {
+          "pair": 5,
+          "target": "A",
+          "crossings": 18,
+          "returned_shallow": 10,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 5,
+          "target": "B",
+          "crossings": 26,
+          "returned_shallow": 12,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 6,
+          "target": "A",
+          "crossings": 19,
+          "returned_shallow": 13,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 6,
+          "target": "B",
+          "crossings": 25,
+          "returned_shallow": 11,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 7,
+          "target": "A",
+          "crossings": 10,
+          "returned_shallow": 4,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 7,
+          "target": "B",
+          "crossings": 10,
+          "returned_shallow": 3,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 8,
+          "target": "A",
+          "crossings": 14,
+          "returned_shallow": 6,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 8,
+          "target": "B",
+          "crossings": 8,
+          "returned_shallow": 1,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 9,
+          "target": "A",
+          "crossings": 21,
+          "returned_shallow": 11,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 9,
+          "target": "B",
+          "crossings": 21,
+          "returned_shallow": 8,
+          "reached_depth": 13,
+          "censored": 0
+        },
+        {
+          "pair": 10,
+          "target": "A",
+          "crossings": 30,
+          "returned_shallow": 16,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 10,
+          "target": "B",
+          "crossings": 31,
+          "returned_shallow": 17,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 11,
+          "target": "A",
+          "crossings": 25,
+          "returned_shallow": 13,
+          "reached_depth": 12,
+          "censored": 0
+        },
+        {
+          "pair": 11,
+          "target": "B",
+          "crossings": 45,
+          "returned_shallow": 25,
+          "reached_depth": 20,
+          "censored": 0
+        },
+        {
+          "pair": 12,
+          "target": "A",
+          "crossings": 44,
+          "returned_shallow": 26,
+          "reached_depth": 18,
+          "censored": 0
+        },
+        {
+          "pair": 12,
+          "target": "B",
+          "crossings": 57,
+          "returned_shallow": 33,
+          "reached_depth": 24,
+          "censored": 0
+        },
+        {
+          "pair": 13,
+          "target": "A",
+          "crossings": 17,
+          "returned_shallow": 6,
+          "reached_depth": 11,
+          "censored": 0
+        },
+        {
+          "pair": 13,
+          "target": "B",
+          "crossings": 2,
+          "returned_shallow": 1,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "pair": 14,
+          "target": "A",
+          "crossings": 17,
+          "returned_shallow": 7,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 14,
+          "target": "B",
+          "crossings": 33,
+          "returned_shallow": 15,
+          "reached_depth": 18,
+          "censored": 0
+        },
+        {
+          "pair": 15,
+          "target": "A",
+          "crossings": 7,
+          "returned_shallow": 5,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 15,
+          "target": "B",
+          "crossings": 12,
+          "returned_shallow": 5,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 16,
+          "target": "A",
+          "crossings": 46,
+          "returned_shallow": 25,
+          "reached_depth": 21,
+          "censored": 0
+        },
+        {
+          "pair": 16,
+          "target": "B",
+          "crossings": 3,
+          "returned_shallow": 1,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 17,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 2,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 17,
+          "target": "B",
+          "crossings": 21,
+          "returned_shallow": 9,
+          "reached_depth": 12,
+          "censored": 0
+        },
+        {
+          "pair": 18,
+          "target": "A",
+          "crossings": 26,
+          "returned_shallow": 16,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 18,
+          "target": "B",
+          "crossings": 17,
+          "returned_shallow": 8,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 19,
+          "target": "A",
+          "crossings": 28,
+          "returned_shallow": 14,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 19,
+          "target": "B",
+          "crossings": 8,
+          "returned_shallow": 2,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 20,
+          "target": "A",
+          "crossings": 22,
+          "returned_shallow": 12,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 20,
+          "target": "B",
+          "crossings": 8,
+          "returned_shallow": 1,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 21,
+          "target": "A",
+          "crossings": 14,
+          "returned_shallow": 7,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 21,
+          "target": "B",
+          "crossings": 42,
+          "returned_shallow": 29,
+          "reached_depth": 13,
+          "censored": 0
+        },
+        {
+          "pair": 22,
+          "target": "A",
+          "crossings": 15,
+          "returned_shallow": 7,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 22,
+          "target": "B",
+          "crossings": 40,
+          "returned_shallow": 24,
+          "reached_depth": 16,
+          "censored": 0
+        },
+        {
+          "pair": 23,
+          "target": "A",
+          "crossings": 15,
+          "returned_shallow": 9,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 23,
+          "target": "B",
+          "crossings": 14,
+          "returned_shallow": 7,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 24,
+          "target": "A",
+          "crossings": 20,
+          "returned_shallow": 11,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 24,
+          "target": "B",
+          "crossings": 13,
+          "returned_shallow": 5,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 25,
+          "target": "A",
+          "crossings": 51,
+          "returned_shallow": 31,
+          "reached_depth": 20,
+          "censored": 0
+        },
+        {
+          "pair": 25,
+          "target": "B",
+          "crossings": 27,
+          "returned_shallow": 12,
+          "reached_depth": 15,
+          "censored": 0
+        },
+        {
+          "pair": 26,
+          "target": "A",
+          "crossings": 34,
+          "returned_shallow": 17,
+          "reached_depth": 17,
+          "censored": 0
+        },
+        {
+          "pair": 26,
+          "target": "B",
+          "crossings": 4,
+          "returned_shallow": 3,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "pair": 27,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 0,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 27,
+          "target": "B",
+          "crossings": 7,
+          "returned_shallow": 3,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 28,
+          "target": "A",
+          "crossings": 28,
+          "returned_shallow": 17,
+          "reached_depth": 11,
+          "censored": 0
+        },
+        {
+          "pair": 28,
+          "target": "B",
+          "crossings": 8,
+          "returned_shallow": 5,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "pair": 29,
+          "target": "A",
+          "crossings": 14,
+          "returned_shallow": 7,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 29,
+          "target": "B",
+          "crossings": 9,
+          "returned_shallow": 4,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 30,
+          "target": "A",
+          "crossings": 27,
+          "returned_shallow": 17,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 30,
+          "target": "B",
+          "crossings": 10,
+          "returned_shallow": 5,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 31,
+          "target": "A",
+          "crossings": 28,
+          "returned_shallow": 16,
+          "reached_depth": 12,
+          "censored": 0
+        },
+        {
+          "pair": 31,
+          "target": "B",
+          "crossings": 28,
+          "returned_shallow": 16,
+          "reached_depth": 12,
+          "censored": 0
+        }
+      ]
+    },
+    "replication": {
+      "n": 64,
+      "crossings": 1208,
+      "totals": {
+        "0.125": {
+          "returned_shallow": 420,
+          "reached_depth": 787,
+          "censored": 1
+        },
+        "0.25": {
+          "returned_shallow": 614,
+          "reached_depth": 592,
+          "censored": 2
+        },
+        "0.5": {
+          "returned_shallow": 804,
+          "reached_depth": 401,
+          "censored": 3
+        }
+      },
+      "primary_units": [
+        {
+          "pair": 0,
+          "target": "A",
+          "crossings": 19,
+          "returned_shallow": 10,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 0,
+          "target": "B",
+          "crossings": 19,
+          "returned_shallow": 9,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 1,
+          "target": "A",
+          "crossings": 17,
+          "returned_shallow": 8,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 1,
+          "target": "B",
+          "crossings": 8,
+          "returned_shallow": 4,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 2,
+          "target": "A",
+          "crossings": 25,
+          "returned_shallow": 11,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 2,
+          "target": "B",
+          "crossings": 36,
+          "returned_shallow": 18,
+          "reached_depth": 18,
+          "censored": 0
+        },
+        {
+          "pair": 3,
+          "target": "A",
+          "crossings": 16,
+          "returned_shallow": 6,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 3,
+          "target": "B",
+          "crossings": 28,
+          "returned_shallow": 14,
+          "reached_depth": 14,
+          "censored": 0
+        },
+        {
+          "pair": 4,
+          "target": "A",
+          "crossings": 8,
+          "returned_shallow": 5,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "pair": 4,
+          "target": "B",
+          "crossings": 9,
+          "returned_shallow": 4,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 5,
+          "target": "A",
+          "crossings": 30,
+          "returned_shallow": 11,
+          "reached_depth": 18,
+          "censored": 1
+        },
+        {
+          "pair": 5,
+          "target": "B",
+          "crossings": 12,
+          "returned_shallow": 6,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 6,
+          "target": "A",
+          "crossings": 12,
+          "returned_shallow": 7,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 6,
+          "target": "B",
+          "crossings": 52,
+          "returned_shallow": 26,
+          "reached_depth": 26,
+          "censored": 0
+        },
+        {
+          "pair": 7,
+          "target": "A",
+          "crossings": 11,
+          "returned_shallow": 5,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 7,
+          "target": "B",
+          "crossings": 18,
+          "returned_shallow": 10,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 8,
+          "target": "A",
+          "crossings": 42,
+          "returned_shallow": 24,
+          "reached_depth": 18,
+          "censored": 0
+        },
+        {
+          "pair": 8,
+          "target": "B",
+          "crossings": 42,
+          "returned_shallow": 26,
+          "reached_depth": 16,
+          "censored": 0
+        },
+        {
+          "pair": 9,
+          "target": "A",
+          "crossings": 30,
+          "returned_shallow": 15,
+          "reached_depth": 15,
+          "censored": 0
+        },
+        {
+          "pair": 9,
+          "target": "B",
+          "crossings": 12,
+          "returned_shallow": 6,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 10,
+          "target": "A",
+          "crossings": 13,
+          "returned_shallow": 7,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 10,
+          "target": "B",
+          "crossings": 37,
+          "returned_shallow": 25,
+          "reached_depth": 12,
+          "censored": 0
+        },
+        {
+          "pair": 11,
+          "target": "A",
+          "crossings": 11,
+          "returned_shallow": 5,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 11,
+          "target": "B",
+          "crossings": 2,
+          "returned_shallow": 1,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "pair": 12,
+          "target": "A",
+          "crossings": 53,
+          "returned_shallow": 23,
+          "reached_depth": 29,
+          "censored": 1
+        },
+        {
+          "pair": 12,
+          "target": "B",
+          "crossings": 32,
+          "returned_shallow": 17,
+          "reached_depth": 15,
+          "censored": 0
+        },
+        {
+          "pair": 13,
+          "target": "A",
+          "crossings": 8,
+          "returned_shallow": 5,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "pair": 13,
+          "target": "B",
+          "crossings": 20,
+          "returned_shallow": 12,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 14,
+          "target": "A",
+          "crossings": 22,
+          "returned_shallow": 11,
+          "reached_depth": 11,
+          "censored": 0
+        },
+        {
+          "pair": 14,
+          "target": "B",
+          "crossings": 27,
+          "returned_shallow": 10,
+          "reached_depth": 17,
+          "censored": 0
+        },
+        {
+          "pair": 15,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 2,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 15,
+          "target": "B",
+          "crossings": 28,
+          "returned_shallow": 15,
+          "reached_depth": 13,
+          "censored": 0
+        },
+        {
+          "pair": 16,
+          "target": "A",
+          "crossings": 11,
+          "returned_shallow": 6,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 16,
+          "target": "B",
+          "crossings": 10,
+          "returned_shallow": 5,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 17,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 0,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 17,
+          "target": "B",
+          "crossings": 10,
+          "returned_shallow": 5,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 18,
+          "target": "A",
+          "crossings": 39,
+          "returned_shallow": 23,
+          "reached_depth": 16,
+          "censored": 0
+        },
+        {
+          "pair": 18,
+          "target": "B",
+          "crossings": 24,
+          "returned_shallow": 15,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 19,
+          "target": "A",
+          "crossings": 18,
+          "returned_shallow": 11,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 19,
+          "target": "B",
+          "crossings": 19,
+          "returned_shallow": 11,
+          "reached_depth": 8,
+          "censored": 0
+        },
+        {
+          "pair": 20,
+          "target": "A",
+          "crossings": 16,
+          "returned_shallow": 9,
+          "reached_depth": 7,
+          "censored": 0
+        },
+        {
+          "pair": 20,
+          "target": "B",
+          "crossings": 9,
+          "returned_shallow": 4,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 21,
+          "target": "A",
+          "crossings": 10,
+          "returned_shallow": 4,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "pair": 21,
+          "target": "B",
+          "crossings": 22,
+          "returned_shallow": 11,
+          "reached_depth": 11,
+          "censored": 0
+        },
+        {
+          "pair": 22,
+          "target": "A",
+          "crossings": 32,
+          "returned_shallow": 17,
+          "reached_depth": 15,
+          "censored": 0
+        },
+        {
+          "pair": 22,
+          "target": "B",
+          "crossings": 20,
+          "returned_shallow": 10,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 23,
+          "target": "A",
+          "crossings": 10,
+          "returned_shallow": 6,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 23,
+          "target": "B",
+          "crossings": 10,
+          "returned_shallow": 5,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 24,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 2,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 24,
+          "target": "B",
+          "crossings": 9,
+          "returned_shallow": 4,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 25,
+          "target": "A",
+          "crossings": 27,
+          "returned_shallow": 17,
+          "reached_depth": 10,
+          "censored": 0
+        },
+        {
+          "pair": 25,
+          "target": "B",
+          "crossings": 22,
+          "returned_shallow": 7,
+          "reached_depth": 15,
+          "censored": 0
+        },
+        {
+          "pair": 26,
+          "target": "A",
+          "crossings": 4,
+          "returned_shallow": 1,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "pair": 26,
+          "target": "B",
+          "crossings": 7,
+          "returned_shallow": 2,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 27,
+          "target": "A",
+          "crossings": 21,
+          "returned_shallow": 12,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 27,
+          "target": "B",
+          "crossings": 25,
+          "returned_shallow": 13,
+          "reached_depth": 12,
+          "censored": 0
+        },
+        {
+          "pair": 28,
+          "target": "A",
+          "crossings": 11,
+          "returned_shallow": 6,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "pair": 28,
+          "target": "B",
+          "crossings": 9,
+          "returned_shallow": 5,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 29,
+          "target": "A",
+          "crossings": 37,
+          "returned_shallow": 13,
+          "reached_depth": 24,
+          "censored": 0
+        },
+        {
+          "pair": 29,
+          "target": "B",
+          "crossings": 6,
+          "returned_shallow": 3,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "pair": 30,
+          "target": "A",
+          "crossings": 2,
+          "returned_shallow": 0,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "pair": 30,
+          "target": "B",
+          "crossings": 8,
+          "returned_shallow": 4,
+          "reached_depth": 4,
+          "censored": 0
+        },
+        {
+          "pair": 31,
+          "target": "A",
+          "crossings": 23,
+          "returned_shallow": 14,
+          "reached_depth": 9,
+          "censored": 0
+        },
+        {
+          "pair": 31,
+          "target": "B",
+          "crossings": 26,
+          "returned_shallow": 11,
+          "reached_depth": 15,
+          "censored": 0
+        }
+      ]
+    },
+    "observed": {
+      "n": 28,
+      "crossings": 76,
+      "totals": {
+        "0.125": {
+          "returned_shallow": 7,
+          "reached_depth": 69,
+          "censored": 0
+        },
+        "0.25": {
+          "returned_shallow": 15,
+          "reached_depth": 60,
+          "censored": 1
+        },
+        "0.5": {
+          "returned_shallow": 22,
+          "reached_depth": 53,
+          "censored": 1
+        }
+      },
+      "primary_units": [
+        {
+          "video": "track_180118_CT_BE.EA_Z1_1_2_4_8_003_160126",
+          "arena": "TL",
+          "crossings": 2,
+          "returned_shallow": 0,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180122_CT_BE.EA_Z1_8_1_2_4_003_170934",
+          "arena": "TL",
+          "crossings": 5,
+          "returned_shallow": 0,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "video": "track_180122_CT_BE.EA_Z2_1_2_4_8_003_155655",
+          "arena": "TL",
+          "crossings": 2,
+          "returned_shallow": 0,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180125_CT_BE.EA_Z1_4_8_1_2_003_155631",
+          "arena": "TR",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180125_CT_BE.EA_Z2_8_1_2_4_003_150740",
+          "arena": "BL",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 0,
+          "censored": 1
+        },
+        {
+          "video": "track_180126_CT_BE.EA_Z1_1_2_4_8_003_181252",
+          "arena": "BR",
+          "crossings": 4,
+          "returned_shallow": 1,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "video": "track_180126_CT_BE.EA_Z1_2_4_8_1_003_163057",
+          "arena": "BL",
+          "crossings": 5,
+          "returned_shallow": 2,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "video": "track_180126_CT_BE.EA_Z2_2_4_8_1_003_172208",
+          "arena": "BL",
+          "crossings": 5,
+          "returned_shallow": 0,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "video": "track_180126_CT_BE.EA_Z2_4_8_1_2_003_153641",
+          "arena": "TR",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180129_CT_BE.EA_Z1_8_1_2_4_003_192354",
+          "arena": "TR",
+          "crossings": 4,
+          "returned_shallow": 1,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "video": "track_180129_CT_BE.EA_Z2_1_2_4_8_003_185731",
+          "arena": "BL",
+          "crossings": 8,
+          "returned_shallow": 3,
+          "reached_depth": 5,
+          "censored": 0
+        },
+        {
+          "video": "track_180129_CT_BE.EA_Z2_8_1_2_4_003_195209",
+          "arena": "BL",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180130_CT_BE.EA_Z1_2_4_8_1_003_180556",
+          "arena": "BL",
+          "crossings": 3,
+          "returned_shallow": 1,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180130_CT_BE.EA_Z1_4_8_1_2_003_164252",
+          "arena": "BR",
+          "crossings": 0,
+          "returned_shallow": 0,
+          "reached_depth": 0,
+          "censored": 0
+        },
+        {
+          "video": "track_180130_CT_BE.EA_Z2_2_4_8_1_003_185319",
+          "arena": "TL",
+          "crossings": 2,
+          "returned_shallow": 0,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180130_CT_BE.EA_Z2_4_8_1_2_003_172733",
+          "arena": "BR",
+          "crossings": 2,
+          "returned_shallow": 1,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180201_CT_BE.EA_Z1_1_2_4_8_003_154825",
+          "arena": "TL",
+          "crossings": 2,
+          "returned_shallow": 0,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180201_CT_BE.EA_Z1_8_1_2_4_003_172544",
+          "arena": "BL",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180201_CT_BE.EA_Z2_1_2_4_8_003_164314",
+          "arena": "BL",
+          "crossings": 4,
+          "returned_shallow": 2,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180201_CT_BE.EA_Z2_8_1_2_4_003_180735",
+          "arena": "BR",
+          "crossings": 7,
+          "returned_shallow": 1,
+          "reached_depth": 6,
+          "censored": 0
+        },
+        {
+          "video": "track_180205_CT_BE.EA_Z1_2_4_8_1_003_160410",
+          "arena": "TL",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180208_CT_BE.EA_Z1_1_2_4_8_003_174624",
+          "arena": "TL",
+          "crossings": 4,
+          "returned_shallow": 1,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "video": "track_180208_CT_BE.EA_Z2_2_4_8_1_003_172341",
+          "arena": "TL",
+          "crossings": 2,
+          "returned_shallow": 0,
+          "reached_depth": 2,
+          "censored": 0
+        },
+        {
+          "video": "track_180209_CT_BE.EA_Z2_1_2_4_8_003_173456",
+          "arena": "TL",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180209_CT_BE.EA_Z2_8_1_2_4_003_182534",
+          "arena": "BR",
+          "crossings": 4,
+          "returned_shallow": 1,
+          "reached_depth": 3,
+          "censored": 0
+        },
+        {
+          "video": "track_180217_CT_BE.EA_Z1_4_8_1_2_003_153913",
+          "arena": "BR",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180219_CT_BE.EA_Z2_2_4_8_1_003_182316",
+          "arena": "BL",
+          "crossings": 1,
+          "returned_shallow": 0,
+          "reached_depth": 1,
+          "censored": 0
+        },
+        {
+          "video": "track_180219_CT_BE.EA_Z2_4_8_1_2_003_172600",
+          "arena": "BL",
+          "crossings": 2,
+          "returned_shallow": 1,
+          "reached_depth": 1,
+          "censored": 0
+        }
+      ]
+    }
+  },
+  "shallow_fraction_of_mean_gap": {
+    "initial": {
+      "0.125": 0.36634874052335537,
+      "0.25": 0.5586940572267057,
+      "0.5": 0.7059183174370262
+    },
+    "replication": {
+      "0.125": 0.39060773480662986,
+      "0.25": 0.5604972375690608,
+      "0.5": 0.7287292817679558
+    }
+  }
+}
