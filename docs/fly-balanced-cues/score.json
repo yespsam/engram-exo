@@ -1,0 +1,3525 @@
+{
+  "origin": "synthetic",
+  "master_seeds": {
+    "initial": 2917463081,
+    "replication": 3029718463
+  },
+  "historical": {
+    "returned_shallow": 0.5357142857142857,
+    "reached_depth": 2.142857142857143,
+    "censored": 0.03571428571428571,
+    "n": 28,
+    "crossings": 2.7142857142857144,
+    "occupancy": 0.6577853798187205,
+    "zero_crossings": 1
+  },
+  "batches": {
+    "initial": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 2,
+          "crossings": 18.296875,
+          "occupancy": 0.9050173611111111,
+          "returned_shallow": 9.796875,
+          "reached_depth": 8.46875,
+          "censored": 0.03125
+        },
+        "balanced_cues": {
+          "n": 64,
+          "zero_crossings": 2,
+          "crossings": 20.25,
+          "occupancy": 0.8675694444444444,
+          "returned_shallow": 11.796875,
+          "reached_depth": 8.40625,
+          "censored": 0.046875
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 9.261160714285714,
+          "reached_depth": 6.325892857142858,
+          "occupancy": 0.24723198129239055
+        },
+        "balanced_cues": {
+          "returned_shallow": 11.261160714285714,
+          "reached_depth": 6.263392857142858,
+          "occupancy": 0.20978406462572385
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.8038194444444444,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.79625,
+                    0.7720833333333333,
+                    0.8058333333333333,
+                    0.7608333333333334,
+                    0.8079166666666666,
+                    0.88
+                  ]
+                },
+                "own": {
+                  "mean": 0.8230555555555555,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.73125,
+                    0.81875,
+                    0.8704166666666666,
+                    0.9004166666666666,
+                    0.7979166666666666,
+                    0.8195833333333333
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7970138888888889,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.6866666666666666,
+                    -0.8054166666666667,
+                    -0.78,
+                    -0.8579166666666667,
+                    -0.8658333333333333,
+                    -0.78625
+                  ]
+                },
+                "empty": {
+                  "mean": -0.023749999999999993,
+                  "nonpositive": 20,
+                  "windows": [
+                    -0.032083333333333325,
+                    -0.043750000000000004,
+                    0.01083333333333334,
+                    -0.047499999999999994,
+                    -0.0975,
+                    0.0675
+                  ]
+                }
+              },
+              "own_minus_source": 0.01923611111111112,
+              "median_absolute_individual_difference": 0.1233333333333333,
+              "max_absolute_individual_difference": 0.9111111111111111,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7984027777777778,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7616666666666667,
+                    0.855,
+                    0.7379166666666667,
+                    0.9241666666666667,
+                    0.81375,
+                    0.6979166666666666
+                  ]
+                },
+                "own": {
+                  "mean": 0.7970138888888889,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6866666666666666,
+                    0.8054166666666667,
+                    0.78,
+                    0.8579166666666667,
+                    0.8658333333333333,
+                    0.78625
+                  ]
+                },
+                "swap": {
+                  "mean": -0.8230555555555555,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.73125,
+                    -0.81875,
+                    -0.8704166666666666,
+                    -0.9004166666666666,
+                    -0.7979166666666666,
+                    -0.8195833333333333
+                  ]
+                },
+                "empty": {
+                  "mean": 0.023749999999999993,
+                  "nonpositive": 12,
+                  "windows": [
+                    0.032083333333333325,
+                    0.043750000000000004,
+                    -0.01083333333333334,
+                    0.047499999999999994,
+                    0.0975,
+                    -0.0675
+                  ]
+                }
+              },
+              "own_minus_source": -0.001388888888888884,
+              "median_absolute_individual_difference": 0.08333333333333337,
+              "max_absolute_individual_difference": 0.8244444444444444,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "balanced_cues": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6813888888888889,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.59375,
+                    0.6220833333333333,
+                    0.695,
+                    0.6483333333333333,
+                    0.7341666666666666,
+                    0.795
+                  ]
+                },
+                "own": {
+                  "mean": 0.7552777777777778,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.6391666666666667,
+                    0.71,
+                    0.7958333333333333,
+                    0.8616666666666667,
+                    0.7508333333333334,
+                    0.7741666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.715,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.51375,
+                    -0.76375,
+                    -0.6495833333333334,
+                    -0.7779166666666667,
+                    -0.8425,
+                    -0.7425
+                  ]
+                },
+                "empty": {
+                  "mean": -0.023749999999999993,
+                  "nonpositive": 20,
+                  "windows": [
+                    -0.032083333333333325,
+                    -0.043750000000000004,
+                    0.01083333333333334,
+                    -0.047499999999999994,
+                    -0.0975,
+                    0.0675
+                  ]
+                }
+              },
+              "own_minus_source": 0.07388888888888889,
+              "median_absolute_individual_difference": 0.16000000000000003,
+              "max_absolute_individual_difference": 0.8622222222222222,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6908333333333333,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.68625,
+                    0.7466666666666667,
+                    0.5854166666666667,
+                    0.8041666666666667,
+                    0.71125,
+                    0.61125
+                  ]
+                },
+                "own": {
+                  "mean": 0.715,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.51375,
+                    0.76375,
+                    0.6495833333333334,
+                    0.7779166666666667,
+                    0.8425,
+                    0.7425
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7552777777777778,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.6391666666666667,
+                    -0.71,
+                    -0.7958333333333333,
+                    -0.8616666666666667,
+                    -0.7508333333333334,
+                    -0.7741666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 0.023749999999999993,
+                  "nonpositive": 12,
+                  "windows": [
+                    0.032083333333333325,
+                    0.043750000000000004,
+                    -0.01083333333333334,
+                    0.047499999999999994,
+                    0.0975,
+                    -0.0675
+                  ]
+                }
+              },
+              "own_minus_source": 0.02416666666666667,
+              "median_absolute_individual_difference": 0.0977777777777778,
+              "max_absolute_individual_difference": 1.1177777777777778,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        }
+      },
+      "checks": {
+        "shallow_closer": false,
+        "deep_closer": true,
+        "occupancy_no_worse": true,
+        "handoff": true
+      },
+      "passed": false,
+      "durations": {
+        "baseline": {
+          "short": 496,
+          "longer": 131,
+          "returned_shallow": 627
+        },
+        "balanced_cues": {
+          "short": 561,
+          "longer": 194,
+          "returned_shallow": 755
+        }
+      },
+      "individuals": [
+        {
+          "id": "00-A",
+          "baseline": {
+            "crossings": 30,
+            "occupancy": 0.6011111111111112,
+            "returned_shallow": 16,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 32,
+            "occupancy": 0.49333333333333335,
+            "returned_shallow": 18,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 14,
+            "longer": 4
+          },
+          "delta": 2
+        },
+        {
+          "id": "00-B",
+          "baseline": {
+            "crossings": 39,
+            "occupancy": 0.8766666666666667,
+            "returned_shallow": 22,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 15,
+            "longer": 7
+          },
+          "balanced_cues": {
+            "crossings": 25,
+            "occupancy": 0.6888888888888889,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "delta": -9
+        },
+        {
+          "id": "01-A",
+          "baseline": {
+            "crossings": 37,
+            "occupancy": 0.4911111111111111,
+            "returned_shallow": 17,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 14,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 59,
+            "occupancy": 0.5111111111111111,
+            "returned_shallow": 42,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 27,
+            "longer": 15
+          },
+          "delta": 25
+        },
+        {
+          "id": "01-B",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.7755555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 7,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 46,
+            "occupancy": 0.7311111111111112,
+            "returned_shallow": 32,
+            "reached_depth": 13,
+            "censored": 1,
+            "short": 23,
+            "longer": 9
+          },
+          "delta": 21
+        },
+        {
+          "id": "02-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 4,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "02-B",
+          "baseline": {
+            "crossings": 31,
+            "occupancy": 0.7455555555555555,
+            "returned_shallow": 18,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 13,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 31,
+            "occupancy": 0.7455555555555555,
+            "returned_shallow": 18,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 13,
+            "longer": 5
+          },
+          "delta": 0
+        },
+        {
+          "id": "03-A",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.8455555555555555,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 13,
+            "occupancy": 0.8144444444444444,
+            "returned_shallow": 5,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "03-B",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.8577777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 9,
+            "occupancy": 0.8377777777777777,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": 1
+        },
+        {
+          "id": "04-A",
+          "baseline": {
+            "crossings": 32,
+            "occupancy": 0.8577777777777778,
+            "returned_shallow": 19,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 15,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 34,
+            "occupancy": 0.7411111111111112,
+            "returned_shallow": 20,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 10,
+            "longer": 10
+          },
+          "delta": 1
+        },
+        {
+          "id": "04-B",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.8055555555555556,
+            "returned_shallow": 16,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 12,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.7188888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "delta": -8
+        },
+        {
+          "id": "05-A",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 10,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 13,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 10,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "05-B",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.9677777777777777,
+            "returned_shallow": 14,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 10,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 22,
+            "occupancy": 0.9677777777777777,
+            "returned_shallow": 14,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 10,
+            "longer": 4
+          },
+          "delta": 0
+        },
+        {
+          "id": "06-A",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9766666666666667,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 1,
+            "short": 9,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.9766666666666667,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 1,
+            "short": 9,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "06-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 8,
+            "occupancy": 0.9244444444444444,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "delta": -2
+        },
+        {
+          "id": "07-A",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.8511111111111112,
+            "returned_shallow": 14,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 66,
+            "occupancy": 0.6188888888888889,
+            "returned_shallow": 45,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 30,
+            "longer": 15
+          },
+          "delta": 31
+        },
+        {
+          "id": "07-B",
+          "baseline": {
+            "crossings": 32,
+            "occupancy": 0.8611111111111112,
+            "returned_shallow": 15,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 10,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 78,
+            "occupancy": 0.6155555555555555,
+            "returned_shallow": 56,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 38,
+            "longer": 18
+          },
+          "delta": 41
+        },
+        {
+          "id": "08-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 14,
+            "occupancy": 0.9588888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 4
+          },
+          "delta": 2
+        },
+        {
+          "id": "08-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 6,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "09-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 8,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 8,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "09-B",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.9544444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 15,
+            "occupancy": 0.9544444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "10-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9288888888888889,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 28,
+            "occupancy": 0.9,
+            "returned_shallow": 21,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 14,
+            "longer": 7
+          },
+          "delta": 14
+        },
+        {
+          "id": "10-B",
+          "baseline": {
+            "crossings": 27,
+            "occupancy": 0.76,
+            "returned_shallow": 13,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 51,
+            "occupancy": 0.63,
+            "returned_shallow": 36,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 22,
+            "longer": 14
+          },
+          "delta": 23
+        },
+        {
+          "id": "11-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 4,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "11-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9477777777777778,
+            "returned_shallow": 14,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 13,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 9,
+            "occupancy": 0.8766666666666667,
+            "returned_shallow": 6,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": -8
+        },
+        {
+          "id": "12-A",
+          "baseline": {
+            "crossings": 25,
+            "occupancy": 0.9722222222222222,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.8744444444444445,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "delta": -5
+        },
+        {
+          "id": "12-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 10,
+            "occupancy": 0.9655555555555555,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "13-A",
+          "baseline": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "13-B",
+          "baseline": {
+            "crossings": 2,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 2,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "14-A",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.8944444444444445,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 17,
+            "occupancy": 0.77,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "delta": 3
+        },
+        {
+          "id": "14-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.8344444444444444,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 4,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 20,
+            "occupancy": 0.7911111111111111,
+            "returned_shallow": 9,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "15-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "15-B",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 4,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "16-A",
+          "baseline": {
+            "crossings": 27,
+            "occupancy": 0.9533333333333334,
+            "returned_shallow": 16,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 27,
+            "occupancy": 0.9533333333333334,
+            "returned_shallow": 16,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "16-B",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 15,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "17-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 8,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "17-B",
+          "baseline": {
+            "crossings": 25,
+            "occupancy": 0.93,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 25,
+            "occupancy": 0.9188888888888889,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 10,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "18-A",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.8488888888888889,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.8488888888888889,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "18-B",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9577777777777777,
+            "returned_shallow": 10,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 16,
+            "occupancy": 0.9577777777777777,
+            "returned_shallow": 10,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "19-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.97,
+            "returned_shallow": 9,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 14,
+            "occupancy": 0.9422222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "delta": -3
+        },
+        {
+          "id": "19-B",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 7,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 13,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 7,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "20-A",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.93,
+            "returned_shallow": 20,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 15,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 35,
+            "occupancy": 0.84,
+            "returned_shallow": 18,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 16,
+            "longer": 2
+          },
+          "delta": -2
+        },
+        {
+          "id": "20-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.8622222222222222,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 14,
+            "occupancy": 0.84,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "delta": 1
+        },
+        {
+          "id": "21-A",
+          "baseline": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "21-B",
+          "baseline": {
+            "crossings": 42,
+            "occupancy": 0.7855555555555556,
+            "returned_shallow": 22,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 15,
+            "longer": 7
+          },
+          "balanced_cues": {
+            "crossings": 42,
+            "occupancy": 0.7855555555555556,
+            "returned_shallow": 22,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 15,
+            "longer": 7
+          },
+          "delta": 0
+        },
+        {
+          "id": "22-A",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 12,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 11,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 15,
+            "occupancy": 0.8955555555555555,
+            "returned_shallow": 9,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "delta": -3
+        },
+        {
+          "id": "22-B",
+          "baseline": {
+            "crossings": 45,
+            "occupancy": 0.8266666666666667,
+            "returned_shallow": 26,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 22,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 39,
+            "occupancy": 0.7233333333333334,
+            "returned_shallow": 21,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 19,
+            "longer": 2
+          },
+          "delta": -5
+        },
+        {
+          "id": "23-A",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.9477777777777778,
+            "returned_shallow": 13,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 13,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 28,
+            "occupancy": 0.8855555555555555,
+            "returned_shallow": 15,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 12,
+            "longer": 3
+          },
+          "delta": 2
+        },
+        {
+          "id": "23-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.6022222222222222,
+            "returned_shallow": 2,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 17,
+            "occupancy": 0.5211111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "delta": 4
+        },
+        {
+          "id": "24-A",
+          "baseline": {
+            "crossings": 35,
+            "occupancy": 0.6233333333333333,
+            "returned_shallow": 15,
+            "reached_depth": 19,
+            "censored": 1,
+            "short": 10,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 37,
+            "occupancy": 0.5733333333333334,
+            "returned_shallow": 19,
+            "reached_depth": 17,
+            "censored": 1,
+            "short": 14,
+            "longer": 5
+          },
+          "delta": 4
+        },
+        {
+          "id": "24-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.8877777777777778,
+            "returned_shallow": 10,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 9,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 17,
+            "occupancy": 0.8688888888888889,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": -1
+        },
+        {
+          "id": "25-A",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.8377777777777777,
+            "returned_shallow": 9,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 15,
+            "occupancy": 0.8377777777777777,
+            "returned_shallow": 9,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "25-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.98,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 9,
+            "occupancy": 0.98,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "26-A",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 11,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 18,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 11,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "26-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 7,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 10,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 7,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "27-A",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.9522222222222222,
+            "returned_shallow": 14,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 12,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 29,
+            "occupancy": 0.9111111111111111,
+            "returned_shallow": 18,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 15,
+            "longer": 3
+          },
+          "delta": 4
+        },
+        {
+          "id": "27-B",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.8511111111111112,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 13,
+            "occupancy": 0.8411111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "delta": 0
+        },
+        {
+          "id": "28-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9411111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 7,
+            "occupancy": 0.9311111111111111,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "28-B",
+          "baseline": {
+            "crossings": 40,
+            "occupancy": 0.9133333333333333,
+            "returned_shallow": 24,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 13,
+            "longer": 11
+          },
+          "balanced_cues": {
+            "crossings": 46,
+            "occupancy": 0.8733333333333333,
+            "returned_shallow": 29,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 20,
+            "longer": 9
+          },
+          "delta": 5
+        },
+        {
+          "id": "29-A",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9355555555555556,
+            "returned_shallow": 8,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 13,
+            "occupancy": 0.9288888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "29-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 8,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 8,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 10,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "delta": -3
+        },
+        {
+          "id": "30-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.96,
+            "returned_shallow": 10,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 20,
+            "occupancy": 0.9566666666666667,
+            "returned_shallow": 10,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "30-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 9,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "31-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 4,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "31-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9088888888888889,
+            "returned_shallow": 7,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 11,
+            "occupancy": 0.8011111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": -1
+        }
+      ],
+      "increases": {
+        "ids": [
+          "07-B",
+          "07-A",
+          "01-A"
+        ],
+        "subtotal": 97,
+        "remainder": 31
+      },
+      "decreases": {
+        "ids": [
+          "00-B",
+          "04-B",
+          "11-B"
+        ],
+        "subtotal": -25,
+        "remainder": 153
+      }
+    },
+    "replication": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 20.421875,
+          "occupancy": 0.8760590277777778,
+          "returned_shallow": 10.125,
+          "reached_depth": 10.265625,
+          "censored": 0.03125
+        },
+        "balanced_cues": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 21.75,
+          "occupancy": 0.8188888888888889,
+          "returned_shallow": 12,
+          "reached_depth": 9.71875,
+          "censored": 0.03125
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 9.589285714285714,
+          "reached_depth": 8.122767857142858,
+          "occupancy": 0.21827364795905724
+        },
+        "balanced_cues": {
+          "returned_shallow": 11.464285714285714,
+          "reached_depth": 7.575892857142858,
+          "occupancy": 0.16110350907016835
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7334027777777777,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.7558333333333334,
+                    0.6379166666666667,
+                    0.6941666666666667,
+                    0.8020833333333334,
+                    0.78375,
+                    0.7266666666666667
+                  ]
+                },
+                "own": {
+                  "mean": 0.7577777777777778,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6675,
+                    0.7866666666666666,
+                    0.82875,
+                    0.8170833333333334,
+                    0.80125,
+                    0.6454166666666666
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7464583333333333,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.78,
+                    -0.685,
+                    -0.7770833333333333,
+                    -0.7858333333333333,
+                    -0.7158333333333333,
+                    -0.735
+                  ]
+                },
+                "empty": {
+                  "mean": -0.011944444444444447,
+                  "nonpositive": 18,
+                  "windows": [
+                    -0.10041666666666665,
+                    0.16124999999999998,
+                    0.0033333333333333305,
+                    -0.14875,
+                    -0.020416666666666677,
+                    0.033333333333333326
+                  ]
+                }
+              },
+              "own_minus_source": 0.024375000000000036,
+              "median_absolute_individual_difference": 0.20444444444444448,
+              "max_absolute_individual_difference": 0.8066666666666666,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7563888888888889,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.7441666666666666,
+                    0.8029166666666667,
+                    0.7825,
+                    0.8416666666666667,
+                    0.6275000000000001,
+                    0.7395833333333334
+                  ]
+                },
+                "own": {
+                  "mean": 0.7464583333333333,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.78,
+                    0.685,
+                    0.7770833333333333,
+                    0.7858333333333333,
+                    0.7158333333333333,
+                    0.735
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7577777777777778,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.6675,
+                    -0.7866666666666666,
+                    -0.82875,
+                    -0.8170833333333334,
+                    -0.80125,
+                    -0.6454166666666666
+                  ]
+                },
+                "empty": {
+                  "mean": 0.011944444444444447,
+                  "nonpositive": 14,
+                  "windows": [
+                    0.10041666666666665,
+                    -0.16124999999999998,
+                    -0.0033333333333333305,
+                    0.14875,
+                    0.020416666666666677,
+                    -0.033333333333333326
+                  ]
+                }
+              },
+              "own_minus_source": -0.009930555555555554,
+              "median_absolute_individual_difference": 0.17000000000000004,
+              "max_absolute_individual_difference": 0.41777777777777775,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "balanced_cues": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6034027777777777,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.65125,
+                    0.4395833333333333,
+                    0.5391666666666667,
+                    0.6133333333333333,
+                    0.7254166666666667,
+                    0.6516666666666666
+                  ]
+                },
+                "own": {
+                  "mean": 0.6302777777777778,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.41916666666666663,
+                    0.6708333333333333,
+                    0.6741666666666667,
+                    0.6995833333333333,
+                    0.75875,
+                    0.5591666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.6452777777777777,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.7208333333333333,
+                    -0.5595833333333333,
+                    -0.6679166666666667,
+                    -0.7295833333333334,
+                    -0.6108333333333333,
+                    -0.5829166666666666
+                  ]
+                },
+                "empty": {
+                  "mean": -0.011944444444444447,
+                  "nonpositive": 18,
+                  "windows": [
+                    -0.10041666666666665,
+                    0.16124999999999998,
+                    0.0033333333333333305,
+                    -0.14875,
+                    -0.020416666666666677,
+                    0.033333333333333326
+                  ]
+                }
+              },
+              "own_minus_source": 0.026875000000000093,
+              "median_absolute_individual_difference": 0.2955555555555555,
+              "max_absolute_individual_difference": 1.2155555555555555,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6336111111111111,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6141666666666666,
+                    0.7241666666666666,
+                    0.62875,
+                    0.68625,
+                    0.5045833333333334,
+                    0.64375
+                  ]
+                },
+                "own": {
+                  "mean": 0.6452777777777777,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7208333333333333,
+                    0.5595833333333333,
+                    0.6679166666666667,
+                    0.7295833333333334,
+                    0.6108333333333333,
+                    0.5829166666666666
+                  ]
+                },
+                "swap": {
+                  "mean": -0.6302777777777778,
+                  "nonpositive": 30,
+                  "windows": [
+                    -0.41916666666666663,
+                    -0.6708333333333333,
+                    -0.6741666666666667,
+                    -0.6995833333333333,
+                    -0.75875,
+                    -0.5591666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 0.011944444444444447,
+                  "nonpositive": 14,
+                  "windows": [
+                    0.10041666666666665,
+                    -0.16124999999999998,
+                    -0.0033333333333333305,
+                    0.14875,
+                    0.020416666666666677,
+                    -0.033333333333333326
+                  ]
+                }
+              },
+              "own_minus_source": 0.011666666666666603,
+              "median_absolute_individual_difference": 0.1522222222222222,
+              "max_absolute_individual_difference": 0.7222222222222223,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        }
+      },
+      "checks": {
+        "shallow_closer": false,
+        "deep_closer": true,
+        "occupancy_no_worse": true,
+        "handoff": true
+      },
+      "passed": false,
+      "durations": {
+        "baseline": {
+          "short": 510,
+          "longer": 138,
+          "returned_shallow": 648
+        },
+        "balanced_cues": {
+          "short": 586,
+          "longer": 182,
+          "returned_shallow": 768
+        }
+      },
+      "individuals": [
+        {
+          "id": "00-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.8533333333333334,
+            "returned_shallow": 6,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 42,
+            "occupancy": 0.72,
+            "returned_shallow": 20,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 18,
+            "longer": 2
+          },
+          "delta": 14
+        },
+        {
+          "id": "00-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.6377777777777778,
+            "returned_shallow": 6,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 21,
+            "occupancy": 0.6144444444444445,
+            "returned_shallow": 9,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 0
+          },
+          "delta": 3
+        },
+        {
+          "id": "01-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.7266666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 7,
+            "occupancy": 0.6777777777777778,
+            "returned_shallow": 1,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": -2
+        },
+        {
+          "id": "01-B",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.8222222222222222,
+            "returned_shallow": 15,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 15,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 18,
+            "occupancy": 0.7277777777777777,
+            "returned_shallow": 8,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "delta": -7
+        },
+        {
+          "id": "02-A",
+          "baseline": {
+            "crossings": 31,
+            "occupancy": 0.9222222222222223,
+            "returned_shallow": 18,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 11,
+            "longer": 7
+          },
+          "balanced_cues": {
+            "crossings": 31,
+            "occupancy": 0.8566666666666667,
+            "returned_shallow": 15,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 7,
+            "longer": 8
+          },
+          "delta": -3
+        },
+        {
+          "id": "02-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.8255555555555556,
+            "returned_shallow": 8,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 30,
+            "occupancy": 0.7488888888888889,
+            "returned_shallow": 18,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 14,
+            "longer": 4
+          },
+          "delta": 10
+        },
+        {
+          "id": "03-A",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.81,
+            "returned_shallow": 10,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 39,
+            "occupancy": 0.5455555555555556,
+            "returned_shallow": 21,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 17,
+            "longer": 4
+          },
+          "delta": 11
+        },
+        {
+          "id": "03-B",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.8322222222222222,
+            "returned_shallow": 14,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 24,
+            "occupancy": 0.8122222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 3
+          },
+          "delta": -2
+        },
+        {
+          "id": "04-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.8866666666666667,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.8866666666666667,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "04-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.7844444444444445,
+            "returned_shallow": 2,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 14,
+            "occupancy": 0.7522222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": 4
+        },
+        {
+          "id": "05-A",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 19,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 19,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 29,
+            "occupancy": 0.9555555555555556,
+            "returned_shallow": 19,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 19,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "05-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.8344444444444444,
+            "returned_shallow": 2,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.7533333333333333,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": 2
+        },
+        {
+          "id": "06-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.99,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.99,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "06-B",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 8,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "07-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.7555555555555555,
+            "returned_shallow": 7,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.6155555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": -4
+        },
+        {
+          "id": "07-B",
+          "baseline": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "08-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.97,
+            "returned_shallow": 11,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 10,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 20,
+            "occupancy": 0.97,
+            "returned_shallow": 11,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 10,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "08-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.8655555555555555,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 14,
+            "occupancy": 0.8655555555555555,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "09-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.7855555555555556,
+            "returned_shallow": 6,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 34,
+            "occupancy": 0.7233333333333334,
+            "returned_shallow": 16,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 11,
+            "longer": 5
+          },
+          "delta": 10
+        },
+        {
+          "id": "09-B",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.8811111111111111,
+            "returned_shallow": 14,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 18,
+            "occupancy": 0.7555555555555555,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "delta": -5
+        },
+        {
+          "id": "10-A",
+          "baseline": {
+            "crossings": 32,
+            "occupancy": 0.88,
+            "returned_shallow": 20,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 14,
+            "longer": 6
+          },
+          "balanced_cues": {
+            "crossings": 16,
+            "occupancy": 0.7744444444444445,
+            "returned_shallow": 9,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "delta": -11
+        },
+        {
+          "id": "10-B",
+          "baseline": {
+            "crossings": 25,
+            "occupancy": 0.9222222222222223,
+            "returned_shallow": 12,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.8911111111111111,
+            "returned_shallow": 10,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "delta": -2
+        },
+        {
+          "id": "11-A",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.96,
+            "returned_shallow": 16,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 11,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.9211111111111111,
+            "returned_shallow": 13,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 6
+          },
+          "delta": -3
+        },
+        {
+          "id": "11-B",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9822222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 18,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 9,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "12-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9344444444444444,
+            "returned_shallow": 7,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 26,
+            "occupancy": 0.9377777777777778,
+            "returned_shallow": 14,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 12,
+            "longer": 2
+          },
+          "delta": 7
+        },
+        {
+          "id": "12-B",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 17,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 14,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 32,
+            "occupancy": 0.9533333333333334,
+            "returned_shallow": 20,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 17,
+            "longer": 3
+          },
+          "delta": 3
+        },
+        {
+          "id": "13-A",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.8233333333333334,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 18,
+            "occupancy": 0.8233333333333334,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "13-B",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9455555555555556,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 9,
+            "occupancy": 0.9455555555555556,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "14-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9755555555555555,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 16,
+            "occupancy": 0.9711111111111111,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "delta": 2
+        },
+        {
+          "id": "14-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.8811111111111111,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 10,
+            "occupancy": 0.8788888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "15-A",
+          "baseline": {
+            "crossings": 27,
+            "occupancy": 0.6511111111111111,
+            "returned_shallow": 8,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 23,
+            "occupancy": 0.4688888888888889,
+            "returned_shallow": 10,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "delta": 2
+        },
+        {
+          "id": "15-B",
+          "baseline": {
+            "crossings": 38,
+            "occupancy": 0.8433333333333334,
+            "returned_shallow": 21,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 18,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 31,
+            "occupancy": 0.6722222222222223,
+            "returned_shallow": 18,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 12,
+            "longer": 6
+          },
+          "delta": -3
+        },
+        {
+          "id": "16-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 7,
+            "occupancy": 0.95,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "16-B",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.68,
+            "returned_shallow": 7,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 10,
+            "occupancy": 0.6277777777777778,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 1,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": -4
+        },
+        {
+          "id": "17-A",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.8944444444444445,
+            "returned_shallow": 8,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 17,
+            "occupancy": 0.8733333333333333,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": 1
+        },
+        {
+          "id": "17-B",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "18-A",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.6844444444444444,
+            "returned_shallow": 21,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 19,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 76,
+            "occupancy": 0.56,
+            "returned_shallow": 56,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 39,
+            "longer": 17
+          },
+          "delta": 35
+        },
+        {
+          "id": "18-B",
+          "baseline": {
+            "crossings": 40,
+            "occupancy": 0.8111111111111111,
+            "returned_shallow": 18,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 14,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 68,
+            "occupancy": 0.5277777777777778,
+            "returned_shallow": 43,
+            "reached_depth": 25,
+            "censored": 0,
+            "short": 29,
+            "longer": 14
+          },
+          "delta": 25
+        },
+        {
+          "id": "19-A",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.7822222222222223,
+            "returned_shallow": 17,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 15,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 52,
+            "occupancy": 0.6266666666666667,
+            "returned_shallow": 30,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 21,
+            "longer": 9
+          },
+          "delta": 13
+        },
+        {
+          "id": "19-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.7577777777777778,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 23,
+            "occupancy": 0.7422222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "delta": 4
+        },
+        {
+          "id": "20-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9188888888888889,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 20,
+            "occupancy": 0.8188888888888889,
+            "returned_shallow": 11,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 5
+          },
+          "delta": 5
+        },
+        {
+          "id": "20-B",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.73,
+            "returned_shallow": 8,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 53,
+            "occupancy": 0.5722222222222222,
+            "returned_shallow": 36,
+            "reached_depth": 16,
+            "censored": 1,
+            "short": 29,
+            "longer": 7
+          },
+          "delta": 28
+        },
+        {
+          "id": "21-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9533333333333334,
+            "returned_shallow": 8,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 18,
+            "occupancy": 0.8855555555555555,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "delta": 1
+        },
+        {
+          "id": "21-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9588888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 17,
+            "occupancy": 0.9588888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "22-A",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.8611111111111112,
+            "returned_shallow": 6,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 13,
+            "occupancy": 0.8322222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "22-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 6,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 8,
+            "occupancy": 0.9822222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -2
+        },
+        {
+          "id": "23-A",
+          "baseline": {
+            "crossings": 45,
+            "occupancy": 0.8333333333333334,
+            "returned_shallow": 25,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 18,
+            "longer": 7
+          },
+          "balanced_cues": {
+            "crossings": 25,
+            "occupancy": 0.6655555555555556,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 10,
+            "longer": 3
+          },
+          "delta": -12
+        },
+        {
+          "id": "23-B",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9277777777777778,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 12,
+            "occupancy": 0.8922222222222222,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "delta": 1
+        },
+        {
+          "id": "24-A",
+          "baseline": {
+            "crossings": 43,
+            "occupancy": 0.6288888888888889,
+            "returned_shallow": 19,
+            "reached_depth": 24,
+            "censored": 0,
+            "short": 17,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 35,
+            "occupancy": 0.4766666666666667,
+            "returned_shallow": 20,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 17,
+            "longer": 3
+          },
+          "delta": 1
+        },
+        {
+          "id": "24-B",
+          "baseline": {
+            "crossings": 31,
+            "occupancy": 0.9177777777777778,
+            "returned_shallow": 14,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 10,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 27,
+            "occupancy": 0.8488888888888889,
+            "returned_shallow": 10,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 10,
+            "longer": 0
+          },
+          "delta": -4
+        },
+        {
+          "id": "25-A",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.96,
+            "returned_shallow": 25,
+            "reached_depth": 8,
+            "censored": 1,
+            "short": 19,
+            "longer": 6
+          },
+          "balanced_cues": {
+            "crossings": 33,
+            "occupancy": 0.9255555555555556,
+            "returned_shallow": 25,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 17,
+            "longer": 8
+          },
+          "delta": 0
+        },
+        {
+          "id": "25-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9222222222222223,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 19,
+            "occupancy": 0.8755555555555555,
+            "returned_shallow": 11,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "delta": 5
+        },
+        {
+          "id": "26-A",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.99,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 5,
+            "occupancy": 0.99,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "26-B",
+          "baseline": {
+            "crossings": 35,
+            "occupancy": 0.8755555555555555,
+            "returned_shallow": 23,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 17,
+            "longer": 6
+          },
+          "balanced_cues": {
+            "crossings": 35,
+            "occupancy": 0.8755555555555555,
+            "returned_shallow": 23,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 17,
+            "longer": 6
+          },
+          "delta": 0
+        },
+        {
+          "id": "27-A",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 16,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 24,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 16,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "27-B",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.9733333333333334,
+            "returned_shallow": 11,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 21,
+            "occupancy": 0.9733333333333334,
+            "returned_shallow": 11,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "28-A",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.8944444444444445,
+            "returned_shallow": 9,
+            "reached_depth": 11,
+            "censored": 1,
+            "short": 6,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 9,
+            "occupancy": 0.8488888888888889,
+            "returned_shallow": 2,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": -7
+        },
+        {
+          "id": "28-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 6,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 10,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 6,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "29-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.99,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "balanced_cues": {
+            "crossings": 8,
+            "occupancy": 0.99,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "29-B",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.94,
+            "returned_shallow": 10,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 6,
+            "longer": 4
+          },
+          "balanced_cues": {
+            "crossings": 26,
+            "occupancy": 0.9166666666666666,
+            "returned_shallow": 12,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 8,
+            "longer": 4
+          },
+          "delta": 2
+        },
+        {
+          "id": "30-A",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.9166666666666666,
+            "returned_shallow": 12,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 3
+          },
+          "balanced_cues": {
+            "crossings": 28,
+            "occupancy": 0.8522222222222222,
+            "returned_shallow": 16,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 14,
+            "longer": 2
+          },
+          "delta": 4
+        },
+        {
+          "id": "30-B",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.8222222222222222,
+            "returned_shallow": 17,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 12,
+            "longer": 5
+          },
+          "balanced_cues": {
+            "crossings": 23,
+            "occupancy": 0.7911111111111111,
+            "returned_shallow": 16,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 14,
+            "longer": 2
+          },
+          "delta": -1
+        },
+        {
+          "id": "31-A",
+          "baseline": {
+            "crossings": 3,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 0,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "balanced_cues": {
+            "crossings": 3,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 0,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "31-B",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.6511111111111111,
+            "returned_shallow": 13,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "balanced_cues": {
+            "crossings": 21,
+            "occupancy": 0.4266666666666667,
+            "returned_shallow": 12,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "delta": -1
+        }
+      ],
+      "increases": {
+        "ids": [
+          "18-A",
+          "20-B",
+          "18-B"
+        ],
+        "subtotal": 88,
+        "remainder": 32
+      },
+      "decreases": {
+        "ids": [
+          "23-A",
+          "10-A",
+          "01-B"
+        ],
+        "subtotal": -30,
+        "remainder": 150
+      }
+    }
+  },
+  "passed": false
+}
