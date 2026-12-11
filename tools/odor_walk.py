@@ -101,11 +101,11 @@ def store(memory, banks, payloads):
     return key
 
 
-def prepare(base, batch):
+def prepare(base, batch, *, master_seed=None):
     base.mkdir(parents=True, exist_ok=False)
     banks = base / 'banks'
     payloads, requests, references, training = {}, [], [], []
-    rng = random.Random(SEEDS[batch])
+    rng = random.Random(SEEDS[batch] if master_seed is None else master_seed)
     empty = store(Memory(), banks, payloads)
     for pair in range(32):
         train_side = 1 if pair % 2 else -1

@@ -50,7 +50,7 @@ def track(points, a_side):
     return pack(states), round(distance, 9)
 
 
-def walks(memory, a_side, seed, previous):
+def rule_tracks(memory, a_side, seed):
     half_noise = ((x/2, y/2) for x,y in gaussian_steps(seed))
     paths = (walk_positions(memory, a_side, seed),
              walk_positions(memory, a_side, seed, steps=half_noise),
@@ -58,6 +58,11 @@ def walks(memory, a_side, seed, previous):
     states, lengths = {}, {}
     for name, points in zip(RULES, paths):
         states[name], lengths[name] = track(points, a_side)
+    return states, lengths
+
+
+def walks(memory, a_side, seed, previous):
+    states, lengths = rule_tracks(memory, a_side, seed)
     if states['baseline'] != previous['baseline'] or states['noise_only'] != previous['candidate']:
         raise ValueError('Previous frame categories did not replay exactly')
     return dict(slow_clock=states['slow_clock'], path_length=lengths)
@@ -116,6 +121,11 @@ def score_batch(dest, batch, observed):
                 frames = (unpack(previous[key]['baseline']), unpack(previous[key]['candidate']), slow)
                 for rule, walk in zip(RULES, frames):
                     own[rule].append(dict(**own_unit(walk,target), path_length=lengths[rule]))
+    return assess_batch(own, windows, empty_checked, observed)
+
+
+def assess_batch(own, windows, empty_checked, observed):
+    """Apply the fixed geometric, occupancy and handoff criteria to either set of histories."""
     handoff = evaluate_groups(windows)
     stats = {rule: dict(**summary(units), path_length=mean(u['path_length'] for u in units))
              for rule,units in own.items()}
