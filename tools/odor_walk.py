@@ -34,12 +34,12 @@ def gaussian_steps(seed):
         yield rng.gauss(0, 1), rng.gauss(0, 1)
 
 
-def walk_positions(memory, a_side, seed, *, steps=None):
-    """Yield planar sample positions in the unit-radius arena."""
+def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT):
+    """Yield one position per observation, with step_dt of model time between positions."""
     steps = gaussian_steps(seed) if steps is None else iter(steps)
     values = [sum(memory.weights[i] for i in cue) / 64 for cue in CUES[:2]]
     ports = (0.60 * a_side, -0.60 * a_side)
-    diffusion = math.sqrt(2 * 0.08 * DT)
+    diffusion = math.sqrt(2 * 0.08 * step_dt)
     x = y = 0.
     for _ in range(STEPS):
         gx = gy = 0.
@@ -49,8 +49,8 @@ def walk_positions(memory, a_side, seed, *, steps=None):
             gx += strength * dx
             gy -= strength * y
         nx, ny = next(steps)
-        x += 0.55 * DT * gx + diffusion * nx
-        y += 0.55 * DT * gy + diffusion * ny
+        x += 0.55 * step_dt * gx + diffusion * nx
+        y += 0.55 * step_dt * gy + diffusion * ny
         radius = math.hypot(x, y)
         if radius > 1:
             x, y = x / radius, y / radius
