@@ -1,0 +1,25 @@
+{
+  "master_seeds": {
+    "initial": 2917463081,
+    "replication": 3029718463
+  },
+  "historical_score": "42c64ca1c299caefe06437fe085c4cb3b5133b5eaf0dee21d4c8a20e9435c667",
+  "batches": {
+    "initial": {
+      "training": "0d97d3e4a1c91e6424ffd2f8f79c32a4be22f99902b27016948dcb022f47ca0b",
+      "archives": "71ffacfaa23ea82503b526d5771181996cdf9be456d4753b87b04fa2701d1aa5",
+      "requests": "3198e72c46d783a33c2aa55bd86cb0f7ec0b13930a5964a9088966c048d8e397",
+      "references": "61cd0b09736e5acf51ef954408ece189c78797ba68a41c63eb94c048d444a120",
+      "source": "3a457a8e762b43a95fcd3b6a618b1f41ee43fcc7ee5d917efe7b4aae5863b2d5",
+      "blind": "88ca952cdfa5cd81391ac4d36af69a4318481c931b52f15aa69323ec7bcbec1b"
+    },
+    "replication": {
+      "training": "b6550a526646057a296d422d6224447cb0cdf5ce2eac7ee9d1a91b99fbe52114",
+      "archives": "992aed3bbde542f049bbe74267ac0edd69db329e8bf1e36b38eaf8409bb2e755",
+      "requests": "e97e290e41016eb3b7138dfb89e1df74b323195f7af5965501e69e8bc0d3ed20",
+      "references": "8153cb8811b8716bcf0ff55402a63fc98657453f0412c00ff5324e009ca6dcc7",
+      "source": "1036f1141115c5b1847b15083b8d942df08fe55cca8d0d921fac91e76ef89782",
+      "blind": "e76a694bb9c11e0d411f19f93ce865347dd18165c1b34204edc85ae2cc6ea488"
+    }
+  }
+}
