@@ -39,6 +39,13 @@ def cold_memory(base, digest):
 
 
 def observe(base, stage, track_fn=rule_tracks):
+    def measure(memory, a_side, seed):
+        states, lengths = track_fn(memory, a_side, seed)
+        return dict(states=states, path_length=lengths)
+    collect_observations(base, stage, measure)
+
+
+def collect_observations(base, stage, measure):
     records = []
     if stage == 'blind':
         banks = {}
@@ -48,12 +55,11 @@ def observe(base, stage, track_fn=rule_tracks):
             key = r['archive']
             if key not in banks:
                 banks[key] = cold_memory(base, key)
-            states, lengths = track_fn(banks[key], r['a_side'], r['seed'])
-            records.append(dict(token=r['token'], states=states, path_length=lengths))
+            records.append(dict(token=r['token'], **measure(banks[key], r['a_side'], r['seed'])))
     else:
         for r in rows(base/'training.jsonl'):
-            states, lengths = track_fn(learn(r), -r['train_a_side'], r['source_seed'])
-            records.append(dict(pair=r['pair'], target=r['target'], states=states, path_length=lengths))
+            records.append(dict(pair=r['pair'], target=r['target'],
+                                **measure(learn(r), -r['train_a_side'], r['source_seed'])))
     write_rows(base/(stage+'.jsonl'), records)
 
 

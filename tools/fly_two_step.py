@@ -151,7 +151,7 @@ def score(dest, receipt, pin, seeds=SEEDS, make_plan=seed_plan, rules=RULES):
                 batches=batches, passed=all(b['passed'] for b in batches.values()))
 
 
-def run_cli(description, seeds, make_plan, track_fn, rules):
+def run_cli(description, seeds, make_plan, track_fn, rules, collect=observe):
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument('stage', choices=('prepare','source','blind','seal','score'))
     parser.add_argument('directory', type=Path)
@@ -168,7 +168,7 @@ def run_cli(description, seeds, make_plan, track_fn, rules):
             prepare(base,args.batch,master_seed=seeds[args.batch])
             check_inputs(base,plan[args.batch])
         else:
-            observe(base,args.stage,track_fn)
+            collect(base,args.stage,track_fn)
     elif args.stage=='seal':
         print(json.dumps(manifest(args.directory,seeds),indent=2))
     else:
