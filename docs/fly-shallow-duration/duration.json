@@ -1,0 +1,446 @@
+{
+  "observation_hz": 15,
+  "summaries": {
+    "initial_baseline": {
+      "animals": 64,
+      "animals_with_returns": 63,
+      "events": 627,
+      "frames": {
+        "1": 357,
+        "2": 148,
+        "3": 67,
+        "4": 27,
+        "5": 15,
+        "6": 9,
+        "9": 3,
+        "12": 1
+      }
+    },
+    "replication_baseline": {
+      "animals": 64,
+      "animals_with_returns": 63,
+      "events": 614,
+      "frames": {
+        "1": 336,
+        "2": 151,
+        "3": 60,
+        "4": 30,
+        "5": 23,
+        "6": 8,
+        "7": 4,
+        "9": 1,
+        "10": 1
+      }
+    },
+    "replication_slow_clock": {
+      "animals": 64,
+      "animals_with_returns": 58,
+      "events": 678,
+      "frames": {
+        "1": 283,
+        "2": 122,
+        "3": 75,
+        "4": 50,
+        "5": 36,
+        "6": 23,
+        "7": 22,
+        "8": 17,
+        "9": 16,
+        "10": 7,
+        "11": 6,
+        "12": 6,
+        "13": 3,
+        "14": 6,
+        "15": 2,
+        "16": 2,
+        "17": 1,
+        "22": 1
+      }
+    },
+    "historical": {
+      "animals": 28,
+      "animals_with_returns": 11,
+      "events": 15,
+      "frames": {
+        "5": 2,
+        "8": 1,
+        "22": 1,
+        "24": 1,
+        "28": 1,
+        "34": 2,
+        "39": 1,
+        "40": 1,
+        "45": 1,
+        "46": 1,
+        "51": 1,
+        "65": 1,
+        "72": 1
+      }
+    }
+  },
+  "replication_subsets": {
+    "baseline": {
+      "other_61": {
+        "animals": 61,
+        "animals_with_returns": 60,
+        "events": 588,
+        "frames": {
+          "1": 325,
+          "2": 140,
+          "3": 57,
+          "4": 29,
+          "5": 23,
+          "6": 8,
+          "7": 4,
+          "9": 1,
+          "10": 1
+        }
+      },
+      "21-A": {
+        "animals": 1,
+        "animals_with_returns": 1,
+        "events": 20,
+        "frames": {
+          "1": 9,
+          "2": 8,
+          "3": 2,
+          "4": 1
+        }
+      },
+      "24-B": {
+        "animals": 1,
+        "animals_with_returns": 1,
+        "events": 5,
+        "frames": {
+          "1": 2,
+          "2": 2,
+          "3": 1
+        }
+      },
+      "28-B": {
+        "animals": 1,
+        "animals_with_returns": 1,
+        "events": 1,
+        "frames": {
+          "2": 1
+        }
+      }
+    },
+    "slow_clock": {
+      "other_61": {
+        "animals": 61,
+        "animals_with_returns": 55,
+        "events": 587,
+        "frames": {
+          "1": 248,
+          "2": 102,
+          "3": 63,
+          "4": 40,
+          "5": 32,
+          "6": 21,
+          "7": 21,
+          "8": 16,
+          "9": 13,
+          "10": 6,
+          "11": 6,
+          "12": 6,
+          "13": 2,
+          "14": 5,
+          "15": 2,
+          "16": 2,
+          "17": 1,
+          "22": 1
+        }
+      },
+      "21-A": {
+        "animals": 1,
+        "animals_with_returns": 1,
+        "events": 42,
+        "frames": {
+          "1": 20,
+          "2": 7,
+          "3": 5,
+          "4": 4,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "13": 1
+        }
+      },
+      "24-B": {
+        "animals": 1,
+        "animals_with_returns": 1,
+        "events": 27,
+        "frames": {
+          "1": 8,
+          "2": 9,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "9": 1,
+          "14": 1
+        }
+      },
+      "28-B": {
+        "animals": 1,
+        "animals_with_returns": 1,
+        "events": 22,
+        "frames": {
+          "1": 7,
+          "2": 4,
+          "3": 5,
+          "4": 3,
+          "5": 1,
+          "9": 1,
+          "10": 1
+        }
+      }
+    }
+  },
+  "historical_individuals": [
+    {
+      "video": "track_180118_CT_BE.EA_Z1_1_2_4_8_003_160126",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180122_CT_BE.EA_Z1_8_1_2_4_003_170934",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180122_CT_BE.EA_Z2_1_2_4_8_003_155655",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180125_CT_BE.EA_Z1_4_8_1_2_003_155631",
+      "arena": "TR",
+      "events": []
+    },
+    {
+      "video": "track_180125_CT_BE.EA_Z2_8_1_2_4_003_150740",
+      "arena": "BL",
+      "events": []
+    },
+    {
+      "video": "track_180126_CT_BE.EA_Z1_1_2_4_8_003_181252",
+      "arena": "BR",
+      "events": [
+        {
+          "entry": 238,
+          "returned": 243,
+          "frames": 5,
+          "toward": "low"
+        }
+      ]
+    },
+    {
+      "video": "track_180126_CT_BE.EA_Z1_2_4_8_1_003_163057",
+      "arena": "BL",
+      "events": [
+        {
+          "entry": 525,
+          "returned": 559,
+          "frames": 34,
+          "toward": "low"
+        },
+        {
+          "entry": 559,
+          "returned": 604,
+          "frames": 45,
+          "toward": "high"
+        }
+      ]
+    },
+    {
+      "video": "track_180126_CT_BE.EA_Z2_2_4_8_1_003_172208",
+      "arena": "BL",
+      "events": []
+    },
+    {
+      "video": "track_180126_CT_BE.EA_Z2_4_8_1_2_003_153641",
+      "arena": "TR",
+      "events": []
+    },
+    {
+      "video": "track_180129_CT_BE.EA_Z1_8_1_2_4_003_192354",
+      "arena": "TR",
+      "events": [
+        {
+          "entry": 14,
+          "returned": 48,
+          "frames": 34,
+          "toward": "low"
+        }
+      ]
+    },
+    {
+      "video": "track_180129_CT_BE.EA_Z2_1_2_4_8_003_185731",
+      "arena": "BL",
+      "events": [
+        {
+          "entry": 562,
+          "returned": 601,
+          "frames": 39,
+          "toward": "low"
+        },
+        {
+          "entry": 601,
+          "returned": 609,
+          "frames": 8,
+          "toward": "high"
+        },
+        {
+          "entry": 609,
+          "returned": 614,
+          "frames": 5,
+          "toward": "low"
+        }
+      ]
+    },
+    {
+      "video": "track_180129_CT_BE.EA_Z2_8_1_2_4_003_195209",
+      "arena": "BL",
+      "events": []
+    },
+    {
+      "video": "track_180130_CT_BE.EA_Z1_2_4_8_1_003_180556",
+      "arena": "BL",
+      "events": [
+        {
+          "entry": 171,
+          "returned": 222,
+          "frames": 51,
+          "toward": "high"
+        }
+      ]
+    },
+    {
+      "video": "track_180130_CT_BE.EA_Z1_4_8_1_2_003_164252",
+      "arena": "BR",
+      "events": []
+    },
+    {
+      "video": "track_180130_CT_BE.EA_Z2_2_4_8_1_003_185319",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180130_CT_BE.EA_Z2_4_8_1_2_003_172733",
+      "arena": "BR",
+      "events": [
+        {
+          "entry": 562,
+          "returned": 602,
+          "frames": 40,
+          "toward": "low"
+        }
+      ]
+    },
+    {
+      "video": "track_180201_CT_BE.EA_Z1_1_2_4_8_003_154825",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180201_CT_BE.EA_Z1_8_1_2_4_003_172544",
+      "arena": "BL",
+      "events": []
+    },
+    {
+      "video": "track_180201_CT_BE.EA_Z2_1_2_4_8_003_164314",
+      "arena": "BL",
+      "events": [
+        {
+          "entry": 318,
+          "returned": 390,
+          "frames": 72,
+          "toward": "low"
+        },
+        {
+          "entry": 390,
+          "returned": 436,
+          "frames": 46,
+          "toward": "high"
+        }
+      ]
+    },
+    {
+      "video": "track_180201_CT_BE.EA_Z2_8_1_2_4_003_180735",
+      "arena": "BR",
+      "events": [
+        {
+          "entry": 86,
+          "returned": 110,
+          "frames": 24,
+          "toward": "low"
+        }
+      ]
+    },
+    {
+      "video": "track_180205_CT_BE.EA_Z1_2_4_8_1_003_160410",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180208_CT_BE.EA_Z1_1_2_4_8_003_174624",
+      "arena": "TL",
+      "events": [
+        {
+          "entry": 83,
+          "returned": 148,
+          "frames": 65,
+          "toward": "high"
+        }
+      ]
+    },
+    {
+      "video": "track_180208_CT_BE.EA_Z2_2_4_8_1_003_172341",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180209_CT_BE.EA_Z2_1_2_4_8_003_173456",
+      "arena": "TL",
+      "events": []
+    },
+    {
+      "video": "track_180209_CT_BE.EA_Z2_8_1_2_4_003_182534",
+      "arena": "BR",
+      "events": [
+        {
+          "entry": 11,
+          "returned": 33,
+          "frames": 22,
+          "toward": "low"
+        }
+      ]
+    },
+    {
+      "video": "track_180217_CT_BE.EA_Z1_4_8_1_2_003_153913",
+      "arena": "BR",
+      "events": []
+    },
+    {
+      "video": "track_180219_CT_BE.EA_Z2_2_4_8_1_003_182316",
+      "arena": "BL",
+      "events": []
+    },
+    {
+      "video": "track_180219_CT_BE.EA_Z2_4_8_1_2_003_172600",
+      "arena": "BL",
+      "events": [
+        {
+          "entry": 515,
+          "returned": 543,
+          "frames": 28,
+          "toward": "high"
+        }
+      ]
+    }
+  ]
+}
