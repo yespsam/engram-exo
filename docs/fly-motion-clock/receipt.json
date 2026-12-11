@@ -1,0 +1,20 @@
+{
+  "prior_behavior": "4f155df9833cabedc822a212278a046a669ca32c04badec906cfdad65323769c",
+  "prior_score": "42c64ca1c299caefe06437fe085c4cb3b5133b5eaf0dee21d4c8a20e9435c667",
+  "batches": {
+    "initial": {
+      "original_receipt": "5883c86895f501b1724c05fb0648a21b76c3644e391c6918c0f252a36b03ea78",
+      "files": {
+        "source.jsonl": "0bd0a73b179fa62421ac572f17d68b1f19a483226f2f67e9600abe267a5c3548",
+        "blind.jsonl": "2c2152963c9db0fc29dbb3852420cff8a74c4a70112d31cbd5b35992e2ab28f3"
+      }
+    },
+    "replication": {
+      "original_receipt": "6e7406d6a93c802512fe1266e091ada447740ce897c0bbd783547ab90d2cd714",
+      "files": {
+        "source.jsonl": "b1fec5daa76fa40938163cc2f0611e4482727ec0eb754d7cc13927b38e029b6e",
+        "blind.jsonl": "a171ae7dc7e5b4dd317fe18af32f940f58fd00173b2eaf3bddc143d5d5e60b3d"
+      }
+    }
+  }
+}
