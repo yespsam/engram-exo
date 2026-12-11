@@ -17,19 +17,21 @@ from tools.odor_walk_bouts import PUBLIC, in_windows, verified_json
 
 SEEDS = {'initial': 1739265411, 'replication': 1987403629}
 RULES = ('baseline', 'two_step')
+OLD_MASTERS = (95107, 95207, 982451653, 961748941)
+OLD_ROOTS = (PUBLIC, PUBLIC.parent/'fly-fresh-clock')
 
 
-def seed_plan():
+def seed_plan(seeds=SEEDS, historical_masters=OLD_MASTERS, historical_roots=OLD_ROOTS):
     """Follow the frozen prepare() RNG order, without producing a walk."""
-    occupied = {95107, 95207, 982451653, 961748941}
-    for root in (PUBLIC, PUBLIC.parent/'fly-fresh-clock'):
-        for batch in SEEDS:
+    occupied = set(historical_masters)
+    for root in historical_roots:
+        for batch in seeds:
             occupied.update(history_seeds(root/batch))
-    if len(set(SEEDS.values())) != len(SEEDS) or occupied.intersection(SEEDS.values()):
+    if len(set(seeds.values())) != len(seeds) or occupied.intersection(seeds.values()):
         raise ValueError('Master seed collision')
-    occupied.update(SEEDS.values())
+    occupied.update(seeds.values())
     plan = {}
-    for batch, master in SEEDS.items():
+    for batch, master in seeds.items():
         rng = random.Random(master)
         pairs = []
         for pair in range(32):
@@ -52,11 +54,15 @@ def two_step(innovations):
         previous_x, previous_y = x, y
 
 
-def trajectories(memory, a_side, seed):
+def paired_trajectories(memory, a_side, seed, rules, candidate_steps):
     states, lengths = {}, {}
-    for rule, steps in zip(RULES, (None, two_step(gaussian_steps(seed)))):
+    for rule, steps in zip(rules, (None, candidate_steps)):
         states[rule], lengths[rule] = track(walk_positions(memory, a_side, seed, steps=steps), a_side)
     return states, lengths
+
+
+def trajectories(memory, a_side, seed):
+    return paired_trajectories(memory, a_side, seed, RULES, two_step(gaussian_steps(seed)))
 
 
 def check_inputs(base, pairs):
@@ -87,23 +93,24 @@ def ranked(individuals, sign):
                 remainder=sum(r['delta'] for r in individuals)-sum(r['delta'] for r in selected))
 
 
-def batch_score(base, pairs, historical):
+def batch_score(base, pairs, historical, rules=RULES):
+    baseline, candidate = rules
     training, refs = check_inputs(base, pairs)
     source, blind = (indexed(rows(base/(k+'.jsonl'))) for k in ('source','blind'))
     if source.keys() != training.keys() or blind.keys() != refs.keys():
         raise ValueError('Incomplete trajectories')
-    units = {r:{} for r in RULES}
-    windows = {r:{} for r in RULES}
+    units = {r:{} for r in rules}
+    windows = {r:{} for r in rules}
     empty_paths = {}
     for row in [*source.values(), *blind.values()]:
         ref = refs[row['token']] if 'token' in row else row
         p,t,arm = ref['pair'],ref['target'],ref.get('arm','source')
-        for rule in RULES:
+        for rule in rules:
             packed = row['states'][rule]
             frames = unpack(packed)
             counts = in_windows(list(map(side, frames)))[0]
             windows[rule][p,t,arm] = counts
-            if arm=='source' and rule=='baseline' and counts != training[p,t]['source']:
+            if arm=='source' and rule==baseline and counts != training[p,t]['source']:
                 raise ValueError('Original source windows differ')
             if arm=='empty' and empty_paths.setdefault((p,rule),packed) != packed:
                 raise ValueError('Paired empty paths differ')
@@ -116,17 +123,17 @@ def batch_score(base, pairs, historical):
                 units[rule][p,t] = dict(**unit, short=short, longer=len(events)-short)
     means = {r:summary(list(u.values())) for r,u in units.items()}
     gaps = {r:{k:abs(means[r][k]-historical[k]) for k in ('returned_shallow','reached_depth','occupancy')}
-            for r in RULES}
+            for r in rules}
     handoff = {r:evaluate_groups(w) for r,w in windows.items()}
-    old, new = (gaps[r] for r in RULES)
+    old, new = (gaps[r] for r in rules)
     checks = dict(shallow_closer=new['returned_shallow'] < old['returned_shallow'],
                   deep_closer=new['reached_depth'] < old['reached_depth'],
-                  occupancy_no_worse=new['occupancy'] <= old['occupancy'], handoff=handoff['two_step']['passed'])
+                  occupancy_no_worse=new['occupancy'] <= old['occupancy'], handoff=handoff[candidate]['passed'])
     individuals = []
     for p,t in sorted(PAIRS):
-        before, after = (units[r][p,t] for r in RULES)
-        individuals.append(dict(id=f"{p:02d}-{'AB'[t]}", baseline=before, two_step=after,
-                                delta=after['returned_shallow']-before['returned_shallow']))
+        before, after = (units[r][p,t] for r in rules)
+        individuals.append({'id': f"{p:02d}-{'AB'[t]}", baseline: before, candidate: after,
+                            'delta': after['returned_shallow']-before['returned_shallow']})
     durations = {r:{k:sum(u[k] for u in us.values()) for k in ('short','longer','returned_shallow')}
                  for r,us in units.items()}
     return dict(means=means, absolute_gaps=gaps, handoff=handoff, checks=checks,
@@ -134,21 +141,21 @@ def batch_score(base, pairs, historical):
                 increases=ranked(individuals,1), decreases=ranked(individuals,-1))
 
 
-def score(dest, receipt, pin):
-    if verified_json(receipt,pin) != manifest(dest,SEEDS):
+def score(dest, receipt, pin, seeds=SEEDS, make_plan=seed_plan, rules=RULES):
+    if verified_json(receipt,pin) != manifest(dest,seeds):
         raise ValueError('Sealed observation or reference digest mismatch')
-    plan = seed_plan()
+    plan = make_plan()
     hist = verified_json(PRIOR/'score.json',PRIOR_SCORE)['historical']
-    batches = {b:batch_score(dest/b,plan[b],hist) for b in SEEDS}
-    return dict(origin='synthetic', master_seeds=SEEDS, historical=hist,
+    batches = {b:batch_score(dest/b,plan[b],hist,rules) for b in seeds}
+    return dict(origin='synthetic', master_seeds=seeds, historical=hist,
                 batches=batches, passed=all(b['passed'] for b in batches.values()))
 
 
-if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
+def run_cli(description, seeds, make_plan, track_fn, rules):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument('stage', choices=('prepare','source','blind','seal','score'))
     parser.add_argument('directory', type=Path)
-    parser.add_argument('--batch', choices=SEEDS)
+    parser.add_argument('--batch', choices=seeds)
     parser.add_argument('--receipt', type=Path)
     parser.add_argument('--receipt-sha256')
     args = parser.parse_args()
@@ -157,14 +164,19 @@ if __name__ == '__main__':
             parser.error('this stage requires --batch')
         base = args.directory/args.batch
         if args.stage=='prepare':
-            plan = seed_plan()
-            prepare(base,args.batch,master_seed=SEEDS[args.batch])
+            plan = make_plan()
+            prepare(base,args.batch,master_seed=seeds[args.batch])
             check_inputs(base,plan[args.batch])
         else:
-            observe(base,args.stage,trajectories)
+            observe(base,args.stage,track_fn)
     elif args.stage=='seal':
-        print(json.dumps(manifest(args.directory,SEEDS),indent=2))
+        print(json.dumps(manifest(args.directory,seeds),indent=2))
     else:
         if not args.receipt or not args.receipt_sha256:
             parser.error('scoring requires an independently pinned receipt')
-        print(json.dumps(score(args.directory,args.receipt,args.receipt_sha256),indent=2,allow_nan=False))
+        result = score(args.directory,args.receipt,args.receipt_sha256,seeds,make_plan,rules)
+        print(json.dumps(result,indent=2,allow_nan=False))
+
+
+if __name__ == '__main__':
+    run_cli(__doc__, SEEDS, seed_plan, trajectories, RULES)
