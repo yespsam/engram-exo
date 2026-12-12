@@ -240,6 +240,7 @@ if __name__ == '__main__':
     mode.add_argument('--cases', action='store_true')
     mode.add_argument('--retry', action='store_true')
     mode.add_argument('--days', action='store_true')
+    mode.add_argument('--banks', action='store_true')
     args = parser.parse_args()
     handler = partial(QuietHandler, directory=str(ROOT / 'site'))
     with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server, sync_playwright() as pw:
@@ -247,13 +248,17 @@ if __name__ == '__main__':
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            run = check_days if args.days else check_retry if args.retry else check_cases if args.cases else check
+            if args.banks:
+                from tools.check_robot_banks import check_banks as run
+            else:
+                run = check_days if args.days else check_retry if args.retry else check_cases if args.cases else check
             run(browser, f'http://127.0.0.1:{server.server_port}/robot/')
             browser.close()
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: 36 date/cue pairs, reload, copy damage and missing lookups verified in both languages'
+    print('Robot UI: 48 cross-chip lookups, reload, missing and damaged slots verified in both languages'
+          if args.banks else 'Robot UI: 36 date/cue pairs, reload, copy damage and missing lookups verified in both languages'
           if args.days else 'Robot UI: one resend, unchanged neighbors and preserved conflict verified' if args.retry else
           'Robot UI: three cold cases and altered receipts verified' if args.cases else
           'Robot UI: original trials, bit flip, reset and corrupt download verified')

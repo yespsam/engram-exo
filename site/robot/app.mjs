@@ -1,11 +1,17 @@
+import {readBanks} from './banks.mjs';
+import {checkPairReceipt, showBanks, highlightBank} from './bank-panel.mjs';
 import {readArchive, digest, serialize, lookupDay} from './reader.mjs?v=days';
 
 const $ = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
 const en = query.get('lang') === 'en';
 const selected = query.get('case') ?? 'original';
+const paired = selected === 'banks';
+let pairPower;
 // Pin both the pre-write seal and the actual power-controller measurement.
 const pins = {
+  banks: {seal: '14a2c47bb09837ee9ed56cf103d421269c1c396f6fd4b7fd84e7fbb7019aeec8',
+    power: 'e0a27747bd7513b05c542e2188bfe6e1b09e8d0fae2bc81426ecca17a5c5f8f0'},
   days: {seal: 'aacd75ba1e7968e0ed110a12862b45660a15ff94c19cffd01a1306fc3aa04e08',
     power: '78ca1bb2cd8da98399d153ddb4ac4c44f649b161cd19c8861539b3184697400e'},
   original: {seal: '9f26b573406db269a9bc6081683721ef8bbdd7165c7448d3f44a495db71dacf3',
@@ -41,6 +47,7 @@ $('language').onclick = () => {
   location.search = query;
 };
 const reasons = {
+  missingBank: t('缺少芯片档案','Missing chip archive'),
   notFound: t('查不到这个日期或物品','Date or item not found'),
   missing: t('信号缺失','Signal missing'),
   conflict: t('两组读数冲突','Conflicting readings'),
@@ -54,7 +61,9 @@ const stopText = t('不能回放','Cannot replay');
 const arrow = side => side === 'left' ? t('← 左边','← Left') : t('右边 →','Right →');
 let archiveDays, raw, seal, record, timer, movement, index = -1, playing = false, blocked = true;
 const entries = [];
-const notice = $('faultMessage').textContent;
+const notice = paired
+  ? t('副本测试不会改动原档。两片都通过核验，机器人才会回放。','Copy tests leave both originals intact. Replay requires both verified chips.')
+  : $('faultMessage').textContent;
 
 function show(mode, title, decision, caption, counter) {
   stage.dataset.mode = mode;
@@ -161,10 +170,10 @@ function ready(keepPosition = false) {
   if (!keepPosition) walker.style.left = '50%';
   mark(4);
   $('faultMessage').textContent = notice;
-  $('verify').textContent = t('整片比对一致','Byte match');
+  $('verify').textContent = paired ? t('两片均一致','Both match') : t('整片比对一致','Byte match');
   $('reset').disabled = true;
   $('copyTools').hidden = false;
-  $('flip').disabled = false;
+  $('detach').disabled = $('flip').disabled = false;
   show('idle',t('就绪','Ready'),t('冷读完成','Cold read complete'),t('点击开始，或选择清单里的物品词','Press play or select a cue'), '00 / 12');
   controls();
 }
@@ -187,28 +196,32 @@ function fail(reason, demo = false) {
       : reason === 'cmp'
       ? t('重写冲突场的镜像时，正文写到一半断电。提交页仍为空，整片不一致，未交给机器人。',
           'Power was cut halfway through writing the conflict image. The commit page is blank. The mismatched bank never reached replay.')
+      : reason === 'missingBank' ? t('缺少一片，整组停止回放。','Both chips are required. No actions are available.')
       : reason === 'notFound' ? t('不借用其他日期的记录。','No fallback to a different day.')
       : t('无法核实档案或凭据。','The image or receipt could not be verified.');
   }
   $('faultMessage').textContent = (demo ? t('拦截演示 · ','Stop demo · ') : '') + text + ' · ' + stopText;
   $('reset').disabled = !demo;
 }
-async function verify() {
-  const result = await readArchive(raw, seal.archive_sha256);
+async function verify(input = raw) {
+  const result = paired ? await readBanks(input, seal.pins) : await readArchive(input, seal.archive_sha256);
   if (await digest(new TextEncoder().encode(serialize(result))) !== seal.replay_sha256) throw Error('integrity');
   return result;
 }
-$('flip').onclick = async () => {
+async function copyTest(detach) {
   blocked = true;
   pause();
   freeze();
-  $('reset').disabled = $('flip').disabled = true;
-  const copy = raw.slice();
-  copy[4096] ^= 1;
-  try { await readArchive(copy, seal.archive_sha256); }
-  catch { return fail('integrity', true); }
+  $('reset').disabled = $('detach').disabled = $('flip').disabled = true;
+  const copy = paired ? raw.map(bytes => bytes.slice()) : raw.slice();
+  if (detach) copy.pop();
+  else (paired ? copy[1] : copy)[4096] ^= 1;
+  try { await verify(copy); }
+  catch { return fail(detach ? 'missingBank' : 'integrity', true); }
   fail('integrity');
-};
+}
+$('flip').onclick = () => copyTest(false);
+$('detach').onclick = () => copyTest(true);
 $('reset').onclick = async () => {
   $('reset').disabled = true;
   try {
@@ -248,6 +261,10 @@ async function receipt(url, pin) {
   if (await digest(bytes) !== pin) throw Error('integrity');
   return JSON.parse(new TextDecoder().decode(bytes));
 }
+async function inflate(response) {
+  if (!response.ok) throw Error('missingBank');
+  return new Uint8Array(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+}
 async function load() {
   if (!Object.hasOwn(pins, selected)) throw Error('integrity');
   const dir = selected === 'original' ? './' : './cases/' + selected + '/';
@@ -261,11 +278,21 @@ async function load() {
     fetch($('bankFile').href)
   ]);
   seal = target;
+  if (paired) {
+    checkPairReceipt(seal, power);
+    raw = await Promise.all([fetch($('firstFile').href).then(inflate), inflate(archive)]);
+    const result = await verify();
+    if (result.banks[0].study_dates.length !== 3 || result.banks[1].study_dates.length !== 1)
+      throw Error('integrity');
+    pairPower = power;
+    $('minimum').textContent = '≥ ' + seal.minimum_off_ms / 1000 + ' s';
+    return mountDays(result, power);
+  }
   if (!archive.ok || !Number.isSafeInteger(seal.minimum_off_ms) || seal.minimum_off_ms < 5000 ||
       !Number.isSafeInteger(power.off_ns) || power.off_ns < seal.minimum_off_ms * 1e6 ||
       !power.off_transfer_refused || power.power_on_status !== 0 || power.power_on_jedec !== 'EF 40 15' ||
       ![0, 1].includes(seal.cmp_exit) || power.cmp_exit !== seal.cmp_exit) throw Error('integrity');
-  raw = new Uint8Array(await new Response(archive.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+  raw = await inflate(archive);
   const actual = await digest(raw);
   const match = actual === seal.archive_sha256;
   if (raw.length !== 2097152 || actual !== power.archive_sha256 || match !== (power.cmp_exit === 0))
@@ -334,8 +361,9 @@ function markDay(word) {
     label.textContent = action.move ? arrow(action.move) : t('停下','Stop');
     label.classList.toggle('hold', Boolean(action.stop));
     b.title = action.stop ? reasons[action.stop] : '';
-    $('versions').children[i].classList.toggle('active', day === record);
+    if (!paired) $('versions').children[i].classList.toggle('active', day === record);
   });
+  if (paired) highlightBank(bankFor(archiveDays, record), seal, pairPower, t);
   query.set('date', record.study_date);
   query.set('word', word);
   history.replaceState(null, '', '?' + query);
@@ -352,7 +380,11 @@ function selectDay(date, word) {
   trial(match.index);
 }
 
-function mountDays(result, power) {
+function bankFor(result, day) {
+  return result.banks.find(bank => bank.study_dates.includes(day.study_date)).slot;
+}
+
+function checkVersions(result, power) {
   const days = result.days;
   if (days.length !== 3 || seal.versions.length !== days.length || power.versions.length !== days.length ||
       seal.versions.at(-1) !== result.archive_sha256 || power.versions.at(-1).off_ns !== power.off_ns)
@@ -362,22 +394,35 @@ function mountDays(result, power) {
         !Number.isSafeInteger(v.off_ns) || v.off_ns < seal.minimum_off_ms * 1e6 || !v.off_transfer_refused ||
         v.power_on_status !== 0 || v.power_on_jedec !== 'EF 40 15') throw Error('integrity');
   }
+}
+
+function mountDays(result, power) {
+  const days = result.days;
+  if (!paired) checkVersions(result, power);
   // Deterministic example, in the first day's cue order. Never substitute for a bad explicit query.
-  const example = days[0].trials.find(r => r.move && days.some(d =>
+  const compareWith = paired ? days.slice(-1) : days;
+  const example = days[0].trials.find(r => r.move && compareWith.some(d =>
     d.trials.some(other => other.word === r.word && other.move && other.move !== r.move)));
   const word = query.get('word') ?? example?.word ?? days[0].trials[0].word;
   const date = query.get('date') ?? days[0].study_date;
   if (query.getAll('date').length > 1 || query.getAll('word').length > 1) throw Error('notFound');
   lookupDay(result, date, word);
   archiveDays = result;
+  if (paired) showBanks(result, raw[0].byteLength, power, t);
   for (const r of days[0].trials) $('cue').add(new Option(r.word, r.word));
   $('cue').onchange = () => selectDay(record.study_date, $('cue').value);
   days.forEach((day, i) => {
     const b = document.createElement('button'), time = document.createElement('time');
     time.dateTime = time.textContent = day.study_date;
+    if (paired) {
+      const slot = document.createElement('span');
+      slot.textContent = 'NOR 0' + bankFor(result, day);
+      b.append(slot);
+    }
     b.append(time, document.createElement('strong'));
     b.onclick = () => selectDay(day.study_date, $('cue').value);
     $('dates').append(b);
+    if (paired) return;
     const v = power.versions[i];
     const li = document.createElement('li'), value = document.createElement('span');
     value.textContent = (v.off_ns / 1e9).toFixed(9) + ' s · cmp ' + v.cmp_exit;
@@ -385,8 +430,9 @@ function mountDays(result, power) {
     $('versions').append(li);
   });
   $('receiptTitle').textContent = t('最终整片 · 冷读凭据','Final cold image');
-  $('dayPanel').hidden = $('daysDoc').hidden = $('history').hidden = false;
+  $('daysDoc').hidden = paired;
+  $('dayPanel').hidden = $('history').hidden = false;
   selectDay(date, word);
 }
 
-load().catch(err => fail(err.message === 'notFound' ? 'notFound' : 'integrity'));
+load().catch(err => fail(['notFound','missingBank'].includes(err.message) ? err.message : 'integrity'));

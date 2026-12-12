@@ -7,8 +7,8 @@
   <title>小机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
   <link rel="stylesheet" href="../type.css">
-  <link rel="stylesheet" href="robot.css?v=days">
-  <script type="module" src="app.mjs?v=days"></script>
+  <link rel="stylesheet" href="robot.css?v=pair">
+  <script type="module" src="app.mjs?v=pair"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -26,16 +26,18 @@
   <nav class="cases" aria-label="冷读场景" data-en-label="Cold read cases">
     <a id="original" href="?case=original" data-en="Original session">原场次</a>
     <a id="days" href="?case=days" data-en="Across days">跨日回放</a>
+    <a id="banks" href="?case=banks" data-en="Across chips">跨片回放</a>
     <a id="conflict" href="?case=conflict" data-en="Reading conflict">两组读数冲突</a>
     <a id="retry" href="?case=retry" data-en="One resend">单题重发</a>
     <a id="interrupt" href="?case=interrupted" data-en="Recall interrupted">回忆中断</a>
     <a id="torn" href="?case=torn" data-en="Power cut mid-write">写到一半断电</a>
   </nav>
   <section id="dayPanel" class="panel" hidden>
+    <div id="volumes" hidden></div>
     <div class="day-tools">
       <label for="cue" data-en="Compare one item">对照同一件物品</label>
       <select id="cue"></select>
-      <span data-en="Pick a study date to replay that day's choice.">切换学习日，看那次选了哪边。</span>
+      <span id="dayHint" data-en="Pick a study date to replay that day's choice.">切换学习日，看那次选了哪边。</span>
     </div>
     <div id="dates" role="group" aria-label="学习日" data-en-label="Study dates"></div>
   </section>
@@ -140,7 +142,7 @@
       <div><dt data-en="Whole-image cmp">整片比对 · cmp</dt><dd id="cmp">—</dd></div>
     </dl>
     <div id="history" hidden>
-      <h3 data-en="Cold images · last study date included">每次冷读 · 截至该学习日</h3>
+      <h3 id="historyTitle" data-en="Cold images · last study date included">每次冷读 · 截至该学习日</h3>
       <ol id="versions"></ol>
       <p id="selectedDate"></p>
     </div>
@@ -155,10 +157,13 @@
       <a id="powerFile" href="power.json" target="_blank" rel="noopener">power.json ↗</a>
       <a id="daysDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_DAYS.md" data-en="Across days log ↗">跨日回放记录 ↗</a>
       <a id="retryDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_SINGLE_RETRY.md" data-en="Resend log ↗">单题重发记录 ↗</a>
+      <a id="pairDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_BANKS.md" data-en="Rollover log ↗">跨片回放记录 ↗</a>
+      <a id="firstFile" hidden href="cases/days/archive.bin" download="01.nor.gz" data-en="Chip 01 (.gz) ↓">第 1 片（.gz）↓</a>
       <a id="bankFile" href="archive.bin" download data-en="Cold image (.gz) ↓">冷读镜像（.gz）↓</a>
     </div>
     <div class="faults" id="copyTools" hidden>
       <button id="flip" disabled data-en="Flip one bit in a copy">副本翻转一位</button>
+      <button id="detach" hidden disabled data-en="Omit chip 02 in a copy">副本移除第 2 片</button>
       <button id="reset" disabled data-en="Restore archive">恢复原档</button>
     </div>
     <p id="faultMessage" role="status" data-en="The bit flip only changes a temporary copy.">翻位只改内存中的副本，原档保持不变。</p>

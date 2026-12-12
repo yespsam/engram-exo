@@ -1,0 +1,9 @@
+{
+  "pins": [
+    "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4",
+    "0a21117ec616474c904ac34243afde47633d4a77bb6f841024fa625786f0e4c0"
+  ],
+  "minimum_off_ms": 5000,
+  "blind_sha256": "d9858ffb82045b84e6a520780fcd280727d8ebbc6020a677cb47b905eb641fc4",
+  "replay_sha256": "5adfb0235a54e28e2837263f1a2e3bb78f2e0bfed00423b55e99a38fdb4fa9f7"
+}

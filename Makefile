@@ -57,6 +57,18 @@ robot-days: | build
 	node --test tests/robot_demo.test.mjs tests/robot_single_retry.test.mjs tests/robot_days.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --days
 
+.PHONY: robot-banks
+robot-banks: | build
+	$(PYTHON) -m tools.robot_banks_capture
+	cmp build/robot-banks/blind.json docs/robot-banks/blind.json
+	$(PYTHON) -m tools.robot_banks_replay
+	cmp build/robot-banks/replay.json docs/robot-banks/replay.json
+	cmp build/robot-banks/audit.json docs/robot-banks/audit.json
+	cmp build/robot-banks/seal.json site/robot/cases/banks/seal.json
+	$(PYTHON) -m tools.check_robot_banks
+	node --test tests/robot*.test.mjs
+	$(PYTHON) -m tools.check_robot_demo --banks
+
 .PHONY: simulated-paired-recall
 RECALL_BENCH = build/simulated-paired-recall
 RECALL_REF = docs/simulated-paired-recall

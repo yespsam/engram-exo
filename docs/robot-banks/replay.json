@@ -1,0 +1,314 @@
+{
+  "source": "synthetic",
+  "subject": "synthetic-rm01",
+  "banks": [
+    {
+      "slot": 1,
+      "archive_sha256": "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4",
+      "used_bytes": 1910990,
+      "study_dates": [
+        "2000-02-05",
+        "2000-02-07",
+        "2000-02-09"
+      ]
+    },
+    {
+      "slot": 2,
+      "archive_sha256": "0a21117ec616474c904ac34243afde47633d4a77bb6f841024fa625786f0e4c0",
+      "used_bytes": 637337,
+      "study_dates": [
+        "2000-02-11"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "study_date": "2000-02-05",
+      "recall_date": "2000-02-06",
+      "p8_start": 0,
+      "p8_count": 156252,
+      "source": "synthetic",
+      "session": "8ac7dfef-3f24-45e6-8eb2-68390e641f83",
+      "study_sha256": "34f128fb0f1d080b7a91ad70583dafee965e2f49f16e349869d2f19a3605581a",
+      "elapsed_ms": 87300000,
+      "trials": [
+        {
+          "trial": "822461fa-2d80-4005-b3e5-3385c23ea860",
+          "word": "台灯",
+          "move": "right"
+        },
+        {
+          "trial": "a934343b-adef-4a00-84ac-1b53dbf2f070",
+          "word": "钥匙",
+          "move": "left"
+        },
+        {
+          "trial": "ad404b71-9cce-4f87-ac74-56f10cf9351f",
+          "word": "茶壶",
+          "move": "right"
+        },
+        {
+          "trial": "0226d59b-2714-477d-aaf0-307c5c7ba559",
+          "word": "相机",
+          "move": "left"
+        },
+        {
+          "trial": "10b62a20-bf2f-4ecf-ab97-0b52478785f5",
+          "word": "雨伞",
+          "move": "right"
+        },
+        {
+          "trial": "f5f59a4d-9e31-4a2c-9a37-7c37b98a84a8",
+          "word": "杯子",
+          "move": "left"
+        },
+        {
+          "trial": "b6e9ba71-45fe-428c-908d-625cd0089dd0",
+          "word": "收音机",
+          "move": "right"
+        },
+        {
+          "trial": "0bb9fe56-e10d-4d55-9ddd-e1dd254a6506",
+          "word": "邮票",
+          "move": "left"
+        },
+        {
+          "trial": "c181eeea-6d99-4e8f-a919-32bf138d0cd2",
+          "word": "铅笔",
+          "move": "right"
+        },
+        {
+          "trial": "b06f7bf4-9811-4e19-b6f4-1caf7c3b3cdd",
+          "word": "剪刀",
+          "move": "left"
+        },
+        {
+          "trial": "27985eca-711a-41d7-bdfc-e65938f2df76",
+          "word": "手表",
+          "stop": "unconfirmed"
+        },
+        {
+          "trial": "8867a631-ce9e-420d-903e-9294c80f8915",
+          "word": "书包",
+          "stop": "missing"
+        }
+      ]
+    },
+    {
+      "study_date": "2000-02-07",
+      "recall_date": "2000-02-08",
+      "p8_start": 156252,
+      "p8_count": 156252,
+      "source": "synthetic",
+      "session": "5aa4b142-574b-487b-96c8-3d74c3caefd7",
+      "study_sha256": "c0e6ef71dcd4c23fffb63c2f98b96deb83fab20ee11d2a5088be091340f42266",
+      "elapsed_ms": 87300000,
+      "trials": [
+        {
+          "trial": "eab31ef8-0129-4393-9f0f-440a3cf7bc1a",
+          "word": "茶壶",
+          "move": "right"
+        },
+        {
+          "trial": "7c5cfb6c-9193-4b0e-899a-394ebfe25093",
+          "word": "收音机",
+          "move": "right"
+        },
+        {
+          "trial": "bee4726f-f49f-4457-8cc0-f5ea51691cb0",
+          "word": "台灯",
+          "move": "right"
+        },
+        {
+          "trial": "bea07beb-111b-4274-9aa7-33f806a4f139",
+          "word": "雨伞",
+          "move": "right"
+        },
+        {
+          "trial": "8396c7f6-a811-4ceb-81bf-b7f4a1448382",
+          "word": "邮票",
+          "move": "left"
+        },
+        {
+          "trial": "61231d88-2a66-4a95-a90f-f2758f8d92e9",
+          "word": "手表",
+          "move": "right"
+        },
+        {
+          "trial": "d2e8f091-a607-4803-aaca-9ab2c10c7982",
+          "word": "铅笔",
+          "move": "right"
+        },
+        {
+          "trial": "2e263123-71de-44b7-973d-b6bb693e0295",
+          "word": "剪刀",
+          "move": "left"
+        },
+        {
+          "trial": "ba68282a-12db-488f-bb0b-518ee16271a7",
+          "word": "书包",
+          "move": "right"
+        },
+        {
+          "trial": "efba0f76-3d1e-4333-a54e-1f698fce5007",
+          "word": "钥匙",
+          "stop": "conflict"
+        },
+        {
+          "trial": "019f6654-37c4-4ce4-b3f5-f6044bdbfca3",
+          "word": "杯子",
+          "stop": "unconfirmed"
+        },
+        {
+          "trial": "ef2addbc-cef6-44bd-b194-6c2540878aec",
+          "word": "相机",
+          "stop": "missing"
+        }
+      ]
+    },
+    {
+      "study_date": "2000-02-09",
+      "recall_date": "2000-02-10",
+      "p8_start": 312504,
+      "p8_count": 156252,
+      "source": "synthetic",
+      "session": "2a808296-6f73-4c11-9ede-11b07930be2a",
+      "study_sha256": "4d43a5da1f3440d8521fa7e95ec0f5256090d51cdcfd8076757b4743224e8c76",
+      "elapsed_ms": 87300000,
+      "trials": [
+        {
+          "trial": "f88f8765-1ac2-4ab3-8466-80fa13e33f51",
+          "word": "剪刀",
+          "move": "right"
+        },
+        {
+          "trial": "dabed5cc-9a10-4796-9e1b-aa95a8fd1c08",
+          "word": "邮票",
+          "move": "left"
+        },
+        {
+          "trial": "233f413d-7164-46bd-8253-1822aed8a96a",
+          "word": "台灯",
+          "move": "left"
+        },
+        {
+          "trial": "0879f03f-680e-4c71-b846-49ff3003acfd",
+          "word": "铅笔",
+          "move": "right"
+        },
+        {
+          "trial": "de95af73-e546-4814-94d1-b3a6b7c3e50b",
+          "word": "手表",
+          "move": "left"
+        },
+        {
+          "trial": "0bfede6a-e394-41b1-ba14-4efdd0be0125",
+          "word": "雨伞",
+          "move": "right"
+        },
+        {
+          "trial": "ff6f9470-ee6a-48e9-9485-c496637e793a",
+          "word": "茶壶",
+          "move": "left"
+        },
+        {
+          "trial": "264a4354-3d41-447d-914a-8cdaee3c863f",
+          "word": "相机",
+          "move": "right"
+        },
+        {
+          "trial": "7cbd53d6-0d0f-44b0-b5af-919f18e31900",
+          "word": "钥匙",
+          "move": "left"
+        },
+        {
+          "trial": "a3219c83-2498-456a-be1e-291e0ab89e67",
+          "word": "收音机",
+          "move": "left"
+        },
+        {
+          "trial": "31902fc8-ee08-42b8-9d55-e8fd07be3ec2",
+          "word": "杯子",
+          "stop": "unconfirmed"
+        },
+        {
+          "trial": "ddeaddd3-9fd3-4d64-bfde-55079b781cd4",
+          "word": "书包",
+          "stop": "missing"
+        }
+      ]
+    },
+    {
+      "study_date": "2000-02-11",
+      "recall_date": "2000-02-12",
+      "p8_start": 0,
+      "p8_count": 156252,
+      "source": "synthetic",
+      "session": "fa5d53ea-889a-4fa6-a6f5-e5eb2f968e7e",
+      "study_sha256": "94a0a2bf8258f66b43c83e1c3624aebd75ca8be50a8e2a9c0de12a67c9267f1a",
+      "elapsed_ms": 87300000,
+      "trials": [
+        {
+          "trial": "e52c4532-42ee-4ef9-9261-4b95ddfcc4bd",
+          "word": "茶壶",
+          "move": "right"
+        },
+        {
+          "trial": "014afc38-6dd5-4158-a33a-99f0badd836f",
+          "word": "邮票",
+          "move": "left"
+        },
+        {
+          "trial": "729ea234-8050-4807-9a35-2dd7bedc9dfd",
+          "word": "手表",
+          "move": "right"
+        },
+        {
+          "trial": "2acc3ad2-d100-474e-918c-380c5399a5ff",
+          "word": "铅笔",
+          "move": "right"
+        },
+        {
+          "trial": "6113efc4-75ee-4748-a402-d965bae8a83b",
+          "word": "相机",
+          "move": "left"
+        },
+        {
+          "trial": "dd9e929f-3b87-4baa-813a-6ceea1014f7d",
+          "word": "台灯",
+          "move": "right"
+        },
+        {
+          "trial": "9b896e95-bec5-4e59-9370-94622e39fd37",
+          "word": "收音机",
+          "move": "right"
+        },
+        {
+          "trial": "0495faca-910f-434e-8412-c8f2868b7b7a",
+          "word": "雨伞",
+          "move": "left"
+        },
+        {
+          "trial": "f97edfee-0043-4c4c-97de-0638086018cc",
+          "word": "剪刀",
+          "move": "right"
+        },
+        {
+          "trial": "c9d38563-9099-4753-b2dc-4e8690738491",
+          "word": "杯子",
+          "move": "right"
+        },
+        {
+          "trial": "62401a2d-4b67-4e16-9049-30e8477e6fc8",
+          "word": "钥匙",
+          "stop": "unconfirmed"
+        },
+        {
+          "trial": "c419eded-40f0-4815-b75b-f7de23b458b1",
+          "word": "书包",
+          "stop": "missing"
+        }
+      ]
+    }
+  ]
+}

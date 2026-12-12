@@ -129,7 +129,7 @@ html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; lett
 .hud { font:600 1rem var(--instrument); letter-spacing:.05em }
 #counter, .flow li span, #interval, #trials small { font:400 .85rem var(--digits); letter-spacing:0 }
 
-.cases{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:16px}
+.cases{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:16px}
 .cases a{display:grid;place-items:center;text-align:center;font-size:14px;padding:9px 5px;min-height:44px;color:#b6c7d0;border:1px solid #2a3b48;border-radius:6px;background:#0e161f}
 .cases a:hover,.cases a[aria-current]{background:#0c2b34;color:#87eeff;border-color:#328397}
 #lock{border-top:1px solid var(--line);padding:25px 4px 18px}
@@ -189,4 +189,41 @@ html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; lett
   #dates time{font-size:12px}
   #versions{grid-template-columns:1fr;gap:5px}
   #versions li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;padding:6px}
+}
+
+#dayPanel.pair{row-gap:14px}
+#volumes:not([hidden]){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.volume{background:#0b141c;border:1px solid #2a3d48;border-radius:8px;padding:12px 15px;display:grid;gap:7px}
+.volume.active{border-color:#40bdcf;background:#102730}
+.volume header{display:flex;align-items:center;justify-content:space-between;background:none;border:0;gap:6px}
+.volume b{font:600 16px var(--instrument);color:#bccfd6;letter-spacing:.08em;display:flex;align-items:center;gap:9px}
+.volume b::before{content:"";width:19px;height:14px;background:linear-gradient(#142029,#142029) center/100% 8px no-repeat,repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px);border-radius:1px}
+.volume.active b,.volume.active output{color:#78eeff}
+.volume output{color:var(--muted);font:14px var(--mono)}
+.volume small{font:12px/1.4 var(--mono);color:#a7c1ca}
+.volume progress{height:4px;width:100%;border:0;background:#243342;appearance:none;accent-color:#5dd8ef}
+.volume progress::-webkit-progress-bar{background:#243342}
+.volume progress::-webkit-progress-value{background:#568290}
+.volume.active progress::-webkit-progress-value{background:#5dd8ef}
+.pair #dates{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pair #dates button{flex-direction:column;gap:5px;padding:8px 2px}
+.pair #dates span{font:600 12px var(--instrument);letter-spacing:.09em;color:var(--muted)}
+.pair #dates [aria-pressed=true] span{color:#87eeff}
+#versions.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:745px){
+  .cases{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #banks{grid-row:1;grid-column:1/-1}
+  #volumes:not([hidden]){gap:6px}
+  .volume{padding:8px;gap:5px}
+  .volume b,.volume output{font-size:12px;gap:4px}
+  .volume small{font-size:10px}
+  #versions.two{grid-template-columns:1fr}
+  .pair #dates time{font-size:clamp(10px,2.8vw,12px);letter-spacing:-.035em}
+  .pair #dates span{font-size:11px}
+  .pair #dates strong{font-size:13px}
+}
+@media(max-width:375px){
+  .volume b::before{display:none}
+  .pair #dates{grid-template-columns:1fr 1fr}
+  .pair #dates button{flex-direction:row}
 }
