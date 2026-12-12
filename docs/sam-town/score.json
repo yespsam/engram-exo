@@ -1,0 +1,50 @@
+{
+  "source": "synthetic",
+  "batches": {
+    "a": {
+      "days": 28,
+      "deliveries": 23,
+      "hearsay_skipped": 4,
+      "room_changes": 24,
+      "detour_days": 4,
+      "extra_steps": 48,
+      "steps": 1196,
+      "cold_reads": 28,
+      "transfers": 4,
+      "damaged": 8,
+      "visits": [
+        6,
+        11,
+        0,
+        11
+      ],
+      "closed": true,
+      "swaps": 3,
+      "changed": 3,
+      "passed": true
+    },
+    "b": {
+      "days": 28,
+      "deliveries": 23,
+      "hearsay_skipped": 4,
+      "room_changes": 15,
+      "detour_days": 5,
+      "extra_steps": 56,
+      "steps": 1144,
+      "cold_reads": 28,
+      "transfers": 4,
+      "damaged": 8,
+      "visits": [
+        0,
+        11,
+        11,
+        6
+      ],
+      "closed": true,
+      "swaps": 3,
+      "changed": 3,
+      "passed": true
+    }
+  },
+  "passed": true
+}
