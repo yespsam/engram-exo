@@ -60,6 +60,30 @@ def check(browser, url):
     page.close()
 
 
+def check_sam(browser, url):
+    for width, en in [(390,False),(1280,True)]:
+        page = browser.new_page(viewport={'width':width,'height':844}, reduced_motion='reduce',
+                                is_mobile=not en, has_touch=not en)
+        page.goto(url+('?lang=en' if en else '')+'#sam-storage',wait_until='networkidle')
+        slider = page.locator('#sam-run')
+        box = slider.bounding_box()
+        require(box and 0 <= box['y'] <= 844-box['height'] and
+                page.evaluate('document.body.scrollWidth <= innerWidth'), 'log controls outside viewport')
+        require(page.title().startswith('sam') and page.inner_text('#sam-old')=='100 / 100'
+                and page.inner_text('#sam-repair')=='4 / 4', 'wrong identity or log totals')
+        slider.fill('102')
+        require(page.inner_text('#sam-cmp')=='0 / 0' and
+                ('Half the commit' if en else '只写了一半') in page.inner_text('#sam-read'), 'wrong cut')
+        page.click('#sam-next')
+        require(page.inner_text('#sam-position')=='103 / 108', 'next record unavailable')
+        page.click('#sam-prev')
+        require(page.inner_text('#sam-position')=='102 / 108', 'previous record unavailable')
+        page.route('**/sam/runs.jsonl',lambda route: route.fulfill(status=200,body=b'bad'))
+        page.reload(wait_until='networkidle')
+        require(page.is_hidden('#sam-data') and page.is_enabled('#play'), 'log and replay were not isolated')
+        page.close()
+
+
 def check_cases(browser, url):
     base = ROOT / 'build/robot-cases'
     evidence = []
@@ -237,6 +261,7 @@ def check_days(browser, url):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--sam', action='store_true')
     mode.add_argument('--cases', action='store_true')
     mode.add_argument('--retry', action='store_true')
     mode.add_argument('--days', action='store_true')
@@ -249,7 +274,9 @@ if __name__ == '__main__':
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            if args.recovery:
+            if args.sam:
+                run = check_sam
+            elif args.recovery:
                 from tools.check_robot_recovery import check_recovery as run
             elif args.banks:
                 from tools.check_robot_banks import check_banks as run
@@ -260,7 +287,8 @@ if __name__ == '__main__':
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: recovery, 36 old and 48 restored lookups, failed reads and receipts verified in both languages'
+    print('Robot UI: sam storage log and direct navigation verified in both languages' if args.sam else
+          'Robot UI: recovery, 36 old and 48 restored lookups, failed reads and receipts verified in both languages'
           if args.recovery else 'Robot UI: 48 cross-chip lookups, reload, missing and damaged slots verified in both languages'
           if args.banks else 'Robot UI: 36 date/cue pairs, reload, copy damage and missing lookups verified in both languages'
           if args.days else 'Robot UI: one resend, unchanged neighbors and preserved conflict verified' if args.retry else

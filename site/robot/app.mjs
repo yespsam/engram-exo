@@ -387,7 +387,7 @@ function markDay(word) {
   if (recovery) phaseLinks(word, en);
   query.set('date', record.study_date);
   query.set('word', word);
-  history.replaceState(null, '', '?' + query);
+  history.replaceState(null, '', '?' + query + location.hash);
 }
 
 function selectDay(date, word) {
@@ -457,4 +457,19 @@ function mountDays(result, power) {
   selectDay(date, word);
 }
 
-load().catch(err => fail(['notFound','missingBank'].includes(err.message) ? err.message : 'integrity'));
+const archiveReady = load().catch(err => fail(['notFound','missingBank'].includes(err.message) ? err.message : 'integrity'));
+const panelReady = import('./sam-panel.mjs?v=sam2').then(panel => panel.mount()).catch(() => {
+  $('sam-status').textContent = t('断电记录核验失败，暂不显示统计。','Storage log verification failed. Results are hidden.');
+});
+
+// The cold read and the log both add content after the browser first resolves the fragment.
+if (location.hash === '#sam-storage') {
+  let align = true;
+  const cancel = () => { align = false; };
+  const events = ['pointerdown', 'wheel', 'keydown'];
+  for (const event of events) window.addEventListener(event, cancel, {once:true, passive:true});
+  Promise.all([archiveReady, panelReady, document.fonts.ready]).then(() => {
+    for (const event of events) window.removeEventListener(event, cancel);
+    if (align && location.hash === '#sam-storage') $('sam-storage').scrollIntoView();
+  });
+}

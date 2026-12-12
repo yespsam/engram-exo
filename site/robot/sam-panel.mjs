@@ -14,7 +14,7 @@ async function verified(file, hash) {
   return new TextDecoder().decode(bytes);
 }
 
-async function mount() {
+export async function mount() {
   const score = JSON.parse(await verified('score.json', pin));
   const raw = await verified('runs.jsonl', score.ledger_sha256);
   const rows = raw.trim().split('\n').map(line => JSON.parse(line)).filter(r => r.power);
@@ -63,6 +63,3 @@ async function mount() {
   inspect();
   $('data').hidden = false;
 }
-mount().catch(() => {
-  $('status').textContent = t('断电记录核验失败，暂不显示统计。','Storage log verification failed. Results are hidden.');
-});
