@@ -1,5 +1,75 @@
 const english = document.documentElement.lang === "en";
 const textForPage = (zh, en) => english ? en : zh;
+function mountNavigation() {
+  const mast = document.querySelector(".mast");
+  const menu = document.querySelector("#menu");
+  const nav = document.querySelector("#navigation");
+  const compact = matchMedia("(max-width: 940px)");
+  const links = [...nav.querySelectorAll('a[href^="#"]')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+
+  function setOpen(open) {
+    mast.classList.toggle("open", open);
+    menu.setAttribute("aria-expanded", String(open));
+  }
+  menu.hidden = false;
+  mast.classList.add("has-menu");
+  menu.addEventListener("click", () => {
+    const open = !mast.classList.contains("open");
+    setOpen(open);
+    if (open) links[0].focus({preventScroll: true});
+  });
+  compact.addEventListener("change", () => setOpen(false));
+  document.addEventListener("click", event => {
+    if (!menu.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener("focusin", event => {
+    if (!mast.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && mast.classList.contains("open")) {
+      setOpen(false);
+      menu.focus();
+    }
+  });
+
+  // Old links to a report or a comparison still land on the visible record.
+  function reveal(hash) {
+    const target = document.getElementById(hash.slice(1));
+    const disclosure = target?.closest("details");
+    if (disclosure && !disclosure.open) {
+      disclosure.open = true;
+      target.scrollIntoView({block: "start", behavior: "instant"});
+    }
+  }
+  document.addEventListener("click", event => {
+    const anchor = event.target.closest('a[href^="#"]');
+    if (anchor && !event.ctrlKey && !event.metaKey) reveal(anchor.hash);
+  });
+  window.addEventListener("hashchange", () => reveal(location.hash));
+  reveal(location.hash);
+
+  let active = -1;
+  function highlight() {
+    const above = mast.offsetHeight + innerHeight * .2;
+    const current = sections.findIndex(section => {
+      const rect = section.getBoundingClientRect();
+      return rect.top <= above && rect.bottom > above;
+    });
+    if (current === active) return;
+    active = current;
+    links.forEach((link, i) => {
+      if (i === current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", highlight, {passive: true});
+  window.addEventListener("resize", highlight);
+  highlight();
+}
+
+mountNavigation();
+
 const controls = document.querySelector(".filters");
 const buttons = controls.querySelectorAll("button");
 const groups = document.querySelectorAll("#progress [data-group]");
@@ -38,9 +108,12 @@ function mountBench() {
   let paused = false;
   let since = null;
   let frame = 0;
+  let visible = false;
 
   function updateClock() {
-    if (stage === 1) clock.textContent = (elapsed / 1000).toFixed(2) + " s";
+    if (stage !== 1) return;
+    clock.textContent = (elapsed / 1000).toFixed(2) + " s";
+    bench.style.setProperty("--off-progress", (100 * elapsed / offMs) + "%");
   }
 
   function renderStage() {
@@ -77,7 +150,7 @@ function mountBench() {
   }
 
   function startClock() {
-    if (!paused && stage < 3 && !document.hidden) {
+    if (visible && since === null && !paused && stage < 3 && !document.hidden) {
       since = performance.now();
       frame = requestAnimationFrame(tick);
     }
@@ -103,6 +176,12 @@ function mountBench() {
     if (document.hidden) stopClock();
     else startClock();
   });
+  // Start when the replay enters view, not while the visitor is in the fly lab.
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    if (visible) startClock();
+    else stopClock();
+  }).observe(bench.querySelector(".bench-screen"));
   motionPreference.addEventListener("change", reset);
   reset();
 }

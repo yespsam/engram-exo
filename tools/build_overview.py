@@ -255,27 +255,29 @@ def build_bench():
     seconds = f'{original["off_ns"] / 1e9:.6f}'
     base = f"{REPO}/blob/{BENCH_REV}/docs/"
 
-    def lane(kind, title, result, detail, item):
-        digest = item["image_sha256"]
+    def lane(kind, title, result):
         return f'''<div class="lane {kind}">
               <h3>{title}</h3>
               <div class="chip-field">
                 <div class="package" aria-hidden="true"><div class="die"><b>EXO1</b><i class="memory-array"></i></div></div>
-                <strong class="verdict">{result}</strong>
               </div>
-              <code class="hash" title="SHA-256 · {digest}"><i aria-hidden="true" style="--digest:url({digest_image(digest)})"></i>{digest[:12]}…</code>
-              <small class="readout">{detail}</small>
+              <strong class="verdict">{result}</strong>
             </div>'''
 
-    good = lane("intact", "原始冷读件", "整片比对一致", f'cmp = {original["cmp_exit"]}', original)
-    bad = lane("flipped", "翻位副本", "读端拒读 · 无输出",
-               f'退出 {copy["reader"]["exit"]} / stdout {copy["reader"]["stdout_bytes"]} B', copy)
+    def fingerprint(title, item, detail):
+        digest = item["image_sha256"]
+        return f'''<div class="fingerprint"><span>{title}</span>
+              <code class="hash"><i aria-hidden="true" style="--digest:url({digest_image(digest)})"></i>{digest}</code>
+              <small class="readout">{detail}</small></div>'''
+
+    good = lane("intact", "原始冷读件", "整片比对一致")
+    bad = lane("flipped", "翻位副本", "读端拒读 · 无输出")
+    cmp = fingerprint("原始冷读件", original, f'cmp = {original["cmp_exit"]}')
+    refusal = fingerprint("翻位副本", copy, f'退出 {copy["reader"]["exit"]} / stdout {copy["reader"]["stdout_bytes"]} B')
     return f'''        <section class="bench" aria-labelledby="bench-title" data-stage="3" data-off-ns="{original["off_ns"]}">
-          <div class="bench-heading"><h2 id="bench-title">EXO1 断电回放</h2><a href="{base}SIMULATED_NOR_BENCH.md">台架记录 ↗</a></div>
+          <h3 id="bench-title" class="sr-only">EXO1 断电回放</h3>
           <div class="bench-screen">
-            <div class="instrument-id"><span>FILE SPI / {escape(report["device"].split("-")[0])}</span><span>JEDEC {escape(original["jedec"])}</span></div>
             <div class="lanes">{good}{bad}</div>
-            <p class="plot-key">图案为 SHA-256 摘要位图 · 副本翻转字节偏移 {copy["flip_offset"]} 的一位</p>
           </div>
           <ol class="steps" aria-label="模拟台架回放步骤">
             <li>写入镜像</li><li>断电 ≥ {original["off_ns"] // 10**9} s</li><li>重新上电</li><li>整片比对</li>
@@ -284,7 +286,13 @@ def build_bench():
             <span class="clock" aria-label="记录的模拟断电时长">{seconds} s</span>
           </div>
           <div class="play-controls" hidden><button type="button" class="play-toggle">暂停</button><button type="button" class="replay">重播</button></div>
-          <p class="bench-note">这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。<a href="{base}simulated-nor-bench-results.json">逐场 JSON ↗</a></p>
+          <details class="bench-details disclosure">
+            <summary>校验详情</summary>
+            <div class="instrument-id"><span>FILE SPI / {escape(report["device"].split("-")[0])}</span><span>JEDEC {escape(original["jedec"])}</span></div>
+            {cmp}{refusal}
+            <p class="plot-key">图案为 SHA-256 摘要位图 · 副本翻转字节偏移 {copy["flip_offset"]} 的一位</p>
+            <div class="evidence"><a href="{base}SIMULATED_NOR_BENCH.md">台架记录 ↗</a><a href="{base}simulated-nor-bench-results.json">逐场 JSON ↗</a></div>
+          </details>
         </section>'''
 
 

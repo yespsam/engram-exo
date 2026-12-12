@@ -3,38 +3,29 @@ RE:ME 长期研究项目总览。查看软件归档链路、实验判定、可�
 RE:ME 首页||RE:ME home
 跳到正文||Skip to content
 项目导航||Project navigation
-一起做实验||Participate
+一起做实验|动手实验|Run a test
 果蝇实验|观察果蝇|Fly chamber
 传输链路|记录怎么保存|How saving works
-进展看板|研究进展|Results
-AI 如何完成|谁在做|Who does the work
-长期路线|以后想做什么|Next steps
-长期研究项目 / 软件阶段|开放研究项目 / 现在做软件实验|Open research / Software phase
-重启之后，我还是我吗？||After a restart, am I still me?
-亲手做一次实验 ↓||Run your own experiment ↓
+进展看板|研究进展|Research
+AI 如何完成|项目分工|Project team
+长期路线|研究路线|Roadmap
 阅读阶段总结 ↗|看软件阶段总结 ↗|Read the software summary (Chinese) ↗
-进入三维果蝇观察舱 ↓||Enter the 3D fly chamber ↓
-Codex 实现|Codex 写代码|Built by Codex
-AI 代码审查|AI 检查代码|AI code review
-用户确认关口|用户确认每一步|User sign-off
-EXO1 断电回放|模拟断电后，记录还在吗？|Do the records survive a simulated power cut?
+EXO1 断电回放||EXO1 power cycle
 台架记录 ↗|看测试记录 ↗|Bench report ↗
-原始冷读件|重新打开的原文件|Reopened original
+原始冷读件|读回的原件|Original
 整片比对一致|整片比对一致|Every byte matches
-翻位副本|改动了一位的副本|Copy with one bit flipped
-读端拒读 · 无输出|读端拒读 · 无输出|Reader refused · no output
+翻位副本|翻转一位的副本|One-bit change
+读端拒读 · 无输出||Rejected · no output
 写入镜像|把记录写进去|Write the data
 重新上电|重新通电|Restore power
 整片比对|逐个字节核对|Compare every byte
 冷读完成 · 断电时长|重新读完 · 模拟断电时长|Readback complete · power-off time
 暂停||Pause
 重播||Replay
-这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。|这里用软件模拟芯片。断电后还能保存数据，是模拟器的设定；真实芯片还要另外测。|The simulated chip keeps its data by design. Testing what a physical chip retains requires hardware.
+这是模拟台架，断电后数据保留是模型设定，不是对真实芯片的测量。|断电后保留数据是模拟器的设定。真实芯片的断电保存仍待实测。|The simulated chip keeps its data by design. Testing what a physical chip retains requires hardware.
 逐场 JSON ↗|查看原始数据 ↗|View raw data ↗
 模拟台架回放步骤||Steps in the simulated power test
 记录的模拟断电时长||Recorded power-off time
-量子观察舱||Quantum observation chamber
-自己做实验 ↓||Run an experiment ↓
 看实验结果 ↓||See results ↓
 虚拟果蝇三维实验舱||Virtual fly in a 3D chamber
 三维舱静帧，放大的虚拟果蝇位于两个气味源之间||Still view of a magnified virtual fly between two odor sources
@@ -44,8 +35,8 @@ EXO1 断电回放|模拟断电后，记录还在吗？|Do the records survive a 
 虚拟果蝇||Virtual fly
 封存轨迹回放|保存下来的行走路线|Recorded walk
 平面坐标|当前位置|Position
-全舱||Whole dish
-追踪果蝇|跟着果蝇看|Follow fly
+全舱||Dish
+追踪果蝇|跟随|Follow
 缩小||Zoom out
 放大||Zoom in
 复位||Reset
@@ -82,7 +73,6 @@ EXO1 断电回放|模拟断电后，记录还在吗？|Do the records survive a 
 一只虚拟果蝇的首分钟|这只果蝇第一分钟走在哪边？|Which side did this fly visit in its first minute?
 初测第一对 · 气味 A · 自己档。薄荷绿表示靠近高奖励侧，沙色表示靠近低奖励侧。|绿色是靠近食物较多的一边，沙色是靠近另一边。|Mint marks the higher-food side; sand marks the lower-food side.
 一起做果蝇实验||Run a fly experiment
-如果一只虚拟果蝇学会了找食物，换掉它的学习记录，它还会去同一边吗？选一种改动，看看它的选择。||A virtual fly has learned where to find food. Will it still choose the same odor if you change what it remembers? Pick one change and try it.
 看大家的记录 ↓||Browse public runs ↓
 你想改什么？||What would you like to change?
 换一份学习记录||Swap memories
@@ -94,7 +84,7 @@ EXO1 断电回放|模拟断电后，记录还在吗？|Do the records survive a 
 每种气味练几次||Training rounds per odor
 随机种子||Random seed
 换个种子||New seed
-种子相同、条件相同，就能重做出同一份数据。点下面的按钮会公开保存匿名参与编号、设置和每次选择。||The same settings and seed reproduce the same choices. Running publishes a pseudonymous participant code, your settings and all trial choices.
+种子相同、条件相同，就能重做出同一份数据。点下面的按钮会公开保存匿名参与编号、设置和每次选择。|运行后，匿名参与编号、实验设置和每次选择都会公开保存。|The same settings and seed reproduce the same choices. Running publishes a pseudonymous participant code, your settings and all trial choices.
 运行并公开保存||Run and publish
 果蝇选了几次 A？||How often did the fly choose A?
 这是另一个小模拟：两组拿到同样的随机机会，各选 32 次。比一比哪组更常选 A。||This is a separate choice simulation. Both groups get the same random opportunities over 32 choices. Which group picks A more often?
@@ -109,7 +99,7 @@ EXO1 断电回放|模拟断电后，记录还在吗？|Do the records survive a 
 查看公开记录||Load public records
 请启用 JavaScript 来运行社区实验。||Enable JavaScript to run a community experiment.
 暂停光点||Pause the moving dot
-主动发送出包|把主动发送的指令打成包|Pack the sender’s instruction
+主动发送出包|把发送的指令打包|Pack instructions
 EXO1 存档|把记录存成文件|Save the record to a file
 波形与旁路包|波形和指令包|Waveform and packets
 文件 SPI|用文件模拟写入接口|Simulate the write interface
@@ -221,7 +211,6 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 清空组更少||Fewer with a blank memory
 打平的种子里，两份学习记录的偏好也有差别，只是这次测试的每道题都得到了相同选择。||Even in the ties, the underlying preferences differed. In those runs, both groups happened to make the same choice on every trial.
 两批报告与原始账本 ↗||Report and raw ledgers ↗
-我们现在只研究果蝇。一只虚拟果蝇学会去哪边找食物，关掉程序，把存档交给新的虚拟果蝇，它还会去哪边？你可以自己试，也可以看看它和真实果蝇走得有多像。||For now, all our experiments focus on fruit flies. A virtual fly learns where to find food. When we close the program and give its saved record to a new virtual fly, where will it go? Try it yourself or compare its movements with those of real flies.
 先复刻果蝇||Replicating the fruit fly
 后续实验只用果蝇。下面每一步都要有证据，完整复刻之后再讨论其他研究对象。||All upcoming experiments focus on fruit flies. Each step needs its own evidence. We will revisit other organisms only after a complete fly replica has been demonstrated.
 重启后还记得吗？||Does learning survive a restart?
@@ -247,4 +236,24 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 果蝇阶段记录：模型做到了什么，真实果蝇怎样表现？||Fruit fly stage report: model results and observed fly behavior (Chinese)
 换成气味和空气，猜得还准吗？||Does the prediction still work with odor versus air? (Chinese)
 看转弯和换边结果 · 待用户确认||See turns and crossings · pending user confirmation (Chinese)
-小机器人回放 ↗||Robot replay ↗
+存档回放||Archive
+机器人演示||Robot demo
+导航菜单||Menu
+开放实验室|开放实验室 · 软件阶段|Open lab · Software phase
+重启之后，||After a restart,
+我还是我吗？||am I still me?
+一只虚拟果蝇学会了去哪边找食物。重启程序，把它的存档交给另一只，它还会选同一边吗？||A virtual fly learns where to find food. After a restart, we give its saved record to another fly. Will it choose the same side?
+进入观察舱||Watch the fly
+自己做实验||Run a test
+由发光粒子勾勒的虚拟果蝇概念图||An illustration of a virtual fruit fly drawn in points of light
+虚拟果蝇 · 概念图||Virtual fruit fly · Illustration
+果蝇观察舱||Fly chamber
+换档和清空记录的对照结果||Swapped vs. empty records
+模拟断电后，记录还在吗？||Do the records survive a simulated power cut?
+写入存档，模拟断电，再重新读出。把原件和只改动一位的副本放在一起，看读取器能否分辨。||Save a record, simulate a power cut and read it back. Can the reader distinguish the original from a copy with one bit flipped?
+看机器人按存档回放 ↗||Watch the robot replay an archive ↗
+校验详情||Verification details
+路线图与核验记录||Roadmap and verification records
+训练次数和随机种子||Training and random seed
+实验编号和校验值||Run ID and checksum
+选一种改动，比较两只虚拟果蝇去气味 A 那一边的次数。||Change one setting and compare how often the two virtual flies choose odor A.

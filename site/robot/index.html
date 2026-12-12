@@ -3,40 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#091011">
+  <meta name="theme-color" content="#030409">
   <title>小机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
-  <link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="robot.css?v=lab">
   <script type="module" src="app.mjs"></script>
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="../" id="brand"><img src="../mark.svg?v=reme" width="44" height="44" alt="">RE:ME</a>
-  <div class="links"><button type="button" id="language" lang="en">EN</button><a id="home" href="../" data-en="← Overview">← 项目总览</a></div>
+  <a class="brand" href="../" id="brand"><img src="../mark.svg?v=reme" width="68" height="68" alt="RE:ME"></a>
+  <div class="links"><button type="button" id="language" lang="en">English</button><a id="home" href="../" data-en="← Overview">← 项目总览</a></div>
 </div></header>
 <main class="wrap">
   <section class="intro">
     <div>
-      <div class="kicker"><i></i> SOFTWARE PROTOTYPE <b>/</b> ASB0</div>
       <h1 data-en="Robot replay">小机器人回放</h1>
       <p data-en="The robot only moves when the archived signal agrees with the button choice.">档案里的信号方向与本人确认一致，小机器人才会走。</p>
     </div>
     <div class="source"><strong>synthetic</strong><span data-en="Simulated participant, recall and EEG">参与者、回忆和脑电均为合成</span></div>
   </section>
-  <div class="flow">
-    <ol>
-      <li><span>01</span><div><b data-en="Study day">学习日</b><small data-en="12 words · 6 per side">12 个词 · 左右各 6 个</small></div></li>
-      <li><span>02</span><div><b data-en="Next day">隔日载入</b><small id="interval">—</small></div></li>
-      <li><span>03</span><div><b data-en="Button choices">本人确认</b><small data-en="48 cues · 12 choices">48 题校准 · 12 题确认</small></div></li>
-      <li><span>04</span><div><b data-en="Simulated power off">模拟断电</b><small data-en="Writer exited · ≥ 5 s">写进程退出 · ≥ 5 秒</small></div></li>
-      <li><span>05</span><div><b data-en="Cold read">新进程冷读</b><small id="verify" data-en="Verifying…">核验中…</small></div></li>
-    </ol>
-  </div>
   <div class="console">
     <section class="viewer panel">
       <div id="stage" class="stage" data-mode="idle">
         <div class="grid"></div>
-        <div class="hud"><span><i></i> RE:ME / 01</span><span id="counter">— / —</span></div>
+        <div class="hud"><span><i></i> RE:ME</span><span id="counter">— / —</span></div>
         <div class="readout" aria-live="polite">
           <h2 id="word" data-en="Verifying…">正在核验</h2>
           <div id="decision"></div>
@@ -109,6 +99,15 @@
       <div class="list-title"><h2 data-en="Archive">档案清单</h2><small id="summary">—</small></div>
       <div id="trials"></div>
     </aside>
+  </div>
+  <div class="flow">
+    <ol>
+      <li><span>01</span><div><b data-en="Study day">学习日</b><small data-en="12 words · 6 per side">12 个词 · 左右各 6 个</small></div></li>
+      <li><span>02</span><div><b data-en="Next day">隔日载入</b><small id="interval">—</small></div></li>
+      <li><span>03</span><div><b data-en="Button choices">本人确认</b><small data-en="48 cues · 12 choices">48 题校准 · 12 题确认</small></div></li>
+      <li><span>04</span><div><b data-en="Simulated power off">模拟断电</b><small data-en="Writer exited · ≥ 5 s">写进程退出 · ≥ 5 秒</small></div></li>
+      <li><span>05</span><div><b data-en="Cold read">新进程冷读</b><small id="verify" data-en="Verifying…">核验中…</small></div></li>
+    </ol>
   </div>
   <section class="audit panel">
     <div class="audit-title"><h2 data-en="Cold read receipt">冷读凭据</h2><span id="check">ASB0 / EXO1</span></div>
