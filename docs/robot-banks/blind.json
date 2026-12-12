@@ -1,0 +1,90 @@
+{
+  "origin": "synthetic",
+  "subject": "synthetic-rm01",
+  "previous_sha256": "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4",
+  "day": {
+    "number": 1,
+    "study_date": "2000-02-11",
+    "session": "fa5d53ea-889a-4fa6-a6f5-e5eb2f968e7e",
+    "study_id": "7fad2515-ec4a-4acb-b8d9-9de503d85f8f",
+    "study_sha256": "94a0a2bf8258f66b43c83e1c3624aebd75ca8be50a8e2a9c0de12a67c9267f1a",
+    "studied_at": 950256024000,
+    "started_at": 950343324000,
+    "p8_start": 0,
+    "p8_count": 156252,
+    "p8_sha256": "50178db4d2d436d8c4278d89ad6b0b12b98ae3c20ece18a8978dbbbb2205cf9e",
+    "optics": {
+      "flashes": 600,
+      "dual_ends": 60,
+      "pulse_width_samples": 63,
+      "interflash_samples": 215,
+      "last_flash_to_end_samples": 215,
+      "end_rise_skew_samples": 1,
+      "samples": 156252,
+      "rate_hz": 250
+    },
+    "manifest_sha256": "21020630a9543c5203bd04c5d7f715898bee5797ccd63e85b8d1e8168f7818ed",
+    "capture_arrays": {
+      "channels": {
+        "dtype": "<U4",
+        "shape": [
+          10
+        ],
+        "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+      },
+      "green_left": {
+        "dtype": "|u1",
+        "shape": [
+          156252
+        ],
+        "sha256": "ff4b511f33b0a332b691f3447594d7f33866cbaff6a594d8bc2704cc016315db"
+      },
+      "green_right": {
+        "dtype": "|u1",
+        "shape": [
+          156252
+        ],
+        "sha256": "bfbfee37e750693b17da9d23a19f16b8ef4162f6ce59a34de3a607731602b142"
+      },
+      "origin": {
+        "dtype": "<U9",
+        "shape": [],
+        "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+      },
+      "rate_hz": {
+        "dtype": "<i8",
+        "shape": [],
+        "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+      },
+      "sample": {
+        "dtype": "<i8",
+        "shape": [
+          156252
+        ],
+        "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+      },
+      "session": {
+        "dtype": "<U36",
+        "shape": [],
+        "sha256": "21cce563a969741360303095e0cd6f91cfc0293dc0fa890eaef26cdcbf64958b"
+      },
+      "unit": {
+        "dtype": "<U2",
+        "shape": [],
+        "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+      },
+      "uv": {
+        "dtype": "<f4",
+        "shape": [
+          156252,
+          10
+        ],
+        "sha256": "5fa777dbb654b9b1ca980ae1e467ea3e97f78358b22795b1ce7734a7cefddd14"
+      }
+    },
+    "prediction_sha256": "db58e313851813164739b2f5efaf02a3fa59f59b3ef6f0b3024f849d28033b67",
+    "signals_sha256": "59d533b142f133e1472cd02977af8ac7c6654b62f81b9a125cfece1a834f6c3c",
+    "packets_sha256": "cda8e2f801150542b3b0cea92872626e9bef613172221395c0546d34ea92a6dc",
+    "waveform_sha256": "b2f2bac67f3a6a2c22745c6fe4794be64af0f69d82aafa7027e4ae5d7eb314ca"
+  }
+}
