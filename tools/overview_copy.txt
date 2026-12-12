@@ -237,7 +237,7 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 完整复刻果蝇||A complete fly replica
 把行为、身体和神经活动逐项核对，公开仍解释不了的差异。||Check behavior, body mechanics and neural activity individually, and publish the differences we still cannot explain.
 查看果蝇复刻路线与核验方法||Read the fly research plan and validation methods (Chinese)
-换了两批训练经历，加上行走惯性和气味适应后，虚拟果蝇比按原规则走时更少折回，但比只加惯性时折回更多。它们换边仍比历史单蝇频繁，独立实测待核验。||In two new simulated cohorts, flies with inertia and odor adaptation made fewer shallow returns than under the original rule, but more than with inertia alone. They crossed more often than flies in historical recordings. Independent tracks are still needed.
+让虚拟果蝇沿选好的方向多走几步，它们换边少了，走的总路程也短了很多。第一次测试中，清空档案后仍偏向一侧，一组重启后的偏好也变弱了。复验通过，整项未通过。独立实测仍待核验。||When simulated flies held a heading for several steps, they crossed less often and traveled much shorter distances. In the first test, flies with empty archives favored one side, and one group showed a weaker preference after restart. The repeat test passed, but the experiment failed overall. Independent recordings are still needed.
 查看已封存的预测和实测数据筛选记录||See the sealed predictions and the dataset screening notes (Chinese)
 主检验未通过 · 待用户确认||Primary criterion not met · Awaiting user confirmation
 昨天能预测今天吗？||Can yesterday predict today?
@@ -246,4 +246,4 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 隔日复验：第二批是否用了不同的果蝇？||Next-day replication: did the second study test different flies? (Chinese)
 果蝇阶段记录：模型做到了什么，真实果蝇怎样表现？||Fruit fly stage report: model results and observed fly behavior (Chinese)
 换成气味和空气，猜得还准吗？||Does the prediction still work with odor versus air? (Chinese)
-看新训练经历的复验结果 · 待用户确认||See the new cohort results · pending user confirmation (Chinese)
+看分段行走结果 · 待用户确认||See the walking results · pending user confirmation (Chinese)
