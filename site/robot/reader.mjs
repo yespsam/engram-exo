@@ -28,6 +28,10 @@ export function requireComplete(status) {
 }
 
 export function plan(packets) {
+  return planSession(packets, 'synthetic');
+}
+
+function planSession(packets, subject) {
   // An interrupted export contains only saved buttons. Never synthesize EEG rows.
   const partial = packets.length > 0 && packets.length < 12 && packets.every(p => p.source === 'report_button');
   ensure(partial || packets.length === 24);
@@ -42,7 +46,7 @@ export function plan(packets) {
     ensure(p.trial_id && p.trial_id === b.trial_id && !ids.has(p.trial_id));
     for (const row of [p, b]) {
       ensure(row.schema === 'asend.v0' && session && row.session_id === session &&
-             row.subject_id === 'synthetic' && row.timestamp_utc === packets[0].timestamp_utc);
+             row.subject_id === subject && row.timestamp_utc === packets[0].timestamp_utc);
     }
     const fields = b.notes.split('|');
     const [version, status, seq, word, hash, ms] = fields;
@@ -92,6 +96,56 @@ export function planRetry(packets, samples) {
   return {...original, retry: {number:i+1, previous:prior.stop, offset:+offset, samples:+count}};
 }
 
+// One day occupies 12 signal rows followed by the day's 12 confirmations.
+// The day and waveform range are repeated on each confirmation, never inferred from word order.
+const participant = 'synthetic-rm01';
+const utcDay = ms => new Date(ms).toISOString().slice(0, 10);
+export async function planDays(rows, wave) {
+  ensure([24, 48, 72].includes(rows.length));
+  const view = new DataView(wave.buffer, wave.byteOffset, wave.byteLength);
+  ensure(view.getUint16(6, true) === 64 && view.getUint32(8, true) === 250 &&
+         view.getUint32(16, true) === 0 && 64 + view.getUint32(12, true)*4 === wave.length);
+  const days = [], ids = new Set();
+  let offset = 0;
+  for (let n = 0; n < rows.length/24; n++) {
+    const segment = rows.slice(n*24, (n+1)*24);
+    const suffix = segment[12].notes.split('|').slice(6);
+    ensure(suffix.length === 6 && suffix.slice(0,5).every(s => /^(0|[1-9]\d*)$/.test(s) && Number.isSafeInteger(+s)));
+    const [studied, recalled, number, start, count] = suffix.slice(0,5).map(Number);
+    ensure(number === n+1 && start === offset && count > 0 && recalled-studied === 87300000);
+    const exportTime = Date.parse(segment[0].timestamp_utc);
+    ensure(exportTime > recalled && utcDay(exportTime) === utcDay(recalled));
+    ensure(!n || (days[n-1].recall_date < utcDay(studied)));
+    offset += count;
+    ensure(64 + offset*4 <= wave.length &&
+           await digest(wave.subarray(64+start*4, 64+offset*4)) === suffix[5]);
+    const pairs = segment.map((row, i) => {
+      if (i < 12) return row;
+      const f = row.notes.split('|');
+      ensure(f[0] === 'day1' && f[1] === 'complete' && f.length === 12 && +f[5] === recalled-studied &&
+             suffix.every((value, k) => f[6+k] === value));
+      // Reuse the original session validator and action rules on a view of the buttons.
+      return {...row, notes:['ui1', ...f.slice(1, 6)].join('|')};
+    });
+    const day = planSession(pairs, participant);
+    ensure(!days.some(d => d.session === day.session || d.study_sha256 === day.study_sha256));
+    for (const row of day.trials) {
+      ensure(!ids.has(row.trial) && (!n || days[0].trials.some(t => t.word === row.word)));
+      ids.add(row.trial);
+    }
+    days.push({study_date:utcDay(studied), recall_date:utcDay(recalled), p8_start:start, p8_count:count, ...day});
+  }
+  ensure(64 + offset*4 === wave.length);
+  return {source:'synthetic', subject:participant, days};
+}
+
+export function lookupDay(archive, date, word) {
+  const day = archive.days.find(d => d.study_date === date);
+  const index = day?.trials.findIndex(t => t.word === word);
+  if (!day || index < 0) throw Error('notFound');
+  return {day, index};
+}
+
 export async function readArchive(bytes, pin) {
   ensure(bytes.length === 2097152 && await digest(bytes) === pin);
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
@@ -110,6 +164,8 @@ export async function readArchive(bytes, pin) {
   const rows = decoder.decode(packets);
   ensure(rows.endsWith('\n'));
   const parsed = rows.slice(0, -1).split('\n').map(line => JSON.parse(line));
+  if (parsed[0]?.subject_id === participant || parsed.length >= 48)
+    return {archive_sha256: pin, ...await planDays(parsed, wave)};
   if (parsed.length !== 26) return {archive_sha256: pin, ...plan(parsed)};
   const header = new DataView(wave.buffer, wave.byteOffset, wave.byteLength);
   const samples = header.getUint32(12, true);

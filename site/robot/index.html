@@ -7,8 +7,8 @@
   <title>小机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
   <link rel="stylesheet" href="../type.css">
-  <link rel="stylesheet" href="robot.css?v=resend">
-  <script type="module" src="app.mjs?v=resend"></script>
+  <link rel="stylesheet" href="robot.css?v=days">
+  <script type="module" src="app.mjs?v=days"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -25,11 +25,20 @@
   </section>
   <nav class="cases" aria-label="冷读场景" data-en-label="Cold read cases">
     <a id="original" href="?case=original" data-en="Original session">原场次</a>
+    <a id="days" href="?case=days" data-en="Across days">跨日回放</a>
     <a id="conflict" href="?case=conflict" data-en="Reading conflict">两组读数冲突</a>
     <a id="retry" href="?case=retry" data-en="One resend">单题重发</a>
     <a id="interrupt" href="?case=interrupted" data-en="Recall interrupted">回忆中断</a>
     <a id="torn" href="?case=torn" data-en="Power cut mid-write">写到一半断电</a>
   </nav>
+  <section id="dayPanel" class="panel" hidden>
+    <div class="day-tools">
+      <label for="cue" data-en="Compare one item">对照同一件物品</label>
+      <select id="cue"></select>
+      <span data-en="Pick a study date to replay that day's choice.">切换学习日，看那次选了哪边。</span>
+    </div>
+    <div id="dates" role="group" aria-label="学习日" data-en-label="Study dates"></div>
+  </section>
   <div class="console">
     <section class="viewer panel">
       <div id="stage" class="stage" data-mode="idle">
@@ -124,12 +133,17 @@
     </ol>
   </div>
   <section class="audit panel" id="receipt">
-    <div class="audit-title"><h2 data-en="Cold read receipt">冷读凭据</h2><span id="check">ASB0 / EXO1</span></div>
+    <div class="audit-title"><h2 id="receiptTitle" data-en="Cold read receipt">冷读凭据</h2><span id="check">ASB0 / EXO1</span></div>
     <dl class="measure">
       <div><dt data-en="Minimum off time · seal.json">断电下限 · seal.json</dt><dd id="minimum">—</dd></div>
       <div><dt data-en="Timed software outage · power.json">软件断电实测 · power.json</dt><dd id="elapsed">—</dd></div>
       <div><dt data-en="Whole-image cmp">整片比对 · cmp</dt><dd id="cmp">—</dd></div>
     </dl>
+    <div id="history" hidden>
+      <h3 data-en="Cold images · last study date included">每次冷读 · 截至该学习日</h3>
+      <ol id="versions"></ol>
+      <p id="selectedDate"></p>
+    </div>
     <dl>
       <div><dt data-en="Session">场次号</dt><dd id="session">—</dd></div>
       <div><dt data-en="Study SHA-256">学习文件 SHA-256</dt><dd id="study">—</dd></div>
@@ -139,6 +153,7 @@
     <div class="files">
       <a id="sealFile" href="seal.json" target="_blank" rel="noopener">seal.json ↗</a>
       <a id="powerFile" href="power.json" target="_blank" rel="noopener">power.json ↗</a>
+      <a id="daysDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_DAYS.md" data-en="Across days log ↗">跨日回放记录 ↗</a>
       <a id="retryDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_SINGLE_RETRY.md" data-en="Resend log ↗">单题重发记录 ↗</a>
       <a id="bankFile" href="archive.bin" download data-en="Cold image (.gz) ↓">冷读镜像（.gz）↓</a>
     </div>

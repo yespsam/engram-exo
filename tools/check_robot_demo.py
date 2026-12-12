@@ -179,11 +179,67 @@ def check_retry(browser, url):
     require(not errors, str(errors))
 
 
+def check_days(browser, url):
+    base = ROOT/'build/robot-days'
+    served = ROOT/'site/robot/cases/days'
+    require(gzip.decompress((served/'archive.bin').read_bytes()) == (base/'3/archive.nor').read_bytes(),
+            'final published bank differs from the third readback')
+    days = json.loads((base/'replay.json').read_bytes())['days']
+    errors = []
+    for width, en in [(390, False), (1280, True)]:
+        page = browser.new_page(viewport={'width': width, 'height': 844}, reduced_motion='reduce',
+                                is_mobile=not en, has_touch=not en)
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        link = url + '?case=days' + ('&lang=en' if en else '')
+        page.goto(link)
+        page.wait_for_selector('#play:enabled')
+        require(page.inner_text('#word') == '台灯' and page.locator('#dates button').count() == 3
+                and page.locator('#versions li').count() == 3 and page.evaluate('document.body.scrollWidth <= innerWidth'),
+                'wrong initial example, receipts or layout')
+        for item in days[0]['trials']:
+            word = item['word']
+            page.select_option('#cue', word)
+            for n, d in enumerate(days):
+                expected = next(r for r in d['trials'] if r['word'] == word)
+                before = page.eval_on_selector('#walker', 'e => e.style.left')
+                page.locator('#dates button').nth(n).click()
+                require(page.inner_text('#session') == d['session'] and page.inner_text('#study') == d['study_sha256']
+                        and page.inner_text('#word') == word and d['study_date'] in page.inner_text('#selectedDate')
+                        and page.inner_text('#dates [aria-pressed=true] time') == d['study_date'],
+                        'wrong date, cue or identifiers')
+                mode = page.get_attribute('#stage', 'data-mode')
+                after = page.eval_on_selector('#walker', 'e => e.style.left')
+                require(mode == expected.get('move','stop') and after == {'left':'19%', 'right':'81%'}.get(mode,before),
+                        'wrong day-specific action or fallback motion')
+        page.select_option('#cue', '相机')
+        page.locator('#dates button').nth(1).click()
+        page.reload()
+        page.wait_for_selector('#stage[data-mode=stop]')
+        require(page.inner_text('#word') == '相机' and page.inner_text('#session') == days[1]['session']
+                and page.inner_text('#caption') == ('Signal missing' if en else '信号缺失'),
+                'lost the exact selection on reload')
+        page.click('#flip')
+        page.wait_for_selector('#reset:enabled')
+        require(page.is_disabled('#cue') and page.locator('#dates button:enabled').count() == 0,
+                'flip left cross-day navigation enabled')
+        page.click('#reset')
+        page.wait_for_selector('#stage[data-mode=stop]')
+        for bad in ('&date=2000-02-06', '&word=unknown', '&date=2000-02-05&date=2000-02-09'):
+            page.goto(link + bad)
+            page.wait_for_selector('#stage[data-mode=error]')
+            require(page.is_disabled('#play') and page.locator('#trials button').count() == 0 and
+                    page.inner_text('#decision') == ('Date or item not found' if en else '查不到这个日期或物品'),
+                    'invalid query fell back to a different day')
+        page.close()
+    require(not errors, str(errors))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--cases', action='store_true')
     mode.add_argument('--retry', action='store_true')
+    mode.add_argument('--days', action='store_true')
     args = parser.parse_args()
     handler = partial(QuietHandler, directory=str(ROOT / 'site'))
     with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server, sync_playwright() as pw:
@@ -191,12 +247,13 @@ if __name__ == '__main__':
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            run = check_retry if args.retry else check_cases if args.cases else check
+            run = check_days if args.days else check_retry if args.retry else check_cases if args.cases else check
             run(browser, f'http://127.0.0.1:{server.server_port}/robot/')
             browser.close()
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: one resend, unchanged neighbors and preserved conflict verified' if args.retry else
+    print('Robot UI: 36 date/cue pairs, reload, copy damage and missing lookups verified in both languages'
+          if args.days else 'Robot UI: one resend, unchanged neighbors and preserved conflict verified' if args.retry else
           'Robot UI: three cold cases and altered receipts verified' if args.cases else
           'Robot UI: original trials, bit flip, reset and corrupt download verified')

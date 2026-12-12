@@ -45,6 +45,18 @@ robot-single-retry: | build
 	node --test tests/robot_demo.test.mjs tests/robot_single_retry.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --retry
 
+.PHONY: robot-days
+robot-days: | build
+	$(PYTHON) -m tools.robot_days_capture
+	cmp build/robot-days/blind.json docs/robot-days/blind.json
+	$(PYTHON) -m tools.robot_days_replay
+	cmp build/robot-days/replay.json docs/robot-days/replay.json
+	cmp build/robot-days/pairs.json docs/robot-days/pairs.json
+	cmp build/robot-days/seal.json site/robot/cases/days/seal.json
+	$(PYTHON) -m tools.robot_days_replay --verify-published
+	node --test tests/robot_demo.test.mjs tests/robot_single_retry.test.mjs tests/robot_days.test.mjs
+	$(PYTHON) -m tools.check_robot_demo --days
+
 .PHONY: simulated-paired-recall
 RECALL_BENCH = build/simulated-paired-recall
 RECALL_REF = docs/simulated-paired-recall

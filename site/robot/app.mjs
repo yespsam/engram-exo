@@ -1,4 +1,4 @@
-import {readArchive, digest, serialize} from './reader.mjs?v=resend';
+import {readArchive, digest, serialize, lookupDay} from './reader.mjs?v=days';
 
 const $ = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
@@ -6,6 +6,8 @@ const en = query.get('lang') === 'en';
 const selected = query.get('case') ?? 'original';
 // Pin both the pre-write seal and the actual power-controller measurement.
 const pins = {
+  days: {seal: 'aacd75ba1e7968e0ed110a12862b45660a15ff94c19cffd01a1306fc3aa04e08',
+    power: '78ca1bb2cd8da98399d153ddb4ac4c44f649b161cd19c8861539b3184697400e'},
   original: {seal: '9f26b573406db269a9bc6081683721ef8bbdd7165c7448d3f44a495db71dacf3',
     power: 'b2ec1c2716f94b1774013b9b07de261b450f89ec1dbbc2f753b4de95b5fd6106'},
   conflict: {seal: '77bd7f2669c1c3a9694b3c57cb37cea7e5e720f78a04aaa7bc73f7872e5d0d87',
@@ -39,6 +41,7 @@ $('language').onclick = () => {
   location.search = query;
 };
 const reasons = {
+  notFound: t('查不到这个日期或物品','Date or item not found'),
   missing: t('信号缺失','Signal missing'),
   conflict: t('两组读数冲突','Conflicting readings'),
   mismatch: t('交付方向与本人确认不一致','Signal and button choice disagree'),
@@ -49,7 +52,7 @@ const reasons = {
 };
 const stopText = t('不能回放','Cannot replay');
 const arrow = side => side === 'left' ? t('← 左边','← Left') : t('右边 →','Right →');
-let raw, seal, record, timer, movement, index = -1, playing = false, blocked = true;
+let archiveDays, raw, seal, record, timer, movement, index = -1, playing = false, blocked = true;
 const entries = [];
 const notice = $('faultMessage').textContent;
 
@@ -69,6 +72,10 @@ function controls() {
   $('next').disabled = blocked || history || index === 11;
   $('play').disabled = blocked;
   $('story').disabled = blocked;
+  if (archiveDays) {
+    $('cue').disabled = blocked || history;
+    for (const b of $('dates').children) b.disabled = blocked || history;
+  }
   $('playIcon').textContent = playing ? 'Ⅱ' : '▶';
   $('playText').textContent = playing ? t('暂停','Pause') : index === 11 ? t('重新回放','Replay') :
     index < 0 ? t('开始回放','Play') : t('继续回放','Continue');
@@ -111,6 +118,7 @@ function trial(n) {
   mark(4);
   index = n;
   const r = record.trials[n];
+  if (archiveDays) markDay(r.word);
   show(r.move || 'stop', r.word, r.move ? arrow(r.move) : stopText,
     !r.move ? reasons[r.stop] : r.retry_trial
       ? t('重发已交付 · 两次确认一致','Resent · both choices match')
@@ -145,12 +153,12 @@ function story(step = 0, seconds = seal.minimum_off_ms / 1000) {
     else story(step+1);
   }, off ? 1000 : 1900);
 }
-function ready() {
+function ready(keepPosition = false) {
   blocked = false;
   index = -1;
   pause();
   freeze();
-  walker.style.left = '50%';
+  if (!keepPosition) walker.style.left = '50%';
   mark(4);
   $('faultMessage').textContent = notice;
   $('verify').textContent = t('整片比对一致','Byte match');
@@ -179,6 +187,7 @@ function fail(reason, demo = false) {
       : reason === 'cmp'
       ? t('重写冲突场的镜像时，正文写到一半断电。提交页仍为空，整片不一致，未交给机器人。',
           'Power was cut halfway through writing the conflict image. The commit page is blank. The mismatched bank never reached replay.')
+      : reason === 'notFound' ? t('不借用其他日期的记录。','No fallback to a different day.')
       : t('无法核实档案或凭据。','The image or receipt could not be verified.');
   }
   $('faultMessage').textContent = (demo ? t('拦截演示 · ','Stop demo · ') : '') + text + ' · ' + stopText;
@@ -202,7 +211,16 @@ $('flip').onclick = async () => {
 };
 $('reset').onclick = async () => {
   $('reset').disabled = true;
-  try { record = await verify(); ready(); } catch { fail('integrity'); }
+  try {
+    const restored = await verify();
+    if (archiveDays) {
+      archiveDays = restored;
+      selectDay(record.study_date, $('cue').value);
+    } else {
+      record = restored;
+      ready();
+    }
+  } catch { fail('integrity'); }
 };
 $('story').onclick = () => story();
 $('previous').onclick = () => { pause(); trial(index-1); };
@@ -268,8 +286,16 @@ async function load() {
     $('choices').textContent = t('已保存 ' + err.saved + ' 次 · 中断', err.saved + ' saved · interrupted');
     return fail('interrupted');
   }
-  if ((selected === 'retry') !== Boolean(record.retry)) throw Error('integrity');
+  if ((selected === 'retry') !== Boolean(record.retry) || (selected === 'days') !== Boolean(record.days))
+    throw Error('integrity');
+  if (record.days) return mountDays(record, power);
+  displaySession();
+}
+
+function displaySession(stay = false) {
   identify(record);
+  entries.length = 0;
+  $('trials').replaceChildren();
   if (record.retry) {
     const n = record.retry.number;
     $('choices').textContent = t('12 题 · 另发 1 次', '12 tests · 1 resend');
@@ -292,9 +318,75 @@ async function load() {
     entries.push(b);
     $('trials').append(b);
   });
-  ready();
+  ready(stay);
+  if (archiveDays) return;
   const conflict = record.trials.findIndex(r => r.stop === 'conflict');
   if (record.retry) trial(record.retry.number-1);
   else if (conflict !== -1) trial(conflict);
 }
-load().catch(() => fail('integrity'));
+
+function markDay(word) {
+  $('cue').value = word;
+  archiveDays.days.forEach((day, i) => {
+    const b = $('dates').children[i], label = b.querySelector('strong');
+    const action = day.trials.find(r => r.word === word);
+    b.setAttribute('aria-pressed', String(day === record));
+    label.textContent = action.move ? arrow(action.move) : t('停下','Stop');
+    label.classList.toggle('hold', Boolean(action.stop));
+    b.title = action.stop ? reasons[action.stop] : '';
+    $('versions').children[i].classList.toggle('active', day === record);
+  });
+  query.set('date', record.study_date);
+  query.set('word', word);
+  history.replaceState(null, '', '?' + query);
+}
+
+function selectDay(date, word) {
+  const match = lookupDay(archiveDays, date, word);
+  pause();
+  freeze();
+  record = match.day;
+  displaySession(true);
+  $('selectedDate').textContent = archiveDays.subject + ' · ' +
+    t('学习 ', 'Study ') + record.study_date + ' · ' + t('回忆 ', 'Recall ') + record.recall_date + ' UTC';
+  trial(match.index);
+}
+
+function mountDays(result, power) {
+  const days = result.days;
+  if (days.length !== 3 || seal.versions.length !== days.length || power.versions.length !== days.length ||
+      seal.versions.at(-1) !== result.archive_sha256 || power.versions.at(-1).off_ns !== power.off_ns)
+    throw Error('integrity');
+  for (const [i, v] of power.versions.entries()) {
+    if (v.through !== days[i].study_date || v.archive_sha256 !== seal.versions[i] || v.cmp_exit !== 0 ||
+        !Number.isSafeInteger(v.off_ns) || v.off_ns < seal.minimum_off_ms * 1e6 || !v.off_transfer_refused ||
+        v.power_on_status !== 0 || v.power_on_jedec !== 'EF 40 15') throw Error('integrity');
+  }
+  // Deterministic example, in the first day's cue order. Never substitute for a bad explicit query.
+  const example = days[0].trials.find(r => r.move && days.some(d =>
+    d.trials.some(other => other.word === r.word && other.move && other.move !== r.move)));
+  const word = query.get('word') ?? example?.word ?? days[0].trials[0].word;
+  const date = query.get('date') ?? days[0].study_date;
+  if (query.getAll('date').length > 1 || query.getAll('word').length > 1) throw Error('notFound');
+  lookupDay(result, date, word);
+  archiveDays = result;
+  for (const r of days[0].trials) $('cue').add(new Option(r.word, r.word));
+  $('cue').onchange = () => selectDay(record.study_date, $('cue').value);
+  days.forEach((day, i) => {
+    const b = document.createElement('button'), time = document.createElement('time');
+    time.dateTime = time.textContent = day.study_date;
+    b.append(time, document.createElement('strong'));
+    b.onclick = () => selectDay(day.study_date, $('cue').value);
+    $('dates').append(b);
+    const v = power.versions[i];
+    const li = document.createElement('li'), value = document.createElement('span');
+    value.textContent = (v.off_ns / 1e9).toFixed(9) + ' s · cmp ' + v.cmp_exit;
+    li.append(day.study_date, value);
+    $('versions').append(li);
+  });
+  $('receiptTitle').textContent = t('最终整片 · 冷读凭据','Final cold image');
+  $('dayPanel').hidden = $('daysDoc').hidden = $('history').hidden = false;
+  selectDay(date, word);
+}
+
+load().catch(err => fail(err.message === 'notFound' ? 'notFound' : 'integrity'));

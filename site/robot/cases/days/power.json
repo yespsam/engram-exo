@@ -1,0 +1,38 @@
+{
+  "through": "2000-02-09",
+  "off_ns": 5004008708,
+  "off_transfer_refused": true,
+  "power_on_status": 0,
+  "power_on_jedec": "EF 40 15",
+  "cmp_exit": 0,
+  "archive_sha256": "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4",
+  "versions": [
+    {
+      "through": "2000-02-05",
+      "off_ns": 5002850708,
+      "off_transfer_refused": true,
+      "power_on_status": 0,
+      "power_on_jedec": "EF 40 15",
+      "cmp_exit": 0,
+      "archive_sha256": "fed44eb3ad3dd39f7cd5d0f34aaad4523fc427744ec0986d246e12f2953b347f"
+    },
+    {
+      "through": "2000-02-07",
+      "off_ns": 5003447375,
+      "off_transfer_refused": true,
+      "power_on_status": 0,
+      "power_on_jedec": "EF 40 15",
+      "cmp_exit": 0,
+      "archive_sha256": "134e85d54d8d8d6ec6be27e75a5f1b1da734e32ff2a21257f009661dca8c1327"
+    },
+    {
+      "through": "2000-02-09",
+      "off_ns": 5004008708,
+      "off_transfer_refused": true,
+      "power_on_status": 0,
+      "power_on_jedec": "EF 40 15",
+      "cmp_exit": 0,
+      "archive_sha256": "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4"
+    }
+  ]
+}
