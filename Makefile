@@ -69,6 +69,29 @@ robot-banks: | build
 	node --test tests/robot*.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --banks
 
+.PHONY: sam-century sam-century-replay
+SAM_CENTURY_PIN = 1d0e0ec3dd8ca540604d5e2bb8784216fbca2278be0f2170d73d57fa6ee896bd
+sam-century: | build
+	shasum -a 256 -c docs/sam-century/lock.sha256
+	$(PYTHON) -m tools.sam_century_score --pin $(SAM_CENTURY_PIN)
+	cmp build/sam-century/score.json docs/sam-century/score.json
+	node --test tests/robot_century*.test.mjs
+
+sam-century-replay: sam-century
+	@set -e; dir=$$(mktemp -d build/sam-century/replay.XXXXXX)/run; \
+	echo "Replaying in $$dir"; \
+	$(PYTHON) -m tools.sam_century collect --out $$dir; \
+	for b in a b; do \
+	    cmp $$dir/$$b-world.json docs/sam-century/$$b-world.json; \
+	    cmp $$dir/$$b-decisions.jsonl docs/sam-century/$$b-decisions.jsonl; \
+	    gzip -dc site/robot/room/century/log/$$b.bin > $$dir/original.nor; \
+	    gzip -dc $$dir/$$b.bin > $$dir/replayed.nor; \
+	    cmp $$dir/original.nor $$dir/replayed.nor; \
+	done; \
+	pin=$$(shasum -a 256 $$dir/receipt.json | cut -d' ' -f1); \
+	$(PYTHON) -m tools.sam_century_score --doc $$dir --images $$dir --pin $$pin --out $$dir/score.json; \
+	cmp $$dir/score.json docs/sam-century/score.json
+
 .PHONY: sam-handoff sam-handoff-replay
 SAM_HANDOFF_PIN = a2dbe5c80dee59129321c849893e62384cd0f98b255ed6876ad8891219d19208
 sam-handoff: | build

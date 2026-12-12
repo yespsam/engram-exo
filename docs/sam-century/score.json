@@ -1,0 +1,46 @@
+{
+  "source": "synthetic",
+  "batches": {
+    "a": {
+      "queries": 400,
+      "located": 388,
+      "relay_only": 7,
+      "missing_location": 5,
+      "missing_affect": 5,
+      "tied_days": 25,
+      "history_checks": 100,
+      "unknown_future": 400,
+      "cold_reads": 100,
+      "transfers": 10,
+      "flip_rejected": 10,
+      "final_counts": [
+        52,
+        53,
+        41,
+        52
+      ],
+      "passed": true
+    },
+    "b": {
+      "queries": 400,
+      "located": 388,
+      "relay_only": 7,
+      "missing_location": 5,
+      "missing_affect": 5,
+      "tied_days": 21,
+      "history_checks": 100,
+      "unknown_future": 400,
+      "cold_reads": 100,
+      "transfers": 10,
+      "flip_rejected": 10,
+      "final_counts": [
+        37,
+        50,
+        50,
+        47
+      ],
+      "passed": true
+    }
+  },
+  "passed": true
+}
