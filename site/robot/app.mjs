@@ -1,3 +1,5 @@
+import {readPending, recoveryPin} from './recovery.mjs';
+import {checkRecoveryPower, phaseLinks, showRecovery} from './recovery-panel.mjs';
 import {readBanks} from './banks.mjs';
 import {checkPairReceipt, showBanks, highlightBank} from './bank-panel.mjs';
 import {readArchive, digest, serialize, lookupDay} from './reader.mjs?v=days';
@@ -6,10 +8,16 @@ const $ = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
 const en = query.get('lang') === 'en';
 const selected = query.get('case') ?? 'original';
-const paired = selected === 'banks';
+const recovery = selected === 'recovery';
+const phase = query.get('phase') ?? 'pending';
+const pending = recovery && phase === 'pending';
+const paired = selected === 'banks' || (recovery && phase === 'restored');
+const twoSlots = pending || paired;
+let sealBytes;
 let pairPower;
 // Pin both the pre-write seal and the actual power-controller measurement.
 const pins = {
+  recovery: {seal: recoveryPin, power: 'cc76c0919f099ae22afa95cd8b2e00de545920677e0e4d0e9dd9d236f18fd975'},
   banks: {seal: '14a2c47bb09837ee9ed56cf103d421269c1c396f6fd4b7fd84e7fbb7019aeec8',
     power: 'e0a27747bd7513b05c542e2188bfe6e1b09e8d0fae2bc81426ecca17a5c5f8f0'},
   days: {seal: 'aacd75ba1e7968e0ed110a12862b45660a15ff94c19cffd01a1306fc3aa04e08',
@@ -61,8 +69,10 @@ const stopText = t('不能回放','Cannot replay');
 const arrow = side => side === 'left' ? t('← 左边','← Left') : t('右边 →','Right →');
 let archiveDays, raw, seal, record, timer, movement, index = -1, playing = false, blocked = true;
 const entries = [];
-const notice = paired
-  ? t('副本测试不会改动原档。两片都通过核验，机器人才会回放。','Copy tests leave both originals intact. Replay requires both verified chips.')
+const notice = pending
+  ? t('第一片必须完整，第二片必须与预先登记的断点相符。副本缺片或翻位都会停止回放。',
+      'Chip 01 must be complete and chip 02 must match the registered interruption. A missing or altered copy stops replay.')
+  : paired ? t('副本测试不会改动原档。两片都通过核验，机器人才会回放。','Copy tests leave both originals intact. Replay requires both verified chips.')
   : $('faultMessage').textContent;
 
 function show(mode, title, decision, caption, counter) {
@@ -149,8 +159,10 @@ function story(step = 0, seconds = seal.minimum_off_ms / 1000) {
     t('重新载入同一份学习文件','Same file loaded again'),
     record.retry ? t('首发冲突 · 另发一次并重新确认','Conflict · one new send and confirmation')
       : t('每次发送结束后确认，全部确认后解码','Button choices recorded before decoding'),
-    t('波形与包已写入 · 按下限回看模拟断电','Saved · replay of minimum outage'),
-    t('整片逐字节一致，允许开始回放','Whole image identical · replay enabled')
+    pending ? t('第二片写入中断 · 按下限回看模拟断电','Mid-write cut · minimum outage')
+      : t('波形与包已写入 · 按下限回看模拟断电','Saved · replay of minimum outage'),
+    pending ? t('第一片一致 · 第二片未提交','Chip 01 match · chip 02 uncommitted')
+      : t('整片逐字节一致，允许开始回放','Whole image identical · replay enabled')
   ];
   show(step === 3 ? 'off' : 'story', steps[step].querySelector('b').textContent,
     step === 3 ? seconds + ' s' : steps[step].querySelector('small').textContent, notes[step], pad(step+1)+' / 05');
@@ -170,7 +182,7 @@ function ready(keepPosition = false) {
   if (!keepPosition) walker.style.left = '50%';
   mark(4);
   $('faultMessage').textContent = notice;
-  $('verify').textContent = paired ? t('两片均一致','Both match') : t('整片比对一致','Byte match');
+  $('verify').textContent = pending ? t('只读第一片','Chip 01 only') : paired ? t('两片均一致','Both match') : t('整片比对一致','Byte match');
   $('reset').disabled = true;
   $('copyTools').hidden = false;
   $('detach').disabled = $('flip').disabled = false;
@@ -204,8 +216,10 @@ function fail(reason, demo = false) {
   $('reset').disabled = !demo;
 }
 async function verify(input = raw) {
-  const result = paired ? await readBanks(input, seal.pins) : await readArchive(input, seal.archive_sha256);
-  if (await digest(new TextEncoder().encode(serialize(result))) !== seal.replay_sha256) throw Error('integrity');
+  const result = pending ? await readPending(input, sealBytes)
+    : paired ? await readBanks(input, seal.pins) : await readArchive(input, seal.archive_sha256);
+  const replayPin = pending ? seal.previous_replay_sha256 : seal.replay_sha256;
+  if (await digest(new TextEncoder().encode(serialize(result))) !== replayPin) throw Error('integrity');
   return result;
 }
 async function copyTest(detach) {
@@ -213,9 +227,9 @@ async function copyTest(detach) {
   pause();
   freeze();
   $('reset').disabled = $('detach').disabled = $('flip').disabled = true;
-  const copy = paired ? raw.map(bytes => bytes.slice()) : raw.slice();
+  const copy = twoSlots ? raw.map(bytes => bytes.slice()) : raw.slice();
   if (detach) copy.pop();
-  else (paired ? copy[1] : copy)[4096] ^= 1;
+  else (twoSlots ? copy[1] : copy)[4096] ^= 1;
   try { await verify(copy); }
   catch { return fail(detach ? 'missingBank' : 'integrity', true); }
   fail('integrity');
@@ -259,30 +273,36 @@ async function receipt(url, pin) {
   if (!res.ok) throw Error('integrity');
   const bytes = new Uint8Array(await res.arrayBuffer());
   if (await digest(bytes) !== pin) throw Error('integrity');
-  return JSON.parse(new TextDecoder().decode(bytes));
+  return bytes;
 }
 async function inflate(response) {
   if (!response.ok) throw Error('missingBank');
   return new Uint8Array(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
 }
 async function load() {
-  if (!Object.hasOwn(pins, selected)) throw Error('integrity');
+  if (!Object.hasOwn(pins, selected) || query.getAll('case').length > 1 ||
+      (recovery && (!twoSlots || query.getAll('phase').length > 1))) throw Error('integrity');
   const dir = selected === 'original' ? './' : './cases/' + selected + '/';
   $('sealFile').href = dir + 'seal.json';
   $('powerFile').href = dir + 'power.json';
-  $('bankFile').href = dir + 'archive.bin';
+  $('bankFile').href = (recovery && paired ? './cases/banks/' : dir) + 'archive.bin';
   $('bankFile').download = selected + '.nor.gz';
-  const [target, power, archive] = await Promise.all([
+  const [target, measurement, archive] = await Promise.all([
     receipt($('sealFile').href, pins[selected].seal),
     receipt($('powerFile').href, pins[selected].power),
     fetch($('bankFile').href)
   ]);
-  seal = target;
-  if (paired) {
-    checkPairReceipt(seal, power);
+  sealBytes = target;
+  seal = JSON.parse(new TextDecoder().decode(target));
+  const log = JSON.parse(new TextDecoder().decode(measurement));
+  const power = recovery ? log[phase] : log;
+  if (twoSlots) {
+    if (recovery) checkRecoveryPower(seal, power, pending);
+    else checkPairReceipt(seal, power);
     raw = await Promise.all([fetch($('firstFile').href).then(inflate), inflate(archive)]);
     const result = await verify();
-    if (result.banks[0].study_dates.length !== 3 || result.banks[1].study_dates.length !== 1)
+    if (pending ? result.days.length !== 3
+        : result.banks[0].study_dates.length !== 3 || result.banks[1].study_dates.length !== 1)
       throw Error('integrity');
     pairPower = power;
     $('minimum').textContent = '≥ ' + seal.minimum_off_ms / 1000 + ' s';
@@ -361,9 +381,10 @@ function markDay(word) {
     label.textContent = action.move ? arrow(action.move) : t('停下','Stop');
     label.classList.toggle('hold', Boolean(action.stop));
     b.title = action.stop ? reasons[action.stop] : '';
-    if (!paired) $('versions').children[i].classList.toggle('active', day === record);
+    if (!twoSlots) $('versions').children[i].classList.toggle('active', day === record);
   });
-  if (paired) highlightBank(bankFor(archiveDays, record), seal, pairPower, t);
+  if (twoSlots) highlightBank(pending ? 1 : bankFor(archiveDays, record), seal, pairPower, t);
+  if (recovery) phaseLinks(word, en);
   query.set('date', record.study_date);
   query.set('word', word);
   history.replaceState(null, '', '?' + query);
@@ -398,31 +419,31 @@ function checkVersions(result, power) {
 
 function mountDays(result, power) {
   const days = result.days;
-  if (!paired) checkVersions(result, power);
+  if (!twoSlots) checkVersions(result, power);
   // Deterministic example, in the first day's cue order. Never substitute for a bad explicit query.
   const compareWith = paired ? days.slice(-1) : days;
   const example = days[0].trials.find(r => r.move && compareWith.some(d =>
     d.trials.some(other => other.word === r.word && other.move && other.move !== r.move)));
-  const word = query.get('word') ?? example?.word ?? days[0].trials[0].word;
-  const date = query.get('date') ?? days[0].study_date;
+  const word = query.get('word') ?? (recovery ? '雨伞' : example?.word) ?? days[0].trials[0].word;
+  const date = query.get('date') ?? (recovery ? days.at(-1) : days[0]).study_date;
   if (query.getAll('date').length > 1 || query.getAll('word').length > 1) throw Error('notFound');
   lookupDay(result, date, word);
   archiveDays = result;
-  if (paired) showBanks(result, raw[0].byteLength, power, t);
+  if (paired && !recovery) showBanks(result, raw[0].byteLength, power, t);
   for (const r of days[0].trials) $('cue').add(new Option(r.word, r.word));
   $('cue').onchange = () => selectDay(record.study_date, $('cue').value);
   days.forEach((day, i) => {
     const b = document.createElement('button'), time = document.createElement('time');
     time.dateTime = time.textContent = day.study_date;
-    if (paired) {
+    if (twoSlots) {
       const slot = document.createElement('span');
-      slot.textContent = 'NOR 0' + bankFor(result, day);
+      slot.textContent = 'NOR 0' + (pending ? 1 : bankFor(result, day));
       b.append(slot);
     }
     b.append(time, document.createElement('strong'));
     b.onclick = () => selectDay(day.study_date, $('cue').value);
     $('dates').append(b);
-    if (paired) return;
+    if (twoSlots) return;
     const v = power.versions[i];
     const li = document.createElement('li'), value = document.createElement('span');
     value.textContent = (v.off_ns / 1e9).toFixed(9) + ' s · cmp ' + v.cmp_exit;
@@ -430,7 +451,8 @@ function mountDays(result, power) {
     $('versions').append(li);
   });
   $('receiptTitle').textContent = t('最终整片 · 冷读凭据','Final cold image');
-  $('daysDoc').hidden = paired;
+  if (recovery) showRecovery(power, pending, t);
+  $('daysDoc').hidden = twoSlots;
   $('dayPanel').hidden = $('history').hidden = false;
   selectDay(date, word);
 }

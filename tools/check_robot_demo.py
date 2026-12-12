@@ -240,6 +240,7 @@ if __name__ == '__main__':
     mode.add_argument('--cases', action='store_true')
     mode.add_argument('--retry', action='store_true')
     mode.add_argument('--days', action='store_true')
+    mode.add_argument('--recovery', action='store_true')
     mode.add_argument('--banks', action='store_true')
     args = parser.parse_args()
     handler = partial(QuietHandler, directory=str(ROOT / 'site'))
@@ -248,7 +249,9 @@ if __name__ == '__main__':
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            if args.banks:
+            if args.recovery:
+                from tools.check_robot_recovery import check_recovery as run
+            elif args.banks:
                 from tools.check_robot_banks import check_banks as run
             else:
                 run = check_days if args.days else check_retry if args.retry else check_cases if args.cases else check
@@ -257,7 +260,8 @@ if __name__ == '__main__':
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: 48 cross-chip lookups, reload, missing and damaged slots verified in both languages'
+    print('Robot UI: recovery, 36 old and 48 restored lookups, failed reads and receipts verified in both languages'
+          if args.recovery else 'Robot UI: 48 cross-chip lookups, reload, missing and damaged slots verified in both languages'
           if args.banks else 'Robot UI: 36 date/cue pairs, reload, copy damage and missing lookups verified in both languages'
           if args.days else 'Robot UI: one resend, unchanged neighbors and preserved conflict verified' if args.retry else
           'Robot UI: three cold cases and altered receipts verified' if args.cases else

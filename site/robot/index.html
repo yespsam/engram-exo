@@ -7,8 +7,8 @@
   <title>小机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
   <link rel="stylesheet" href="../type.css">
-  <link rel="stylesheet" href="robot.css?v=pair">
-  <script type="module" src="app.mjs?v=pair"></script>
+  <link rel="stylesheet" href="robot.css?v=recovery">
+  <script type="module" src="app.mjs?v=recovery"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -27,12 +27,20 @@
     <a id="original" href="?case=original" data-en="Original session">原场次</a>
     <a id="days" href="?case=days" data-en="Across days">跨日回放</a>
     <a id="banks" href="?case=banks" data-en="Across chips">跨片回放</a>
+    <a id="recovery" href="?case=recovery" data-en="Rollover recovery">换片断电恢复</a>
     <a id="conflict" href="?case=conflict" data-en="Reading conflict">两组读数冲突</a>
     <a id="retry" href="?case=retry" data-en="One resend">单题重发</a>
     <a id="interrupt" href="?case=interrupted" data-en="Recall interrupted">回忆中断</a>
     <a id="torn" href="?case=torn" data-en="Power cut mid-write">写到一半断电</a>
   </nav>
   <section id="dayPanel" class="panel" hidden>
+    <div id="recoveryPanel" hidden>
+      <nav aria-label="重启阶段" data-en-label="Restart stage">
+        <a id="afterCut" href="?case=recovery"><b>01</b><span data-en="After power loss">断电后</span></a>
+        <a id="afterWrite" href="?case=recovery&amp;phase=restored"><b>02</b><span data-en="After rewrite">换片重写后</span></a>
+      </nav>
+      <p id="phaseNote"></p>
+    </div>
     <div id="volumes" hidden></div>
     <div class="day-tools">
       <label for="cue" data-en="Compare one item">对照同一件物品</label>
@@ -157,6 +165,7 @@
       <a id="powerFile" href="power.json" target="_blank" rel="noopener">power.json ↗</a>
       <a id="daysDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_DAYS.md" data-en="Across days log ↗">跨日回放记录 ↗</a>
       <a id="retryDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_SINGLE_RETRY.md" data-en="Resend log ↗">单题重发记录 ↗</a>
+      <a id="recoveryDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_RECOVERY.md" data-en="Recovery log ↗">断电恢复记录 ↗</a>
       <a id="pairDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_BANKS.md" data-en="Rollover log ↗">跨片回放记录 ↗</a>
       <a id="firstFile" hidden href="cases/days/archive.bin" download="01.nor.gz" data-en="Chip 01 (.gz) ↓">第 1 片（.gz）↓</a>
       <a id="bankFile" href="archive.bin" download data-en="Cold image (.gz) ↓">冷读镜像（.gz）↓</a>

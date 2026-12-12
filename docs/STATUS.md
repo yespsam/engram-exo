@@ -10,6 +10,10 @@
 
 [屏幕样机](https://yespsam.github.io/engram-exo/robot/)复用已通过的模拟隔日回忆流程。参与者、回忆和脑电均为 synthetic。写进程退出、文件 SPI 模拟断电至少 5 秒，由新进程冷读 ASB0，整片 cmp 为 0。机器人只凭冷读档案回放 5 题，另 5 题方向不符、1 题无法确认、1 题缺信号，均停下。冲突和中断单独演示，翻位副本拒读。数据保留是模型设定。产品演示不改变果蝇实验和历史判定。运行 `make robot-demo` 可复现。[流程与边界](ROBOT_DEMO.md) · [动作记录](robot-demo/replay.json) · [断电记录](robot-demo/power.json)
 
+## 小机器人换片断电恢复 · 待用户确认
+
+[写入中断后](https://yespsam.github.io/engram-exo/robot/?case=recovery)两片整片 cmp 为 0、1。独立待写凭据与预定断点相符时，机器人只读前三天 36 条，查询第四天无输出。[换空白软件片重写后](https://yespsam.github.io/engram-exo/robot/?case=recovery&phase=restored)两片 cmp 为 0、0，48 条回放与原四日记录逐字节一致。已提交双片缺失或损坏仍拒绝整组。仅覆盖 synthetic 文件 SPI 的一个预定断点，未测实体芯片。运行 `make robot-recovery` 复现，见[协议、计时和拒读记录](ROBOT_RECOVERY.md)。
+
 ## 沿气味等值线维持航向 · 待用户确认
 
 初测和独立复验均未通过。候选的实际路程为同批原规则的 99.73% 和 99.94%，首分钟每只换边从 18.594 降至 17.031 次、从 19.359 降至 18.375 次。两批浅返差距缩小、四组归档交接达标，但深入差距扩大 1.203 和 1.938 次/只，高奖励侧占时差距扩大 1.795 和 0.582 个百分点。惯性加适应与分段定向只作同批描述，默认继续用原规则。独立单蝇轨迹与一月来源待核验，一月第二天保持封存，未开展人类测试。[实验结果与复算](FLY_CONTOUR_HEADING_RESULTS.md) · [评分文件](fly-contour-heading/score.json)

@@ -69,6 +69,15 @@ robot-banks: | build
 	node --test tests/robot*.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --banks
 
+.PHONY: robot-recovery
+robot-recovery: | build
+	$(PYTHON) -m tools.robot_recovery
+	cmp build/robot-recovery/audit.json docs/robot-recovery/audit.json
+	cmp build/robot-recovery/pending.json docs/robot-days/replay.json
+	cmp build/robot-recovery/restored.json docs/robot-banks/replay.json
+	node --test tests/robot*.test.mjs
+	$(PYTHON) -m tools.check_robot_demo --recovery
+
 .PHONY: simulated-paired-recall
 RECALL_BENCH = build/simulated-paired-recall
 RECALL_REF = docs/simulated-paired-recall
