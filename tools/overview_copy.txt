@@ -34,7 +34,6 @@ EXO1 断电回放||EXO1 power cycle
 低奖励侧|少找到食物|Less food
 虚拟果蝇||Virtual fly
 封存轨迹回放|保存下来的行走路线|Recorded walk
-平面坐标|当前位置|Position
 全舱||Dish
 追踪果蝇|跟随|Follow
 缩小||Zoom out
@@ -49,7 +48,6 @@ EXO1 断电回放||EXO1 power cycle
 原规则|原来的走法|Original
 候选规则|新试的走法|Alternative
 初测第一对 · 气味 A · 自己档|第一批第一对 · 气味 A · 用自己的学习记录|First pair, first batch · Odor A · Own learning record
-平面位置按原种子重建，逐帧核对奖励侧。虫体放大展示，步态、舱体与光效为示意。|我们用原来的随机种子重画路线，核对了每一帧靠近哪一边。虫体放大了，动作和灯光帮助观察。|The original seed recreates the path. We checked the fly’s side at every frame. The model is magnified; its gait and lighting are illustrative.
 虚拟果蝇实验状态|这次果蝇实验的结果|Results of the fly study
 已评分|已评分|Scored
 待用户确认||Awaiting user confirmation
@@ -245,8 +243,7 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 一只虚拟果蝇学会了去哪边找食物。重启程序，把它的存档交给另一只，它还会选同一边吗？||A virtual fly learns where to find food. After a restart, we give its saved record to another fly. Will it choose the same side?
 进入观察舱||Watch the fly
 自己做实验||Run a test
-由发光粒子勾勒的虚拟果蝇概念图||An illustration of a virtual fruit fly drawn in points of light
-虚拟果蝇 · 概念图||Virtual fruit fly · Illustration
+虚拟果蝇 · 三维概念模型||Virtual fruit fly · 3D concept model
 果蝇观察舱||Fly chamber
 换档和清空记录的对照结果||Swapped vs. empty records
 模拟断电后，记录还在吗？||Do the records survive a simulated power cut?
@@ -257,3 +254,19 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 训练次数和随机种子||Training and random seed
 实验编号和校验值||Run ID and checksum
 选一种改动，比较两只虚拟果蝇去气味 A 那一边的次数。||Change one setting and compare how often the two virtual flies choose odor A.
+
+果蝇概念模型。拖动或用方向键旋转。||Fruit fly concept model. Drag or use arrow keys to rotate.
+请启用 JavaScript 查看三维概念模型。||Enable JavaScript for the 3D concept model.
+拖动旋转||Drag to rotate
+身体切片||Body slice
+从头部向尾部切开。青色线框表示模型截面。||Cut from head to tail. Cyan wireframes show the cross section.
+当前帧读数||Current frame readings
+培养皿切片||Dish section
+行走平面的俯视切片。亮点为当前帧位置。||Top view of the walking plane. The dot marks the current frame.
+帧号||Frame
+所在侧||Side
+显示图层||Visible layers
+行走路线||Path
+气味强弱||Odor field
+当前侧||Active side
+路线和位置取自保存的轨迹。切片为行走平面俯视图，亮点标出当前位置。气味强弱按模型计算，虫体放大、步态与光效为示意。||Positions and paths come from the saved tracks. The dot in the top view marks the current position. Odor intensity is modeled. Magnification, gait and lighting are illustrative.

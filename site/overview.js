@@ -228,26 +228,3 @@ function mountFlow() {
 
 mountBench();
 mountFlow();
-
-function mountFlyTrace() {
-  const clock = document.querySelector(".fly-clock");
-  if (!clock) return;
-  const slider = clock.querySelector("input");
-  const output = clock.querySelector("output");
-  const tracks = Array.from(document.querySelectorAll(".fly-runs"), strip =>
-    Array.from(strip.children).flatMap(block => Array(Number(block.dataset.frames)).fill(
-      block.classList.contains("side-2") ? textForPage("高奖励侧","higher-food side") : block.classList.contains("side-0") ? textForPage("低奖励侧","lower-food side") : textForPage("等距","equidistant")
-    ))
-  );
-  function showFrame() {
-    const frame = Number(slider.value);
-    const time = (frame / 15).toFixed(2) + textForPage(" 秒"," s");
-    output.value = time + textForPage(" · 原规则 "," · Original: ") + tracks[0][frame] + textForPage(" · 候选 "," · Alternative: ") + tracks[1][frame];
-    slider.setAttribute("aria-valuetext", output.value);
-  }
-  slider.addEventListener("input", showFrame);
-  showFrame();
-  clock.hidden = false;
-}
-
-mountFlyTrace();

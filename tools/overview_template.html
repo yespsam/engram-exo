@@ -10,12 +10,14 @@
   <link rel="icon" href="./mark.svg?v=reme" type="image/svg+xml">
   <link rel="alternate" hreflang="zh-CN" href="./index.html">
   <link rel="alternate" hreflang="en" href="./en.html">
-  <link rel="stylesheet" href="./style.css?v=lab">
-  <link rel="stylesheet" href="./fly-chamber.css?v=lab">
-  <link rel="stylesheet" href="./community/community.css?v=lab">
+  <link rel="stylesheet" href="./type.css">
+  <link rel="stylesheet" href="./style.css?v=scope">
+  <link rel="stylesheet" href="./fly-chamber.css?v=scope">
+  <link rel="stylesheet" href="./community/community.css?v=scope">
   <script type="module" src="./community/lab.mjs"></script>
-  <script defer src="./overview.js?v=lab"></script>
-  <script type="module" src="./fly-chamber.js"></script>
+  <script defer src="./overview.js?v=scope"></script>
+  <script type="module" src="./specimen.js"></script>
+  <script type="module" src="./fly-chamber.js?v=scope"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
@@ -50,9 +52,23 @@
             <a class="secondary" href="#community">自己做实验</a>
           </div>
         </div>
-        <figure class="specimen">
-          <img src="./fly-concept.webp" fetchpriority="high" width="1536" height="1024" alt="由发光粒子勾勒的虚拟果蝇概念图">
-          <figcaption>虚拟果蝇 · 概念图</figcaption>
+        <figure class="specimen instrument">
+          <figcaption><span class="model-title">虚拟果蝇 · 三维概念模型</span>
+            <button type="button" id="model-reset" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.6 7M4 4v6h6"/></svg>复位
+            </button>
+          </figcaption>
+          <div class="model-view">
+            <canvas id="model" tabindex="0" aria-label="果蝇概念模型。拖动或用方向键旋转。"></canvas>
+            <noscript>请启用 JavaScript 查看三维概念模型。</noscript>
+            <span class="orbit-hint"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M10 15C-6 13 2 4 14 5s16 8 3 10m3-4-4 4 5 2M14 1v9"/></svg>拖动旋转</span>
+          </div>
+          <div class="slice-control" hidden>
+            <label for="model-cut">身体切片</label>
+            <input type="range" id="model-cut" min="0" max="100" value="0" step="1" aria-describedby="cut-guide">
+            <output for="model-cut" id="cut-level">0%</output>
+            <span class="sr-only" id="cut-guide">从头部向尾部切开。青色线框表示模型截面。</span>
+          </div>
         </figure>
       </div>
     </section>
@@ -60,26 +76,44 @@
     <section class="shell section fly-lab" id="fly-lab" aria-labelledby="fly-title">
       <div class="section-head chamber-title"><h2 id="fly-title">果蝇观察舱</h2>
         <a href="#fly-results">看实验结果 ↓</a></div>
-      <article id="fly-chamber" aria-label="虚拟果蝇三维实验舱">
+      <article id="fly-chamber" class="instrument" aria-label="虚拟果蝇三维实验舱">
         <div class="chamber-screen">
           <img class="chamber-poster" src="./fly-chamber.webp" loading="lazy" alt="三维舱静帧，放大的虚拟果蝇位于两个气味源之间">
           <canvas id="fly-world" tabindex="0" aria-label="三维果蝇培养皿。方向键旋转，加减键缩放。"></canvas>
           <span class="port-label" data-port="a" hidden>A <b>高奖励侧</b></span><span class="port-label" data-port="b" hidden>B <b>低奖励侧</b></span>
           <div class="scene-tag"><i></i>虚拟果蝇 <span>/</span> 封存轨迹回放</div>
-          <div class="pose-meter" hidden><span>平面坐标</span><output id="fly-xy"></output></div>
           <div class="camera-tools" hidden><button data-camera="orbit" aria-pressed="true">全舱</button><button data-camera="macro" aria-pressed="false">追踪果蝇</button></div>
           <div class="lens-tools" hidden><button data-lens="out" aria-label="缩小">−</button><button data-lens="in" aria-label="放大">＋</button><button data-lens="reset">复位</button><button data-lens="screen">全屏</button></div>
           <p class="scene-fallback" role="status">正在载入三维场景…</p>
           <noscript><style>.scene-fallback[role=status]{display:none}</style><p class="scene-fallback">请启用 JavaScript 查看三维回放。逐帧记录和评分见下方。</p></noscript>
         </div>
-        <div class="chamber-transport">
-          <button class="scene-play" hidden>播放</button>
-          <div class="fly-clock" hidden><label for="fly-frame">回放时刻</label>
-            <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
-            <output for="fly-frame"></output></div>
+        <aside class="telemetry" aria-label="当前帧读数" hidden>
+          <div class="slice-view">
+            <h3>培养皿切片</h3>
+            <canvas id="dish-slice" role="img" aria-label="行走平面的俯视切片。亮点为当前帧位置。"></canvas>
+          </div>
+          <dl class="readings" aria-live="off">
+            <div><dt>帧号</dt><dd><output id="frame-now"></output><span id="frame-end"></span></dd></div>
+            <div><dt>X</dt><dd><output id="position-x"></output></dd></div>
+            <div><dt>Y</dt><dd><output id="position-y"></output></dd></div>
+            <div><dt>所在侧</dt><dd><output id="current-side"></output></dd></div>
+          </dl>
+        </aside>
+        <div class="chamber-options" hidden>
+          <div class="layer-list" role="group" aria-label="显示图层">
+            <label><input id="show-route" type="checkbox" checked>行走路线</label>
+            <label><input id="show-odor" type="checkbox" checked>气味强弱</label>
+            <label><input id="show-side" type="checkbox" checked>当前侧</label>
+          </div>
           <label class="rule-control" hidden>运动规则<select id="fly-rule"><option value="baseline">原规则</option><option value="candidate">候选规则</option></select></label>
         </div>
-        <div class="chamber-caption"><span>初测第一对 · 气味 A · 自己档</span><p>平面位置按原种子重建，逐帧核对奖励侧。虫体放大展示，步态、舱体与光效为示意。</p></div>
+        <div class="chamber-transport">
+          <button class="scene-play" hidden>播放</button>
+          <div class="fly-clock" hidden><label class="sr-only" for="fly-frame">回放时刻</label>
+            <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
+            <output id="replay-time" for="fly-frame" aria-live="off"></output></div>
+        </div>
+        <div class="chamber-caption"><span>初测第一对 · 气味 A · 自己档</span><p>路线和位置取自保存的轨迹。切片为行走平面俯视图，亮点标出当前位置。气味强弱按模型计算，虫体放大、步态与光效为示意。</p></div>
       </article>
       <details class="disclosure" id="fly-results"><summary>虚拟果蝇实验状态</summary>
       <!-- fly:begin -->

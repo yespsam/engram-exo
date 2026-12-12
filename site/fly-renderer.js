@@ -36,7 +36,8 @@ varying vec3 world, local, norm, tint;
 varying float kind;
 uniform vec3 eye;
 uniform vec2 animal;
-uniform float aSide;
+uniform float aSide, activeSide, frameIndex;
+uniform bool showOdor;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float grid(vec2 p,float width){
   vec2 g=abs(fract(p+.5)-.5);
@@ -73,11 +74,22 @@ void main() {
     c*=1.-.65*exp(-pow((r-1.24)/.11,2.));
   } else if(kind>5.5 && kind<6.5) {
     float r=length(world.xz);
-    c=vec3(.122,.181,.192)+.092*vec3(.75,.89,.90)*(1.-r*r);
-    c+=vec3(.11,.45,.34)*exp(-3.6*distance(world.xz,vec2(.60*aSide,0.)));
-    c+=vec3(.45,.20,.09)*exp(-3.8*distance(world.xz,vec2(-.60*aSide,0.)));
-    c+=vec3(.07,.10,.095)*grid(world.xz*12.,.034);
-    c+=vec3(.07,.13,.14)*(1.-smoothstep(.001,.004,abs(world.x)));
+    c=vec3(.043,.10,.14)+.034*(1.-r*r);
+    if(showOdor) {
+      // Port concentration from the software model, in arena-radius units.
+      vec2 da=world.xz-vec2(.60*aSide,0.), db=world.xz+vec2(.60*aSide,0.);
+      float A=exp(-2.*dot(da,da)), B=exp(-2.*dot(db,db));
+      c+=vec3(.00,.32,.40)*A+vec3(.38,.16,.035)*B;
+      vec2 arcs=abs(fract(5.*vec2(A,B)+.5)-.5);
+      c+=vec3(.08,.26,.32)*A*(1.-smoothstep(.0,.038,arcs.x));
+      c+=vec3(.27,.15,.08)*B*(1.-smoothstep(.0,.038,arcs.y));
+    }
+    if(activeSide*world.x>0.) {
+      vec3 hue=activeSide*aSide>0.?vec3(.04,.8,1.):vec3(1.,.62,.22);
+      c+=hue*(.1+.75*smoothstep(.964,.99,r));
+    }
+    c+=vec3(.055,.11,.12)*grid(world.xz*12.,.034);
+    c+=vec3(.23,.52,.57)*(1.-smoothstep(.001,.005,abs(world.x)));
     float d=distance(world.xz,animal);
     c*=1.-.58*exp(-d*d/.011);
     c*=1.-.38*smoothstep(.89,1.,r);
@@ -94,6 +106,10 @@ void main() {
   } else if(kind>8.5 && kind<9.5) {
     c=mix(vec3(.70,.83,.82),vec3(.64,.77,1.),rim)+spec*.45;
     alpha=.36+.30*rim;
+  }
+  if(kind>12.5) {
+    float age=frameIndex-tint.x;
+    c=mix(vec3(.14,.47,.59),vec3(.65,1.,1.),1.-smoothstep(0.,45.,age));
   }
   gl_FragColor=vec4(clamp(c,0.,1.),alpha);
 }`;
@@ -120,7 +136,7 @@ export function renderer(canvas, data) {
   if(!gl) throw Error("WebGL unavailable");
   const program=makeProgram(gl);
   gl.useProgram(program);
-  const U=Object.fromEntries(["eye","forward","right","up","origin","lens","heading","size","animal","aSide","moment","stride"]
+  const U=Object.fromEntries(["eye","forward","right","up","origin","lens","heading","size","animal","aSide","moment","stride","activeSide","showOdor","frameIndex"]
     .map(k=>[k,gl.getUniformLocation(program,k)]));
   const attrs=["pos","normal","color","material"].map(k=>gl.getAttribLocation(program,k));
   function upload(vertices) {
@@ -129,33 +145,31 @@ export function renderer(canvas, data) {
     gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(vertices),gl.STATIC_DRAW);
     return {buffer,count:vertices.length/10};
   }
-  function draw(mesh) {
+  function draw(mesh,count=mesh.count) {
     gl.bindBuffer(gl.ARRAY_BUFFER,mesh.buffer);
     attrs.forEach((a,i)=>{
       gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a,i===3?1:3,gl.FLOAT,false,40,i*12);
     });
-    gl.drawArrays(gl.TRIANGLES,0,mesh.count);
+    gl.drawArrays(gl.TRIANGLES,0,count);
   }
-  function drawTrail(track, frame) {
-    const start=Math.max(1,frame-44);
-    for(let i=start;i<=frame;i++) {
+  // Six vertices per saved segment. Only the prefix through the current
+  // frame is drawn. Repeated positions produce zero-area triangles.
+  function trailMesh(track) {
+    const vertices=[];
+    for(let i=1;i<track.length;i++) {
       const [ax,az]=track[i-1], [bx,bz]=track[i];
-      const dx=bx-ax, dz=bz-az, len=Math.hypot(dx,dz);
-      if(!len) continue;
-      const nx=-dz/len*.003, nz=dx/len*.003;
-      const level=.3+.65*(i-start+1)/(frame-start+1), color=[.22*level,.84*level,.79*level];
+      const dx=bx-ax, dz=bz-az, len=Math.hypot(dx,dz)||1;
+      const nx=-dz/len*.0043, nz=dx/len*.0043;
       for(const [x,z] of [[ax+nx,az+nz],[ax-nx,az-nz],[bx+nx,bz+nz],
-                            [bx+nx,bz+nz],[ax-nx,az-nz],[bx-nx,bz-nz]])
-        trailVertices.push(x,.024,z,0,1,0,...color,2);
+                           [bx+nx,bz+nz],[ax-nx,az-nz],[bx-nx,bz-nz]])
+        vertices.push(x,.024,z,0,1,0,i,0,0,13);
     }
-    gl.bindBuffer(gl.ARRAY_BUFFER,trail.buffer);
-    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(trailVertices),gl.DYNAMIC_DRAW);
-    trail.count=trailVertices.length/10;
-    draw(trail);
-    trailVertices.length=0;
+    return upload(vertices);
   }
+  const trails={};
   const strides={};
   for(const [name,points] of Object.entries(data.tracks)){
+    trails[name]=trailMesh(points);
     let distance=0;
     strides[name]=points.map(([x,z],i)=>{
       if(i) distance+=Math.hypot(x-points[i-1][0],z-points[i-1][1]);
@@ -165,13 +179,12 @@ export function renderer(canvas, data) {
   const chamber=chamberGeometry(data.a_side), fly=specimenGeometry();
   const base=upload(chamber.solid.vertices), rim=upload(chamber.glass.vertices);
   const body=upload(fly.body.vertices), wings=upload(fly.wings.vertices), field=upload(chamber.field.vertices);
-  const trail=upload([]), trailVertices=[];
   gl.enable(gl.DEPTH_TEST); gl.enable(gl.BLEND);
   gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
   gl.uniform1f(U.aSide,data.a_side);
   const markers=[...canvas.parentElement.querySelectorAll("[data-port]")];
   return function paint(state) {
-    const {yaw,pitch,range,macro,frame,rule}=state;
+    const {yaw,pitch,range,macro,frame,rule,layers,side}=state;
     const W=canvas.clientWidth,H=canvas.clientHeight;
     if(!W||!H) return;
     const scale=Math.min(window.devicePixelRatio || 1,1.65);
@@ -197,13 +210,16 @@ export function renderer(canvas, data) {
     function transform(p,ang,k) {
       gl.uniform3fv(U.origin,p); gl.uniform1f(U.heading,ang); gl.uniform1f(U.size,k);
     }
+    gl.uniform1i(U.showOdor,layers.odor?1:0);
+    gl.uniform1f(U.activeSide,layers.side?(side-1)*data.a_side:0);
+    gl.uniform1f(U.frameIndex,frame);
     transform([0,0,0],0,1); draw(base);
-    drawTrail(track,frame);
+    if(layers.route) draw(trails[rule],frame*6);
     const nearPort=Math.min(Math.hypot(x-.6,z),Math.hypot(x+.6,z));
     transform([x,nearPort<.125?.016:.002,z],heading,1.25); draw(body);
     gl.depthMask(false);
     draw(wings); transform([0,0,0],0,1); draw(rim);
-    gl.blendFunc(gl.SRC_ALPHA,gl.ONE); draw(field);
+    gl.blendFunc(gl.SRC_ALPHA,gl.ONE); if(layers.odor) draw(field);
     gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(true);
     markers.forEach((el,i)=>{
       const p=[(i===0?1:-1)*.60*data.a_side,.036,0].map((v,k)=>v-eye[k]);

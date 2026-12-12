@@ -10,12 +10,14 @@
   <link rel="icon" href="./mark.svg?v=reme" type="image/svg+xml">
   <link rel="alternate" hreflang="zh-CN" href="./index.html">
   <link rel="alternate" hreflang="en" href="./en.html">
-  <link rel="stylesheet" href="./style.css?v=lab">
-  <link rel="stylesheet" href="./fly-chamber.css?v=lab">
-  <link rel="stylesheet" href="./community/community.css?v=lab">
+  <link rel="stylesheet" href="./type.css">
+  <link rel="stylesheet" href="./style.css?v=scope">
+  <link rel="stylesheet" href="./fly-chamber.css?v=scope">
+  <link rel="stylesheet" href="./community/community.css?v=scope">
   <script type="module" src="./community/lab.mjs"></script>
-  <script defer src="./overview.js?v=lab"></script>
-  <script type="module" src="./fly-chamber.js"></script>
+  <script defer src="./overview.js?v=scope"></script>
+  <script type="module" src="./specimen.js"></script>
+  <script type="module" src="./fly-chamber.js?v=scope"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -50,9 +52,23 @@
             <a class="secondary" href="#community">Run a test</a>
           </div>
         </div>
-        <figure class="specimen">
-          <img src="./fly-concept.webp" fetchpriority="high" width="1536" height="1024" alt="An illustration of a virtual fruit fly drawn in points of light">
-          <figcaption>Virtual fruit fly · Illustration</figcaption>
+        <figure class="specimen instrument">
+          <figcaption><span class="model-title">Virtual fruit fly · 3D concept model</span>
+            <button type="button" id="model-reset" hidden>
+              <svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.6 7M4 4v6h6"></path></svg>Reset
+            </button>
+          </figcaption>
+          <div class="model-view">
+            <canvas id="model" tabindex="0" aria-label="Fruit fly concept model. Drag or use arrow keys to rotate."></canvas>
+            <noscript>Enable JavaScript for the 3D concept model.</noscript>
+            <span class="orbit-hint"><svg viewbox="0 0 28 20" aria-hidden="true"><path d="M10 15C-6 13 2 4 14 5s16 8 3 10m3-4-4 4 5 2M14 1v9"></path></svg>Drag to rotate</span>
+          </div>
+          <div class="slice-control" hidden>
+            <label for="model-cut">Body slice</label>
+            <input type="range" id="model-cut" min="0" max="100" value="0" step="1" aria-describedby="cut-guide">
+            <output for="model-cut" id="cut-level">0%</output>
+            <span class="sr-only" id="cut-guide">Cut from head to tail. Cyan wireframes show the cross section.</span>
+          </div>
         </figure>
       </div>
     </section>
@@ -60,26 +76,44 @@
     <section class="shell section fly-lab" id="fly-lab" aria-labelledby="fly-title">
       <div class="section-head chamber-title"><h2 id="fly-title">Fly chamber</h2>
         <a href="#fly-results">See results ↓</a></div>
-      <article id="fly-chamber" aria-label="Virtual fly in a 3D chamber">
+      <article id="fly-chamber" class="instrument" aria-label="Virtual fly in a 3D chamber">
         <div class="chamber-screen">
           <img class="chamber-poster" src="./fly-chamber.webp" loading="lazy" alt="Still view of a magnified virtual fly between two odor sources">
           <canvas id="fly-world" tabindex="0" aria-label="3D fly dish. Rotate with the arrow keys. Zoom with plus and minus."></canvas>
           <span class="port-label" data-port="a" hidden>A <b>More food</b></span><span class="port-label" data-port="b" hidden>B <b>Less food</b></span>
           <div class="scene-tag"><i></i>Virtual fly <span>/</span> Recorded walk</div>
-          <div class="pose-meter" hidden><span>Position</span><output id="fly-xy"></output></div>
           <div class="camera-tools" hidden><button data-camera="orbit" aria-pressed="true">Dish</button><button data-camera="macro" aria-pressed="false">Follow</button></div>
           <div class="lens-tools" hidden><button data-lens="out" aria-label="Zoom out">−</button><button data-lens="in" aria-label="Zoom in">＋</button><button data-lens="reset">Reset</button><button data-lens="screen">Full screen</button></div>
           <p class="scene-fallback" role="status">Loading 3D scene…</p>
           <noscript><style>.scene-fallback[role=status]{display:none}</style><p class="scene-fallback">Enable JavaScript for the 3D replay. The results and frame records are below.</p></noscript>
         </div>
-        <div class="chamber-transport">
-          <button class="scene-play" hidden>Play</button>
-          <div class="fly-clock" hidden><label for="fly-frame">Replay time</label>
-            <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
-            <output for="fly-frame"></output></div>
+        <aside class="telemetry" aria-label="Current frame readings" hidden>
+          <div class="slice-view">
+            <h3>Dish section</h3>
+            <canvas id="dish-slice" role="img" aria-label="Top view of the walking plane. The dot marks the current frame."></canvas>
+          </div>
+          <dl class="readings" aria-live="off">
+            <div><dt>Frame</dt><dd><output id="frame-now"></output><span id="frame-end"></span></dd></div>
+            <div><dt>X</dt><dd><output id="position-x"></output></dd></div>
+            <div><dt>Y</dt><dd><output id="position-y"></output></dd></div>
+            <div><dt>Side</dt><dd><output id="current-side"></output></dd></div>
+          </dl>
+        </aside>
+        <div class="chamber-options" hidden>
+          <div class="layer-list" role="group" aria-label="Visible layers">
+            <label><input id="show-route" type="checkbox" checked>Path</label>
+            <label><input id="show-odor" type="checkbox" checked>Odor field</label>
+            <label><input id="show-side" type="checkbox" checked>Active side</label>
+          </div>
           <label class="rule-control" hidden>Walking rule<select id="fly-rule"><option value="baseline">Original</option><option value="candidate">Alternative</option></select></label>
         </div>
-        <div class="chamber-caption"><span>First pair, first batch · Odor A · Own learning record</span><p>The original seed recreates the path. We checked the fly’s side at every frame. The model is magnified; its gait and lighting are illustrative.</p></div>
+        <div class="chamber-transport">
+          <button class="scene-play" hidden>Play</button>
+          <div class="fly-clock" hidden><label class="sr-only" for="fly-frame">Replay time</label>
+            <input type="range" id="fly-frame" min="0" max="899" value="0" step="1">
+            <output id="replay-time" for="fly-frame" aria-live="off"></output></div>
+        </div>
+        <div class="chamber-caption"><span>First pair, first batch · Odor A · Own learning record</span><p>Positions and paths come from the saved tracks. The dot in the top view marks the current position. Odor intensity is modeled. Magnification, gait and lighting are illustrative.</p></div>
       </article>
       <details class="disclosure" id="fly-results"><summary>Results of the fly study</summary>
       <!-- fly:begin -->

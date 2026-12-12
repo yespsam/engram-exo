@@ -125,3 +125,6 @@ footer a{color:var(--mint);white-space:nowrap}
   .flow li{display:flex;justify-content:space-between}
   .flow li div{display:flex;align-items:baseline;justify-content:space-between;width:100%}
 }
+html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; letter-spacing:.035em }
+.hud { font:600 1rem var(--instrument); letter-spacing:.05em }
+#counter, .flow li span, #interval, #trials small { font:400 .85rem var(--digits); letter-spacing:0 }

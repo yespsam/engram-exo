@@ -1,76 +1,120 @@
-.chamber-title { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1.15rem }
-.scene-tag, .pose-meter { font-family:ui-monospace,SFMono-Regular,Consolas,monospace }
-#fly-chamber { border:1px solid var(--line); background:var(--panel); border-radius:1rem; overflow:hidden; color:#e4eeec }
-#fly-chamber [hidden] { display:none }
-.chamber-screen { isolation:isolate; overflow:hidden; position:relative; width:100%; height:clamp(23rem,min(57vw,60vh),38rem); background:radial-gradient(ellipse at 50% 62%,#233940,#0b171f 72%) }
-#fly-world { position:absolute; inset:0; width:100%; height:100%; cursor:grab; touch-action:none; display:block }
-#fly-world:active { cursor:grabbing }
-#fly-world:focus-visible { outline:2px solid #b4eadc; outline-offset:-4px }
-.chamber-screen::after { content:""; position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 0 3rem #02101944; border-top:1px solid #85d6cc24 }
-.scene-tag,.pose-meter,.camera-tools,.lens-tools,.port-label,.scene-fallback { position:absolute; z-index:1 }
-.scene-tag,.pose-meter,.port-label { pointer-events:none }
-.scene-tag { top:1.4rem; left:1.5rem; display:flex; align-items:center; gap:.55rem; color:#e4f4f0; font-size:.82rem; letter-spacing:.035em }
-.scene-tag i { width:.48rem; height:.48rem; border-radius:50%; background:#83e7cd; box-shadow:0 0 10px #63ddc8 }
-.scene-tag span { color:#64958c }.pose-meter { right:1.5rem; top:1.3rem; text-align:right; font-size:.73rem; background:#0a141acc; border-right:2px solid #69acaa; padding:.22rem .58rem }
-.pose-meter span { display:block; color:#94aaa9 }.pose-meter output { display:block; white-space:pre; font-size:.8rem; font-variant-numeric:tabular-nums; color:#c9e5df }
-.port-label { color:#b4fbe5; border-left:2px solid currentColor; letter-spacing:.03em; padding:.05rem .4rem; background:#071319d9; font:600 .8rem/1.6 ui-monospace,monospace; transform:translate(12px,-135%) }
-.port-label b { font-size:.70rem; font-weight:450 }.port-label[data-port=b] { color:#f1c99f }
-#fly-chamber button,#fly-chamber select { font:inherit; cursor:pointer; color:inherit; border:1px solid #476067; background:#111e25; border-radius:.28rem; padding:.4rem .8rem }
-#fly-chamber button:hover,#fly-chamber button:focus-visible,#fly-chamber select:focus-visible { border-color:#a6d8ce; color:#d4fff1 }
-.camera-tools,.lens-tools { bottom:1rem; display:flex; background:#09151ceb; border:1px solid #3d555c; border-radius:.35rem; padding:.16rem; font-size:.81rem }
-.camera-tools { left:1.35rem }.lens-tools { right:1.35rem }
-#fly-chamber .camera-tools button,#fly-chamber .lens-tools button { min-height:2.2rem; background:transparent; border:1px solid transparent }
-#fly-chamber .camera-tools button[aria-pressed=true] { background:#21463f; border-color:#527e70; color:#c4f7e5 }
-.scene-fallback { bottom:0; width:100%; text-align:center; padding:.6rem .8rem; font-size:.82rem; color:#d9eae8; pointer-events:none; background:#101d24e0 }
-.chamber-transport { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem 1.2rem; border-top:1px solid #3d5459; padding:.85rem 1.3rem; background:var(--panel) }
-#fly-chamber .scene-play { min-width:5.3rem; min-height:2.65rem; font-size:.90rem; font-weight:650; background:#aadfcb; border-color:#aadfcb; color:#102621 }
-#fly-chamber .scene-play:hover { color:#102621; background:#c7f7e3 }
-.chamber-transport .fly-clock { flex:1 1 15rem; margin:0; display:grid; grid-template-columns:auto 1fr; gap:.12rem .75rem; align-items:center }
-.chamber-transport .fly-clock label,.rule-control { color:#a7b9b8; font-size:.76rem }.chamber-transport .fly-clock input { width:100%; min-width:4rem }
-.chamber-transport .fly-clock output { grid-column:2; font: .76rem/1.25 ui-monospace,monospace; color:#d5e2dd }
-.rule-control { display:flex; gap:.6rem; align-items:center }.rule-control select { min-height:2.4rem }
-.chamber-caption { display:flex; gap:.35rem 1rem; flex-wrap:wrap; align-items:baseline; padding:.55rem 1.3rem .7rem; background:var(--panel); border-top:1px solid var(--line); color:#9bb0af; font-size:.79rem }
-.chamber-caption p { margin:0 }.chamber-caption span { color:#c4d5d1 }
-#fly-chamber:fullscreen, #fly-chamber.expanded { display:flex; flex-direction:column; border-radius:0 }
-#fly-chamber.expanded { position:fixed; inset:0; z-index:100; height:100dvh }
-#fly-chamber:fullscreen .chamber-screen,#fly-chamber.expanded .chamber-screen { flex:1; height:auto }
-@media(max-width:650px) {
-  .chamber-screen { height:clamp(21rem,100vw,28rem) }.scene-tag { top:.8rem; left:.8rem; font-size:.71rem; gap:.32rem }
-  .pose-meter { top:.65rem; right:.7rem; font-size:.62rem }.pose-meter output { font-size:.64rem }
-  .camera-tools,.lens-tools { bottom:.65rem; font-size:.72rem }.camera-tools { left:.55rem }.lens-tools { right:.55rem }
-  #fly-chamber .camera-tools button,#fly-chamber .lens-tools button { padding:.3rem .42rem }
-  .chamber-transport { padding:.7rem; gap:.55rem }.chamber-transport .fly-clock { flex-basis:10rem; display:flex }
-  .chamber-transport .fly-clock label { position:absolute; clip-path:inset(100%) }
-  .chamber-transport .fly-clock output { font-size:.66rem }.chamber-caption { padding:.55rem .75rem; display:block; line-height:1.6 }
-  .rule-control { width:100%; justify-content:flex-end }.rule-control select { min-height:2rem }
-  .port-label { transform:translate(5px,-135%); font-size:.69rem }.port-label b { font-size:.59rem }
+.chamber-title { margin-bottom:1.2rem; align-items:baseline }
+#fly-chamber {
+  display:grid; grid-template-columns:minmax(0,1fr) clamp(15rem,21vw,18rem);
+  grid-template-areas:"world meters" "transport meters" "options options" "caption caption";
+  isolation:isolate;
 }
-.port-label[data-port=b] { transform:translate(-88%,20%); border-left:0; border-right:2px solid currentColor }
-.chamber-poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center }
-.chamber-screen:not(.has-world) canvas { opacity:0; pointer-events:none }
-.has-world .chamber-poster { visibility:hidden }
-
+.chamber-screen { grid-area:world; isolation:isolate; overflow:hidden; position:relative; min-height:clamp(23rem,min(46vw,54vh),35rem); background:#07121b }
+.chamber-screen::after { content:""; position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 0 4rem #01081177 }
+#fly-world,.chamber-poster { position:absolute; inset:0; width:100%; height:100%; display:block }
+#fly-world { cursor:grab; touch-action:none }
+#fly-world:active { cursor:grabbing }
+#fly-chamber #fly-world:focus-visible { outline-offset:-4px }
+.chamber-poster { object-fit:cover }
+.chamber-screen:not(.has-world) #fly-world { opacity:0; pointer-events:none }
+.has-world .chamber-poster,.planar .chamber-poster { visibility:hidden }
+.scene-tag,.camera-tools,.lens-tools,.port-label,.scene-fallback { position:absolute; z-index:1 }
+.scene-tag,.port-label,.scene-fallback { pointer-events:none }
+.scene-tag { top:1.25rem; left:1.3rem; display:flex; align-items:center; gap:.6rem; color:#d2edf1; font-size:.84rem; letter-spacing:.045em }
+.scene-tag span { color:#6690a6 }
+.scene-fallback { bottom:0; width:100%; text-align:center; padding:.45rem .85rem; font-size:.8rem; color:#cadde7; background:#08121be6 }
+.port-label { color:#8ff7ff; border-left:2px solid; padding:.1rem .4rem; background:#061224dd; font:600 1rem/1.45 var(--instrument); transform:translate(12px,-140%) }
+.port-label b { font:450 .72rem var(--sans) }
+.port-label[data-port=b] { color:#ffc68c; transform:translate(-90%,23%); border-left:0; border-right:2px solid }
+#fly-chamber button,#fly-chamber select {
+  font:inherit; color:inherit; border:1px solid #315060; background:#0b1c29;
+  border-radius:3px; min-height:2.5rem; padding:.37rem .8rem; cursor:pointer;
+}
+#fly-chamber button:hover,#fly-chamber select:hover { color:var(--accent); border-color:#60a1b6 }
+.camera-tools,.lens-tools {
+  display:flex; bottom:1rem; background:#06111bea; border:1px solid #29434e;
+  border-radius:4px; padding:2px; font-size:.83rem; color:#c5dce4;
+}
+.camera-tools { left:1.25rem }
+.lens-tools { right:1.25rem }
+#fly-chamber :is(.camera-tools,.lens-tools) button { min-width:2.6rem; background:transparent; border:0 }
+#fly-chamber .camera-tools button[aria-pressed=true] { background:#143e4a; color:#82ebff }
+#fly-chamber [data-lens=in],#fly-chamber [data-lens=out] { font-size:1.12rem }
+.telemetry { grid-area:meters; border-left:1px solid var(--rule); display:flex; flex-direction:column; justify-content:space-evenly; gap:.7rem; padding:1.1rem 1.35rem; background:linear-gradient(#0a1925,#07101b) }
+.slice-view h3 { font:530 .95rem/1.45 var(--sans); letter-spacing:.06em; margin:0 0 .5rem }
+#dish-slice { width:100%; height:auto; display:block; aspect-ratio:1; max-width:14rem; margin:auto }
+.readings { margin:0; font-size:.86rem; color:#a5bbc7 }
+.readings>div { display:flex; justify-content:space-between; align-items:center; gap:.45rem; padding:.55rem 0; border-top:1px solid var(--rule) }
+.readings dd { margin:0; color:#f2fcff; white-space:nowrap }
+.readings dt { letter-spacing:.05em }
+.readings dd span { font:400 .96rem var(--digits); color:#8aa3b3 }
+.readings #current-side { font:600 1.14rem/1.22 var(--instrument); color:var(--accent) }
+.readings #current-side[data-side="0"] { color:#ffbf84 }
+.readings #current-side[data-side="1"] { color:var(--ink) }
+.chamber-transport,.chamber-options,.chamber-caption { display:flex; align-items:center; border-top:1px solid var(--rule); padding:.65rem 1.3rem; gap:1.25rem }
+.chamber-transport { grid-area:transport; background:#08141e }
+#fly-chamber .scene-play { min-width:5rem; font-weight:650; color:#041321; background:var(--accent); border:0; font-size:.94rem }
+#fly-chamber .scene-play:hover { background:#b3f6ff; color:#041321 }
+.fly-clock { display:flex; align-items:center; gap:1.1rem; flex:1; min-width:0 }
+.fly-clock output { white-space:nowrap; color:var(--accent); text-align:right; min-width:4rem }
+.chamber-options { grid-area:options; justify-content:space-between; flex-wrap:wrap; font-size:.89rem }
+.layer-list { display:flex; align-items:center; gap:clamp(1.1rem,3vw,2.5rem) }
+.layer-list label,.rule-control { display:flex; align-items:center; gap:.65rem; color:#b9c9d2; min-height:44px; cursor:pointer }
+.layer-list input {
+  appearance:none; display:grid; place-items:center; width:1.12rem; height:1.12rem; margin:0;
+  border:1px solid #5f8194; border-radius:2px; background:#07131e; cursor:pointer;
+}
+.layer-list input:checked { background:#63eafa; border-color:#63eafa }
+.layer-list input:checked::before { content:""; border:solid #051a22; border-width:0 2px 2px 0; width:.26rem; height:.54rem; transform:translateY(-1px) rotate(42deg) }
+.layer-list label:has(:checked) { color:#dbf8ff }
+.rule-control { gap:1.1rem; color:#a9bfcd }
+#fly-chamber select { color:#e7f6ff; font-size:.9rem }
+.chamber-caption { grid-area:caption; color:#91a8b7; font-size:.79rem; flex-wrap:wrap; gap:.3rem 1rem; line-height:1.6 }
+.chamber-caption span { color:#bcd5df }
+.planar #dish-slice { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:auto; height:75%; max-width:85%; max-height:72vw; aspect-ratio:1 }
+#fly-chamber:has(.planar) .slice-view { display:none }
+#fly-chamber:is(:fullscreen,.expanded) { position:fixed; inset:0; z-index:100; height:100dvh; overflow:auto; grid-template-rows:1fr auto auto auto }
+#fly-chamber:is(:fullscreen,.expanded) .chamber-screen { min-height:18rem }
 @media (pointer:coarse) {
   #fly-chamber:not(.expanded):not(:fullscreen) #fly-world { touch-action:pan-y }
 }
-@media (max-width: 480px) {
-  .pose-meter span { display:none }
-  #fly-chamber .camera-tools button,#fly-chamber .lens-tools button { min-height:2.35rem; padding-inline:.4rem }
-  .chamber-transport .fly-clock { min-width:0; flex:1 1 10rem }
-  .chamber-transport .fly-clock output { line-height:1.5 }
+@media(max-width:850px) {
+  #fly-chamber { grid-template-columns:minmax(0,1fr); grid-template-areas:"world" "transport" "meters" "options" "caption" }
+  .chamber-screen { min-height:clamp(18rem,76vw,26rem) }
+  .telemetry { flex-direction:row; align-items:center; border-left:0; border-top:1px solid var(--rule); padding:.5rem 1rem; gap:1.2rem }
+  .slice-view { flex:0 0 40%; max-width:11rem; position:relative; padding-top:1.3rem }
+  .slice-view h3 { font-size:.78rem; margin:0; position:absolute; top:0; width:100%; text-align:center }
+  .readings { flex:1; max-width:20rem }
+  .readings>div { padding:.36rem 0 }
+  .readings>div:first-child { border-top:0 }
+  .chamber-options { gap:0 1rem }
+  #fly-chamber:is(:fullscreen,.expanded) { grid-template-rows:1fr auto auto auto auto }
 }
-@media (max-width: 380px) {
-  #fly-chamber .camera-tools button,#fly-chamber .lens-tools button { padding-inline:.28rem }
-  .lens-tools { right:.4rem }
-  .camera-tools { left:.4rem }
-  .pose-meter { display:none }
+@media(max-width:650px) {
+  .scene-tag { top:.8rem; left:.9rem; font-size:.72rem; gap:.4rem }
+  .camera-tools,.lens-tools { bottom:.7rem; font-size:.76rem }
+  .camera-tools { left:.7rem }.lens-tools { right:.7rem }
+  #fly-chamber :is(.camera-tools,.lens-tools) button { min-width:2.15rem; padding:.25rem .48rem }
+  .port-label { transform:translate(6px,-136%); font-size:.87rem }
+  .port-label b { font-size:.62rem }
+  .chamber-transport,.chamber-options,.chamber-caption { padding:.4rem .85rem; gap:.55rem }
+  #fly-chamber .scene-play { font-size:.86rem; min-width:4.2rem }
+  .fly-clock { gap:.6rem }
+  .fly-clock output { font-size:1rem; min-width:3.8rem }
+  .chamber-options { display:block; font-size:.8rem }
+  .layer-list,.rule-control { justify-content:space-between; gap:.3rem }
+  .layer-list label { gap:.38rem }
+  #fly-chamber select { font-size:.84rem; padding:.3rem }
+  .chamber-caption { font-size:.74rem; gap:.2rem; padding-block:.65rem }
+  .telemetry { gap:.9rem; padding:.55rem .85rem }
+  .readings { font-size:.8rem }
+  .readings output { font-size:1rem }
 }
-
-/* Keep the accessible full-screen label while making room for the touch controls. */
-@media (max-width: 440px) {
-  #fly-chamber .lens-tools button { min-width:2rem }
+@media(max-width:440px) {
   #fly-chamber:not(.expanded):not(:fullscreen) button[data-lens="screen"] {
     font-size:0; width:2.25rem;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d7e8e8' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5'/%3E%3C/svg%3E") center/1.2rem no-repeat
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d7e8e8' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5'/%3E%3C/svg%3E") center/1.2rem no-repeat
   }
+}
+@media(max-width:370px) {
+  .lens-tools { right:.35rem }.camera-tools { left:.35rem }
+  #fly-chamber :is(.camera-tools,.lens-tools) button { min-width:1.9rem; padding-inline:.25rem }
+  .layer-list label { gap:.23rem; font-size:.76rem }
+  .layer-list input { width:1rem; height:1rem }
+  .chamber-options { padding-inline:.55rem }
 }
