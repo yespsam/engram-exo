@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## sam 的虚拟实验室 · 第二阶段 · 待用户确认
+
+[虚拟房间隔日寻物](https://yespsam.github.io/engram-exo/robot/room/)初测和独立复验均通过软件检查。每批完整快照 16/16，其中换位寻物 12/12。第四天缺地点和仅留转述均停下，缺感受仍能寻物。两批共 10 份冷读件，全部翻位副本拒绝。限于预编码的合成事件与网格寻路。见[报告和范围](SAM_ROOM_RESULTS.md)，运行 `make sam-room` 核对。
+
 ## sam 的虚拟实验室 · 第一阶段 · 待用户确认
 
 屏幕机器人命名为 [sam](https://yespsam.github.io/engram-exo/robot/)。[存档测试](https://yespsam.github.io/engram-exo/robot/#sam-storage)的 100 个随机正文断点全部保留原 36 条。连续断电三次后，主机提交才开放四日 48 条。拔片或翻位后的四次备份恢复均与原四日回放一致。无可用备份或主机清单异常时拒绝回放。限于 synthetic 文件 SPI 和单独受信的主机版本凭据。运行 `make sam-storage` 核对，见[结果](SAM_STORAGE_RESULTS.md)和[阶段计划](SAM_LAB.md)。

@@ -69,6 +69,17 @@ robot-banks: | build
 	node --test tests/robot*.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --banks
 
+.PHONY: sam-room sam-room-replay
+SAM_ROOM_PIN = 382ce5a9f8f938fdd58512a7c31da1590a475e370c3a5fbdf4aca35d967117bc
+sam-room: | build
+	$(PYTHON) -m tools.sam_room_score --pin $(SAM_ROOM_PIN)
+	cmp build/sam-room/score.json docs/sam-room/score.json
+	$(PYTHON) -m unittest discover -s tests -p 'test_sam_room.py'
+	node --test tests/robot_room.test.mjs
+
+sam-room-replay: sam-room
+	@set -e; dir=$$(mktemp -d build/sam-room/replay.XXXXXX)/run; 	echo "New run in $$dir"; 	$(PYTHON) -m tools.sam_room collect --out $$dir; 	cmp $$dir/world.json docs/sam-room/world.json; 	cmp $$dir/decisions.jsonl docs/sam-room/decisions.jsonl; 	$(PYTHON) -c 'import gzip,sys,pathlib; p=pathlib.Path(sys.argv[1]); assert all(gzip.decompress(f.read_bytes())==gzip.decompress((p/f.name).read_bytes()) for f in pathlib.Path("site/robot/room/log").glob("*.bin"))' $$dir; 	pin=$$($(PYTHON) -c 'from hashlib import sha256; import sys; print(sha256(open(sys.argv[1],"rb").read()).hexdigest())' $$dir/receipt.json); 	$(PYTHON) -m tools.sam_room_score --doc $$dir --images $$dir --pin $$pin --out $$dir/score.json
+
 .PHONY: sam-storage sam-storage-replay
 SAM_LOG = site/robot/sam/runs.jsonl
 SAM_PIN = 68ea0c34193439baf7a781a909fc6ae22cea0164b887445310842b6b337ba508

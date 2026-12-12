@@ -1,0 +1,31 @@
+{
+  "source": "synthetic",
+  "receipt_sha256": "382ce5a9f8f938fdd58512a7c31da1590a475e370c3a5fbdf4aca35d967117bc",
+  "batches": [
+    {
+      "batch": "a",
+      "complete": 16,
+      "relocated": 12,
+      "intermediate": 24,
+      "future_stops": 24,
+      "masked": 16,
+      "damaged_rejected": 5,
+      "storage": 5,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "batch": "b",
+      "complete": 16,
+      "relocated": 12,
+      "intermediate": 24,
+      "future_stops": 24,
+      "masked": 16,
+      "damaged_rejected": 5,
+      "storage": 5,
+      "failures": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}
