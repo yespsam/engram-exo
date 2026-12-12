@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#030409">
-  <title>小机器人回放 · RE:ME</title>
+  <title>sam · 机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
   <link rel="stylesheet" href="../type.css">
-  <link rel="stylesheet" href="robot.css?v=recovery">
-  <script type="module" src="app.mjs?v=recovery"></script>
+  <link rel="stylesheet" href="robot.css?v=sam">
+  <script type="module" src="app.mjs?v=sam"></script>
+  <script type="module" src="sam-panel.mjs"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -18,8 +19,9 @@
 <main class="wrap">
   <section class="intro">
     <div>
-      <h1 data-en="Robot replay">小机器人回放</h1>
-      <p data-en="The robot only moves when the archived signal agrees with the button choice.">档案里的信号方向与本人确认一致，小机器人才会走。</p>
+      <h1><span class="sam-name">sam</span><span data-en="Robot replay">机器人回放</span></h1>
+      <p data-en="sam moves only when the archived signal matches the button choice.">档案里的信号方向与本人确认一致，sam 才会走。</p>
+      <a class="sam-link" href="#sam-storage" data-en="Inspect storage tests ↓">查看断电与备份测试 ↓</a>
     </div>
     <div class="source"><strong>synthetic</strong><span data-en="Simulated participant, recall and EEG">参与者、回忆和脑电均为合成</span></div>
   </section>
@@ -53,7 +55,7 @@
     <section class="viewer panel">
       <div id="stage" class="stage" data-mode="idle">
         <div class="grid"></div>
-        <div class="hud"><span><i></i> RE:ME</span><span id="counter">— / —</span></div>
+        <div class="hud"><span><i></i> RE:ME / sam</span><span id="counter">— / —</span></div>
         <div class="readout" aria-live="polite">
           <h2 id="word" data-en="Verifying…">正在核验</h2>
           <div id="decision"></div>
@@ -176,6 +178,41 @@
       <button id="reset" disabled data-en="Restore archive">恢复原档</button>
     </div>
     <p id="faultMessage" role="status" data-en="The bit flip only changes a temporary copy.">翻位只改内存中的副本，原档保持不变。</p>
+  </section>
+  <section id="sam-storage" class="panel sam-panel" aria-labelledby="sam-title">
+    <div class="audit-title">
+      <h2 id="sam-title" data-en="sam · Storage checks">sam · 存档可靠性</h2>
+      <span data-en="Pending user review">待用户确认</span>
+    </div>
+    <p id="sam-status" role="status" data-en="Checking the run log…">正在核对原始记录…</p>
+    <div id="sam-data" hidden>
+      <div class="sam-metrics">
+        <div><b id="sam-old"></b><span data-en="Old archive intact">原档完整保留</span></div>
+        <div><b id="sam-repair"></b><span data-en="Backup restores">从备份恢复</span></div>
+        <div><b id="sam-bad"></b><span data-en="Invalid replays">无效档案误放</span></div>
+      </div>
+      <div class="sam-selector">
+        <label for="sam-run" data-en="Inspect a recorded outage">选择一次断电记录</label>
+        <output id="sam-position" for="sam-run"></output>
+        <div class="sam-slider">
+          <button type="button" id="sam-prev" aria-label="上一条断电记录" data-en-label="Previous outage">‹</button>
+          <input type="range" id="sam-run" min="1" value="1" step="1">
+          <button type="button" id="sam-next" aria-label="下一条断电记录" data-en-label="Next outage">›</button>
+        </div>
+      </div>
+      <dl class="sam-outage" aria-live="polite">
+        <div><dt data-en="Write offset (bytes)">写入位置（字节）</dt><dd id="sam-address"></dd></div>
+        <div><dt data-en="Shared outage (minimum)">共同断电时长下界</dt><dd id="sam-time"></dd></div>
+        <div><dt data-en="Whole-chip cmp · 01 / 02">整片 cmp · 01 / 02</dt><dd id="sam-cmp"></dd></div>
+      </dl>
+      <p id="sam-read"></p>
+    </div>
+    <div class="files">
+      <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_STORAGE_RESULTS.md" data-en="Results ↗">核对报告 ↗</a>
+      <a href="sam/runs.jsonl" download data-en="Run log ↓">逐次记录 ↓</a>
+      <a href="sam/score.json" target="_blank" rel="noopener" data-en="Score ↗">核对结果 ↗</a>
+      <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_LAB.md" data-en="Lab plan ↗">实验室计划 ↗</a>
+    </div>
   </section>
   <footer>
     <span data-en="Synthetic software demo. This is a recording of a file-backed simulation. Data retention is a model assumption.">合成数据上的软件演示。网页回放文件 SPI 台架的记录。模拟断电后的数据保留是模型设定，实体芯片仍待测。</span>

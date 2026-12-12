@@ -43,7 +43,7 @@ const stage = $('stage'), walker = $('walker'), steps = [...document.querySelect
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 if (en) {
   document.documentElement.lang = 'en';
-  document.title = 'Robot replay · RE:ME';
+  document.title = 'sam · Robot replay · RE:ME';
   for (const el of document.querySelectorAll('[data-en]')) el.textContent = el.dataset.en;
   for (const el of document.querySelectorAll('[data-en-label]')) el.ariaLabel = el.dataset.enLabel;
   $('language').textContent = '中文';

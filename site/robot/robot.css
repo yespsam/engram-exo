@@ -244,3 +244,32 @@ html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; lett
   #recoveryPanel a{flex:1;padding:0 3px;font-size:13px;gap:6px;text-align:center}
   #phaseNote,#dates .unavailable{font-size:12px}
 }
+
+/* sam is the screen character. The archive's original identifiers stay intact. */
+.sam-name{display:inline-block;font:700 1.13em/1 var(--instrument);letter-spacing:.01em;color:#77edff;padding-right:.38em;margin-right:.38em;border-right:1px solid #37606b}
+.sam-link{color:#85e6ee;font-size:13px;display:inline-block;padding:7px 0}
+.sam-panel{margin-top:16px;padding:22px 26px;scroll-margin-top:18px}
+.sam-panel .audit-title{flex-wrap:wrap;gap:10px}
+.sam-panel p{font-size:14px;margin-top:8px}
+.sam-panel .files{margin:12px 0 0}
+.sam-metrics,.sam-outage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:16px 0}
+.sam-metrics{margin:14px 0;border-block:1px solid var(--line)}
+.sam-metrics b{display:block;font:600 1.65rem var(--instrument);color:#83ebf8}
+.sam-metrics span{font-size:13px;color:var(--muted)}
+.sam-selector{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;font-size:14px}
+.sam-selector output{color:var(--mint);font:14px var(--mono)}
+.sam-slider{grid-column:1/-1;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:10px}
+.sam-slider button{height:44px;color:#83ebf8;font-size:25px;line-height:1;border:1px solid #2a4556;border-radius:8px}
+.sam-selector input{accent-color:#6ae6f4;width:100%;margin:0;min-height:38px;cursor:pointer}
+.sam-outage{padding:0 0 6px}
+.sam-outage div{display:block}
+.sam-outage dt{width:auto}
+.sam-outage dd{margin-top:6px}
+@media(max-width:745px){
+  .sam-panel{padding:16px}
+  .sam-metrics{gap:6px}
+  .sam-metrics span{font-size:12px}
+  .sam-metrics b{font-size:1.2rem}
+  .sam-outage{grid-template-columns:1fr;gap:6px}
+  .sam-outage div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0}
+}

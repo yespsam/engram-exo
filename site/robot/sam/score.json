@@ -1,0 +1,69 @@
+{
+  "robot": "sam",
+  "source": "synthetic",
+  "ledger_sha256": "68ea0c34193439baf7a781a909fc6ae22cea0164b887445310842b6b337ba508",
+  "random_distinct": 100,
+  "random_exact": 100,
+  "consecutive": [
+    {
+      "case": "commit-start",
+      "cmp": [
+        0,
+        1
+      ],
+      "version": 1,
+      "replay_sha256": "e25e03686385294233ecfc31c2771a77c92a4e778ef73285ac8bf101ce629688"
+    },
+    {
+      "case": "commit-half",
+      "cmp": [
+        0,
+        0
+      ],
+      "version": 1,
+      "replay_sha256": "e25e03686385294233ecfc31c2771a77c92a4e778ef73285ac8bf101ce629688"
+    },
+    {
+      "case": "before-publish",
+      "cmp": [
+        0,
+        0
+      ],
+      "version": 1,
+      "replay_sha256": "e25e03686385294233ecfc31c2771a77c92a4e778ef73285ac8bf101ce629688"
+    },
+    {
+      "case": "complete",
+      "cmp": [
+        0,
+        0
+      ],
+      "version": 2,
+      "replay_sha256": "5adfb0235a54e28e2837263f1a2e3bb78f2e0bfed00423b55e99a38fdb4fa9f7"
+    }
+  ],
+  "recoveries": 4,
+  "refused": 7,
+  "outages": 108,
+  "minimum_common_ns": 5000054917,
+  "maximum_common_ns": 5005072791,
+  "committed_records_unverified": 0,
+  "unexpected_pending_outputs": 0,
+  "damaged_outputs": 0,
+  "checks": {
+    "outage": true,
+    "old_bank": true,
+    "generation": true,
+    "injection": true,
+    "interrupted_writer": true,
+    "cut_bytes": true,
+    "old_only": true,
+    "complete_writer": true,
+    "four_days": true,
+    "restore": true,
+    "damaged": true,
+    "bad_backup": true,
+    "manifest": true
+  },
+  "passed": true
+}

@@ -6,6 +6,10 @@
 
 **项目总览网页 · 待用户确认。** 打开[公开总览（GitHub Pages）](https://yespsam.github.io/engram-exo/)，或运行 `make site` 查看[本地总览](http://127.0.0.1:8774/)。首屏按[模拟台架记录](SIMULATED_NOR_BENCH.md)回放 EXO1 断电冷读与翻位副本拒读，可暂停或重播。启用减少动态效果时直接显示最终结果。传输链路在冷读节点停顿。进展卡片展示登记的数字，展开可核对原因、结果 JSON 和提交。待设备项链接到模拟台架及公开回放参照。AI 时间线以交付把握度实验的提交展示协议、代码锁定、左右风险阈值冻结、封存、评分和审查补充。[静态页面](../site/index.html) · [页面生成程序](../tools/build_overview.py)
 
+## sam 的虚拟实验室 · 第一阶段 · 待用户确认
+
+屏幕机器人命名为 [sam](https://yespsam.github.io/engram-exo/robot/)。[存档测试](https://yespsam.github.io/engram-exo/robot/#sam-storage)的 100 个随机正文断点全部保留原 36 条。连续断电三次后，主机提交才开放四日 48 条。拔片或翻位后的四次备份恢复均与原四日回放一致。无可用备份或主机清单异常时拒绝回放。限于 synthetic 文件 SPI 和单独受信的主机版本凭据。运行 `make sam-storage` 核对，见[结果](SAM_STORAGE_RESULTS.md)和[阶段计划](SAM_LAB.md)。
+
 ## 小机器人冷读回放 · 待用户确认
 
 [屏幕样机](https://yespsam.github.io/engram-exo/robot/)复用已通过的模拟隔日回忆流程。参与者、回忆和脑电均为 synthetic。写进程退出、文件 SPI 模拟断电至少 5 秒，由新进程冷读 ASB0，整片 cmp 为 0。机器人只凭冷读档案回放 5 题，另 5 题方向不符、1 题无法确认、1 题缺信号，均停下。冲突和中断单独演示，翻位副本拒读。数据保留是模型设定。产品演示不改变果蝇实验和历史判定。运行 `make robot-demo` 可复现。[流程与边界](ROBOT_DEMO.md) · [动作记录](robot-demo/replay.json) · [断电记录](robot-demo/power.json)

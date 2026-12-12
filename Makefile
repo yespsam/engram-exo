@@ -69,6 +69,23 @@ robot-banks: | build
 	node --test tests/robot*.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --banks
 
+.PHONY: sam-storage sam-storage-replay
+SAM_LOG = site/robot/sam/runs.jsonl
+SAM_PIN = 68ea0c34193439baf7a781a909fc6ae22cea0164b887445310842b6b337ba508
+sam-storage: | build
+	$(PYTHON) -m tools.sam_storage_score $(SAM_LOG) --sha256 $(SAM_PIN)
+	cmp build/sam-storage/score.json site/robot/sam/score.json
+	$(PYTHON) -m unittest discover -s tests -p 'test_sam_storage.py'
+	node --test tests/robot*.test.mjs
+
+sam-storage-replay: sam-storage
+	@set -e; dir=$$(mktemp -d build/sam-storage/replay.XXXXXX); \
+	echo "New run in $$dir"; \
+	$(PYTHON) -m tools.sam_storage_bench --log $$dir/runs.jsonl; \
+	pin=$$($(PYTHON) -c 'from hashlib import sha256; import sys; print(sha256(open(sys.argv[1],"rb").read()).hexdigest())' $$dir/runs.jsonl); \
+	echo "$$pin" > $$dir/runs.sha256; \
+	$(PYTHON) -m tools.sam_storage_score $$dir/runs.jsonl --sha256 $$pin --out $$dir/score.json
+
 .PHONY: robot-recovery
 robot-recovery: | build
 	$(PYTHON) -m tools.robot_recovery

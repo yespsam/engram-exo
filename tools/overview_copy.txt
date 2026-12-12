@@ -235,7 +235,7 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 换成气味和空气，猜得还准吗？||Does the prediction still work with odor versus air? (Chinese)
 看转弯和换边结果 · 待用户确认||See turns and crossings · pending user confirmation (Chinese)
 存档回放||Archive
-机器人演示||Robot demo
+机器人 sam||Robot sam
 导航菜单||Menu
 开放实验室|开放实验室 · 软件阶段|Open lab · Software phase
 重启之后，||After a restart,
@@ -248,7 +248,7 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 换档和清空记录的对照结果||Swapped vs. empty records
 模拟断电后，记录还在吗？||Do the records survive a simulated power cut?
 写入存档，模拟断电，再重新读出。把原件和只改动一位的副本放在一起，看读取器能否分辨。||Save a record, simulate a power cut and read it back. Can the reader distinguish the original from a copy with one bit flipped?
-看机器人按存档回放 ↗||Watch the robot replay an archive ↗
+看 sam 按存档回放 ↗||Watch sam replay an archive ↗
 校验详情||Verification details
 路线图与核验记录||Roadmap and verification records
 训练次数和随机种子||Training and random seed

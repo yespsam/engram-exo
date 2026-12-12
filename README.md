@@ -4,7 +4,7 @@
 
 项目总览（GitHub Pages）：https://yespsam.github.io/engram-exo/
 
-[小机器人回放](https://yespsam.github.io/engram-exo/robot/)使用合成数据，只回放冷读后与本人确认一致的左右选择。运行 `make robot-demo` 可[从学习日完整复现](docs/ROBOT_DEMO.md)。
+[机器人 sam 回放](https://yespsam.github.io/engram-exo/robot/)使用合成数据，只回放冷读后与本人确认一致的左右选择。运行 `make robot-demo` 可[从学习日完整复现](docs/ROBOT_DEMO.md)。[实验室计划](docs/SAM_LAB.md) · [多断点和备份恢复](docs/SAM_STORAGE_RESULTS.md)
 
 **第一目标是重生后仍能保留自己的记忆。** 当前在机器中模拟旧实例退出、存档交接、新实例启动，首先核验它能否在没有重学的情况下，找回旧实例亲历的具体内容和先后顺序。分别记录遗忘、记错和把别的个体经历当成自己的情况。
 
