@@ -39,11 +39,12 @@ def odor_values(memory):
 
 
 def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=None, dt_at_position=None,
-                   step_inertia=False):
+                   step_inertia=False, odor_adaptation=False):
     """Advance one observed frame at a time, projecting each move onto the unit disk."""
     steps = gaussian_steps(seed) if steps is None else iter(steps)
     values = odor_values(memory)
     ports = (0.60 * a_side, -0.60 * a_side)
+    exposure = [0., 0.]
     diffusion = math.sqrt(2 * 0.08 * step_dt)
     radius_squared = None if odor_radius is None else odor_radius**2
     x = y = 0.
@@ -53,12 +54,17 @@ def walk_positions(memory, a_side, seed, *, steps=None, step_dt=DT, odor_radius=
             step_dt = dt_at_position(x, y)
             diffusion = math.sqrt(2 * 0.08 * step_dt)
         gx = gy = 0.
-        for port, value in zip(ports, values):
+        for index, (port, value) in enumerate(zip(ports, values)):
             dx = port - x
             distance_squared = dx * dx + y * y
             if radius_squared is not None and distance_squared > radius_squared:
                 continue
-            strength = value * math.exp(-2 * distance_squared) * 4
+            concentration = math.exp(-2 * distance_squared)
+            strength = value * concentration * 4
+            if odor_adaptation:
+                # Only earlier frames attenuate the current cue. Exposure is local to this walk.
+                strength *= 1 - exposure[index] / 4
+                exposure[index] += (concentration - exposure[index]) / 15
             gx += strength * dx
             gy -= strength * y
         nx, ny = next(steps)

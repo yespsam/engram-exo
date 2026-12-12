@@ -94,7 +94,8 @@ def ranked(individuals, sign):
 
 
 def batch_score(base, pairs, historical, rules=RULES):
-    baseline, candidate = rules
+    """Score the first two rules as baseline and candidate. Extra controls are descriptive."""
+    baseline, candidate = rules[:2]
     training, refs = check_inputs(base, pairs)
     source, blind = (indexed(rows(base/(k+'.jsonl'))) for k in ('source','blind'))
     if source.keys() != training.keys() or blind.keys() != refs.keys():
@@ -125,15 +126,15 @@ def batch_score(base, pairs, historical, rules=RULES):
     gaps = {r:{k:abs(means[r][k]-historical[k]) for k in ('returned_shallow','reached_depth','occupancy')}
             for r in rules}
     handoff = {r:evaluate_groups(w) for r,w in windows.items()}
-    old, new = (gaps[r] for r in rules)
+    old, new = gaps[baseline], gaps[candidate]
     checks = dict(shallow_closer=new['returned_shallow'] < old['returned_shallow'],
                   deep_closer=new['reached_depth'] < old['reached_depth'],
                   occupancy_no_worse=new['occupancy'] <= old['occupancy'], handoff=handoff[candidate]['passed'])
     individuals = []
     for p,t in sorted(PAIRS):
-        before, after = (units[r][p,t] for r in rules)
-        individuals.append({'id': f"{p:02d}-{'AB'[t]}", baseline: before, candidate: after,
-                            'delta': after['returned_shallow']-before['returned_shallow']})
+        counts = {rule: units[rule][p,t] for rule in rules}
+        delta = counts[candidate]['returned_shallow'] - counts[baseline]['returned_shallow']
+        individuals.append({'id': f"{p:02d}-{'AB'[t]}", **counts, 'delta': delta})
     durations = {r:{k:sum(u[k] for u in us.values()) for k in ('short','longer','returned_shallow')}
                  for r,us in units.items()}
     return dict(means=means, absolute_gaps=gaps, handoff=handoff, checks=checks,
