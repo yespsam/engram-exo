@@ -235,7 +235,7 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 换成气味和空气，猜得还准吗？||Does the prediction still work with odor versus air? (Chinese)
 看转弯和换边结果 · 待用户确认||See turns and crossings · pending user confirmation (Chinese)
 存档回放||Archive
-机器人 sam||Robot sam
+sam 的房间||sam’s room
 导航菜单||Menu
 开放实验室|开放实验室 · 软件阶段|Open lab · Software phase
 重启之后，||After a restart,
