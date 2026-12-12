@@ -101,3 +101,5 @@ nav{height:59px}
 #items button{justify-content:start;padding:9px 14px;gap:9px}
 #items small{margin-left:auto}
 }
+#relay{color:var(--aqua)}
+@media(max-width:420px){.navlinks{gap:11px;font-size:13px}#lang{padding:5px 9px}}

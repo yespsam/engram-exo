@@ -4,6 +4,8 @@
 
 项目总览（GitHub Pages）：https://yespsam.github.io/engram-exo/
 
+[让 sam 跨日接力寻物](https://yespsam.github.io/engram-exo/robot/room/relay/)，试试换档后路线怎么变，缺一条亲见记录时能否停下。[第三阶段软件结果](docs/SAM_HANDOFF_RESULTS.md) · `make sam-handoff`
+
 [进入 sam 的虚拟房间](https://yespsam.github.io/engram-exo/robot/room/)，按天查看物品换位，切到重启寻物或缺失对照。[软件核对结果](docs/SAM_ROOM_RESULTS.md) · `make sam-room`
 
 [机器人 sam 回放](https://yespsam.github.io/engram-exo/robot/)使用合成数据，只回放冷读后与本人确认一致的左右选择。运行 `make robot-demo` 可[从学习日完整复现](docs/ROBOT_DEMO.md)。[实验室计划](docs/SAM_LAB.md) · [多断点和备份恢复](docs/SAM_STORAGE_RESULTS.md)

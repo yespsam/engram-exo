@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060c12">
+<title>sam · 跨日接力寻物 · RE:ME</title>
+<link rel="icon" href="../../../mark.svg">
+<link rel="stylesheet" href="../../../type.css">
+<link rel="stylesheet" href="../room.css">
+<link rel="stylesheet" href="relay.css">
+<script type="module" src="relay.mjs"></script>
+</head>
+<body>
+<header><nav class="wrap">
+<a id="home" href="../../../"><img src="../../../mark.svg" alt="RE:ME" width="65" height="65"></a>
+<div class="navlinks"><a id="back" href="../" data-en="Virtual room">虚拟房间</a>
+<a id="lang" href="?lang=en">English</a></div></nav></header>
+<main class="wrap">
+  <div class="title">
+    <div><div class="kicker">RE:ME &nbsp; / &nbsp; SAM LAB &nbsp; / &nbsp; SYNTHETIC</div>
+      <h1><em>sam</em> <span data-en="Three-day relay">跨日接力寻物</span></h1>
+    </div>
+    <div class="batch" role="group" aria-label="批次" data-en-label="Batch">
+      <button id="i" data-en="Initial">初测</button><button id="r" data-en="Replication">独立复验</button>
+    </div>
+  </div>
+  <p class="lead" data-en="Start with an object. What took its place the next day? Find that second object one day later, then return to the dock.">先找一件物品。第二天，谁占了它的位置？再过一天，去找这件新物品，最后回到充电座。</p>
+  <div class="lab">
+    <section class="viewer">
+      <div class="view">
+        <canvas id="room" tabindex="0" aria-label="三维房间，可左右拖动或用方向键旋转" data-en-label="3D room. Drag sideways or use arrow keys to rotate."></canvas>
+        <div class="hud"><span><i></i><b id="mode">SAM</b></span><span id="pos">X — &nbsp; Z —</span></div>
+        <div id="message" role="status" data-en="Checking the cold image…">正在核对冷读档案…</div>
+        <div class="viewtools"><button id="less" aria-label="缩小" data-en-label="Zoom out">−</button>
+          <button id="reset" aria-label="复位视角" data-en-label="Reset camera">◎</button><button id="more" aria-label="放大" data-en-label="Zoom in">+</button>
+        </div>
+        <div class="drag" data-en="↔ Drag to rotate">↔ 拖动旋转</div>
+      </div>
+      <div class="player">
+        <button id="play" disabled data-en="Play">播放</button>
+        <input type="range" id="seek" aria-label="路线进度" data-en-label="Route progress" step=".01" min="0" max="1" value="0" disabled>
+        <output id="progress">— / —</output>
+        <button id="speed" disabled>1×</button>
+        <button id="trace" aria-pressed="true" data-en="Path">路线</button>
+      </div>
+      <ol id="clues" aria-label="三天的亲见记录" data-en-label="Sightings over three days"></ol>
+    </section>
+    <aside>
+      <div class="caption" data-en="New instance">新实例</div>
+      <div class="modes"><button id="slot0">sam / 0</button><button id="slot1">sam / 1</button></div>
+      <label for="archive" data-en="Cold image">交给它的档案</label>
+      <select id="archive">
+        <option value="own" data-en="Own archive">自己档</option>
+        <option value="swap" data-en="Swap with the other instance">换成对方档案</option>
+        <option value="masked" data-en="Day 4 · missing records">第 4 天有记录缺失</option>
+        <option value="empty" data-en="Authorized blank">空档</option>
+        <option value="flip" data-en="One bit flipped">翻转一位的副本</option>
+      </select>
+      <div class="caption" data-en="Which three days?">查哪三天</div>
+      <div class="modes" id="d1-container"><button id="d1" data-en="Days 1–3">第 1 至 3 天</button><button id="d2" data-en="Days 2–4">第 2 至 4 天</button></div>
+      <div class="caption" data-en="Start with">从哪件物品开始</div>
+      <div class="choices" id="items"></div>
+      <div class="readout" id="result" role="status">
+        <b id="action"></b>
+        <p id="reason"></p>
+      </div>
+      <button id="example" hidden data-en="Show a blocked task">看一题缺记录的任务</button>
+    </aside>
+  </div>
+  <details>
+    <summary data-en="Cold image & verification">查看冷读凭据和复核记录</summary>
+    <p id="receipt"></p><code id="hash"></code>
+    <p data-en="The room uses one cold image and the sealed digest. It verifies all eight replies before drawing a route. Object markers represent sightings on different days. The amber blocks are new obstacles.">房间每次只读一份冷读件，用已封存的摘要核对整片和全部八题的输出。图中物品标出不同日期的亲见位置。橙色路障在重启后才出现。</p>
+    <p data-en="Synthetic events and fixed rules only. Power-off retention is part of the software model. This does not test a physical chip, human memory or continuity of identity.">仅演示合成事件和预设规则。模拟断电后保留数据是软件设定，未测试实体芯片、人的记忆或身份延续。</p>
+    <div class="evidence">
+      <a href="log/receipt.json" data-en="Receipt">投送回执</a>
+      <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_HANDOFF_PROTOCOL.md" data-en="Protocol">运行前协议</a>
+      <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_HANDOFF_RESULTS.md" data-en="Results">结果报告</a>
+    </div>
+  </details>
+  <footer><span data-en="Software simulation · Synthetic data">软件模拟 · 合成数据</span><span data-en="Awaiting user confirmation">待用户确认</span></footer>
+</main>
+</body>
+</html>

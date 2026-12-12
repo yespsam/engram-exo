@@ -1,0 +1,47 @@
+.lab{grid-template-columns:minmax(0,1fr) minmax(304px,29%)}
+.view{min-height:415px}
+aside>.caption:first-child{margin-top:0}
+#clues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;border-top:1px solid var(--line);list-style:none}
+#clues li{border-left:1px solid var(--line);padding:12px 18px 14px;display:grid;gap:3px;background:#081520}
+#clues li:first-child{border-left:none}
+#clues li.active{background:linear-gradient(100deg,#123641,#0b222e);box-shadow:inset 0 2px var(--aqua)}
+#clues span,#clues small{color:var(--muted);font-size:13px}
+#clues .active span{color:var(--aqua)}
+#clues strong{font-size:17px;line-height:1.35;display:flex;align-items:center;gap:10px}
+#clues strong i{color:#05131f;background:var(--item);font:700 17px var(--instrument);border-radius:4px;padding:1px 7px}
+#clues small{font:12px var(--digits)}
+#action{font-size:17px}
+#example{color:var(--aqua);margin-top:12px}
+#message{pointer-events:none}
+.evidence{margin-top:15px}
+#receipt{line-height:1.65}
+@media(max-width:960px){
+.lab{grid-template-columns:minmax(0,1fr) 281px}
+#clues li{padding:12px}
+}
+@media(max-width:800px){
+.lab{grid-template-columns:1fr}
+.view{min-height:clamp(306px,78vw,460px)}
+#clues li{padding:10px}
+#items{grid-template-columns:repeat(4,minmax(0,1fr))}
+#items button{justify-content:center;padding:8px 1px;gap:5px}
+#clues strong{font-size:15px;gap:6px}
+#clues span{font-size:12px}
+#clues small{font-size:11px}
+aside{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+aside>label,aside>.caption{margin:0 0 6px}
+aside>label{grid-row:1;grid-column:2}
+#archive{font-size:14px;padding:7px}
+aside>.caption:not(:first-child){grid-column:1/-1;margin-top:12px}
+#items,#result,#example,#d1-container{grid-column:1/-1}
+aside>.modes:nth-child(2){grid-column:1}
+.readout{margin:14px 0 0}
+}
+@media(max-width:400px){
+#clues li{padding:9px 7px}#clues span{font-size:11px}#clues small{font-size:10px}
+#clues strong{font-size:14px}#clues strong i{font-size:15px}
+aside{padding:11px;column-gap:8px}
+.modes button{padding-inline:1px;font-size:13px}
+#items i{display:none}
+}
+footer{gap:16px}footer span:last-child{text-align:right}

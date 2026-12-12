@@ -261,6 +261,7 @@ def check_days(browser, url):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--handoff', action='store_true')
     mode.add_argument('--room', action='store_true')
     mode.add_argument('--sam', action='store_true')
     mode.add_argument('--cases', action='store_true')
@@ -275,7 +276,9 @@ if __name__ == '__main__':
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            if args.room:
+            if args.handoff:
+                from tools.check_sam_handoff import check_handoff as run
+            elif args.room:
                 from tools.check_sam_room import check_room as run
             elif args.sam:
                 run = check_sam
@@ -290,7 +293,8 @@ if __name__ == '__main__':
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: all room queries, rotation and receipt failures verified in both languages' if args.room else
+    print('Robot UI: sealed relay routes and stop controls verified in both languages' if args.handoff else
+          'Robot UI: all room queries, rotation and receipt failures verified in both languages' if args.room else
           'Robot UI: sam storage log and direct navigation verified in both languages' if args.sam else
           'Robot UI: recovery, 36 old and 48 restored lookups, failed reads and receipts verified in both languages'
           if args.recovery else 'Robot UI: 48 cross-chip lookups, reload, missing and damaged slots verified in both languages'
