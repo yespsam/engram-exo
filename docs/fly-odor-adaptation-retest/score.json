@@ -1,0 +1,4985 @@
+{
+  "origin": "synthetic",
+  "master_seeds": {
+    "initial": 3724819057,
+    "replication": 3895602143
+  },
+  "historical": {
+    "returned_shallow": 0.5357142857142857,
+    "reached_depth": 2.142857142857143,
+    "censored": 0.03571428571428571,
+    "n": 28,
+    "crossings": 2.7142857142857144,
+    "occupancy": 0.6577853798187205,
+    "zero_crossings": 1
+  },
+  "batches": {
+    "initial": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 22.84375,
+          "occupancy": 0.8701909722222222,
+          "returned_shallow": 11.671875,
+          "reached_depth": 11.15625,
+          "censored": 0.015625
+        },
+        "odor_adaptation": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 16.5,
+          "occupancy": 0.8375347222222222,
+          "returned_shallow": 7.125,
+          "reached_depth": 9.328125,
+          "censored": 0.046875
+        },
+        "step_inertia": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 13.203125,
+          "occupancy": 0.8735243055555556,
+          "returned_shallow": 5.9375,
+          "reached_depth": 7.25,
+          "censored": 0.015625
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 11.136160714285714,
+          "reached_depth": 9.013392857142858,
+          "occupancy": 0.21240559240350165
+        },
+        "odor_adaptation": {
+          "returned_shallow": 6.589285714285714,
+          "reached_depth": 7.185267857142858,
+          "occupancy": 0.1797493424035017
+        },
+        "step_inertia": {
+          "returned_shallow": 5.401785714285714,
+          "reached_depth": 5.107142857142858,
+          "occupancy": 0.21573892573683506
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.8027777777777778,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.65875,
+                    0.865,
+                    0.85125,
+                    0.8779166666666667,
+                    0.80625,
+                    0.7575
+                  ]
+                },
+                "own": {
+                  "mean": 0.7396527777777778,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6566666666666667,
+                    0.7679166666666667,
+                    0.7445833333333334,
+                    0.79875,
+                    0.7179166666666666,
+                    0.7520833333333333
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7411111111111112,
+                  "nonpositive": 30,
+                  "windows": [
+                    -0.7345833333333334,
+                    -0.67125,
+                    -0.7458333333333333,
+                    -0.7683333333333333,
+                    -0.77375,
+                    -0.7529166666666667
+                  ]
+                },
+                "empty": {
+                  "mean": -0.00333333333333333,
+                  "nonpositive": 13,
+                  "windows": [
+                    -0.09375,
+                    0.13208333333333333,
+                    -0.049999999999999996,
+                    0.03416666666666665,
+                    -0.013749999999999984,
+                    -0.028750000000000005
+                  ]
+                }
+              },
+              "own_minus_source": -0.06312499999999999,
+              "median_absolute_individual_difference": 0.10222222222222221,
+              "max_absolute_individual_difference": 0.6266666666666667,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7439583333333334,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7070833333333333,
+                    0.7341666666666666,
+                    0.7795833333333333,
+                    0.7808333333333334,
+                    0.815,
+                    0.6470833333333333
+                  ]
+                },
+                "own": {
+                  "mean": 0.7411111111111112,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.7345833333333334,
+                    0.67125,
+                    0.7458333333333333,
+                    0.7683333333333333,
+                    0.77375,
+                    0.7529166666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7396527777777778,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.6566666666666667,
+                    -0.7679166666666667,
+                    -0.7445833333333334,
+                    -0.79875,
+                    -0.7179166666666666,
+                    -0.7520833333333333
+                  ]
+                },
+                "empty": {
+                  "mean": 0.00333333333333333,
+                  "nonpositive": 19,
+                  "windows": [
+                    0.09375,
+                    -0.13208333333333333,
+                    0.049999999999999996,
+                    -0.03416666666666665,
+                    0.013749999999999984,
+                    0.028750000000000005
+                  ]
+                }
+              },
+              "own_minus_source": -0.002847222222222223,
+              "median_absolute_individual_difference": 0.1266666666666667,
+              "max_absolute_individual_difference": 0.5311111111111111,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "odor_adaptation": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7390972222222222,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6279166666666667,
+                    0.8245833333333333,
+                    0.78,
+                    0.7770833333333333,
+                    0.7225,
+                    0.7025
+                  ]
+                },
+                "own": {
+                  "mean": 0.6661111111111111,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6233333333333333,
+                    0.73125,
+                    0.6345833333333334,
+                    0.7166666666666667,
+                    0.6204166666666666,
+                    0.6704166666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.6840277777777778,
+                  "nonpositive": 30,
+                  "windows": [
+                    -0.7104166666666667,
+                    -0.6154166666666666,
+                    -0.69375,
+                    -0.71375,
+                    -0.6941666666666667,
+                    -0.6766666666666666
+                  ]
+                },
+                "empty": {
+                  "mean": -0.007361111111111108,
+                  "nonpositive": 13,
+                  "windows": [
+                    -0.10291666666666666,
+                    0.135,
+                    -0.04166666666666667,
+                    0.023333333333333338,
+                    -0.011666666666666676,
+                    -0.04625
+                  ]
+                }
+              },
+              "own_minus_source": -0.07298611111111108,
+              "median_absolute_individual_difference": 0.13666666666666666,
+              "max_absolute_individual_difference": 0.6466666666666666,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6735416666666667,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.6445833333333333,
+                    0.62,
+                    0.7233333333333333,
+                    0.7104166666666667,
+                    0.7408333333333333,
+                    0.6020833333333333
+                  ]
+                },
+                "own": {
+                  "mean": 0.6840277777777778,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.7104166666666667,
+                    0.6154166666666666,
+                    0.69375,
+                    0.71375,
+                    0.6941666666666667,
+                    0.6766666666666666
+                  ]
+                },
+                "swap": {
+                  "mean": -0.6661111111111111,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.6233333333333333,
+                    -0.73125,
+                    -0.6345833333333334,
+                    -0.7166666666666667,
+                    -0.6204166666666666,
+                    -0.6704166666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 0.007361111111111108,
+                  "nonpositive": 19,
+                  "windows": [
+                    0.10291666666666666,
+                    -0.135,
+                    0.04166666666666667,
+                    -0.023333333333333338,
+                    0.011666666666666676,
+                    0.04625
+                  ]
+                }
+              },
+              "own_minus_source": 0.010486111111111085,
+              "median_absolute_individual_difference": 0.16888888888888892,
+              "max_absolute_individual_difference": 0.7177777777777777,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "step_inertia": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.8127083333333334,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6699999999999999,
+                    0.8716666666666667,
+                    0.865,
+                    0.8925,
+                    0.81375,
+                    0.7633333333333333
+                  ]
+                },
+                "own": {
+                  "mean": 0.7467361111111112,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.66625,
+                    0.76875,
+                    0.7483333333333333,
+                    0.8025,
+                    0.7304166666666667,
+                    0.7641666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7473611111111111,
+                  "nonpositive": 30,
+                  "windows": [
+                    -0.7475,
+                    -0.6758333333333333,
+                    -0.7466666666666667,
+                    -0.77375,
+                    -0.7833333333333333,
+                    -0.7570833333333333
+                  ]
+                },
+                "empty": {
+                  "mean": -0.007361111111111108,
+                  "nonpositive": 13,
+                  "windows": [
+                    -0.10291666666666666,
+                    0.135,
+                    -0.04166666666666667,
+                    0.023333333333333338,
+                    -0.011666666666666676,
+                    -0.04625
+                  ]
+                }
+              },
+              "own_minus_source": -0.06597222222222221,
+              "median_absolute_individual_difference": 0.09000000000000002,
+              "max_absolute_individual_difference": 0.6622222222222222,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7470138888888889,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7204166666666667,
+                    0.7233333333333334,
+                    0.7825,
+                    0.7895833333333333,
+                    0.8241666666666667,
+                    0.6420833333333333
+                  ]
+                },
+                "own": {
+                  "mean": 0.7473611111111111,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.7475,
+                    0.6758333333333333,
+                    0.7466666666666667,
+                    0.77375,
+                    0.7833333333333333,
+                    0.7570833333333333
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7467361111111112,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.66625,
+                    -0.76875,
+                    -0.7483333333333333,
+                    -0.8025,
+                    -0.7304166666666667,
+                    -0.7641666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 0.007361111111111108,
+                  "nonpositive": 19,
+                  "windows": [
+                    0.10291666666666666,
+                    -0.135,
+                    0.04166666666666667,
+                    -0.023333333333333338,
+                    0.011666666666666676,
+                    0.04625
+                  ]
+                }
+              },
+              "own_minus_source": 0.0003472222222222765,
+              "median_absolute_individual_difference": 0.11111111111111116,
+              "max_absolute_individual_difference": 0.5511111111111111,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        }
+      },
+      "checks": {
+        "shallow_closer": true,
+        "deep_closer": true,
+        "occupancy_no_worse": true,
+        "handoff": true
+      },
+      "passed": true,
+      "durations": {
+        "baseline": {
+          "short": 581,
+          "longer": 166,
+          "returned_shallow": 747
+        },
+        "odor_adaptation": {
+          "short": 230,
+          "longer": 226,
+          "returned_shallow": 456
+        },
+        "step_inertia": {
+          "short": 192,
+          "longer": 188,
+          "returned_shallow": 380
+        }
+      },
+      "individuals": [
+        {
+          "id": "00-A",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9277777777777778,
+            "returned_shallow": 7,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 11,
+            "occupancy": 0.8844444444444445,
+            "returned_shallow": 2,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 11,
+            "occupancy": 0.9322222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -5
+        },
+        {
+          "id": "00-B",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9522222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 10,
+            "occupancy": 0.9188888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.9588888888888889,
+            "returned_shallow": 7,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "delta": -8
+        },
+        {
+          "id": "01-A",
+          "baseline": {
+            "crossings": 37,
+            "occupancy": 0.6955555555555556,
+            "returned_shallow": 22,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 18,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 21,
+            "occupancy": 0.6577777777777778,
+            "returned_shallow": 10,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 7,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 15,
+            "occupancy": 0.6933333333333334,
+            "returned_shallow": 5,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "delta": -12
+        },
+        {
+          "id": "01-B",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.8433333333333334,
+            "returned_shallow": 16,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 11,
+            "longer": 5
+          },
+          "odor_adaptation": {
+            "crossings": 14,
+            "occupancy": 0.7988888888888889,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 1,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 16,
+            "occupancy": 0.8511111111111112,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 5
+          },
+          "delta": -10
+        },
+        {
+          "id": "02-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.99,
+            "returned_shallow": 10,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 9,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 6,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -4
+        },
+        {
+          "id": "02-B",
+          "baseline": {
+            "crossings": 43,
+            "occupancy": 0.8711111111111111,
+            "returned_shallow": 24,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 19,
+            "longer": 5
+          },
+          "odor_adaptation": {
+            "crossings": 23,
+            "occupancy": 0.7911111111111111,
+            "returned_shallow": 10,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 4,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 19,
+            "occupancy": 0.8755555555555555,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 3,
+            "longer": 5
+          },
+          "delta": -14
+        },
+        {
+          "id": "03-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9555555555555556,
+            "returned_shallow": 10,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.9411111111111111,
+            "returned_shallow": 0,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9511111111111111,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": -10
+        },
+        {
+          "id": "03-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.6833333333333333,
+            "returned_shallow": 2,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 7,
+            "occupancy": 0.67,
+            "returned_shallow": 2,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.6766666666666666,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "04-A",
+          "baseline": {
+            "crossings": 53,
+            "occupancy": 0.5733333333333334,
+            "returned_shallow": 30,
+            "reached_depth": 23,
+            "censored": 0,
+            "short": 24,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 21,
+            "occupancy": 0.5022222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 29,
+            "occupancy": 0.5633333333333334,
+            "returned_shallow": 14,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 6,
+            "longer": 8
+          },
+          "delta": -24
+        },
+        {
+          "id": "04-B",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.8455555555555555,
+            "returned_shallow": 11,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 10,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 10,
+            "occupancy": 0.8233333333333334,
+            "returned_shallow": 2,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.8477777777777777,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -9
+        },
+        {
+          "id": "05-A",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.8955555555555555,
+            "returned_shallow": 8,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 9,
+            "occupancy": 0.8855555555555555,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 7,
+            "occupancy": 0.8955555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 3
+          },
+          "delta": -3
+        },
+        {
+          "id": "05-B",
+          "baseline": {
+            "crossings": 40,
+            "occupancy": 0.9266666666666666,
+            "returned_shallow": 25,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 19,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.8033333333333333,
+            "returned_shallow": 12,
+            "reached_depth": 9,
+            "censored": 1,
+            "short": 7,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 22,
+            "occupancy": 0.9388888888888889,
+            "returned_shallow": 14,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 9,
+            "longer": 5
+          },
+          "delta": -13
+        },
+        {
+          "id": "06-A",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9088888888888889,
+            "returned_shallow": 11,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 13,
+            "occupancy": 0.8711111111111111,
+            "returned_shallow": 4,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 9,
+            "occupancy": 0.9188888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": -7
+        },
+        {
+          "id": "06-B",
+          "baseline": {
+            "crossings": 3,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 1,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 0,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 1
+        },
+        {
+          "id": "07-A",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.9444444444444444,
+            "returned_shallow": 11,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.9222222222222223,
+            "returned_shallow": 12,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 7
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.95,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "delta": 1
+        },
+        {
+          "id": "07-B",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.7955555555555556,
+            "returned_shallow": 15,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 13,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 17,
+            "occupancy": 0.7655555555555555,
+            "returned_shallow": 7,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 3,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 19,
+            "occupancy": 0.79,
+            "returned_shallow": 10,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 3
+          },
+          "delta": -8
+        },
+        {
+          "id": "08-A",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.9411111111111111,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.8888888888888888,
+            "returned_shallow": 6,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.9466666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "08-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 11,
+            "occupancy": 0.9522222222222222,
+            "returned_shallow": 5,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "09-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 3,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 7,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 1,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": -2
+        },
+        {
+          "id": "09-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9522222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 6,
+            "occupancy": 0.95,
+            "returned_shallow": 1,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9522222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "10-A",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.6455555555555555,
+            "returned_shallow": 15,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 10,
+            "longer": 5
+          },
+          "odor_adaptation": {
+            "crossings": 20,
+            "occupancy": 0.6166666666666667,
+            "returned_shallow": 5,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 22,
+            "occupancy": 0.6511111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "delta": -10
+        },
+        {
+          "id": "10-B",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.7811111111111111,
+            "returned_shallow": 10,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.7644444444444445,
+            "returned_shallow": 6,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.7866666666666666,
+            "returned_shallow": 2,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": -4
+        },
+        {
+          "id": "11-A",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 11,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 6,
+            "longer": 5
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.9233333333333333,
+            "returned_shallow": 6,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.98,
+            "returned_shallow": 7,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "delta": -5
+        },
+        {
+          "id": "11-B",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 9,
+            "occupancy": 0.9744444444444444,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "12-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.8711111111111111,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.8422222222222222,
+            "returned_shallow": 10,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.8711111111111111,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 7
+        },
+        {
+          "id": "12-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9444444444444444,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 27,
+            "occupancy": 0.8988888888888888,
+            "returned_shallow": 14,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 8,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 11,
+            "occupancy": 0.9477777777777778,
+            "returned_shallow": 5,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 4
+          },
+          "delta": 5
+        },
+        {
+          "id": "13-A",
+          "baseline": {
+            "crossings": 30,
+            "occupancy": 0.9088888888888889,
+            "returned_shallow": 17,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 14,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.8677777777777778,
+            "returned_shallow": 11,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 4,
+            "longer": 7
+          },
+          "step_inertia": {
+            "crossings": 16,
+            "occupancy": 0.9177777777777778,
+            "returned_shallow": 6,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": -6
+        },
+        {
+          "id": "13-B",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.8566666666666667,
+            "returned_shallow": 13,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 12,
+            "occupancy": 0.8322222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.8622222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 7,
+            "longer": 4
+          },
+          "delta": -7
+        },
+        {
+          "id": "14-A",
+          "baseline": {
+            "crossings": 52,
+            "occupancy": 0.7644444444444445,
+            "returned_shallow": 33,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 27,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 28,
+            "occupancy": 0.6555555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 6,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 22,
+            "occupancy": 0.7877777777777778,
+            "returned_shallow": 8,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 3,
+            "longer": 5
+          },
+          "delta": -22
+        },
+        {
+          "id": "14-B",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.8444444444444444,
+            "returned_shallow": 15,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 12,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 29,
+            "occupancy": 0.82,
+            "returned_shallow": 15,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 10,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 23,
+            "occupancy": 0.8522222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 8,
+            "longer": 4
+          },
+          "delta": 0
+        },
+        {
+          "id": "15-A",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.7922222222222223,
+            "returned_shallow": 12,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 12,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 19,
+            "occupancy": 0.7588888888888888,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 17,
+            "occupancy": 0.7888888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "delta": -3
+        },
+        {
+          "id": "15-B",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.8444444444444444,
+            "returned_shallow": 11,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.7933333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.8566666666666667,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "delta": -3
+        },
+        {
+          "id": "16-A",
+          "baseline": {
+            "crossings": 56,
+            "occupancy": 0.8522222222222222,
+            "returned_shallow": 36,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 25,
+            "longer": 11
+          },
+          "odor_adaptation": {
+            "crossings": 28,
+            "occupancy": 0.7766666666666666,
+            "returned_shallow": 13,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 7,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 32,
+            "occupancy": 0.8577777777777778,
+            "returned_shallow": 20,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 12,
+            "longer": 8
+          },
+          "delta": -23
+        },
+        {
+          "id": "16-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 6,
+            "reached_depth": 10,
+            "censored": 1,
+            "short": 6,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 14,
+            "occupancy": 0.9566666666666667,
+            "returned_shallow": 4,
+            "reached_depth": 9,
+            "censored": 1,
+            "short": 2,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 0,
+            "reached_depth": 5,
+            "censored": 1,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": -2
+        },
+        {
+          "id": "17-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9411111111111111,
+            "returned_shallow": 8,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 5,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.9155555555555556,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 6,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.9433333333333334,
+            "returned_shallow": 6,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "delta": 0
+        },
+        {
+          "id": "17-B",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.9388888888888889,
+            "returned_shallow": 19,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 15,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.9077777777777778,
+            "returned_shallow": 9,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 0,
+            "longer": 9
+          },
+          "step_inertia": {
+            "crossings": 28,
+            "occupancy": 0.9455555555555556,
+            "returned_shallow": 17,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 11,
+            "longer": 6
+          },
+          "delta": -10
+        },
+        {
+          "id": "18-A",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 14,
+            "occupancy": 0.9477777777777778,
+            "returned_shallow": 9,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9877777777777778,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": 4
+        },
+        {
+          "id": "18-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9911111111111112,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 7,
+            "occupancy": 0.9822222222222222,
+            "returned_shallow": 2,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 3,
+            "occupancy": 0.9955555555555555,
+            "returned_shallow": 1,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": -4
+        },
+        {
+          "id": "19-A",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.6855555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 23,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 20,
+            "occupancy": 0.6644444444444444,
+            "returned_shallow": 3,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 0,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 34,
+            "occupancy": 0.7022222222222222,
+            "returned_shallow": 16,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 7,
+            "longer": 9
+          },
+          "delta": -8
+        },
+        {
+          "id": "19-B",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.31444444444444447,
+            "returned_shallow": 11,
+            "reached_depth": 23,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 20,
+            "occupancy": 0.33555555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 0,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 34,
+            "occupancy": 0.29777777777777775,
+            "returned_shallow": 16,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 7,
+            "longer": 9
+          },
+          "delta": -8
+        },
+        {
+          "id": "20-A",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.8522222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.8177777777777778,
+            "returned_shallow": 10,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 4,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 14,
+            "occupancy": 0.8622222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 1,
+            "longer": 5
+          },
+          "delta": -1
+        },
+        {
+          "id": "20-B",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.9255555555555556,
+            "returned_shallow": 12,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 10,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 13,
+            "occupancy": 0.9033333333333333,
+            "returned_shallow": 4,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 15,
+            "occupancy": 0.9277777777777778,
+            "returned_shallow": 7,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "delta": -8
+        },
+        {
+          "id": "21-A",
+          "baseline": {
+            "crossings": 35,
+            "occupancy": 0.8688888888888889,
+            "returned_shallow": 14,
+            "reached_depth": 21,
+            "censored": 0,
+            "short": 12,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 23,
+            "occupancy": 0.8,
+            "returned_shallow": 10,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 3,
+            "longer": 7
+          },
+          "step_inertia": {
+            "crossings": 23,
+            "occupancy": 0.8788888888888889,
+            "returned_shallow": 11,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 4,
+            "longer": 7
+          },
+          "delta": -4
+        },
+        {
+          "id": "21-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.8944444444444445,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 8,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 19,
+            "occupancy": 0.8633333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 4,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 11,
+            "occupancy": 0.8955555555555555,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "22-A",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.88,
+            "returned_shallow": 9,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 20,
+            "occupancy": 0.83,
+            "returned_shallow": 11,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 7,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 14,
+            "occupancy": 0.8755555555555555,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 4
+          },
+          "delta": 2
+        },
+        {
+          "id": "22-B",
+          "baseline": {
+            "crossings": 30,
+            "occupancy": 0.9433333333333334,
+            "returned_shallow": 17,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 14,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 17,
+            "occupancy": 0.8677777777777778,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.9555555555555556,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 0,
+            "longer": 4
+          },
+          "delta": -8
+        },
+        {
+          "id": "23-A",
+          "baseline": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 2
+        },
+        {
+          "id": "23-B",
+          "baseline": {
+            "crossings": 17,
+            "occupancy": 0.9622222222222222,
+            "returned_shallow": 9,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 19,
+            "occupancy": 0.9077777777777778,
+            "returned_shallow": 9,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 7,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 2,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "24-A",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9822222222222222,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 6,
+            "occupancy": 0.9766666666666667,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 4,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -1
+        },
+        {
+          "id": "24-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 14,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 11,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 13,
+            "occupancy": 0.9466666666666667,
+            "returned_shallow": 8,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 7,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -6
+        },
+        {
+          "id": "25-A",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.7433333333333333,
+            "returned_shallow": 11,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 10,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 26,
+            "occupancy": 0.6933333333333334,
+            "returned_shallow": 13,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 6,
+            "longer": 7
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.7522222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "delta": 2
+        },
+        {
+          "id": "25-B",
+          "baseline": {
+            "crossings": 15,
+            "occupancy": 0.9688888888888889,
+            "returned_shallow": 9,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 11,
+            "occupancy": 0.9422222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9744444444444444,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "26-A",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.9033333333333333,
+            "returned_shallow": 13,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 11,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.8233333333333334,
+            "returned_shallow": 8,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 4,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.9111111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "delta": -5
+        },
+        {
+          "id": "26-B",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.9555555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 10,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.9388888888888889,
+            "returned_shallow": 10,
+            "reached_depth": 11,
+            "censored": 1,
+            "short": 7,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.9577777777777777,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "delta": -1
+        },
+        {
+          "id": "27-A",
+          "baseline": {
+            "crossings": 39,
+            "occupancy": 0.7877777777777778,
+            "returned_shallow": 23,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 13,
+            "longer": 10
+          },
+          "odor_adaptation": {
+            "crossings": 29,
+            "occupancy": 0.7622222222222222,
+            "returned_shallow": 16,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 8,
+            "longer": 8
+          },
+          "step_inertia": {
+            "crossings": 23,
+            "occupancy": 0.7922222222222223,
+            "returned_shallow": 12,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 5,
+            "longer": 7
+          },
+          "delta": -7
+        },
+        {
+          "id": "27-B",
+          "baseline": {
+            "crossings": 33,
+            "occupancy": 0.6644444444444444,
+            "returned_shallow": 15,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 8,
+            "longer": 7
+          },
+          "odor_adaptation": {
+            "crossings": 33,
+            "occupancy": 0.6488888888888888,
+            "returned_shallow": 17,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 9,
+            "longer": 8
+          },
+          "step_inertia": {
+            "crossings": 21,
+            "occupancy": 0.6644444444444444,
+            "returned_shallow": 8,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 2,
+            "longer": 6
+          },
+          "delta": 2
+        },
+        {
+          "id": "28-A",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.8544444444444445,
+            "returned_shallow": 15,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 11,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 23,
+            "occupancy": 0.8055555555555556,
+            "returned_shallow": 11,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 7,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 17,
+            "occupancy": 0.8477777777777777,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 3,
+            "longer": 5
+          },
+          "delta": -4
+        },
+        {
+          "id": "28-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9144444444444444,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 10,
+            "occupancy": 0.8933333333333333,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 10,
+            "occupancy": 0.9211111111111111,
+            "returned_shallow": 4,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": 0
+        },
+        {
+          "id": "29-A",
+          "baseline": {
+            "crossings": 13,
+            "occupancy": 0.9755555555555555,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 7,
+            "occupancy": 0.9666666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 9,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "delta": -5
+        },
+        {
+          "id": "29-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9911111111111112,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 2,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": 2
+        },
+        {
+          "id": "30-A",
+          "baseline": {
+            "crossings": 31,
+            "occupancy": 0.7933333333333333,
+            "returned_shallow": 16,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 10,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 21,
+            "occupancy": 0.76,
+            "returned_shallow": 9,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 21,
+            "occupancy": 0.7955555555555556,
+            "returned_shallow": 10,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 4,
+            "longer": 6
+          },
+          "delta": -7
+        },
+        {
+          "id": "30-B",
+          "baseline": {
+            "crossings": 49,
+            "occupancy": 0.4922222222222222,
+            "returned_shallow": 27,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 20,
+            "longer": 7
+          },
+          "odor_adaptation": {
+            "crossings": 27,
+            "occupancy": 0.4622222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 7,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 25,
+            "occupancy": 0.49,
+            "returned_shallow": 11,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 6,
+            "longer": 5
+          },
+          "delta": -15
+        },
+        {
+          "id": "31-A",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9577777777777777,
+            "returned_shallow": 3,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.94,
+            "returned_shallow": 9,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 8,
+            "occupancy": 0.9611111111111111,
+            "returned_shallow": 2,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": 6
+        },
+        {
+          "id": "31-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.8988888888888888,
+            "returned_shallow": 2,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 11,
+            "occupancy": 0.8866666666666667,
+            "returned_shallow": 2,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 9,
+            "occupancy": 0.8855555555555555,
+            "returned_shallow": 2,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": 0
+        }
+      ],
+      "increases": {
+        "ids": [
+          "12-A",
+          "31-A",
+          "12-B"
+        ],
+        "subtotal": 18,
+        "remainder": -309
+      },
+      "decreases": {
+        "ids": [
+          "04-A",
+          "16-A",
+          "14-A"
+        ],
+        "subtotal": -69,
+        "remainder": -222
+      }
+    },
+    "replication": {
+      "means": {
+        "baseline": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 20.140625,
+          "occupancy": 0.8819618055555556,
+          "returned_shallow": 10.703125,
+          "reached_depth": 9.375,
+          "censored": 0.0625
+        },
+        "odor_adaptation": {
+          "n": 64,
+          "zero_crossings": 0,
+          "crossings": 13.3125,
+          "occupancy": 0.8534375,
+          "returned_shallow": 5.515625,
+          "reached_depth": 7.75,
+          "censored": 0.046875
+        },
+        "step_inertia": {
+          "n": 64,
+          "zero_crossings": 1,
+          "crossings": 11.59375,
+          "occupancy": 0.8842013888888889,
+          "returned_shallow": 5.03125,
+          "reached_depth": 6.5,
+          "censored": 0.0625
+        }
+      },
+      "absolute_gaps": {
+        "baseline": {
+          "returned_shallow": 10.167410714285714,
+          "reached_depth": 7.232142857142858,
+          "occupancy": 0.22417642573683505
+        },
+        "odor_adaptation": {
+          "returned_shallow": 4.979910714285714,
+          "reached_depth": 5.607142857142858,
+          "occupancy": 0.19565212018127942
+        },
+        "step_inertia": {
+          "returned_shallow": 4.495535714285714,
+          "reached_depth": 4.357142857142858,
+          "occupancy": 0.22641600907016834
+        }
+      },
+      "handoff": {
+        "baseline": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.765625,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.7454166666666666,
+                    0.7883333333333333,
+                    0.7666666666666666,
+                    0.7729166666666667,
+                    0.7958333333333333,
+                    0.7245833333333334
+                  ]
+                },
+                "own": {
+                  "mean": 0.7647222222222222,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.745,
+                    0.79625,
+                    0.85,
+                    0.8366666666666667,
+                    0.6791666666666667,
+                    0.68125
+                  ]
+                },
+                "swap": {
+                  "mean": -0.763125,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.7304166666666666,
+                    -0.6945833333333333,
+                    -0.7441666666666666,
+                    -0.71,
+                    -0.8683333333333333,
+                    -0.83125
+                  ]
+                },
+                "empty": {
+                  "mean": 0.019513888888888893,
+                  "nonpositive": 17,
+                  "windows": [
+                    -0.01833333333333334,
+                    0.15708333333333332,
+                    0.07541666666666666,
+                    0.14875000000000002,
+                    -0.07625,
+                    -0.16958333333333334
+                  ]
+                }
+              },
+              "own_minus_source": -0.0009027777777778079,
+              "median_absolute_individual_difference": 0.16111111111111115,
+              "max_absolute_individual_difference": 0.6288888888888889,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7740972222222222,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6891666666666667,
+                    0.8408333333333333,
+                    0.8733333333333333,
+                    0.8045833333333333,
+                    0.7070833333333333,
+                    0.7295833333333334
+                  ]
+                },
+                "own": {
+                  "mean": 0.763125,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7304166666666666,
+                    0.6945833333333333,
+                    0.7441666666666666,
+                    0.71,
+                    0.8683333333333333,
+                    0.83125
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7647222222222222,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.745,
+                    -0.79625,
+                    -0.85,
+                    -0.8366666666666667,
+                    -0.6791666666666667,
+                    -0.68125
+                  ]
+                },
+                "empty": {
+                  "mean": -0.019513888888888893,
+                  "nonpositive": 15,
+                  "windows": [
+                    0.01833333333333334,
+                    -0.15708333333333332,
+                    -0.07541666666666666,
+                    -0.14875000000000002,
+                    0.07625,
+                    0.16958333333333334
+                  ]
+                }
+              },
+              "own_minus_source": -0.010972222222222161,
+              "median_absolute_individual_difference": 0.1411111111111111,
+              "max_absolute_individual_difference": 0.5977777777777777,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "odor_adaptation": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7206944444444444,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.7279166666666667,
+                    0.7308333333333333,
+                    0.6870833333333333,
+                    0.735,
+                    0.7625,
+                    0.6808333333333333
+                  ]
+                },
+                "own": {
+                  "mean": 0.7028472222222223,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6816666666666666,
+                    0.74875,
+                    0.7575000000000001,
+                    0.8020833333333334,
+                    0.6258333333333334,
+                    0.60125
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7109027777777778,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.7041666666666666,
+                    -0.63,
+                    -0.6875,
+                    -0.625,
+                    -0.8345833333333333,
+                    -0.7841666666666667
+                  ]
+                },
+                "empty": {
+                  "mean": 0.022013888888888892,
+                  "nonpositive": 17,
+                  "windows": [
+                    -0.022499999999999985,
+                    0.15416666666666667,
+                    0.07874999999999999,
+                    0.15583333333333335,
+                    -0.06416666666666666,
+                    -0.16999999999999998
+                  ]
+                }
+              },
+              "own_minus_source": -0.017847222222222126,
+              "median_absolute_individual_difference": 0.15555555555555559,
+              "max_absolute_individual_difference": 0.5444444444444445,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.6970138888888889,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.6333333333333333,
+                    0.7770833333333333,
+                    0.8158333333333333,
+                    0.7275,
+                    0.6091666666666666,
+                    0.6191666666666666
+                  ]
+                },
+                "own": {
+                  "mean": 0.7109027777777778,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7041666666666666,
+                    0.63,
+                    0.6875,
+                    0.625,
+                    0.8345833333333333,
+                    0.7841666666666667
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7028472222222223,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.6816666666666666,
+                    -0.74875,
+                    -0.7575000000000001,
+                    -0.8020833333333334,
+                    -0.6258333333333334,
+                    -0.60125
+                  ]
+                },
+                "empty": {
+                  "mean": -0.022013888888888892,
+                  "nonpositive": 15,
+                  "windows": [
+                    0.022499999999999985,
+                    -0.15416666666666667,
+                    -0.07874999999999999,
+                    -0.15583333333333335,
+                    0.06416666666666666,
+                    0.16999999999999998
+                  ]
+                }
+              },
+              "own_minus_source": 0.01388888888888884,
+              "median_absolute_individual_difference": 0.1766666666666666,
+              "max_absolute_individual_difference": 0.691111111111111,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        },
+        "step_inertia": {
+          "groups": {
+            "A": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7641666666666667,
+                  "nonpositive": 2,
+                  "windows": [
+                    0.74625,
+                    0.7870833333333334,
+                    0.7495833333333334,
+                    0.7716666666666666,
+                    0.8008333333333333,
+                    0.7295833333333334
+                  ]
+                },
+                "own": {
+                  "mean": 0.7711805555555555,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.7545833333333334,
+                    0.795,
+                    0.8595833333333334,
+                    0.8445833333333334,
+                    0.6854166666666667,
+                    0.6879166666666666
+                  ]
+                },
+                "swap": {
+                  "mean": -0.765625,
+                  "nonpositive": 31,
+                  "windows": [
+                    -0.7291666666666666,
+                    -0.6991666666666667,
+                    -0.7429166666666667,
+                    -0.71375,
+                    -0.8675,
+                    -0.84125
+                  ]
+                },
+                "empty": {
+                  "mean": 0.022013888888888892,
+                  "nonpositive": 17,
+                  "windows": [
+                    -0.022499999999999985,
+                    0.15416666666666667,
+                    0.07874999999999999,
+                    0.15583333333333335,
+                    -0.06416666666666666,
+                    -0.16999999999999998
+                  ]
+                }
+              },
+              "own_minus_source": 0.007013888888888875,
+              "median_absolute_individual_difference": 0.17666666666666664,
+              "max_absolute_individual_difference": 0.68,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            },
+            "B": {
+              "conditions": {
+                "source": {
+                  "mean": 0.7846527777777778,
+                  "nonpositive": 0,
+                  "windows": [
+                    0.7091666666666666,
+                    0.8616666666666667,
+                    0.8808333333333334,
+                    0.8091666666666667,
+                    0.7058333333333333,
+                    0.74125
+                  ]
+                },
+                "own": {
+                  "mean": 0.765625,
+                  "nonpositive": 1,
+                  "windows": [
+                    0.7291666666666666,
+                    0.6991666666666667,
+                    0.7429166666666667,
+                    0.71375,
+                    0.8675,
+                    0.84125
+                  ]
+                },
+                "swap": {
+                  "mean": -0.7711805555555555,
+                  "nonpositive": 32,
+                  "windows": [
+                    -0.7545833333333334,
+                    -0.795,
+                    -0.8595833333333334,
+                    -0.8445833333333334,
+                    -0.6854166666666667,
+                    -0.6879166666666666
+                  ]
+                },
+                "empty": {
+                  "mean": -0.022013888888888892,
+                  "nonpositive": 15,
+                  "windows": [
+                    0.022499999999999985,
+                    -0.15416666666666667,
+                    -0.07874999999999999,
+                    -0.15583333333333335,
+                    0.06416666666666666,
+                    0.16999999999999998
+                  ]
+                }
+              },
+              "own_minus_source": -0.019027777777777755,
+              "median_absolute_individual_difference": 0.12111111111111117,
+              "max_absolute_individual_difference": 0.6533333333333333,
+              "swap_matches": 32,
+              "gates": {
+                "learned": true,
+                "retained": true,
+                "close": true,
+                "empty": true,
+                "swapped": true,
+                "follows_other": true
+              },
+              "passed": true
+            }
+          },
+          "passed": true
+        }
+      },
+      "checks": {
+        "shallow_closer": true,
+        "deep_closer": true,
+        "occupancy_no_worse": true,
+        "handoff": true
+      },
+      "passed": true,
+      "durations": {
+        "baseline": {
+          "short": 529,
+          "longer": 156,
+          "returned_shallow": 685
+        },
+        "odor_adaptation": {
+          "short": 174,
+          "longer": 179,
+          "returned_shallow": 353
+        },
+        "step_inertia": {
+          "short": 171,
+          "longer": 151,
+          "returned_shallow": 322
+        }
+      },
+      "individuals": [
+        {
+          "id": "00-A",
+          "baseline": {
+            "crossings": 44,
+            "occupancy": 0.8644444444444445,
+            "returned_shallow": 22,
+            "reached_depth": 22,
+            "censored": 0,
+            "short": 14,
+            "longer": 8
+          },
+          "odor_adaptation": {
+            "crossings": 27,
+            "occupancy": 0.8011111111111111,
+            "returned_shallow": 11,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 8,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 34,
+            "occupancy": 0.8722222222222222,
+            "returned_shallow": 16,
+            "reached_depth": 18,
+            "censored": 0,
+            "short": 8,
+            "longer": 8
+          },
+          "delta": -11
+        },
+        {
+          "id": "00-B",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.9088888888888889,
+            "returned_shallow": 4,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 3,
+            "occupancy": 0.9033333333333333,
+            "returned_shallow": 0,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9077777777777778,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "delta": -4
+        },
+        {
+          "id": "01-A",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.8977777777777778,
+            "returned_shallow": 12,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 9,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 13,
+            "occupancy": 0.8811111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 11,
+            "occupancy": 0.8977777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -6
+        },
+        {
+          "id": "01-B",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.8555555555555555,
+            "returned_shallow": 20,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 14,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 28,
+            "occupancy": 0.7855555555555556,
+            "returned_shallow": 14,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 6,
+            "longer": 8
+          },
+          "step_inertia": {
+            "crossings": 20,
+            "occupancy": 0.8688888888888889,
+            "returned_shallow": 10,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 5,
+            "longer": 5
+          },
+          "delta": -6
+        },
+        {
+          "id": "02-A",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.83,
+            "returned_shallow": 15,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 12,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.8177777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 16,
+            "occupancy": 0.8277777777777777,
+            "returned_shallow": 6,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "delta": -11
+        },
+        {
+          "id": "02-B",
+          "baseline": {
+            "crossings": 52,
+            "occupancy": 0.7444444444444445,
+            "returned_shallow": 32,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 24,
+            "longer": 8
+          },
+          "odor_adaptation": {
+            "crossings": 28,
+            "occupancy": 0.6955555555555556,
+            "returned_shallow": 9,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 30,
+            "occupancy": 0.7433333333333333,
+            "returned_shallow": 15,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 8,
+            "longer": 7
+          },
+          "delta": -23
+        },
+        {
+          "id": "03-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9266666666666666,
+            "returned_shallow": 3,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 12,
+            "occupancy": 0.8966666666666666,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 1,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9255555555555556,
+            "returned_shallow": 0,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 1
+        },
+        {
+          "id": "03-B",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.9333333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 13,
+            "occupancy": 0.9122222222222223,
+            "returned_shallow": 2,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 13,
+            "occupancy": 0.9344444444444444,
+            "returned_shallow": 3,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": -6
+        },
+        {
+          "id": "04-A",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.9088888888888889,
+            "returned_shallow": 13,
+            "reached_depth": 16,
+            "censored": 0,
+            "short": 10,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 18,
+            "occupancy": 0.87,
+            "returned_shallow": 5,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 19,
+            "occupancy": 0.9133333333333333,
+            "returned_shallow": 8,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 4,
+            "longer": 4
+          },
+          "delta": -8
+        },
+        {
+          "id": "04-B",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.9911111111111112,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 0,
+            "occupancy": 1.0,
+            "returned_shallow": 0,
+            "reached_depth": 0,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "05-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9511111111111111,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9333333333333333,
+            "returned_shallow": 2,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9488888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": -2
+        },
+        {
+          "id": "05-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9755555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.98,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "delta": 1
+        },
+        {
+          "id": "06-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9955555555555555,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 2,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "06-B",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.98,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 3,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 1,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": -4
+        },
+        {
+          "id": "07-A",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.9322222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 7,
+            "occupancy": 0.9188888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9277777777777778,
+            "returned_shallow": 0,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "07-B",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.9422222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 11,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9188888888888889,
+            "returned_shallow": 2,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 8,
+            "occupancy": 0.9466666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": -10
+        },
+        {
+          "id": "08-A",
+          "baseline": {
+            "crossings": 71,
+            "occupancy": 0.5833333333333334,
+            "returned_shallow": 43,
+            "reached_depth": 28,
+            "censored": 0,
+            "short": 35,
+            "longer": 8
+          },
+          "odor_adaptation": {
+            "crossings": 33,
+            "occupancy": 0.5355555555555556,
+            "returned_shallow": 16,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 7,
+            "longer": 9
+          },
+          "step_inertia": {
+            "crossings": 37,
+            "occupancy": 0.6255555555555555,
+            "returned_shallow": 19,
+            "reached_depth": 17,
+            "censored": 1,
+            "short": 9,
+            "longer": 10
+          },
+          "delta": -27
+        },
+        {
+          "id": "08-B",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.7688888888888888,
+            "returned_shallow": 9,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 15,
+            "occupancy": 0.7533333333333333,
+            "returned_shallow": 5,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 11,
+            "occupancy": 0.7655555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": -4
+        },
+        {
+          "id": "09-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 4,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.9444444444444444,
+            "returned_shallow": 9,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "delta": 2
+        },
+        {
+          "id": "09-B",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.9755555555555555,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "10-A",
+          "baseline": {
+            "crossings": 4,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 3,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 5,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 5,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "delta": 2
+        },
+        {
+          "id": "10-B",
+          "baseline": {
+            "crossings": 34,
+            "occupancy": 0.8744444444444445,
+            "returned_shallow": 15,
+            "reached_depth": 19,
+            "censored": 0,
+            "short": 12,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 24,
+            "occupancy": 0.8522222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 4,
+            "longer": 7
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.8744444444444445,
+            "returned_shallow": 5,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "delta": -4
+        },
+        {
+          "id": "11-A",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.8722222222222222,
+            "returned_shallow": 15,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 14,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 15,
+            "occupancy": 0.77,
+            "returned_shallow": 6,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 17,
+            "occupancy": 0.8777777777777778,
+            "returned_shallow": 8,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 4,
+            "longer": 4
+          },
+          "delta": -9
+        },
+        {
+          "id": "11-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.99,
+            "returned_shallow": 3,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.96,
+            "returned_shallow": 3,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "12-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9266666666666666,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9166666666666666,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9233333333333333,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "12-B",
+          "baseline": {
+            "crossings": 16,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 12,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 9,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 14,
+            "occupancy": 0.9655555555555555,
+            "returned_shallow": 7,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 8,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 6,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "delta": -5
+        },
+        {
+          "id": "13-A",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9888888888888889,
+            "returned_shallow": 8,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 7,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.9744444444444444,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.99,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": -6
+        },
+        {
+          "id": "13-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9722222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 6,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 6,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9744444444444444,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": -4
+        },
+        {
+          "id": "14-A",
+          "baseline": {
+            "crossings": 42,
+            "occupancy": 0.8766666666666667,
+            "returned_shallow": 28,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 22,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 14,
+            "occupancy": 0.7344444444444445,
+            "returned_shallow": 5,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 16,
+            "occupancy": 0.8866666666666667,
+            "returned_shallow": 8,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 4,
+            "longer": 4
+          },
+          "delta": -23
+        },
+        {
+          "id": "14-B",
+          "baseline": {
+            "crossings": 7,
+            "occupancy": 0.9433333333333334,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 3,
+            "occupancy": 0.94,
+            "returned_shallow": 0,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 3,
+            "occupancy": 0.9411111111111111,
+            "returned_shallow": 1,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "15-A",
+          "baseline": {
+            "crossings": 28,
+            "occupancy": 0.8433333333333334,
+            "returned_shallow": 16,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 13,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 20,
+            "occupancy": 0.8233333333333334,
+            "returned_shallow": 8,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 3,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.8555555555555555,
+            "returned_shallow": 9,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "delta": -8
+        },
+        {
+          "id": "15-B",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.7566666666666667,
+            "returned_shallow": 15,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 13,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 23,
+            "occupancy": 0.7177777777777777,
+            "returned_shallow": 12,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 6,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 25,
+            "occupancy": 0.7555555555555555,
+            "returned_shallow": 14,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 10,
+            "longer": 4
+          },
+          "delta": -3
+        },
+        {
+          "id": "16-A",
+          "baseline": {
+            "crossings": 19,
+            "occupancy": 0.7644444444444445,
+            "returned_shallow": 11,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 9,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 9,
+            "occupancy": 0.7466666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 9,
+            "occupancy": 0.7644444444444445,
+            "returned_shallow": 3,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": -8
+        },
+        {
+          "id": "16-B",
+          "baseline": {
+            "crossings": 29,
+            "occupancy": 0.8611111111111112,
+            "returned_shallow": 11,
+            "reached_depth": 17,
+            "censored": 1,
+            "short": 7,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 19,
+            "occupancy": 0.7277777777777777,
+            "returned_shallow": 4,
+            "reached_depth": 15,
+            "censored": 0,
+            "short": 1,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 17,
+            "occupancy": 0.8677777777777778,
+            "returned_shallow": 4,
+            "reached_depth": 12,
+            "censored": 1,
+            "short": 2,
+            "longer": 2
+          },
+          "delta": -7
+        },
+        {
+          "id": "17-A",
+          "baseline": {
+            "crossings": 18,
+            "occupancy": 0.8,
+            "returned_shallow": 10,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 8,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.7511111111111111,
+            "returned_shallow": 0,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.7966666666666666,
+            "returned_shallow": 5,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 3
+          },
+          "delta": -10
+        },
+        {
+          "id": "17-B",
+          "baseline": {
+            "crossings": 21,
+            "occupancy": 0.49777777777777776,
+            "returned_shallow": 9,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 11,
+            "occupancy": 0.4711111111111111,
+            "returned_shallow": 2,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 13,
+            "occupancy": 0.47555555555555556,
+            "returned_shallow": 4,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": -7
+        },
+        {
+          "id": "18-A",
+          "baseline": {
+            "crossings": 47,
+            "occupancy": 0.6877777777777778,
+            "returned_shallow": 30,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 19,
+            "longer": 11
+          },
+          "odor_adaptation": {
+            "crossings": 23,
+            "occupancy": 0.63,
+            "returned_shallow": 10,
+            "reached_depth": 12,
+            "censored": 1,
+            "short": 5,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 25,
+            "occupancy": 0.6922222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 1,
+            "longer": 10
+          },
+          "delta": -20
+        },
+        {
+          "id": "18-B",
+          "baseline": {
+            "crossings": 24,
+            "occupancy": 0.54,
+            "returned_shallow": 13,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 12,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 16,
+            "occupancy": 0.5055555555555555,
+            "returned_shallow": 5,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 1,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 14,
+            "occupancy": 0.5511111111111111,
+            "returned_shallow": 6,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "delta": -8
+        },
+        {
+          "id": "19-A",
+          "baseline": {
+            "crossings": 26,
+            "occupancy": 0.6988888888888889,
+            "returned_shallow": 13,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 22,
+            "occupancy": 0.6722222222222223,
+            "returned_shallow": 9,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 7,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 20,
+            "occupancy": 0.6922222222222222,
+            "returned_shallow": 10,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 6,
+            "longer": 4
+          },
+          "delta": -4
+        },
+        {
+          "id": "19-B",
+          "baseline": {
+            "crossings": 43,
+            "occupancy": 0.7488888888888889,
+            "returned_shallow": 29,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 20,
+            "longer": 9
+          },
+          "odor_adaptation": {
+            "crossings": 27,
+            "occupancy": 0.7277777777777777,
+            "returned_shallow": 14,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 9,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 25,
+            "occupancy": 0.7477777777777778,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "delta": -15
+        },
+        {
+          "id": "20-A",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9855555555555555,
+            "returned_shallow": 6,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 10,
+            "occupancy": 0.9644444444444444,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": -1
+        },
+        {
+          "id": "20-B",
+          "baseline": {
+            "crossings": 12,
+            "occupancy": 0.9788888888888889,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 6,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 6,
+            "occupancy": 0.9577777777777777,
+            "returned_shallow": 1,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.98,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "delta": -6
+        },
+        {
+          "id": "21-A",
+          "baseline": {
+            "crossings": 11,
+            "occupancy": 0.99,
+            "returned_shallow": 7,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 7,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 7,
+            "occupancy": 0.9622222222222222,
+            "returned_shallow": 2,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 0,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 7,
+            "occupancy": 0.99,
+            "returned_shallow": 4,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": -5
+        },
+        {
+          "id": "21-B",
+          "baseline": {
+            "crossings": 10,
+            "occupancy": 0.9766666666666667,
+            "returned_shallow": 5,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 14,
+            "occupancy": 0.95,
+            "returned_shallow": 9,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": 4
+        },
+        {
+          "id": "22-A",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9955555555555555,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 8,
+            "occupancy": 0.9844444444444445,
+            "returned_shallow": 7,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 3,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 2,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 4
+        },
+        {
+          "id": "22-B",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.9955555555555555,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.9911111111111112,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 2,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "delta": 1
+        },
+        {
+          "id": "23-A",
+          "baseline": {
+            "crossings": 8,
+            "occupancy": 0.9833333333333333,
+            "returned_shallow": 4,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 4,
+            "occupancy": 0.9711111111111111,
+            "returned_shallow": 1,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 6,
+            "occupancy": 0.9811111111111112,
+            "returned_shallow": 3,
+            "reached_depth": 3,
+            "censored": 0,
+            "short": 2,
+            "longer": 1
+          },
+          "delta": -3
+        },
+        {
+          "id": "23-B",
+          "baseline": {
+            "crossings": 1,
+            "occupancy": 0.9988888888888889,
+            "returned_shallow": 0,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 3,
+            "occupancy": 0.9966666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 1,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 0,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 0,
+            "longer": 0
+          },
+          "delta": 1
+        },
+        {
+          "id": "24-A",
+          "baseline": {
+            "crossings": 5,
+            "occupancy": 0.9911111111111112,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 3,
+            "occupancy": 0.9922222222222222,
+            "returned_shallow": 1,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "delta": 0
+        },
+        {
+          "id": "24-B",
+          "baseline": {
+            "crossings": 40,
+            "occupancy": 0.78,
+            "returned_shallow": 20,
+            "reached_depth": 20,
+            "censored": 0,
+            "short": 16,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 24,
+            "occupancy": 0.6822222222222222,
+            "returned_shallow": 11,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 5,
+            "longer": 6
+          },
+          "step_inertia": {
+            "crossings": 28,
+            "occupancy": 0.7933333333333333,
+            "returned_shallow": 18,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 9,
+            "longer": 9
+          },
+          "delta": -9
+        },
+        {
+          "id": "25-A",
+          "baseline": {
+            "crossings": 36,
+            "occupancy": 0.7055555555555556,
+            "returned_shallow": 19,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 15,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 24,
+            "occupancy": 0.6766666666666666,
+            "returned_shallow": 7,
+            "reached_depth": 16,
+            "censored": 1,
+            "short": 2,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.7044444444444444,
+            "returned_shallow": 4,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 3,
+            "longer": 1
+          },
+          "delta": -12
+        },
+        {
+          "id": "25-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9911111111111112,
+            "returned_shallow": 2,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 2,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 12,
+            "occupancy": 0.9777777777777777,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9944444444444445,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": 5
+        },
+        {
+          "id": "26-A",
+          "baseline": {
+            "crossings": 9,
+            "occupancy": 0.7611111111111111,
+            "returned_shallow": 5,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.7577777777777778,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 5,
+            "occupancy": 0.7633333333333333,
+            "returned_shallow": 1,
+            "reached_depth": 4,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": -4
+        },
+        {
+          "id": "26-B",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.7622222222222222,
+            "returned_shallow": 5,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 1,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 12,
+            "occupancy": 0.7522222222222222,
+            "returned_shallow": 4,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 2,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 14,
+            "occupancy": 0.7622222222222222,
+            "returned_shallow": 5,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 4,
+            "longer": 1
+          },
+          "delta": -1
+        },
+        {
+          "id": "27-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9866666666666667,
+            "returned_shallow": 9,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 8,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 12,
+            "occupancy": 0.9766666666666667,
+            "returned_shallow": 7,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 5,
+            "longer": 2
+          },
+          "step_inertia": {
+            "crossings": 4,
+            "occupancy": 0.9933333333333333,
+            "returned_shallow": 2,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 1,
+            "longer": 1
+          },
+          "delta": -2
+        },
+        {
+          "id": "27-B",
+          "baseline": {
+            "crossings": 6,
+            "occupancy": 0.9955555555555555,
+            "returned_shallow": 5,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "odor_adaptation": {
+            "crossings": 6,
+            "occupancy": 0.9955555555555555,
+            "returned_shallow": 5,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 5,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 2,
+            "occupancy": 0.9977777777777778,
+            "returned_shallow": 1,
+            "reached_depth": 1,
+            "censored": 0,
+            "short": 1,
+            "longer": 0
+          },
+          "delta": 0
+        },
+        {
+          "id": "28-A",
+          "baseline": {
+            "crossings": 22,
+            "occupancy": 0.78,
+            "returned_shallow": 9,
+            "reached_depth": 13,
+            "censored": 0,
+            "short": 6,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 12,
+            "occupancy": 0.7722222222222223,
+            "returned_shallow": 3,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 0,
+            "longer": 3
+          },
+          "step_inertia": {
+            "crossings": 12,
+            "occupancy": 0.7788888888888889,
+            "returned_shallow": 3,
+            "reached_depth": 9,
+            "censored": 0,
+            "short": 0,
+            "longer": 3
+          },
+          "delta": -6
+        },
+        {
+          "id": "28-B",
+          "baseline": {
+            "crossings": 30,
+            "occupancy": 0.8355555555555556,
+            "returned_shallow": 13,
+            "reached_depth": 16,
+            "censored": 1,
+            "short": 11,
+            "longer": 2
+          },
+          "odor_adaptation": {
+            "crossings": 24,
+            "occupancy": 0.8122222222222222,
+            "returned_shallow": 9,
+            "reached_depth": 14,
+            "censored": 1,
+            "short": 4,
+            "longer": 5
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.8366666666666667,
+            "returned_shallow": 6,
+            "reached_depth": 11,
+            "censored": 1,
+            "short": 5,
+            "longer": 1
+          },
+          "delta": -4
+        },
+        {
+          "id": "29-A",
+          "baseline": {
+            "crossings": 40,
+            "occupancy": 0.9422222222222222,
+            "returned_shallow": 26,
+            "reached_depth": 14,
+            "censored": 0,
+            "short": 20,
+            "longer": 6
+          },
+          "odor_adaptation": {
+            "crossings": 42,
+            "occupancy": 0.8922222222222222,
+            "returned_shallow": 31,
+            "reached_depth": 11,
+            "censored": 0,
+            "short": 15,
+            "longer": 16
+          },
+          "step_inertia": {
+            "crossings": 18,
+            "occupancy": 0.9622222222222222,
+            "returned_shallow": 12,
+            "reached_depth": 6,
+            "censored": 0,
+            "short": 4,
+            "longer": 8
+          },
+          "delta": 5
+        },
+        {
+          "id": "29-B",
+          "baseline": {
+            "crossings": 25,
+            "occupancy": 0.8344444444444444,
+            "returned_shallow": 13,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 9,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 17,
+            "occupancy": 0.8111111111111111,
+            "returned_shallow": 7,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 3,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 13,
+            "occupancy": 0.8355555555555556,
+            "returned_shallow": 6,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 1,
+            "longer": 5
+          },
+          "delta": -6
+        },
+        {
+          "id": "30-A",
+          "baseline": {
+            "crossings": 42,
+            "occupancy": 0.8288888888888889,
+            "returned_shallow": 25,
+            "reached_depth": 17,
+            "censored": 0,
+            "short": 21,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 18,
+            "occupancy": 0.7622222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 12,
+            "censored": 0,
+            "short": 2,
+            "longer": 4
+          },
+          "step_inertia": {
+            "crossings": 22,
+            "occupancy": 0.8266666666666667,
+            "returned_shallow": 12,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 6,
+            "longer": 6
+          },
+          "delta": -19
+        },
+        {
+          "id": "30-B",
+          "baseline": {
+            "crossings": 20,
+            "occupancy": 0.8422222222222222,
+            "returned_shallow": 6,
+            "reached_depth": 13,
+            "censored": 1,
+            "short": 5,
+            "longer": 1
+          },
+          "odor_adaptation": {
+            "crossings": 11,
+            "occupancy": 0.81,
+            "returned_shallow": 1,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 0,
+            "longer": 1
+          },
+          "step_inertia": {
+            "crossings": 13,
+            "occupancy": 0.8266666666666667,
+            "returned_shallow": 3,
+            "reached_depth": 10,
+            "censored": 0,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": -5
+        },
+        {
+          "id": "31-A",
+          "baseline": {
+            "crossings": 14,
+            "occupancy": 0.9633333333333334,
+            "returned_shallow": 7,
+            "reached_depth": 6,
+            "censored": 1,
+            "short": 4,
+            "longer": 3
+          },
+          "odor_adaptation": {
+            "crossings": 5,
+            "occupancy": 0.9422222222222222,
+            "returned_shallow": 3,
+            "reached_depth": 2,
+            "censored": 0,
+            "short": 3,
+            "longer": 0
+          },
+          "step_inertia": {
+            "crossings": 8,
+            "occupancy": 0.9677777777777777,
+            "returned_shallow": 3,
+            "reached_depth": 4,
+            "censored": 1,
+            "short": 1,
+            "longer": 2
+          },
+          "delta": -4
+        },
+        {
+          "id": "31-B",
+          "baseline": {
+            "crossings": 23,
+            "occupancy": 0.9588888888888889,
+            "returned_shallow": 15,
+            "reached_depth": 8,
+            "censored": 0,
+            "short": 11,
+            "longer": 4
+          },
+          "odor_adaptation": {
+            "crossings": 17,
+            "occupancy": 0.9144444444444444,
+            "returned_shallow": 10,
+            "reached_depth": 7,
+            "censored": 0,
+            "short": 2,
+            "longer": 8
+          },
+          "step_inertia": {
+            "crossings": 11,
+            "occupancy": 0.97,
+            "returned_shallow": 6,
+            "reached_depth": 5,
+            "censored": 0,
+            "short": 3,
+            "longer": 3
+          },
+          "delta": -5
+        }
+      ],
+      "increases": {
+        "ids": [
+          "25-B",
+          "29-A",
+          "21-B"
+        ],
+        "subtotal": 14,
+        "remainder": -346
+      },
+      "decreases": {
+        "ids": [
+          "08-A",
+          "02-B",
+          "14-A"
+        ],
+        "subtotal": -73,
+        "remainder": -259
+      }
+    }
+  },
+  "passed": true
+}
