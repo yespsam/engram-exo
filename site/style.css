@@ -275,3 +275,4 @@ h1 em { letter-spacing: -.115em; margin-right: .035em }
 .fly-clock input { flex: 1; min-width: 7rem; accent-color: var(--mint) }
 .fly-clock output { color: var(--muted); font-variant-numeric: tabular-nums }.fly-clock[hidden] { display: none }
 @media (max-width: 600px) { .fly-clock output { width: 100% } }
+.demo-links { display: flex; flex-wrap: wrap; column-gap: 1.25rem }

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#091011">
+  <title>小机器人回放 · ENGRAM//EXO</title>
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="robot.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="../"><img src="../mark.svg" width="37" height="34" alt="">ENGRAM<span>//</span>EXO</a>
+  <div class="links"><button type="button" id="language" lang="en">EN</button><a id="home" href="../" data-en="← Overview">← 项目总览</a></div>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <div class="kicker"><i></i> SOFTWARE PROTOTYPE <b>/</b> ASB0</div>
+      <h1 data-en="Robot replay">小机器人回放</h1>
+      <p data-en="The robot only moves when the archived signal agrees with the button choice.">档案里的信号方向与本人确认一致，小机器人才会走。</p>
+    </div>
+    <div class="source"><strong>synthetic</strong><span data-en="Simulated participant, recall and EEG">参与者、回忆和脑电均为合成</span></div>
+  </section>
+  <div class="flow">
+    <ol>
+      <li><span>01</span><div><b data-en="Study day">学习日</b><small data-en="12 words · 6 per side">12 个词 · 左右各 6 个</small></div></li>
+      <li><span>02</span><div><b data-en="Next day">隔日载入</b><small id="interval">—</small></div></li>
+      <li><span>03</span><div><b data-en="Button choices">本人确认</b><small data-en="48 cues · 12 choices">48 题校准 · 12 题确认</small></div></li>
+      <li><span>04</span><div><b data-en="Simulated power off">模拟断电</b><small data-en="Writer exited · ≥ 5 s">写进程退出 · ≥ 5 秒</small></div></li>
+      <li><span>05</span><div><b data-en="Cold read">新进程冷读</b><small id="verify" data-en="Verifying…">核验中…</small></div></li>
+    </ol>
+  </div>
+  <div class="console">
+    <section class="viewer panel">
+      <div id="stage" class="stage" data-mode="idle">
+        <div class="grid"></div>
+        <div class="hud"><span><i></i> EXO / 01</span><span id="counter">— / —</span></div>
+        <div class="readout" aria-live="polite">
+          <h2 id="word" data-en="Verifying…">正在核验</h2>
+          <div id="decision"></div>
+        </div>
+        <div class="space" aria-hidden="true">
+          <div class="sky"></div>
+          <div class="floor"></div>
+          <div class="rail"></div>
+          <div class="dock left"><div></div><span>‹ ‹</span></div>
+          <div class="dock right"><div></div><span>› ›</span></div>
+          <div class="base"></div>
+          <div id="walker">
+            <div class="shadow"></div>
+            <svg viewBox="0 0 240 260" xmlns="http://www.w3.org/2000/svg" id="robot">
+              <defs>
+                <linearGradient id="shell" x1=".15" x2=".8" y2="1">
+                  <stop stop-color="#ffffff"/><stop offset=".36" stop-color="#e8f3f3"/><stop offset=".7" stop-color="#a1bdc4"/><stop offset=".94" stop-color="#56717c"/><stop offset="1" stop-color="#b2e8e2"/>
+                </linearGradient>
+                <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#f3ffff"/><stop offset="1" stop-color="#324951"/></linearGradient>
+                <linearGradient id="joint" x2="1" y2=".4"><stop stop-color="#293740"/><stop offset=".48" stop-color="#54717c"/><stop offset="1" stop-color="#101921"/></linearGradient>
+                <linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#44616e"/><stop offset=".45" stop-color="#122531"/><stop offset="1" stop-color="#04121a"/></linearGradient>
+                <radialGradient id="shine" cx=".5" cy=".2" r=".8"><stop stop-color="#f4ffff"/><stop offset=".7" stop-color="#b7cbd4"/><stop offset="1" stop-color="#698890"/></radialGradient>
+                <g id="leg">
+                  <rect x="77" y="181" width="33" height="55" rx="15" fill="url(#joint)"/>
+                  <rect x="74" y="205" width="39" height="33" rx="13" fill="url(#shell)"/>
+                  <path d="M61 245q-1-23 28-23 24 0 23 23v5H67q-6 0-6-5" fill="#152529"/>
+                  <path d="M60 242q1-21 29-21 23 0 23 21z" fill="url(#shell)"/>
+                  <path d="M66 244h38" stroke="#70e2c6" stroke-width="2"/>
+                </g>
+                <g id="arm">
+                  <circle cx="67" cy="154" r="18" fill="url(#joint)"/>
+                  <rect x="39" y="159" width="28" height="51" rx="14" fill="url(#joint)" transform="rotate(14 53 185)"/>
+                  <rect x="38" y="153" width="31" height="46" rx="15" fill="url(#shell)" transform="rotate(14 53 175)"/>
+                  <path d="M47 174l-2 8" stroke="#6b8789" stroke-width="3" stroke-linecap="round"/>
+                </g>
+              </defs>
+              <g class="leg first"><use href="#leg"/></g>
+              <g class="leg second"><use href="#leg" transform="translate(240 0) scale(-1 1)"/></g>
+              <g class="body">
+                <use href="#arm"/><use href="#arm" transform="translate(240 0) scale(-1 1)"/>
+                <rect x="76" y="141" width="88" height="64" rx="28" fill="#142534"/>
+                <path d="M68 149q1-17 24-17h56q23 0 24 17l-7 30q-3 14-18 15l-52 0q-18-1-21-17z" fill="url(#shine)" stroke="url(#rim)" stroke-width="2"/>
+                <rect x="99" y="155" width="42" height="26" rx="10" fill="#102733" stroke="#6a8a98" stroke-width="2"/>
+                <path d="M112 173l5-10m5 10 5-10" stroke="currentColor" stroke-width="4"/>
+                <g id="head">
+                  <path d="M120 39V15" stroke="#8eaaad" stroke-width="5"/>
+                  <circle cx="120" cy="13" r="7" fill="currentColor" class="shine"/>
+                  <rect x="19" y="68" width="202" height="49" rx="18" fill="url(#joint)"/>
+                  <path d="M22 82v20m196-20v20" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M32 78Q33 37 78 32q42-5 84 0 45 5 46 46v26q-2 39-44 41-44 4-88 0-42-2-44-41z" fill="url(#shell)" stroke="url(#rim)" stroke-width="2"/>
+                  <path d="M44 85q1-27 34-30 42-5 84 0 33 3 34 30v14q0 30-34 33-42 4-84 0-34-3-34-33z" fill="url(#glass)" stroke="#627f88" stroke-width="3"/>
+                  <path d="M52 86q2-23 28-25 48-5 85 0 19 2 24 16-64-15-137 9" fill="#caecff" opacity=".1"/>
+                  <g class="eyes shine" fill="currentColor"><rect x="78" y="77" width="17" height="33" rx="8.5"/><rect x="145" y="77" width="17" height="33" rx="8.5"/></g>
+                  <path class="smile" d="M111 106q9 8 18 0" stroke="currentColor" fill="none" stroke-width="3" stroke-linecap="round"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <span class="caption" id="caption" data-en="Checking the cold archive…">读取并核对冷归档…</span>
+      </div>
+      <div class="controls">
+        <button id="previous" class="round" aria-label="上一题" data-en-label="Previous" disabled>‹</button>
+        <button id="play" disabled><span id="playIcon">▶</span> <span id="playText" data-en="Play">开始回放</span></button>
+        <button id="next" class="round" aria-label="下一题" data-en-label="Next" disabled>›</button>
+        <button id="story" disabled data-en="From study day">从学习日回看</button>
+      </div>
+    </section>
+    <aside class="panel list">
+      <div class="list-title"><h2 data-en="Archive">档案清单</h2><small id="summary">—</small></div>
+      <div id="trials"></div>
+    </aside>
+  </div>
+  <section class="audit panel">
+    <div class="audit-title"><h2 data-en="Cold read receipt">冷读凭据</h2><span id="check">ASB0 / EXO1</span></div>
+    <dl>
+      <div><dt data-en="Session">场次号</dt><dd id="session">—</dd></div>
+      <div><dt data-en="Study SHA-256">学习文件 SHA-256</dt><dd id="study">—</dd></div>
+      <div><dt data-en="Archive SHA-256">整片档案 SHA-256</dt><dd id="archive">—</dd></div>
+    </dl>
+    <div class="faults">
+      <span data-en="Try a stop">试试拦截</span>
+      <button id="flip" disabled data-en="Flip one bit in a copy">副本翻转一位</button>
+      <button id="conflict" disabled data-en="Conflicting readings">两组读数冲突</button>
+      <button id="interrupt" disabled data-en="Interrupted session">场次中断</button>
+      <button id="reset" disabled data-en="Restore archive">恢复原档</button>
+    </div>
+    <p id="faultMessage" role="status" data-en="The bit flip changes a temporary copy. The other two controls simulate rejection.">翻位只改内存中的副本。读数冲突与中断是单独的拦截演示，不改原档。</p>
+  </section>
+  <footer>
+    <span data-en="Synthetic software demo. This is a recording of a file-backed simulation. Data retention is a model assumption.">合成数据上的软件演示。网页回放文件 SPI 台架的记录。模拟断电后的数据保留是模型设定，实体芯片仍待测。</span>
+    <a href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_DEMO.md" data-en="How to verify ↗">查看复现方法 ↗</a>
+  </footer>
+</main>
+</body>
+</html>

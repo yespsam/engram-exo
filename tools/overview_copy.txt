@@ -247,3 +247,4 @@ Codex 负责实现，审查助手负责代码审查，用户确认每一道审�
 果蝇阶段记录：模型做到了什么，真实果蝇怎样表现？||Fruit fly stage report: model results and observed fly behavior (Chinese)
 换成气味和空气，猜得还准吗？||Does the prediction still work with odor versus air? (Chinese)
 看转弯和换边结果 · 待用户确认||See turns and crossings · pending user confirmation (Chinese)
+小机器人回放 ↗||Robot replay ↗

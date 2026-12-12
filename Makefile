@@ -20,6 +20,14 @@ demo: build/exo-robot
 test: build/exo-robot
 	$(PYTHON) -m unittest discover -s tests -v
 
+.PHONY: robot-demo
+robot-demo: | build
+	$(PYTHON) -m tools.robot_demo
+	cmp build/robot-demo/replay.json docs/robot-demo/replay.json
+	cmp build/robot-demo/seal.json site/robot/seal.json
+	node --test tests/robot_demo.test.mjs
+	$(PYTHON) -m tools.check_robot_demo
+
 .PHONY: simulated-paired-recall
 RECALL_BENCH = build/simulated-paired-recall
 RECALL_REF = docs/simulated-paired-recall

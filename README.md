@@ -2,6 +2,8 @@
 
 项目总览（GitHub Pages）：https://yespsam.github.io/engram-exo/
 
+[小机器人回放](https://yespsam.github.io/engram-exo/robot/)使用合成数据，只回放冷读后与本人确认一致的左右选择。运行 `make robot-demo` 可[从学习日完整复现](docs/ROBOT_DEMO.md)。
+
 **第一目标是重生后仍能保留自己的记忆。** 当前在机器中模拟旧实例退出、存档交接、新实例启动，首先核验它能否在没有重学的情况下，找回旧实例亲历的具体内容和先后顺序。分别记录遗忘、记错和把别的个体经历当成自己的情况。
 
 **后续实验只用果蝇。** 当前先检验虚拟果蝇能否保留学到的偏好，以及它在新条件下的行为能否和真实果蝇对上。完整复刻之后，再讨论其他研究对象。[果蝇复刻路线与下一项核验](docs/FLY_REPLICATION_ROADMAP.md)
