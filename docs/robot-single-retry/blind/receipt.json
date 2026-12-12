@@ -1,0 +1,18 @@
+{
+  "origin": "synthetic",
+  "parent_sha256": "8d2b90bd94dbf87cffb4f36335dd92c27827da8e3ec551d4023688db7149713b",
+  "study_sha256": "9f6e2d060e956e63db2831e79878c51c3952178f8093d280b1657e769aef3cd8",
+  "parent_trial": "e741aaeb-906c-458c-b292-8e51afec0a85",
+  "new_trial": "26acfb3e-37df-41b7-9a91-d001eb77ef80",
+  "calibration_reused": 48,
+  "sends": 1,
+  "send_end_ms": 10008,
+  "report_ms": 10500,
+  "feedback_ms": null,
+  "p8_start_sample": 156252,
+  "p8_samples": 2852,
+  "additional_exo_sha256": "3a723b5e961f50bacaa67f1749151dda8cb263ff4327ef06b016b9e51fe57a0c",
+  "prediction_sha256": "3243d9c8d3bba6190faa27c74e61f238d71eda0bbf2c95b9b6b11f64a91e4306",
+  "signal_sha256": "0982c1e392f98522072e724f32e7865d870f242acf9f0a399b215205fd85bb91",
+  "button_sha256": "64aa73686db478338872a23064d76c2e5050db8ef767d62bb3736e454b28dbcd"
+}

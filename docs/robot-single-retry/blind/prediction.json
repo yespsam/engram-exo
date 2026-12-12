@@ -1,0 +1,20 @@
+{
+  "protocol": "exo-paired-send/1",
+  "session": "ea0e3d48-0ed5-4ebb-be85-c0c1a29880db",
+  "origin": "synthetic",
+  "status": "complete",
+  "trials": [
+    {
+      "trial": "26acfb3e-37df-41b7-9a91-d001eb77ef80",
+      "decoded": "left",
+      "controls": {
+        "eye": "left",
+        "pre": "right"
+      },
+      "readings": {
+        "first": "left",
+        "last": "left"
+      }
+    }
+  ]
+}
