@@ -1,0 +1,74 @@
+[
+  {
+    "case": "conflict",
+    "language": "zh-CN",
+    "width": 390,
+    "active_trial": "10 / 12",
+    "before": "19%",
+    "after": "19%",
+    "decision": "\u4e0d\u80fd\u56de\u653e",
+    "caption": "\u4e24\u7ec4\u8bfb\u6570\u51b2\u7a81",
+    "play_disabled": false,
+    "trial_buttons": 12
+  },
+  {
+    "case": "interrupted",
+    "language": "zh-CN",
+    "width": 390,
+    "active_trial": "\u2014 / \u2014",
+    "before": "50%",
+    "after": "50%",
+    "decision": "\u573a\u6b21\u5df2\u4e2d\u65ad",
+    "caption": "\u4fdd\u6301\u539f\u4f4d \u00b7 \u65e0\u52a8\u4f5c",
+    "play_disabled": true,
+    "trial_buttons": 0
+  },
+  {
+    "case": "torn",
+    "language": "zh-CN",
+    "width": 390,
+    "active_trial": "\u2014 / \u2014",
+    "before": "50%",
+    "after": "50%",
+    "decision": "\u6574\u7247\u6bd4\u5bf9\u4e0d\u4e00\u81f4",
+    "caption": "\u4fdd\u6301\u539f\u4f4d \u00b7 \u65e0\u52a8\u4f5c",
+    "play_disabled": true,
+    "trial_buttons": 0
+  },
+  {
+    "case": "conflict",
+    "language": "en",
+    "width": 1280,
+    "active_trial": "10 / 12",
+    "before": "19%",
+    "after": "19%",
+    "decision": "Cannot replay",
+    "caption": "Conflicting readings",
+    "play_disabled": false,
+    "trial_buttons": 12
+  },
+  {
+    "case": "interrupted",
+    "language": "en",
+    "width": 1280,
+    "active_trial": "\u2014 / \u2014",
+    "before": "50%",
+    "after": "50%",
+    "decision": "Session interrupted",
+    "caption": "Holding position \u00b7 no movement",
+    "play_disabled": true,
+    "trial_buttons": 0
+  },
+  {
+    "case": "torn",
+    "language": "en",
+    "width": 1280,
+    "active_trial": "\u2014 / \u2014",
+    "before": "50%",
+    "after": "50%",
+    "decision": "Image mismatch",
+    "caption": "Holding position \u00b7 no movement",
+    "play_disabled": true,
+    "trial_buttons": 0
+  }
+]

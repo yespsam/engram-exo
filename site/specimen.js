@@ -251,6 +251,8 @@ function rotate(dx,dy) {
 }
 canvas.addEventListener("pointermove",e=>{
   if(pointer?.id!==e.pointerId) return;
+  // Leave vertical gestures to the page, including the small moves before pointercancel.
+  if(e.pointerType==="touch" && Math.abs(e.clientY-pointer.y)>Math.abs(e.clientX-pointer.x)) return;
   const rate=5/canvas.clientWidth;
   rotate((e.clientX-pointer.x)*rate,(e.clientY-pointer.y)*rate);
   pointer.x=e.clientX; pointer.y=e.clientY;

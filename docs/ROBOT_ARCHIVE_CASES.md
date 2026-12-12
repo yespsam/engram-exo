@@ -13,3 +13,31 @@
 ## 放行顺序
 
 每次先验空片，模拟断电至少 5 秒，断电期间总线拒答，恢复供电后由新进程冷读整片。正常写入须先退出写进程。以写前镜像为基准执行 cmp，返回 0 才交给回放读端。损坏场要求返回 1，不接受命令错误。网页核对固定凭据、实际冷读摘要和写前摘要，再决定能否读包。seal.json 记录时长下限，power.json 记录单调时钟的实测纳秒数。重复运行时比对档案和动作，计时只核对下限。
+
+## 台架记录 · 待用户确认
+
+下表对应网页随附的那次完整运行。四份 [seal.json](../site/robot/seal.json) 规定的下限均为 5 秒。每行的时间链接到对应的 power.json，按 off_ns 除以十亿显示。后续重跑的时长会略有差异，不覆盖公开记录。
+
+| 打开冷读场景 | 模拟断电实测（秒） | 整片 cmp 退出码 | 屏幕动作 |
+| --- | ---: | ---: | --- |
+| [两组读数冲突](https://yespsam.github.io/engram-exo/robot/?case=conflict) | [5.004695083](../site/robot/cases/conflict/power.json) | 0 | 前 9 题移动。第 10 题「书包」两组读数先左后右，包为 retry，停下且不给方向。第 11 题无法确认、第 12 题缺信号，也停下。 |
+| [回忆中断](https://yespsam.github.io/engram-exo/robot/?case=interrupted) | [5.005047959](../site/robot/cases/interrupted/power.json) | 0 | 第 3 题首闪第 128 毫秒按 Esc。冷读通过，档内两条按键都带中断标记。读端退出码 1，标准输出为空。整场 0 个动作。 |
+| [写到一半断电](https://yespsam.github.io/engram-exo/robot/?case=torn) | [5.005028750](../site/robot/cases/torn/power.json) | 1 | 整片不同，未交给回放。无题目、无动作。单独拒读测试退出码 1，标准输出为空。 |
+| [原场次](https://yespsam.github.io/engram-exo/robot/) | [5.004762792](robot-demo/power.json) | 0 | 沿用原冷读和计时，5 题移动、7 题停下。 |
+
+[运行记录](robot-cases/audit.json)保留页内中断、盲接收端、写入和冷读诊断。冲突场的读数来自合成采集的盲预测，机器人只接收冷档里的 retry，不靠预测文件决定动作。中断场的 packets_written 为 false 指盲接收端未产生信号包。归档另含按键记录，截断波形没有补齐。写入中断使用冲突场同一写前镜像，2,484 个非空正文页中已核验 1,242 页，在地址 318208 的页写入前 128 字节后断电。新进程读回的整片满足第 0 页全为 FF、已写正文与写前相同、余下全为 FF。
+
+[浏览器记录](robot-cases/browser.json)分别来自中文手机尺寸和英文桌面尺寸的 Chromium。冲突场从第 9 题切至第 10 题，水平位置保持在 19%。另外两场机器人停在中央，播放禁用，题目列表为空。网页仅加载所选场景的 seal.json、power.json 和 archive.bin。前两者的摘要固定在页面脚本中。seal 里的 archive_sha256 指写前目标，power 里的同名字段指解压后的实际冷读。写入中断时不能从无效档案取出场次号或学习摘要，页面保留空位。
+
+## 复现
+
+依赖与[原场次](ROBOT_DEMO.md#复现)相同。运行 `make robot-archive-cases` 从两次学习开始，三次冷读后核对已发布的整片、封存摘要、逐题行动和浏览器记录。输出只写到 build/robot-cases/。原场次可用 `make robot-demo` 单独复现。网页「副本翻转一位」仍是只改内存副本的检查。
+
+也可直接用仓库里的冷读镜像核对写入中断。第一条解压结果等于写前镜像，第二条是未提交的读回。下列 cmp 预期返回 1。
+
+```sh
+mkdir -p build/robot-cases
+gzip -dc site/robot/cases/conflict/archive.bin > build/robot-cases/target.nor
+gzip -dc site/robot/cases/torn/archive.bin > build/robot-cases/cut.nor
+cmp build/robot-cases/target.nor build/robot-cases/cut.nor
+```

@@ -1,7 +1,24 @@
-import {readArchive, decide, digest, serialize, requireComplete} from './reader.mjs';
+import {readArchive, digest, serialize} from './reader.mjs?v=banks';
 
 const $ = id => document.getElementById(id);
-const en = new URLSearchParams(location.search).get('lang') === 'en';
+const query = new URLSearchParams(location.search);
+const en = query.get('lang') === 'en';
+const selected = query.get('case') ?? 'original';
+// Pin both the pre-write seal and the actual power-controller measurement.
+const pins = {
+  original: {seal: '9f26b573406db269a9bc6081683721ef8bbdd7165c7448d3f44a495db71dacf3',
+    power: 'b2ec1c2716f94b1774013b9b07de261b450f89ec1dbbc2f753b4de95b5fd6106'},
+  conflict: {seal: '77bd7f2669c1c3a9694b3c57cb37cea7e5e720f78a04aaa7bc73f7872e5d0d87',
+    power: '7f0927769448cf2ab9ba81e15f901a151da61639b4675d439b157604b0e9e773'},
+  interrupted: {seal: '64f033c4ac377eb0e6b11182c534c8c2563f41d217dca79fa99f90d88a871ea8',
+    power: 'dbaa566b8dfa93e4962535471f09393b4c698f3092b9c93cd0004957d74a0b74'},
+  torn: {seal: 'd42c74ecc50f98de1563110c1521929248a7c48e33f72a479161a49fe5bccb4d',
+    power: 'bb9db8a21a7eadeaf4530e184b2cbbb75f39b40df005c4286f0a3603039b2b4f'},
+};
+for (const link of document.querySelectorAll('.cases a')) {
+  if (new URL(link.href).searchParams.get('case') === selected) link.setAttribute('aria-current', 'page');
+  if (en) link.href += '&lang=en';
+}
 const t = (cn, english) => en ? english : cn;
 const pad = n => String(n).padStart(2, '0');
 const stage = $('stage'), walker = $('walker'), steps = [...document.querySelectorAll('.flow li')];
@@ -14,13 +31,18 @@ if (en) {
   $('language').textContent = '中文';
   $('brand').href = $('home').href = '../en.html';
 }
-$('language').onclick = () => location.search = en ? '' : '?lang=en';
+$('language').onclick = () => {
+  if (en) query.delete('lang');
+  else query.set('lang', 'en');
+  location.search = query;
+};
 const reasons = {
   missing: t('信号缺失','Signal missing'),
   conflict: t('两组读数冲突','Conflicting readings'),
   mismatch: t('交付方向与本人确认不一致','Signal and button choice disagree'),
   unconfirmed: t('本人无法确认','No confirmed choice'),
   interrupted: t('场次已中断','Session interrupted'),
+  cmp: t('整片比对不一致','Image mismatch'),
   integrity: t('档案校验失败','Archive verification failed'),
 };
 const stopText = t('不能回放','Cannot replay');
@@ -94,7 +116,7 @@ function trial(n) {
   if (playing) timer = setTimeout(() => index < 11 ? trial(index+1) : pause(), 2550);
   controls();
 }
-function story(step = 0, seconds = 5) {
+function story(step = 0, seconds = seal.minimum_off_ms / 1000) {
   if (blocked) return;
   clearTimeout(timer);
   freeze();
@@ -105,7 +127,7 @@ function story(step = 0, seconds = 5) {
     t('保存同一份学习文件','Study file saved'),
     t('重新载入同一份学习文件','Same file loaded again'),
     t('每次发送结束后确认，全部确认后解码','Button choices recorded before decoding'),
-    t('波形与包已写入 · 文件 SPI 断电过程回放','Waveform and packets saved · file SPI simulation'),
+    t('波形与包已写入 · 按下限回看模拟断电','Saved · replay of minimum outage'),
     t('整片逐字节一致，允许开始回放','Whole image identical · replay enabled')
   ];
   show(step === 3 ? 'off' : 'story', steps[step].querySelector('b').textContent,
@@ -128,7 +150,8 @@ function ready() {
   $('faultMessage').textContent = notice;
   $('verify').textContent = t('整片比对一致','Byte match');
   $('reset').disabled = true;
-  for (const id of ['flip','interrupt','conflict']) $(id).disabled = false;
+  $('copyTools').hidden = false;
+  $('flip').disabled = false;
   show('idle',t('就绪','Ready'),t('冷读完成','Cold read complete'),t('点击开始，或选择清单里的物品词','Press play or select a cue'), '00 / 12');
   controls();
 }
@@ -139,7 +162,20 @@ function fail(reason, demo = false) {
   mark(-1);
   const text = reasons[reason] || reasons.integrity;
   show('error',stopText,text,t('保持原位 · 无动作','Holding position · no movement'),'— / —');
-  $('verify').textContent = t('回放已锁定','Replay locked');
+  $('verify').textContent = reason === 'interrupted' ? t('一致 · 场次中断','Match · interrupted')
+    : reason === 'cmp' ? t('不一致 · 拒读','Mismatch · locked') : t('回放已锁定','Replay locked');
+  if (!entries.length) {
+    $('lock').hidden = false;
+    $('summary').textContent = t('无回放动作','No actions');
+    $('lockTitle').textContent = text;
+    $('lockDetail').textContent = reason === 'interrupted'
+      ? t('第 3 题发送时按下 Esc。前两题的按键已保存，整场没有信号包，机器人不回放任何一题。',
+          'Esc interrupted the third test. Two button choices were saved. There are no signal packets or replayable trials.')
+      : reason === 'cmp'
+      ? t('重写冲突场的镜像时，正文写到一半断电。提交页仍为空，整片不一致，未交给机器人。',
+          'Power was cut halfway through writing the conflict image. The commit page is blank. The mismatched bank never reached replay.')
+      : t('无法核实档案或凭据。','The image or receipt could not be verified.');
+  }
   $('faultMessage').textContent = (demo ? t('拦截演示 · ','Stop demo · ') : '') + text + ' · ' + stopText;
   $('reset').disabled = !demo;
 }
@@ -148,28 +184,17 @@ async function verify() {
   if (await digest(new TextEncoder().encode(serialize(result))) !== seal.replay_sha256) throw Error('integrity');
   return result;
 }
-async function fault(id) {
+$('flip').onclick = async () => {
   blocked = true;
   pause();
   freeze();
-  $('reset').disabled = true;
-  for (const key of ['flip','interrupt','conflict']) $(key).disabled = true;
-  try {
-    if (id === 'flip') {
-      const copy = raw.slice();
-      copy[4096] ^= 1;
-      await readArchive(copy, seal.archive_sha256);
-    } else if (id === 'interrupt') {
-      requireComplete('interrupted');
-    } else {
-      const packet = {delivery_status:'retry', intent_label:'unknown'};
-      const result = decide(packet, {delivery_status:'unknown', intent_label:'unknown'});
-      if (result.stop === 'conflict') return fail('conflict', true);
-    }
-    fail('integrity');
-  } catch (err) { fail(err.message, true); }
-}
-for (const id of ['flip','interrupt','conflict']) $(id).onclick = () => fault(id);
+  $('reset').disabled = $('flip').disabled = true;
+  const copy = raw.slice();
+  copy[4096] ^= 1;
+  try { await readArchive(copy, seal.archive_sha256); }
+  catch { return fail('integrity', true); }
+  fail('integrity');
+};
 $('reset').onclick = async () => {
   $('reset').disabled = true;
   try { record = await verify(); ready(); } catch { fail('integrity'); }
@@ -187,20 +212,58 @@ $('play').onclick = () => {
   }
 };
 document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
-async function load() {
-  const [receipt, archive] = await Promise.all([fetch('./seal.json'), fetch('./archive.bin')]);
-  if (!receipt.ok || !archive.ok) throw Error('integrity');
-  const bytes = new Uint8Array(await receipt.arrayBuffer());
-  if (await digest(bytes) !== '9f26b573406db269a9bc6081683721ef8bbdd7165c7448d3f44a495db71dacf3') throw Error('integrity');
-  seal = JSON.parse(new TextDecoder().decode(bytes));
-  if (seal.cmp_exit !== 0 || seal.minimum_off_ms < 5000) throw Error('integrity');
-  raw = new Uint8Array(await new Response(archive.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
-  record = await verify();
-  $('session').textContent = record.session;
-  $('archive').textContent = record.archive_sha256;
-  $('study').textContent = record.study_sha256;
-  const minutes = record.elapsed_ms / 60000;
+function identify(info) {
+  $('session').textContent = info.session;
+  $('study').textContent = info.study_sha256;
+  const minutes = info.elapsed_ms / 60000;
   $('interval').textContent = Math.floor(minutes/60) + t(' 小时 ',' h ') + minutes%60 + t(' 分',' min');
+}
+async function receipt(url, pin) {
+  const res = await fetch(url);
+  if (!res.ok) throw Error('integrity');
+  const bytes = new Uint8Array(await res.arrayBuffer());
+  if (await digest(bytes) !== pin) throw Error('integrity');
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+async function load() {
+  if (!Object.hasOwn(pins, selected)) throw Error('integrity');
+  const dir = selected === 'original' ? './' : './cases/' + selected + '/';
+  $('sealFile').href = dir + 'seal.json';
+  $('powerFile').href = dir + 'power.json';
+  $('bankFile').href = dir + 'archive.bin';
+  $('bankFile').download = selected + '.nor.gz';
+  const [target, power, archive] = await Promise.all([
+    receipt($('sealFile').href, pins[selected].seal),
+    receipt($('powerFile').href, pins[selected].power),
+    fetch($('bankFile').href)
+  ]);
+  seal = target;
+  if (!archive.ok || !Number.isSafeInteger(seal.minimum_off_ms) || seal.minimum_off_ms < 5000 ||
+      !Number.isSafeInteger(power.off_ns) || power.off_ns < seal.minimum_off_ms * 1e6 ||
+      !power.off_transfer_refused || power.power_on_status !== 0 || power.power_on_jedec !== 'EF 40 15' ||
+      ![0, 1].includes(seal.cmp_exit) || power.cmp_exit !== seal.cmp_exit) throw Error('integrity');
+  raw = new Uint8Array(await new Response(archive.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+  const actual = await digest(raw);
+  const match = actual === seal.archive_sha256;
+  if (raw.length !== 2097152 || actual !== power.archive_sha256 || match !== (power.cmp_exit === 0))
+    throw Error('integrity');
+  $('target').textContent = seal.archive_sha256;
+  $('archive').textContent = actual;
+  $('minimum').textContent = '≥ ' + seal.minimum_off_ms / 1000 + ' s';
+  $('elapsed').textContent = (power.off_ns / 1e9).toFixed(9) + ' s';
+  $('cmp').textContent = power.cmp_exit + (match ? t(' · 一致',' · Match') : t(' · 不一致',' · Mismatch'));
+  $('cmp').classList.toggle('different', !match);
+  $('supply').textContent = match ? t('写进程已退出','Writer exited') : t('正文写入中断','Mid-write cut');
+  // Never parse a mismatched bank, even if the download matches its cold-file hash.
+  if (!match) return fail('cmp');
+  try { record = await verify(); }
+  catch (err) {
+    if (err.message !== 'interrupted' || !err.info || seal.replay_sha256 !== null) throw err;
+    identify(err.info);
+    $('choices').textContent = t('已保存 ' + err.saved + ' 次 · 中断', err.saved + ' saved · interrupted');
+    return fail('interrupted');
+  }
+  identify(record);
   const moves = record.trials.filter(r => r.move).length;
   $('summary').textContent = t(moves+' 题回放 · '+(12-moves)+' 题停下',moves+' move · '+(12-moves)+' stop');
   record.trials.forEach((r,i) => {
@@ -216,5 +279,7 @@ async function load() {
     $('trials').append(b);
   });
   ready();
+  const conflict = record.trials.findIndex(r => r.stop === 'conflict');
+  if (conflict !== -1) trial(conflict);
 }
 load().catch(() => fail('integrity'));

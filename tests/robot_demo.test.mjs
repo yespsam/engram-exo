@@ -80,3 +80,88 @@ test('a flipped bit in any region, truncation or a wrong pre-write hash fails cl
   await assert.rejects(readArchive(bank.subarray(1), seal.archive_sha256));
   await assert.rejects(readArchive(bank, '0'.repeat(64)));
 });
+
+const cases = JSON.parse(file('docs/robot-cases/audit.json'));
+function loadCase(name) {
+  const dir = 'site/robot/cases/' + name + '/';
+  return {
+    raw: gunzipSync(file(dir + 'archive.bin')),
+    target: JSON.parse(file(dir + 'seal.json')),
+    measured: JSON.parse(file(dir + 'power.json')),
+    row: cases.find(r => r.case === name),
+  };
+}
+function members(raw) {
+  const offset = 256 + raw.readUInt32LE(4);
+  const meta = JSON.parse(raw.subarray(256, offset));
+  const packets = raw.subarray(offset + meta.waveform_bytes, offset + meta.waveform_bytes + meta.packets_bytes);
+  return packets.toString().trimEnd().split('\n').map(line => JSON.parse(line));
+}
+
+test('power measurements, pre-write pins and full cold images agree with the run log', async () => {
+  assert.deepEqual(file('site/robot/power.json'), file('docs/robot-demo/power.json'));
+  for (const name of ['conflict', 'interrupted', 'torn']) {
+    const {raw, target, measured, row} = loadCase(name);
+    assert.equal(raw.length, 2097152);
+    assert.equal(target.minimum_off_ms, 5000);
+    assert.ok(measured.off_ns >= target.minimum_off_ms * 1e6);
+    assert.equal(measured.off_transfer_refused, true);
+    assert.equal(measured.power_on_status, 0);
+    assert.equal(measured.power_on_jedec, 'EF 40 15');
+    assert.equal(await digest(raw), row.cold_sha256);
+    assert.equal(measured.archive_sha256, row.cold_sha256);
+    assert.equal(target.archive_sha256, row.target_sha256);
+    assert.equal(measured.cmp_exit, row.cmp_exit);
+    assert.equal(target.cmp_exit, row.cmp_exit);
+    assert.equal(row.cmp_exit, name === 'torn' ? 1 : 0);
+    assert.equal(row.sent_to_replay, name !== 'torn');
+    if (name !== 'torn') {
+      assert.doesNotMatch(JSON.stringify(members(raw)), /"studied"|"key"|"expected"|"report"|"feedback"/);
+    }
+  }
+});
+
+test('test 10 has a stored retry and a real button, but no direction on screen', async () => {
+  const {raw, target, row} = loadCase('conflict');
+  const rows = members(raw);
+  assert.equal(rows.length, 24);
+  assert.deepEqual(row.readings, {first:'left', last:'right'});
+  assert.equal(rows[9].trial_id, row.trial);
+  assert.equal(rows[9].delivery_status, 'retry');
+  assert.equal(rows[9].intent_label, 'unknown');
+  assert.equal(rows[21].delivery_status, 'delivered');
+  const result = await readArchive(raw, target.archive_sha256);
+  assert.equal(await digest(Buffer.from(serialize(result))), target.replay_sha256);
+  assert.deepEqual(result.trials, row.actions);
+  assert.deepEqual(result.trials[9], {trial:row.trial, word:rows[21].notes.split('|')[3], stop:'conflict'});
+});
+
+test('interrupted cold bank has only confirmed buttons, never a partial plan', async () => {
+  const {raw, target, row} = loadCase('interrupted');
+  const records = members(raw);
+  assert.equal(records.length, 2);
+  assert.deepEqual(records.map(r => r.trial_id), row.saved_confirmations);
+  assert.ok(records.every(r => r.source === 'report_button' && r.notes.startsWith('ui1|interrupted|')));
+  await assert.rejects(readArchive(raw, target.archive_sha256), e =>
+    e.message === 'interrupted' && e.info.session === row.session && !e.info.trials && e.saved === 2);
+  assert.deepEqual(row.actions, []);
+  assert.equal(row.reader.stdout_bytes, 0);
+  records[1].notes = records[1].notes.replace('interrupted', 'complete');
+  assert.throws(() => plan(records), /integrity/);
+});
+
+test('the middle-page cut leaves a verified prefix, erased header and no replay with either pin', async () => {
+  const source = loadCase('conflict');
+  const {raw, target, row} = loadCase('torn');
+  assert.equal(target.archive_sha256, source.target.archive_sha256);
+  const end = row.cut_address + row.programmed_bytes_in_cut_page;
+  assert.equal(end % 256, 128);
+  assert.equal(row.earlier_pages_verified, Math.floor(row.body_pages/2));
+  assert.deepEqual(raw.subarray(256, end), source.raw.subarray(256, end));
+  assert.ok(raw.subarray(0,256).every(b => b === 255) && raw.subarray(end).every(b => b === 255));
+  for (const pin of [target.archive_sha256, row.cold_sha256]) {
+    await assert.rejects(readArchive(raw, pin), /integrity/);
+  }
+  assert.deepEqual(row.actions, []);
+  assert.equal(row.rejection_test.stdout_bytes, 0);
+});

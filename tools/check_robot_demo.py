@@ -1,4 +1,5 @@
 """Exercise the static screen against the published, cold-only trace in Chromium."""
+import argparse
 from functools import partial
 import gzip
 from http.server import ThreadingHTTPServer
@@ -8,7 +9,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 from tools.paired_recall_page import ROOT, QuietHandler, chrome_binary
-from tools.simulated_nor_bench import require
+from tools.simulated_nor_bench import require, save
 
 
 def check(browser, url):
@@ -40,15 +41,14 @@ def check(browser, url):
         else:
             require(position() == before and page.inner_text('#decision') == '不能回放', 'stop moved')
 
-    for case in ('flip', 'conflict', 'interrupt'):
-        page.locator('#trials button').first.click()
-        before = position()
-        page.click('#' + case)
-        page.wait_for_selector('#reset:enabled')
-        require(position() == before and page.is_disabled('#play') and
-                page.inner_text('#word') == '不能回放', 'fault did not lock replay')
-        page.click('#reset')
-        page.wait_for_selector('#play:enabled')
+    page.locator('#trials button').first.click()
+    before = position()
+    page.click('#flip')
+    page.wait_for_selector('#reset:enabled')
+    require(position() == before and page.is_disabled('#play') and
+            page.inner_text('#word') == '不能回放', 'fault did not lock replay')
+    page.click('#reset')
+    page.wait_for_selector('#play:enabled')
     # Change an actual byte of the served cold image before the first trial.
     broken = bytearray(gzip.decompress(raw))
     broken[4096] ^= 1
@@ -60,16 +60,104 @@ def check(browser, url):
     page.close()
 
 
+def check_cases(browser, url):
+    base = ROOT / 'build/robot-cases'
+    evidence = []
+    errors = []
+    for width, en in [(390, False), (1280, True)]:
+        page = browser.new_page(viewport={'width': width, 'height': 844}, reduced_motion='reduce',
+                                is_mobile=not en, has_touch=not en)
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        # Catch even transient left/right commands before a whole-session rejection.
+        page.add_init_script("""window.movements = [];
+            new MutationObserver(changes => {
+              for (const {target} of changes) if (target.id === 'walker') movements.push(target.style.left);
+            }).observe(document, {subtree:true, attributes:true, attributeFilter:['style']});""")
+        page.goto(url + ('?lang=en' if en else ''))
+        page.wait_for_selector('#play:enabled')
+        for row in json.loads((base/'audit.json').read_bytes()):
+            case = row['case']
+            served = ROOT / 'site/robot/cases' / case
+            require(gzip.decompress((served/'archive.bin').read_bytes()) == (base/case/'archive.nor').read_bytes()
+                    and (served/'seal.json').read_bytes() == (base/case/'seal.json').read_bytes(),
+                    'published bank or seal differs')
+            page.click('#' + ('interrupt' if case == 'interrupted' else case))
+            page.wait_for_url('**/?case=' + case + ('&lang=en' if en else ''))
+            page.wait_for_selector('#stage[data-mode=stop]' if case == 'conflict' else '#stage[data-mode=error]')
+            require(page.evaluate('document.body.scrollWidth <= innerWidth'), 'layout overflow')
+            power = json.loads((served/'power.json').read_bytes())
+            require(page.inner_text('#minimum') == '≥ 5 s' and
+                    page.inner_text('#elapsed') == f"{power['off_ns']/1e9:.9f} s" and
+                    page.inner_text('#cmp').startswith(str(row['cmp_exit']) + ' · ') and
+                    page.inner_text('#target') == row['target_sha256'] and
+                    page.inner_text('#archive') == row['cold_sha256'], 'wrong receipt')
+            require(page.inner_text('#study') == row.get('study_sha256', '—') and
+                    page.inner_text('#session') == row.get('session', '—'), 'wrong session metadata')
+            items = page.locator('#trials button')
+
+            def position():
+                return page.eval_on_selector('#walker', "el => el.style.left || '50%'")
+
+            if case == 'conflict':
+                require(items.count() == 12 and page.inner_text('#counter') == '10 / 12',
+                        'did not open verified conflict')
+                for i, action in enumerate(row['actions']):
+                    before = position()
+                    items.nth(i).click()
+                    require(page.inner_text('#word') == action['word'], 'wrong cue')
+                    if 'move' in action:
+                        require(position() == {'left': '19%', 'right': '81%'}[action['move']], 'wrong move')
+                    else:
+                        require(position() == before and page.inner_text('#decision') ==
+                                ('Cannot replay' if en else '不能回放'), 'stopped trial gave a direction')
+                items.nth(8).click()
+                before = position()
+                items.nth(9).click()
+                require(page.inner_text('#caption') == ('Conflicting readings' if en else '两组读数冲突')
+                        and position() == before, 'conflict moved')
+            else:
+                before = '50%'
+                reason = {'interrupted': ('场次已中断', 'Session interrupted'),
+                          'torn': ('整片比对不一致', 'Image mismatch')}[case][en]
+                require(page.inner_text('#decision') == reason and position() == before and not items.count()
+                        and page.evaluate('movements.length === 0')
+                        and all(page.is_disabled('#'+i) for i in ('play','story','next','previous','reset','flip')),
+                        'invalid bank exposed actions or wrong rejection')
+            evidence.append(dict(case=case, language=page.evaluate('document.documentElement.lang'),
+                                 width=width, active_trial=page.inner_text('#counter'),
+                                 before=before, after=position(), decision=page.inner_text('#decision'),
+                                 caption=page.inner_text('#caption'), play_disabled=page.is_disabled('#play'),
+                                 trial_buttons=items.count()))
+        page.close()
+    # Neither a forged duration nor a forged cmp outcome may authorize playback.
+    for path, field, value in [('power.json', 'off_ns', 1), ('seal.json', 'cmp_exit', 0)]:
+        page = browser.new_page()
+        forged = json.loads((ROOT/'site/robot/cases/torn'/path).read_bytes())
+        forged[field] = value
+        page.route('**/'+path, lambda route: route.fulfill(json=forged))
+        page.goto(url + '?case=torn')
+        page.wait_for_selector('#stage[data-mode=error]')
+        require(page.inner_text('#decision') == '档案校验失败' and page.is_disabled('#play') and
+                not page.locator('#trials button').count(), 'tampered receipt accepted')
+        page.close()
+    require(not errors, str(errors))
+    save(base/'browser.json', evidence)
+
+
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--cases', action='store_true')
+    args = parser.parse_args()
     handler = partial(QuietHandler, directory=str(ROOT / 'site'))
     with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server, sync_playwright() as pw:
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            check(browser, f'http://127.0.0.1:{server.server_port}/robot/')
+            (check_cases if args.cases else check)(browser, f'http://127.0.0.1:{server.server_port}/robot/')
             browser.close()
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: 12 trials, three stop controls and a corrupt download verified')
+    print('Robot UI: three cold cases and altered receipts verified' if args.cases else
+          'Robot UI: original trials, bit flip, reset and corrupt download verified')

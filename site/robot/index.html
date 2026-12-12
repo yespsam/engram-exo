@@ -7,8 +7,8 @@
   <title>小机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
   <link rel="stylesheet" href="../type.css">
-  <link rel="stylesheet" href="robot.css?v=scope">
-  <script type="module" src="app.mjs"></script>
+  <link rel="stylesheet" href="robot.css?v=banks">
+  <script type="module" src="app.mjs?v=banks"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -23,6 +23,12 @@
     </div>
     <div class="source"><strong>synthetic</strong><span data-en="Simulated participant, recall and EEG">参与者、回忆和脑电均为合成</span></div>
   </section>
+  <nav class="cases" aria-label="冷读场景" data-en-label="Cold read cases">
+    <a id="original" href="?case=original" data-en="Original session">原场次</a>
+    <a id="conflict" href="?case=conflict" data-en="Reading conflict">两组读数冲突</a>
+    <a id="interrupt" href="?case=interrupted" data-en="Recall interrupted">回忆中断</a>
+    <a id="torn" href="?case=torn" data-en="Power cut mid-write">写到一半断电</a>
+  </nav>
   <div class="console">
     <section class="viewer panel">
       <div id="stage" class="stage" data-mode="idle">
@@ -99,36 +105,49 @@
     <aside class="panel list">
       <div class="list-title"><h2 data-en="Archive">档案清单</h2><small id="summary">—</small></div>
       <div id="trials"></div>
+      <div id="lock" hidden>
+        <strong id="lockTitle"></strong>
+        <p id="lockDetail"></p>
+        <a href="#receipt" data-en="Inspect cold read ↓">查看冷读凭据 ↓</a>
+      </div>
     </aside>
   </div>
   <div class="flow">
     <ol>
       <li><span>01</span><div><b data-en="Study day">学习日</b><small data-en="12 words · 6 per side">12 个词 · 左右各 6 个</small></div></li>
       <li><span>02</span><div><b data-en="Next day">隔日载入</b><small id="interval">—</small></div></li>
-      <li><span>03</span><div><b data-en="Button choices">本人确认</b><small data-en="48 cues · 12 choices">48 题校准 · 12 题确认</small></div></li>
-      <li><span>04</span><div><b data-en="Simulated power off">模拟断电</b><small data-en="Writer exited · ≥ 5 s">写进程退出 · ≥ 5 秒</small></div></li>
+      <li><span>03</span><div><b data-en="Button choices">本人确认</b><small id="choices" data-en="48 calibration trials · 12 tests">48 题校准 · 12 题测试</small></div></li>
+      <li><span>04</span><div><b data-en="Simulated power off">模拟断电</b><small id="supply">—</small></div></li>
       <li><span>05</span><div><b data-en="Cold read">新进程冷读</b><small id="verify" data-en="Verifying…">核验中…</small></div></li>
     </ol>
   </div>
-  <section class="audit panel">
+  <section class="audit panel" id="receipt">
     <div class="audit-title"><h2 data-en="Cold read receipt">冷读凭据</h2><span id="check">ASB0 / EXO1</span></div>
+    <dl class="measure">
+      <div><dt data-en="Minimum off time · seal.json">断电下限 · seal.json</dt><dd id="minimum">—</dd></div>
+      <div><dt data-en="Timed software outage · power.json">软件断电实测 · power.json</dt><dd id="elapsed">—</dd></div>
+      <div><dt data-en="Whole-image cmp">整片比对 · cmp</dt><dd id="cmp">—</dd></div>
+    </dl>
     <dl>
       <div><dt data-en="Session">场次号</dt><dd id="session">—</dd></div>
       <div><dt data-en="Study SHA-256">学习文件 SHA-256</dt><dd id="study">—</dd></div>
-      <div><dt data-en="Archive SHA-256">整片档案 SHA-256</dt><dd id="archive">—</dd></div>
+      <div><dt data-en="Target SHA-256">写前整片 SHA-256</dt><dd id="target">—</dd></div>
+      <div><dt data-en="Cold SHA-256">冷读整片 SHA-256</dt><dd id="archive">—</dd></div>
     </dl>
-    <div class="faults">
-      <span data-en="Try a stop">试试拦截</span>
+    <div class="files">
+      <a id="sealFile" href="seal.json" target="_blank" rel="noopener">seal.json ↗</a>
+      <a id="powerFile" href="power.json" target="_blank" rel="noopener">power.json ↗</a>
+      <a id="bankFile" href="archive.bin" download data-en="Cold image (.gz) ↓">冷读镜像（.gz）↓</a>
+    </div>
+    <div class="faults" id="copyTools" hidden>
       <button id="flip" disabled data-en="Flip one bit in a copy">副本翻转一位</button>
-      <button id="conflict" disabled data-en="Conflicting readings">两组读数冲突</button>
-      <button id="interrupt" disabled data-en="Interrupted session">场次中断</button>
       <button id="reset" disabled data-en="Restore archive">恢复原档</button>
     </div>
-    <p id="faultMessage" role="status" data-en="The bit flip changes a temporary copy. The other two controls simulate rejection.">翻位只改内存中的副本。读数冲突与中断是单独的拦截演示，不改原档。</p>
+    <p id="faultMessage" role="status" data-en="The bit flip only changes a temporary copy.">翻位只改内存中的副本，原档保持不变。</p>
   </section>
   <footer>
     <span data-en="Synthetic software demo. This is a recording of a file-backed simulation. Data retention is a model assumption.">合成数据上的软件演示。网页回放文件 SPI 台架的记录。模拟断电后的数据保留是模型设定，实体芯片仍待测。</span>
-    <a href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_DEMO.md" data-en="How to verify ↗">查看复现方法 ↗</a>
+    <a href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_ARCHIVE_CASES.md" data-en="How to verify ↗">查看复现方法 ↗</a>
   </footer>
 </main>
 </body>

@@ -1,0 +1,8 @@
+{
+  "off_ns": 5005028750,
+  "off_transfer_refused": true,
+  "power_on_status": 0,
+  "power_on_jedec": "EF 40 15",
+  "cmp_exit": 1,
+  "archive_sha256": "d8373c4a87e305b767c1677f1b9224763f7840266fae4a4147a0d11955249d37"
+}

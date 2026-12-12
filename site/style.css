@@ -100,7 +100,7 @@ h1 em { color: #8ceaff }
   background-size:2rem 2rem,2rem 2rem,4rem 4rem;
   mask-image:radial-gradient(ellipse,black 13%,#0008 58%, transparent 86%);
 }
-#model { position:absolute; inset:0; width:100%; height:100%; touch-action:none; cursor:grab; filter:drop-shadow(0 0 7px #1be2ff40) }
+#model { position:absolute; inset:0; width:100%; height:100%; touch-action:pan-y pinch-zoom; cursor:grab; filter:drop-shadow(0 0 7px #1be2ff40) }
 #model:active { cursor:grabbing }
 .orbit-hint { pointer-events:none; position:absolute; bottom:.85rem; right:1.4rem; font-size:.77rem }
 .orbit-hint svg { width:1.75rem; color:#6bcde1 }

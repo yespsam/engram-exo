@@ -28,6 +28,14 @@ robot-demo: | build
 	node --test tests/robot_demo.test.mjs
 	$(PYTHON) -m tools.check_robot_demo
 
+.PHONY: robot-archive-cases
+robot-archive-cases: | build
+	$(PYTHON) -m tools.robot_archive_cases
+	cmp build/robot-cases/audit.json docs/robot-cases/audit.json
+	node --test tests/robot_demo.test.mjs
+	$(PYTHON) -m tools.check_robot_demo --cases
+	cmp build/robot-cases/browser.json docs/robot-cases/browser.json
+
 .PHONY: simulated-paired-recall
 RECALL_BENCH = build/simulated-paired-recall
 RECALL_REF = docs/simulated-paired-recall

@@ -29,22 +29,29 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def buttons(log, page, study_sha):
+def buttons(log, page, study_sha, stamp=STAMP):
     """Project only pre-feedback button presses and public cue identifiers at export."""
     require(log['status'] == page['status'] == 'complete', 'incomplete or interrupted session')
+    return saved_buttons(log, page, study_sha, stamp, 12)
+
+
+def saved_buttons(log, page, study_sha, stamp, count):
+    """Only already confirmed rows, never a placeholder for an interrupted attempt."""
     require(log['session'] == page['session'] and log['origin'] == page['origin'] == 'synthetic',
             'wrong session or origin')
     interval = page['started_at'] - page['studied_at']
-    require(interval >= 86_400_000 and len(log['trials']) == 60 and len(page['trials']) == 12,
-            'invalid interval or trial roster')
+    require(interval >= 86_400_000 and log['status'] == page['status'] ==
+            ('complete' if count == 12 else 'interrupted'), 'invalid interval or status')
+    require(0 < count <= 12 and len(log['trials']) == 60 and len(page['trials']) == 12
+            and all(r['report_ms'] is None for r in page['trials'][count:]), 'wrong saved prefix')
     out = []
-    for i, (row, prompt) in enumerate(zip(page['trials'], log['trials'][48:]), 1):
+    for i, (row, prompt) in enumerate(zip(page['trials'][:count], log['trials'][48:]), 1):
         require(row['trial'] == prompt['trial'] and row['report'] in ('left', 'right', None)
                 and row['report_ms'] > row['send_end_ms'] and row['feedback_ms'] is None,
                 'missing or mistimed button choice')
         out.append(dict(schema='asend.v0', source='report_button', model_version='paired-button-v1',
                         subject_id='synthetic', session_id=page['session'], trial_id=row['trial'],
-                        timestamp_utc=STAMP, confidence=None, intent_label=row['report'] or 'unknown',
+                        timestamp_utc=stamp, confidence=None, intent_label=row['report'] or 'unknown',
                         delivery_status='delivered' if row['report'] else 'unknown',
                         notes=f"ui1|{page['status']}|{i}|{row['word']}|{study_sha}|{interval}"))
     return encode_sidecar(out)

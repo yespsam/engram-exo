@@ -28,22 +28,28 @@ export function requireComplete(status) {
 }
 
 export function plan(packets) {
-  ensure(packets.length === 24);
+  // An interrupted export contains only saved buttons. Never synthesize EEG rows.
+  const partial = packets.length > 0 && packets.length < 12 && packets.every(p => p.source === 'report_button');
+  ensure(partial || packets.length === 24);
   const session = packets[0].session_id;
   const ids = new Set(), words = new Set(), trials = [];
   let study, elapsed;
-  for (const [i, p] of packets.slice(0, 12).entries()) {
-    const b = packets[i + 12];
-    ensure(p.source === 'synthetic_fixture' && p.model_version === 'paired-agree4x2-v1');
+  const buttons = partial ? packets : packets.slice(12);
+  for (const [i, b] of buttons.entries()) {
+    const p = packets[i];
+    if (!partial) ensure(p.source === 'synthetic_fixture' && p.model_version === 'paired-agree4x2-v1');
     ensure(b.source === 'report_button' && b.model_version === 'paired-button-v1');
     ensure(p.trial_id && p.trial_id === b.trial_id && !ids.has(p.trial_id));
     for (const row of [p, b]) {
       ensure(row.schema === 'asend.v0' && session && row.session_id === session &&
-             row.subject_id === 'synthetic' && row.timestamp_utc === p.timestamp_utc);
+             row.subject_id === 'synthetic' && row.timestamp_utc === packets[0].timestamp_utc);
     }
     const fields = b.notes.split('|');
     const [version, status, seq, word, hash, ms] = fields;
-    requireComplete(status);
+    if (partial) {
+      validateLabel(b);
+      ensure(status === 'interrupted' && b.delivery_status === 'delivered');
+    } else requireComplete(status);
     ensure(fields.length === 6 && version === 'ui1' && seq === String(i+1));
     ensure(/^[\u3400-\u9fff]{1,12}$/.test(word) && !words.has(word));
     ensure(/^[a-f0-9]{64}$/.test(hash) && Number.isSafeInteger(+ms) && +ms >= 86400000);
@@ -51,16 +57,19 @@ export function plan(packets) {
     ensure(study === hash && elapsed === +ms);
     ids.add(p.trial_id);
     words.add(word);
-    trials.push({trial: p.trial_id, word, ...decide(p, b)});
+    if (!partial) trials.push({trial: p.trial_id, word, ...decide(p, b)});
   }
-  return {source: 'synthetic', session, study_sha256: study, elapsed_ms: elapsed, trials};
+  const info = {source: 'synthetic', session, study_sha256: study, elapsed_ms: elapsed};
+  if (partial) throw Object.assign(new Error('interrupted'), {info, saved: buttons.length});
+  return {...info, trials};
 }
 
 export async function readArchive(bytes, pin) {
   ensure(bytes.length === 2097152 && await digest(bytes) === pin);
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   const start = 256 + view.getUint32(4, true);
-  ensure(decoder.decode(bytes.slice(0, 4)) === 'ASB0' && start < bytes.length);
+  // Compare the binary magic before decoding text. An erased commit page starts with FF.
+  ensure(view.getUint32(0, false) === 0x41534230 && start < bytes.length); // ASB0
   const manifest = bytes.slice(256, start);
   ensure(await digest(manifest) === hex(bytes.slice(8, 40)));
   const meta = JSON.parse(decoder.decode(manifest));

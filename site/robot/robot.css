@@ -128,3 +128,26 @@ footer a{color:var(--mint);white-space:nowrap}
 html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; letter-spacing:.035em }
 .hud { font:600 1rem var(--instrument); letter-spacing:.05em }
 #counter, .flow li span, #interval, #trials small { font:400 .85rem var(--digits); letter-spacing:0 }
+
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:16px}
+.cases a{display:grid;place-items:center;text-align:center;font-size:14px;padding:9px 5px;min-height:44px;color:#b6c7d0;border:1px solid #2a3b48;border-radius:6px;background:#0e161f}
+.cases a:hover,.cases a[aria-current]{background:#0c2b34;color:#87eeff;border-color:#328397}
+#lock{border-top:1px solid var(--line);padding:25px 4px 18px}
+#lock strong{color:var(--warm);font-weight:550}
+#lock p{margin:11px 0 18px;font-size:14px}
+#lock a,.files{font-size:13px;color:#75e9f6}
+#lock a:hover,.files a:hover{text-decoration:underline}
+.measure{grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding-block:16px;gap:14px}
+.measure div{display:block}
+.measure dt{width:auto}
+.measure dd{margin-top:5px;color:#80e9fa;font-size:16px}
+#cmp.different{color:var(--warm)}
+.files{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;margin-bottom:15px}
+.files a{padding:6px 0}
+.faults[hidden]{display:none}
+@media(max-width:745px){
+  .cases,.measure{grid-template-columns:repeat(2,1fr)}
+  .cases a{font-size:13px}
+  .measure div:nth-child(2){grid-row:2;grid-column:span 2}
+  .measure dd{font-size:14px}
+}

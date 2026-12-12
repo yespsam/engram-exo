@@ -1,0 +1,164 @@
+[
+  {
+    "case": "conflict",
+    "origin": "synthetic",
+    "session": "ea0e3d48-0ed5-4ebb-be85-c0c1a29880db",
+    "study_sha256": "9f6e2d060e956e63db2831e79878c51c3952178f8093d280b1657e769aef3cd8",
+    "optics": {
+      "flashes": 600,
+      "dual_ends": 60,
+      "pulse_width_samples": 63,
+      "interflash_samples": 215,
+      "last_flash_to_end_samples": 215,
+      "end_rise_skew_samples": 1,
+      "samples": 156252,
+      "rate_hz": 250
+    },
+    "trial": "e741aaeb-906c-458c-b292-8e51afec0a85",
+    "readings": {
+      "first": "left",
+      "last": "right"
+    },
+    "delivery_status": "retry",
+    "signal_packets_sha256": "923eb5fc2e35c7c8a6e71455aae76251a707efe4fc39071c1aae41f080c988a2",
+    "waveform_sha256": "cd7251649bb34b5799c087ff074305789f68c251c0c221da93a7a9375ac92e87",
+    "packets_sha256": "8ee07d9566a4c95d724190ea6f71f973d1744f752b6c71999602cb2e36e64758",
+    "target_sha256": "8d2b90bd94dbf87cffb4f36335dd92c27827da8e3ec551d4023688db7149713b",
+    "cold_sha256": "8d2b90bd94dbf87cffb4f36335dd92c27827da8e3ec551d4023688db7149713b",
+    "cmp_exit": 0,
+    "sent_to_replay": true,
+    "reader": {
+      "exit": 0,
+      "stdout_bytes": 1677,
+      "stderr": ""
+    },
+    "actions": [
+      {
+        "trial": "65b92e54-12c3-4b30-9c6e-4bf18e89d86b",
+        "word": "\u76f8\u673a",
+        "move": "right"
+      },
+      {
+        "trial": "4e26aa7c-dfba-48c5-b964-a93e54b6d7ea",
+        "word": "\u94c5\u7b14",
+        "move": "left"
+      },
+      {
+        "trial": "c137f263-e062-41d6-ac06-6f7b304de2ea",
+        "word": "\u676f\u5b50",
+        "move": "right"
+      },
+      {
+        "trial": "9977036c-d086-4583-9da9-f4fcab127b01",
+        "word": "\u53f0\u706f",
+        "move": "left"
+      },
+      {
+        "trial": "ce2ddb61-9b3f-4882-9dfe-8e602444245c",
+        "word": "\u90ae\u7968",
+        "move": "right"
+      },
+      {
+        "trial": "afacb003-0c0c-4170-85dd-34728358a2ad",
+        "word": "\u624b\u8868",
+        "move": "right"
+      },
+      {
+        "trial": "8b4949b1-6fd3-4bef-b228-fe5d35420450",
+        "word": "\u96e8\u4f1e",
+        "move": "right"
+      },
+      {
+        "trial": "6389e548-28d2-4513-96ea-6e2ec102bda2",
+        "word": "\u94a5\u5319",
+        "move": "left"
+      },
+      {
+        "trial": "b127881c-4e67-447e-a209-975eee583f2b",
+        "word": "\u526a\u5200",
+        "move": "left"
+      },
+      {
+        "trial": "e741aaeb-906c-458c-b292-8e51afec0a85",
+        "word": "\u4e66\u5305",
+        "stop": "conflict"
+      },
+      {
+        "trial": "6635cba0-f87b-46c2-b9ca-28ade143aa82",
+        "word": "\u8336\u58f6",
+        "stop": "unconfirmed"
+      },
+      {
+        "trial": "67972deb-da28-4066-8b60-cd7cb78c2c48",
+        "word": "\u6536\u97f3\u673a",
+        "stop": "missing"
+      }
+    ]
+  },
+  {
+    "case": "interrupted",
+    "session": "baeb0e9b-26fc-4250-869c-94fd58fe4f2f",
+    "origin": "synthetic",
+    "status": "interrupted",
+    "trigger": [
+      [
+        "Escape",
+        true,
+        false
+      ]
+    ],
+    "saved_confirmations": [
+      "932dc48a-88df-4d0f-8d24-43be934bac38",
+      "a10b64d5-633b-440c-8198-1689b23c0b2a"
+    ],
+    "finished_calibrations": 48,
+    "interrupted_trial": "b5b74c47-8983-474a-805a-ca90f1f5970b",
+    "unstarted_tests": 9,
+    "partial_flash_samples": 32,
+    "same_tab_exports_identical": true,
+    "complete_deliveries": 0,
+    "receiver_exit": 1,
+    "diagnostic": "ValueError: Invalid or interrupted blind display log",
+    "stdout_bytes": 0,
+    "predictions_written": false,
+    "packets_written": false,
+    "study_sha256": "6f4575eea84f31ed198df0c96a43760b297acbe683fdde05adedc33d224cab70",
+    "manifest_sha256": "bc141023931bfbc19ada11ac298862f58c721b7dcaaa15ddbec17fa695787c4e",
+    "waveform_sha256": "6da389ecd10a63cc73bda3b4d91945e6ddeb33e387c16a864fdf9e1444bbe69f",
+    "packets_sha256": "ca6339f78ac79fe900b1fe19fa021d65e2aa071e2a8d1392206f442ba87d3416",
+    "target_sha256": "3e2cc59e02d3a3bd0cbdd10598591e90d911490f155516e09d75f96c3bdd9eb1",
+    "cold_sha256": "3e2cc59e02d3a3bd0cbdd10598591e90d911490f155516e09d75f96c3bdd9eb1",
+    "cmp_exit": 0,
+    "sent_to_replay": true,
+    "reader": {
+      "exit": 1,
+      "stdout_bytes": 0,
+      "stderr": "interrupted"
+    },
+    "stop": "interrupted",
+    "actions": []
+  },
+  {
+    "case": "torn",
+    "origin": "synthetic",
+    "source": "conflict",
+    "writer_exit": 2,
+    "body_pages": 2484,
+    "earlier_pages_verified": 1242,
+    "cut_address": 318208,
+    "programmed_bytes_in_cut_page": 128,
+    "commit_page_erased": true,
+    "status_at_cut": 3,
+    "target_sha256": "8d2b90bd94dbf87cffb4f36335dd92c27827da8e3ec551d4023688db7149713b",
+    "cold_sha256": "d8373c4a87e305b767c1677f1b9224763f7840266fae4a4147a0d11955249d37",
+    "cmp_exit": 1,
+    "sent_to_replay": false,
+    "stop": "cmp",
+    "actions": [],
+    "rejection_test": {
+      "exit": 1,
+      "stdout_bytes": 0,
+      "stderr": "integrity"
+    }
+  }
+]
