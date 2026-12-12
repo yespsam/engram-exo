@@ -1,0 +1,46 @@
+{
+  "pending": {
+    "banks": [
+      {
+        "off_ns": 5006656958,
+        "off_transfer_refused": true,
+        "power_on_status": 0,
+        "power_on_jedec": "EF 40 15",
+        "slot": 1,
+        "cmp_exit": 0,
+        "archive_sha256": "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4"
+      },
+      {
+        "off_ns": 5005034209,
+        "off_transfer_refused": true,
+        "power_on_status": 0,
+        "power_on_jedec": "EF 40 15",
+        "slot": 2,
+        "cmp_exit": 1,
+        "archive_sha256": "f576d897527165817170330a5ec35be65fb75822f37fb3d3bd35e90806a9cf6d"
+      }
+    ]
+  },
+  "restored": {
+    "banks": [
+      {
+        "off_ns": 5001567250,
+        "off_transfer_refused": true,
+        "power_on_status": 0,
+        "power_on_jedec": "EF 40 15",
+        "slot": 1,
+        "cmp_exit": 0,
+        "archive_sha256": "d7390a08d996a5841ade05ed5ece7cdac28e93f185dcdaa79e9cdccefbc16cb4"
+      },
+      {
+        "off_ns": 5001103042,
+        "off_transfer_refused": true,
+        "power_on_status": 0,
+        "power_on_jedec": "EF 40 15",
+        "slot": 2,
+        "cmp_exit": 0,
+        "archive_sha256": "0a21117ec616474c904ac34243afde47633d4a77bb6f841024fa625786f0e4c0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "source": "synthetic",
+  "seal_sha256": "7a5f694cd49acd090352b39f15a7bcc5e3242a0f238a0cc60622218b85e47e21",
+  "writer": {
+    "exit": 2,
+    "stdout_bytes": 0,
+    "stderr": "spi: simulated slot 2 power loss during Page Program"
+  },
+  "status_at_cut": 3,
+  "verified_pages": 1244,
+  "cut_address": 318720,
+  "commit_erased": true,
+  "cold_sha256": "f576d897527165817170330a5ec35be65fb75822f37fb3d3bd35e90806a9cf6d",
+  "pending": {
+    "replay_sha256": "e25e03686385294233ecfc31c2771a77c92a4e778ef73285ac8bf101ce629688",
+    "study_dates": [
+      "2000-02-05",
+      "2000-02-07",
+      "2000-02-09"
+    ],
+    "moves": 29,
+    "stops": 7,
+    "rejected": {
+      "standalone": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "committed_pair": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "fourth_day": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "notFound"
+      },
+      "missing_1": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing"
+      },
+      "flipped_1": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "missing_2": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing"
+      },
+      "flipped_2": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "swapped": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "no_seal": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing"
+      },
+      "altered_seal": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "empty": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "commit_page": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "complete_as_pending": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      }
+    },
+    "check_blank": {
+      "exit": 2,
+      "stdout_bytes": 0,
+      "stderr": "spi: occupied page at 256; use an erased, dedicated chip"
+    }
+  },
+  "replacement_blank": true,
+  "restored": {
+    "replay_sha256": "5adfb0235a54e28e2837263f1a2e3bb78f2e0bfed00423b55e99a38fdb4fa9f7",
+    "study_dates": [
+      "2000-02-05",
+      "2000-02-07",
+      "2000-02-09",
+      "2000-02-11"
+    ],
+    "moves": 39,
+    "stops": 9,
+    "rejected": {
+      "missing_1": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing"
+      },
+      "flipped_1": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "missing_2": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing"
+      },
+      "flipped_2": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      },
+      "swapped": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr": "integrity"
+      }
+    }
+  }
+}
