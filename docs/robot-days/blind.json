@@ -1,0 +1,261 @@
+{
+  "origin": "synthetic",
+  "subject": "synthetic-rm01",
+  "days": [
+    {
+      "number": 1,
+      "study_date": "2000-02-05",
+      "session": "8ac7dfef-3f24-45e6-8eb2-68390e641f83",
+      "study_id": "0f18b11a-a2d3-400a-a096-2033e2a7f194",
+      "study_sha256": "34f128fb0f1d080b7a91ad70583dafee965e2f49f16e349869d2f19a3605581a",
+      "studied_at": 949737624000,
+      "started_at": 949824924000,
+      "p8_start": 0,
+      "p8_count": 156252,
+      "p8_sha256": "ac2993100bfee45f73d2c50d13a5f8a688f6d38d2c650f30a176f6a17573b017",
+      "optics": {
+        "flashes": 600,
+        "dual_ends": 60,
+        "pulse_width_samples": 63,
+        "interflash_samples": 215,
+        "last_flash_to_end_samples": 215,
+        "end_rise_skew_samples": 1,
+        "samples": 156252,
+        "rate_hz": 250
+      },
+      "manifest_sha256": "19224fda4f647120312b0f945165e31b4d7c2ff3310aa02a68bc01b9616d72a3",
+      "capture_arrays": {
+        "channels": {
+          "dtype": "<U4",
+          "shape": [
+            10
+          ],
+          "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+        },
+        "green_left": {
+          "dtype": "|u1",
+          "shape": [
+            156252
+          ],
+          "sha256": "9328efce0dbcfa8cc22b8283bf0b3c84d187bd7112d5d563fc722dee25d6f185"
+        },
+        "green_right": {
+          "dtype": "|u1",
+          "shape": [
+            156252
+          ],
+          "sha256": "1b93eca7442dc65196ff79dc71d60e0f4fb1ccee968b32b1f120f944f37e5666"
+        },
+        "origin": {
+          "dtype": "<U9",
+          "shape": [],
+          "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+        },
+        "rate_hz": {
+          "dtype": "<i8",
+          "shape": [],
+          "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+        },
+        "sample": {
+          "dtype": "<i8",
+          "shape": [
+            156252
+          ],
+          "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+        },
+        "session": {
+          "dtype": "<U36",
+          "shape": [],
+          "sha256": "59ff5b0972950f22695d085be72bda2934c75eaf117dc60d8d7320d76097f7f3"
+        },
+        "unit": {
+          "dtype": "<U2",
+          "shape": [],
+          "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+        },
+        "uv": {
+          "dtype": "<f4",
+          "shape": [
+            156252,
+            10
+          ],
+          "sha256": "1420e9a6713b4d4c4f5868d759c7929a6b2c1da2011f804c2f63441e492bba34"
+        }
+      },
+      "prediction_sha256": "f060f39ca1e9c8fd35308a5c73ab4cf5fbeed9640c56c7c4cff8e8a51cb33ecf",
+      "signals_sha256": "f5c427bd64642b4f9a92510a30475a139a23fff42d48c3788a59640974b67913",
+      "packets_sha256": "2afd24e86a7fef1b6cb13dbec375c0717d6c431c2fa5211d659a731efd1459fc",
+      "waveform_sha256": "35d445f01b81393bda3cafe52854f067ed5365956599198106873bfb52bbd600"
+    },
+    {
+      "number": 2,
+      "study_date": "2000-02-07",
+      "session": "5aa4b142-574b-487b-96c8-3d74c3caefd7",
+      "study_id": "dff4826d-bbfb-43a0-a8ac-f46e980dc0e8",
+      "study_sha256": "c0e6ef71dcd4c23fffb63c2f98b96deb83fab20ee11d2a5088be091340f42266",
+      "studied_at": 949910424000,
+      "started_at": 949997724000,
+      "p8_start": 156252,
+      "p8_count": 156252,
+      "p8_sha256": "82d1c4b0d7c41e9802ebc44cb224d5ca0fa61dca3d09bbb7000904b13594a5a9",
+      "optics": {
+        "flashes": 600,
+        "dual_ends": 60,
+        "pulse_width_samples": 63,
+        "interflash_samples": 215,
+        "last_flash_to_end_samples": 215,
+        "end_rise_skew_samples": 1,
+        "samples": 156252,
+        "rate_hz": 250
+      },
+      "manifest_sha256": "5ec6e6b9c767ceb2443c84ecfed0ae035df4490516a00abb1618e08b3a46755d",
+      "capture_arrays": {
+        "channels": {
+          "dtype": "<U4",
+          "shape": [
+            10
+          ],
+          "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+        },
+        "green_left": {
+          "dtype": "|u1",
+          "shape": [
+            156252
+          ],
+          "sha256": "ac5d744c7bf8130a0c2703d68ddbde6f8c504988bbc75ed53cc1d8a55b45faa4"
+        },
+        "green_right": {
+          "dtype": "|u1",
+          "shape": [
+            156252
+          ],
+          "sha256": "192b67d5f29234b952c4e619a660f64672d71b0d99c7dbec161e40343ddca104"
+        },
+        "origin": {
+          "dtype": "<U9",
+          "shape": [],
+          "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+        },
+        "rate_hz": {
+          "dtype": "<i8",
+          "shape": [],
+          "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+        },
+        "sample": {
+          "dtype": "<i8",
+          "shape": [
+            156252
+          ],
+          "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+        },
+        "session": {
+          "dtype": "<U36",
+          "shape": [],
+          "sha256": "df2518fe8581b557d42a73827df4b965fe921faa46c341275afd13c6e0a55902"
+        },
+        "unit": {
+          "dtype": "<U2",
+          "shape": [],
+          "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+        },
+        "uv": {
+          "dtype": "<f4",
+          "shape": [
+            156252,
+            10
+          ],
+          "sha256": "995241a4e825c66dd2b625486bebcae2f95beed18361c0783922d2b8777594ae"
+        }
+      },
+      "prediction_sha256": "14c5ba50747f1975def02922e5f673e06017c9fddef2255d2710dcc85fdd2aa3",
+      "signals_sha256": "c4363eea5478687d89d8f7c8bf03fdd1e731f8bf53d32ed374f395892e0e79c5",
+      "packets_sha256": "2d19fd3c86804466c856ad8cbe8620c3b244680c4338d075b32b3ed10a406607",
+      "waveform_sha256": "1a0b4e966f4be64c5741e0cf98fff7cfb4d964357765d11c07c0dd7e87a67b61"
+    },
+    {
+      "number": 3,
+      "study_date": "2000-02-09",
+      "session": "2a808296-6f73-4c11-9ede-11b07930be2a",
+      "study_id": "d153c1d3-2246-45f0-83c8-aa4d72903b61",
+      "study_sha256": "4d43a5da1f3440d8521fa7e95ec0f5256090d51cdcfd8076757b4743224e8c76",
+      "studied_at": 950083224000,
+      "started_at": 950170524000,
+      "p8_start": 312504,
+      "p8_count": 156252,
+      "p8_sha256": "364406ede4edce22be0abe381ff9deb6ac9cadf14b6a9879d671469ee0081de1",
+      "optics": {
+        "flashes": 600,
+        "dual_ends": 60,
+        "pulse_width_samples": 63,
+        "interflash_samples": 215,
+        "last_flash_to_end_samples": 215,
+        "end_rise_skew_samples": 1,
+        "samples": 156252,
+        "rate_hz": 250
+      },
+      "manifest_sha256": "3faad9f4ed1046d1f94c7df8e16cc9ec21ef9552ba30cd1d93640ab6a9a5809e",
+      "capture_arrays": {
+        "channels": {
+          "dtype": "<U4",
+          "shape": [
+            10
+          ],
+          "sha256": "2edaeaea97492d3868c2844fec38688e60d64185129cc5d7680a9bbf153b7f08"
+        },
+        "green_left": {
+          "dtype": "|u1",
+          "shape": [
+            156252
+          ],
+          "sha256": "9932d3d295d3bcc43db0d555fc4c60537015de95eef81f98a9d37f2703719670"
+        },
+        "green_right": {
+          "dtype": "|u1",
+          "shape": [
+            156252
+          ],
+          "sha256": "2429f48beb87dfff26bed2fc746ed4e4e261fdd851e58d9686c591b19283990b"
+        },
+        "origin": {
+          "dtype": "<U9",
+          "shape": [],
+          "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+        },
+        "rate_hz": {
+          "dtype": "<i8",
+          "shape": [],
+          "sha256": "4e8e14f0ac28d4a6840065d73ba438653d810ecc41ec9b7509615e009a5f3da4"
+        },
+        "sample": {
+          "dtype": "<i8",
+          "shape": [
+            156252
+          ],
+          "sha256": "959fc840e1d01d2f9130f286a16e06499ec3ec15ef03d6751a94395c4fef7670"
+        },
+        "session": {
+          "dtype": "<U36",
+          "shape": [],
+          "sha256": "4824eeeaea2201b21074c26deb482511874d648b98b8db3353313752407e883b"
+        },
+        "unit": {
+          "dtype": "<U2",
+          "shape": [],
+          "sha256": "d2953ba9aa67849c36f6cf1029289eb6b00bea0d30a43dd34b72fa414f4180ca"
+        },
+        "uv": {
+          "dtype": "<f4",
+          "shape": [
+            156252,
+            10
+          ],
+          "sha256": "80e6fc8ba3d8f8f726bd70636a8eceb748038f16e349c8f987bb0bfec386a5e4"
+        }
+      },
+      "prediction_sha256": "b85cf3f8b4b7d7df0aa28449f48ce6d8ce8c6a4ba1e3dd55cae204f4ee315d1a",
+      "signals_sha256": "36d69cc41de141f49cec29c299bd1f55f81fe8b26884db0af80418b87a97a639",
+      "packets_sha256": "d855a06fed2c78d98acdb54c290c370a5f3fa2b816df6f8d3fabff576f4eef18",
+      "waveform_sha256": "42e96c093e82f5385fa3e9ba8f940e9b9c91166e2525be0e14778a580741ce0b"
+    }
+  ]
+}
