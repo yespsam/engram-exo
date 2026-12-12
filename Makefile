@@ -69,6 +69,30 @@ robot-banks: | build
 	node --test tests/robot*.test.mjs
 	$(PYTHON) -m tools.check_robot_demo --banks
 
+.PHONY: sam-handoff sam-handoff-replay
+SAM_HANDOFF_PIN = a2dbe5c80dee59129321c849893e62384cd0f98b255ed6876ad8891219d19208
+sam-handoff: | build
+	shasum -a 256 -c docs/sam-handoff/lock.sha256
+	$(PYTHON) -m tools.sam_handoff_score --pin $(SAM_HANDOFF_PIN)
+	cmp build/sam-handoff/score.json docs/sam-handoff/score.json
+	$(PYTHON) -m unittest discover -s tests -p 'test_sam_handoff.py'
+	node --test tests/robot_handoff*.test.mjs
+
+sam-handoff-replay: sam-handoff
+	@set -e; dir=$$(mktemp -d build/sam-handoff/replay.XXXXXX)/run; \
+	echo "Replaying in $$dir"; \
+	$(PYTHON) -m tools.sam_handoff collect --out $$dir; \
+	cmp $$dir/world.json docs/sam-handoff/world.json; \
+	cmp $$dir/decisions.jsonl docs/sam-handoff/decisions.jsonl; \
+	for image in site/robot/room/relay/log/*.bin; do \
+	    gzip -dc "$$image" > "$$dir/original.nor"; \
+	    gzip -dc "$$dir/$${image##*/}" > "$$dir/replayed.nor"; \
+	    cmp "$$dir/original.nor" "$$dir/replayed.nor"; \
+	done; \
+	pin=$$(shasum -a 256 $$dir/receipt.json | cut -d' ' -f1); \
+	$(PYTHON) -m tools.sam_handoff_score --doc $$dir --images $$dir --pin $$pin --out $$dir/score.json; \
+	cmp $$dir/score.json docs/sam-handoff/score.json
+
 .PHONY: sam-room sam-room-replay
 SAM_ROOM_PIN = 382ce5a9f8f938fdd58512a7c31da1590a475e370c3a5fbdf4aca35d967117bc
 sam-room: | build

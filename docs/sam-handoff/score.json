@@ -1,0 +1,358 @@
+{
+  "source": "synthetic",
+  "passed": true,
+  "initial": {
+    "passed": true,
+    "totals": {
+      "own": 16,
+      "new_middle_leg": 13,
+      "swap_matches": 16,
+      "station_changes": 16,
+      "item_changes": 4,
+      "empty_stops": 16,
+      "missing_stops": 4,
+      "unaffected": 12,
+      "rejected": 2,
+      "storage": 10
+    },
+    "details": [
+      {
+        "instance": "i0",
+        "day": 1,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i0",
+        "day": 1,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "i0",
+        "day": 1,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "i0",
+        "day": 1,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i0",
+        "day": 2,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i0",
+        "day": 2,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i0",
+        "day": 2,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": true
+      },
+      {
+        "instance": "i0",
+        "day": 2,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": true
+      },
+      {
+        "instance": "i1",
+        "day": 1,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i1",
+        "day": 1,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "i1",
+        "day": 1,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "i1",
+        "day": 1,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i1",
+        "day": 2,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i1",
+        "day": 2,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "i1",
+        "day": 2,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": true
+      },
+      {
+        "instance": "i1",
+        "day": 2,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": true
+      }
+    ]
+  },
+  "replication": {
+    "passed": true,
+    "totals": {
+      "own": 16,
+      "new_middle_leg": 11,
+      "swap_matches": 16,
+      "station_changes": 14,
+      "item_changes": 12,
+      "empty_stops": 16,
+      "missing_stops": 4,
+      "unaffected": 12,
+      "rejected": 2,
+      "storage": 10
+    },
+    "details": [
+      {
+        "instance": "r0",
+        "day": 1,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r0",
+        "day": 1,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r0",
+        "day": 1,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r0",
+        "day": 1,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r0",
+        "day": 2,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": true
+      },
+      {
+        "instance": "r0",
+        "day": 2,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r0",
+        "day": 2,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": true
+      },
+      {
+        "instance": "r0",
+        "day": 2,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": false,
+        "item_changed": false,
+        "missing": false
+      },
+      {
+        "instance": "r1",
+        "day": 1,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r1",
+        "day": 1,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r1",
+        "day": 1,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r1",
+        "day": 1,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r1",
+        "day": 2,
+        "item": 0,
+        "own_ok": true,
+        "new_leg": false,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": false
+      },
+      {
+        "instance": "r1",
+        "day": 2,
+        "item": 1,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": true,
+        "missing": true
+      },
+      {
+        "instance": "r1",
+        "day": 2,
+        "item": 2,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": true,
+        "item_changed": false,
+        "missing": true
+      },
+      {
+        "instance": "r1",
+        "day": 2,
+        "item": 3,
+        "own_ok": true,
+        "new_leg": true,
+        "stations_changed": false,
+        "item_changed": false,
+        "missing": false
+      }
+    ]
+  }
+}
