@@ -12,3 +12,24 @@
 ## 动作边界
 
 新试次必须来自同一 synthetic 场次、同一学习摘要、同一词，明确指向原 retry，且试次号全新。两组新读数一致交付、新确认与交付一致、原确认也同向，才允许这一题移动。再次冲突、缺失、任一次无法确认或方向不符均停下，不输出方向。错误关联、重复追加、跨场拼接、摘要或整片比对失败时整份拒读。回放仍有 12 题，原冲突留痕，不新增第 13 个动作。另 11 题必须与冲突档逐题相同。反例只用内存副本检查，不改封存数据。
+
+## 运行记录 · 待用户确认
+
+[冲突档](https://yespsam.github.io/engram-exo/robot/?case=conflict) → [单题重发档](https://yespsam.github.io/engram-exo/robot/?case=retry)。先提交[约定](https://github.com/yespsam/engram-exo/commit/e95ee35)及[采集实现](https://github.com/yespsam/engram-exo/commit/d87d523)，再[封存盲输出](https://github.com/yespsam/engram-exo/commit/7b2b3a1)，最后另写新档并冷读。原页面没有手动单题重发入口。合成台架在发送前只安排新生成的「书包」试次，沿用页面的十次呈现、结束标记、按键和导出逻辑。未发送的校准占位行全部丢弃，解码使用重建并核验过的原校准。
+
+| 记录 | 首发 | 另发一次 |
+| --- | --- | --- |
+| 第 10 题「书包」 | [左、右，retry](robot-cases/audit.json) | [左、左](robot-single-retry/blind/prediction.json)，[交付左](robot-single-retry/blind/signal.jsonl) |
+| 合成按键 | 左 | 左 |
+| 屏幕动作 | 停下 | 向左 |
+| 整场 | 9 题移动、3 题停下 | [10 题移动、2 题停下](robot-single-retry/replay.json) |
+
+新旧[试次号和时间](robot-single-retry/blind/receipt.json)分别记录。新发送的结束标记在 10,008 毫秒开始，10,500 毫秒确认，确认前未显示解码。合成按键和信号由同一预设意向产生，不可据此推断真实传输能力。
+
+[新档案](../site/robot/cases/retry/)保留原 24 个包和前 156,252 个 P8 样本，追加 1 个信号包、1 个按键包和 2,852 个样本。重发按键的 notes 依次记录 retry1、完成状态、原序号、词、学习摘要、原试次号、追加起点和样本数。起点按样本从零计，两个采集段间的等待不作为信号。原冲突包没有改成已交付。文件 SPI 断电[下限](../site/robot/cases/retry/seal.json)为 5 秒，[软件计时](../site/robot/cases/retry/power.json)为 5.004183875 秒，新进程整片 cmp 退出码 0。读端只收到冷读镜像及写前摘要，未收到评分键。输出仍为 12 题，第 11 题无法确认，第 12 题信号缺失，均未移动。
+
+## 复现
+
+依赖与[原演示](ROBOT_DEMO.md#复现)相同。运行 `make robot-single-retry` 在 build/robot-single-retry/ 重新构建，核对盲输出、整片、封存摘要和回放记录，再检查中英文屏幕。运行时长只检查下限。无需联网、实体仪器或真人参与。
+
+[读端测试](../tests/robot_single_retry.test.mjs)使用内存副本检验再次冲突、缺信号、两次按键缺失或方向不符时均无方向输出。错词、错序号、跨场拼接、重复追加、旧试次号、对照来源、无效时序和采样边界等异常均拒绝。反例没有计入额外发送。

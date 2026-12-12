@@ -1,4 +1,4 @@
-import {readArchive, digest, serialize} from './reader.mjs?v=banks';
+import {readArchive, digest, serialize} from './reader.mjs?v=resend';
 
 const $ = id => document.getElementById(id);
 const query = new URLSearchParams(location.search);
@@ -10,6 +10,8 @@ const pins = {
     power: 'b2ec1c2716f94b1774013b9b07de261b450f89ec1dbbc2f753b4de95b5fd6106'},
   conflict: {seal: '77bd7f2669c1c3a9694b3c57cb37cea7e5e720f78a04aaa7bc73f7872e5d0d87',
     power: '7f0927769448cf2ab9ba81e15f901a151da61639b4675d439b157604b0e9e773'},
+  retry: {seal: 'f909e3849500b442e22a76c6abf1a830029776502cb307057385b0680352d319',
+    power: '6460aadf2c1f2e0d535f15e7b4d84da75a0667642236c2db948749a5ddcbdbfd'},
   interrupted: {seal: '64f033c4ac377eb0e6b11182c534c8c2563f41d217dca79fa99f90d88a871ea8',
     power: 'dbaa566b8dfa93e4962535471f09393b4c698f3092b9c93cd0004957d74a0b74'},
   torn: {seal: 'd42c74ecc50f98de1563110c1521929248a7c48e33f72a479161a49fe5bccb4d',
@@ -110,7 +112,9 @@ function trial(n) {
   index = n;
   const r = record.trials[n];
   show(r.move || 'stop', r.word, r.move ? arrow(r.move) : stopText,
-    r.move ? t('已交付 · 与本人确认一致','Delivered · matches button choice') : reasons[r.stop],
+    !r.move ? reasons[r.stop] : r.retry_trial
+      ? t('重发已交付 · 两次确认一致','Resent · both choices match')
+      : t('已交付 · 与本人确认一致','Delivered · matches button choice'),
     pad(n+1) + ' / 12');
   if (r.move) walk(r.move);
   if (playing) timer = setTimeout(() => index < 11 ? trial(index+1) : pause(), 2550);
@@ -126,7 +130,8 @@ function story(step = 0, seconds = seal.minimum_off_ms / 1000) {
   const notes = [
     t('保存同一份学习文件','Study file saved'),
     t('重新载入同一份学习文件','Same file loaded again'),
-    t('每次发送结束后确认，全部确认后解码','Button choices recorded before decoding'),
+    record.retry ? t('首发冲突 · 另发一次并重新确认','Conflict · one new send and confirmation')
+      : t('每次发送结束后确认，全部确认后解码','Button choices recorded before decoding'),
     t('波形与包已写入 · 按下限回看模拟断电','Saved · replay of minimum outage'),
     t('整片逐字节一致，允许开始回放','Whole image identical · replay enabled')
   ];
@@ -263,7 +268,16 @@ async function load() {
     $('choices').textContent = t('已保存 ' + err.saved + ' 次 · 中断', err.saved + ' saved · interrupted');
     return fail('interrupted');
   }
+  if ((selected === 'retry') !== Boolean(record.retry)) throw Error('integrity');
   identify(record);
+  if (record.retry) {
+    const n = record.retry.number;
+    $('choices').textContent = t('12 题 · 另发 1 次', '12 tests · 1 resend');
+    $('retryDoc').hidden = $('resendNote').hidden = false;
+    $('resendNote').textContent = t(
+      '第 ' + n + ' 题首发冲突，原包保留。只重发这一题，另 11 题的动作不变。',
+      'Trial ' + n + ' conflicted. Its original packet is preserved. Only this trial was resent. The other 11 actions are unchanged.');
+  }
   const moves = record.trials.filter(r => r.move).length;
   $('summary').textContent = t(moves+' 题回放 · '+(12-moves)+' 题停下',moves+' move · '+(12-moves)+' stop');
   record.trials.forEach((r,i) => {
@@ -280,6 +294,7 @@ async function load() {
   });
   ready();
   const conflict = record.trials.findIndex(r => r.stop === 'conflict');
-  if (conflict !== -1) trial(conflict);
+  if (record.retry) trial(record.retry.number-1);
+  else if (conflict !== -1) trial(conflict);
 }
 load().catch(() => fail('integrity'));

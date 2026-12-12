@@ -129,7 +129,7 @@ html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; lett
 .hud { font:600 1rem var(--instrument); letter-spacing:.05em }
 #counter, .flow li span, #interval, #trials small { font:400 .85rem var(--digits); letter-spacing:0 }
 
-.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:16px}
+.cases{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:16px}
 .cases a{display:grid;place-items:center;text-align:center;font-size:14px;padding:9px 5px;min-height:44px;color:#b6c7d0;border:1px solid #2a3b48;border-radius:6px;background:#0e161f}
 .cases a:hover,.cases a[aria-current]{background:#0c2b34;color:#87eeff;border-color:#328397}
 #lock{border-top:1px solid var(--line);padding:25px 4px 18px}
@@ -148,6 +148,9 @@ html[lang="zh-CN"] .intro h1 { font-family:var(--heading); font-weight:800; lett
 @media(max-width:745px){
   .cases,.measure{grid-template-columns:repeat(2,1fr)}
   .cases a{font-size:13px}
+  .cases #original{grid-column:span 2}
   .measure div:nth-child(2){grid-row:2;grid-column:span 2}
   .measure dd{font-size:14px}
 }
+
+#resendNote{font-size:13px;color:#b2c8ce;line-height:1.6;border-top:1px solid var(--line);padding:10px 4px 0;margin:10px 0 0}

@@ -1,0 +1,76 @@
+{
+  "archive_sha256": "c9d6d6a97443a28bec233a639fa202bd897d5db0e02801d8e867b2883833fc84",
+  "source": "synthetic",
+  "session": "ea0e3d48-0ed5-4ebb-be85-c0c1a29880db",
+  "study_sha256": "9f6e2d060e956e63db2831e79878c51c3952178f8093d280b1657e769aef3cd8",
+  "elapsed_ms": 87300000,
+  "trials": [
+    {
+      "trial": "65b92e54-12c3-4b30-9c6e-4bf18e89d86b",
+      "word": "相机",
+      "move": "right"
+    },
+    {
+      "trial": "4e26aa7c-dfba-48c5-b964-a93e54b6d7ea",
+      "word": "铅笔",
+      "move": "left"
+    },
+    {
+      "trial": "c137f263-e062-41d6-ac06-6f7b304de2ea",
+      "word": "杯子",
+      "move": "right"
+    },
+    {
+      "trial": "9977036c-d086-4583-9da9-f4fcab127b01",
+      "word": "台灯",
+      "move": "left"
+    },
+    {
+      "trial": "ce2ddb61-9b3f-4882-9dfe-8e602444245c",
+      "word": "邮票",
+      "move": "right"
+    },
+    {
+      "trial": "afacb003-0c0c-4170-85dd-34728358a2ad",
+      "word": "手表",
+      "move": "right"
+    },
+    {
+      "trial": "8b4949b1-6fd3-4bef-b228-fe5d35420450",
+      "word": "雨伞",
+      "move": "right"
+    },
+    {
+      "trial": "6389e548-28d2-4513-96ea-6e2ec102bda2",
+      "word": "钥匙",
+      "move": "left"
+    },
+    {
+      "trial": "b127881c-4e67-447e-a209-975eee583f2b",
+      "word": "剪刀",
+      "move": "left"
+    },
+    {
+      "trial": "e741aaeb-906c-458c-b292-8e51afec0a85",
+      "word": "书包",
+      "retry_trial": "26acfb3e-37df-41b7-9a91-d001eb77ef80",
+      "move": "left"
+    },
+    {
+      "trial": "6635cba0-f87b-46c2-b9ca-28ade143aa82",
+      "word": "茶壶",
+      "stop": "unconfirmed"
+    },
+    {
+      "trial": "67972deb-da28-4066-8b60-cd7cb78c2c48",
+      "word": "收音机",
+      "stop": "missing"
+    }
+  ],
+  "retry": {
+    "number": 10,
+    "previous": "conflict",
+    "offset": 156252,
+    "samples": 2852
+  }
+}

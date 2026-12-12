@@ -36,6 +36,15 @@ robot-archive-cases: | build
 	$(PYTHON) -m tools.check_robot_demo --cases
 	cmp build/robot-cases/browser.json docs/robot-cases/browser.json
 
+.PHONY: robot-single-retry
+robot-single-retry: | build
+	$(PYTHON) -m tools.robot_single_retry prepare
+	$(PYTHON) -m tools.robot_retry_replay
+	cmp build/robot-single-retry/replay.json docs/robot-single-retry/replay.json
+	cmp build/robot-single-retry/seal.json site/robot/cases/retry/seal.json
+	node --test tests/robot_demo.test.mjs tests/robot_single_retry.test.mjs
+	$(PYTHON) -m tools.check_robot_demo --retry
+
 .PHONY: simulated-paired-recall
 RECALL_BENCH = build/simulated-paired-recall
 RECALL_REF = docs/simulated-paired-recall

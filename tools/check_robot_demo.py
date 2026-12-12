@@ -144,9 +144,46 @@ def check_cases(browser, url):
     save(base/'browser.json', evidence)
 
 
+def check_retry(browser, url):
+    base = ROOT/'build/robot-single-retry'
+    served = ROOT/'site/robot/cases/retry'
+    require(gzip.decompress((base/'archive.bin').read_bytes()) == gzip.decompress((served/'archive.bin').read_bytes()),
+            'retry cold archive differs')
+    errors = []
+    for width, en in [(390, False), (1280, True)]:
+        page = browser.new_page(viewport={'width': width, 'height': 844}, reduced_motion='reduce',
+                                is_mobile=not en, has_touch=not en)
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        page.goto(url + '?case=conflict' + ('&lang=en' if en else ''))
+        page.wait_for_selector('#stage[data-mode=stop]')
+        old = page.locator('#trials button').all_inner_texts()
+        session, study = (page.inner_text('#'+name) for name in ('session','study'))
+        page.click('#retry')
+        page.wait_for_selector('#stage[data-mode=left]')
+        new = page.locator('#trials button').all_inner_texts()
+        require(len(old) == len(new) == 12 and [i for i in range(12) if old[i] != new[i]] == [9]
+                and session == page.inner_text('#session') and study == page.inner_text('#study'),
+                'retry changed other cues or sessions')
+        require(page.inner_text('#counter') == '10 / 12' and page.inner_text('#word') == '书包'
+                and page.inner_text('#decision') == ('← Left' if en else '← 左边')
+                and page.eval_on_selector('#walker', 'e => e.style.left') == '19%'
+                and page.evaluate('document.body.scrollWidth <= innerWidth'), 'bad retry display')
+        for i in (10, 11):
+            page.locator('#trials button').nth(i).click()
+            require(page.get_attribute('#stage','data-mode') == 'stop'
+                    and page.eval_on_selector('#walker', 'e => e.style.left') == '19%', 'unexpected motion')
+        page.click('#conflict')
+        page.wait_for_selector('#stage[data-mode=stop]')
+        require(page.locator('#trials button').all_inner_texts() == old, 'parent archive changed')
+        page.close()
+    require(not errors, str(errors))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--cases', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--cases', action='store_true')
+    mode.add_argument('--retry', action='store_true')
     args = parser.parse_args()
     handler = partial(QuietHandler, directory=str(ROOT / 'site'))
     with ThreadingHTTPServer(('127.0.0.1', 0), handler) as server, sync_playwright() as pw:
@@ -154,10 +191,12 @@ if __name__ == '__main__':
         thread.start()
         try:
             browser = pw.chromium.launch(headless=True, executable_path=chrome_binary())
-            (check_cases if args.cases else check)(browser, f'http://127.0.0.1:{server.server_port}/robot/')
+            run = check_retry if args.retry else check_cases if args.cases else check
+            run(browser, f'http://127.0.0.1:{server.server_port}/robot/')
             browser.close()
         finally:
             server.shutdown()
             thread.join()
-    print('Robot UI: three cold cases and altered receipts verified' if args.cases else
+    print('Robot UI: one resend, unchanged neighbors and preserved conflict verified' if args.retry else
+          'Robot UI: three cold cases and altered receipts verified' if args.cases else
           'Robot UI: original trials, bit flip, reset and corrupt download verified')

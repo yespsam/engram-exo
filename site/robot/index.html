@@ -7,8 +7,8 @@
   <title>小机器人回放 · RE:ME</title>
   <link rel="icon" href="../mark.svg?v=reme">
   <link rel="stylesheet" href="../type.css">
-  <link rel="stylesheet" href="robot.css?v=banks">
-  <script type="module" src="app.mjs?v=banks"></script>
+  <link rel="stylesheet" href="robot.css?v=resend">
+  <script type="module" src="app.mjs?v=resend"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -26,6 +26,7 @@
   <nav class="cases" aria-label="冷读场景" data-en-label="Cold read cases">
     <a id="original" href="?case=original" data-en="Original session">原场次</a>
     <a id="conflict" href="?case=conflict" data-en="Reading conflict">两组读数冲突</a>
+    <a id="retry" href="?case=retry" data-en="One resend">单题重发</a>
     <a id="interrupt" href="?case=interrupted" data-en="Recall interrupted">回忆中断</a>
     <a id="torn" href="?case=torn" data-en="Power cut mid-write">写到一半断电</a>
   </nav>
@@ -105,6 +106,7 @@
     <aside class="panel list">
       <div class="list-title"><h2 data-en="Archive">档案清单</h2><small id="summary">—</small></div>
       <div id="trials"></div>
+      <p id="resendNote" hidden></p>
       <div id="lock" hidden>
         <strong id="lockTitle"></strong>
         <p id="lockDetail"></p>
@@ -137,6 +139,7 @@
     <div class="files">
       <a id="sealFile" href="seal.json" target="_blank" rel="noopener">seal.json ↗</a>
       <a id="powerFile" href="power.json" target="_blank" rel="noopener">power.json ↗</a>
+      <a id="retryDoc" hidden href="https://github.com/yespsam/engram-exo/blob/main/docs/ROBOT_SINGLE_RETRY.md" data-en="Resend log ↗">单题重发记录 ↗</a>
       <a id="bankFile" href="archive.bin" download data-en="Cold image (.gz) ↓">冷读镜像（.gz）↓</a>
     </div>
     <div class="faults" id="copyTools" hidden>

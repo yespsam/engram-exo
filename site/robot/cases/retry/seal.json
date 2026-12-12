@@ -1,0 +1,8 @@
+{
+  "archive_sha256": "c9d6d6a97443a28bec233a639fa202bd897d5db0e02801d8e867b2883833fc84",
+  "parent_sha256": "8d2b90bd94dbf87cffb4f36335dd92c27827da8e3ec551d4023688db7149713b",
+  "blind_receipt_sha256": "9cd86782659c4221e341fe89797ad9d08263b702d2a1f53e640a49a57f7b039b",
+  "cmp_exit": 0,
+  "minimum_off_ms": 5000,
+  "replay_sha256": "f49ba76433dc3b2d99d07890880e436ec2d51760245797863e0a0ff0cfdc97c4"
+}

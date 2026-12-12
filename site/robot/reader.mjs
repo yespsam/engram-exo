@@ -64,6 +64,34 @@ export function plan(packets) {
   return {...info, trials};
 }
 
+// Exactly one follow-up pair, attached to the only conflicted trial in this archive.
+// The original 24 packets and their trial IDs stay intact.
+export function planRetry(packets, samples) {
+  ensure(packets.length === 26);
+  const original = plan(packets.slice(0, 24));
+  const [signal, button] = packets.slice(24);
+  const fields = button.notes.split('|');
+  const [tag, state, seq, word, study, parent, offset, count] = fields;
+  ensure(fields.length === 8 && tag === 'retry1' && state === 'complete');
+  ensure(/^[1-9]\d*$/.test(offset) && /^[1-9]\d*$/.test(count) && +offset + +count === samples);
+  const i = original.trials.findIndex(t => t.trial === parent);
+  const prior = original.trials[i];
+  ensure(i >= 0 && seq === String(i+1) && word === prior.word && study === original.study_sha256);
+  ensure(prior.stop === 'conflict' && original.trials.filter(t => t.stop === 'conflict').length === 1);
+  ensure(signal.source === 'synthetic_fixture' && signal.model_version === 'paired-agree4x2-v1');
+  ensure(button.source === 'report_button' && button.model_version === 'paired-button-v1');
+  ensure(signal.trial_id && signal.trial_id === button.trial_id &&
+         !original.trials.some(t => t.trial === signal.trial_id));
+  for (const p of [signal, button]) {
+    ensure(p.schema === 'asend.v0' && p.subject_id === 'synthetic' && p.session_id === original.session);
+    ensure(p.timestamp_utc === signal.timestamp_utc && Date.parse(p.timestamp_utc) > Date.parse(packets[i].timestamp_utc));
+  }
+  const recent = decide(signal, button);
+  const action = recent.stop ? recent : decide(signal, packets[12+i]);
+  original.trials[i] = {trial:parent, word, retry_trial:signal.trial_id, ...action};
+  return {...original, retry: {number:i+1, previous:prior.stop, offset:+offset, samples:+count}};
+}
+
 export async function readArchive(bytes, pin) {
   ensure(bytes.length === 2097152 && await digest(bytes) === pin);
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
@@ -81,5 +109,11 @@ export async function readArchive(bytes, pin) {
   ensure(await digest(wave) === meta.waveform_sha256 && await digest(packets) === meta.packets_sha256);
   const rows = decoder.decode(packets);
   ensure(rows.endsWith('\n'));
-  return {archive_sha256: pin, ...plan(rows.slice(0, -1).split('\n').map(line => JSON.parse(line)))};
+  const parsed = rows.slice(0, -1).split('\n').map(line => JSON.parse(line));
+  if (parsed.length !== 26) return {archive_sha256: pin, ...plan(parsed)};
+  const header = new DataView(wave.buffer, wave.byteOffset, wave.byteLength);
+  const samples = header.getUint32(12, true);
+  ensure(header.getUint16(6, true) === 64 && header.getUint32(8, true) === 250 &&
+         header.getUint32(16, true) === 0 && 64 + samples * 4 === wave.length);
+  return {archive_sha256: pin, ...planRetry(parsed, samples)};
 }
