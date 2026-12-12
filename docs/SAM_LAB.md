@@ -11,6 +11,14 @@
 
 运行 `make sam-handoff` 复核第三阶段的封存件，`make sam-handoff-replay` 从头重放。在装有 Playwright 和 Chromium 的环境中，运行 `python3 -m tools.check_robot_demo --handoff` 核对中英文房间的路线与停步。
 
+## 从房间搬到潮汐镇
+
+[播放完整四周](https://yespsam.github.io/engram-exo/robot/town/) · [第 5 天，只有转述时不送件](https://yespsam.github.io/engram-exo/robot/town/?batch=a&day=5) · [第 28 天，回到家](https://yespsam.github.io/engram-exo/robot/town/?batch=b&day=28&end=1)
+
+日历可以选日子。点击当天的行程可直接跳到那次到访。切换生活 A、B 可比较两份档案。打开「搬家前」可查百日亲见和转述，打开「冷读档案」可查两片与盲答的摘要。末日结束后停止。网页只回放，不会追加委托或影响评分。
+
+[房间协议](SAM_CENTURY_PROTOCOL.md) · [房间评分](SAM_CENTURY_RESULTS.md) · [小镇协议](SAM_TOWN_PROTOCOL.md) · [小镇评分](SAM_TOWN_RESULTS.md)。使用 Python 3、Node.js 和 shasum，运行 `make sam-century sam-town` 复核。用 `make sam-century-replay sam-town-replay` 重建两轮并分别比对封存件。小镇读取封存的百日结果。装有 Playwright 和 Chromium 时可运行 `python3 -m tools.check_robot_demo --town` 测试中英文回放、早期记录、损坏拒读、自动跨日和结局。
+
 虚拟经历的可用性不能判定第一人称身份是否延续。果蝇实验独立进行。项目不开展真人采集或实体机电测试。
 
 状态 · 待用户确认

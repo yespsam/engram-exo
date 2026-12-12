@@ -51,7 +51,7 @@ class Page(HTMLParser):
                 value = copy(value, self.en)
             if self.en and tag=="html" and key=="lang":
                 value = "en"
-            if self.en and key == "href" and value in ("./robot/", "./robot/room/"):
+            if self.en and key == "href" and value in ("./robot/", "./robot/room/", "./robot/town/"):
                 value += "?lang=en"
             if self.en and switch:
                 if key=="href": value = "./index.html"

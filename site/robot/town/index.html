@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07121c">
+<title>sam 的潮汐镇 · RE:ME</title>
+<link rel="icon" href="../../mark.svg">
+<link rel="stylesheet" href="../../type.css">
+<link rel="stylesheet" href="town.css">
+<script type="module" src="town.mjs"></script>
+</head>
+<body>
+<header><nav>
+  <a id="home" href="../../"><img src="../../mark.svg" alt="RE:ME" width="68" height="68"></a>
+  <a id="back" href="../room/" data-en="Virtual room">虚拟房间</a>
+  <a href="#past" data-en="100 days">百日记录</a>
+  <a href="#proof" data-en="Evidence">凭据</a>
+  <a id="lang" href="?lang=en">English</a>
+</nav></header>
+<main>
+  <div class="hero">
+    <div><div class="eyebrow">RE:ME &nbsp; / &nbsp; SAM LAB &nbsp; / &nbsp; SYNTHETIC</div>
+      <h1><em>sam</em> <span data-en="Tidehaven">的潮汐镇</span></h1></div>
+    <div class="tabs"><button id="a" data-en="Life A">生活 A</button><button id="b" data-en="Life B">生活 B</button></div>
+  </div>
+  <p class="intro" data-en="After 100 days in one room, sam moves to the coast. Watch four weeks of choices and errands reconstructed from cold archives.">在房间里住了 100 天后，sam 搬到了海边。这里回放的是两份冷读档案留下的四周生活。</p>
+  <div id="loading" role="status" data-en="Checking the two archives and every day’s route…">正在核对房间、小镇档案和每天的路线…</div>
+  <div id="session" hidden>
+    <div class="layout">
+      <section class="viewer">
+        <div class="view">
+          <canvas id="map" tabindex="0" aria-label="潮汐镇三维地图，拖动或按方向键旋转" data-en-label="3D town. Drag or use arrow keys to rotate."></canvas>
+          <div class="hud"><strong id="clock"></strong><span id="state"></span></div>
+          <div id="hint" data-en="Drag to rotate · Tap a place">拖动旋转 · 点击地点</div>
+          <div class="tools">
+            <button id="zoomOut" aria-label="缩小" data-en-label="Zoom out">−</button>
+            <button id="reset" aria-label="复位" data-en-label="Reset">◎</button>
+            <button id="zoomIn" aria-label="放大" data-en-label="Zoom in">+</button>
+          </div>
+          <button id="detail" hidden></button>
+        </div>
+        <div class="journal"><b id="chapter"></b><span id="note"></span></div>
+        <div class="player">
+          <button id="play"></button>
+          <input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="当天进度" data-en-label="Progress through day">
+          <button id="speed">1×</button>
+          <button id="trace" aria-pressed="true" data-en="Path">路线</button>
+          <button id="labels" aria-pressed="true" data-en="Names">地名</button>
+        </div>
+      </section>
+      <aside>
+        <div class="section"><div id="week"></div><time id="date"></time></div>
+        <div class="section date"><button id="prev" aria-label="前一天" data-en-label="Previous day">‹</button>
+          <h2 id="day"></h2><button id="next" aria-label="下一天" data-en-label="Next day">›</button></div>
+        <div id="calendar" aria-label="选择生活日" data-en-label="Choose a day"></div>
+        <div class="section"><h3 data-en="Today's itinerary">今天的行程</h3><span id="road"></span></div>
+        <div id="story"></div>
+        <div class="tail"><div class="section"><small data-en="Harbor lights · Deliveries">港口亮灯 · 送达</small><b id="lit"></b></div>
+          <div id="lights"></div><div class="section"><label><input type="checkbox" id="auto" checked><span data-en="Play through">连续播放</span></label>
+          <button id="ending" data-en="See the finale ↗">看结局 ↗</button></div>
+        </div>
+      </aside>
+    </div>
+    <article id="explain">
+      <div class="section"><strong id="headline"></strong><span id="badge"></span></div>
+      <p id="why"></p>
+      <div id="stats"></div>
+      <p id="close" hidden></p>
+    </article>
+    <details id="past">
+      <summary data-en="Before the move · 100 days in the room">搬家前 · 翻看房间的 100 天</summary>
+      <p data-en="Select a day to inspect what sam saw and what it only heard. The town inherits the final reward counts.">拖动日期，看看 sam 哪些是亲眼见过的，哪些只是听说。搬进小镇时带走的是第 100 天结束时的累计奖励。</p>
+      <div class="section"><output id="oldDay"></output><input type="range" min="1" max="100" value="100" id="history" aria-label="房间日号" data-en-label="Room day"></div>
+      <div class="quick"><button data-d="13" data-en="Hearsay only">只有转述</button><button data-d="17" data-en="Missing place">缺地点</button><button data-d="19" data-en="Missing affect">缺感受</button><button data-d="100" data-en="Move out">搬家日</button></div>
+      <div id="records"></div>
+      <p id="pastNote"></p>
+    </details>
+    <details id="proof">
+      <summary data-en="Cold images · Verify the simulation">冷读档案 · 复核这次模拟</summary>
+      <p data-en="Two software timelines, 28 days each. The browser recomputes the morning plan using only earlier records, then checks all 29 replies including the closing signal. No new entries are written.">每份档案各有 28 天。浏览器按当天出发前已经存在的记录重排行程，并核对全部 29 行盲答，包括最后的结束信号。回放不会往档案里写新记录。</p>
+      <p data-en="For the first morning of each new week, compare the same date with the other pair of archives. Each swapped answer matched the other timeline.">新一周的第一天，切换整组档案，看同一天的去向怎么变。三次换档盲答均与对侧逐字节相同。</p>
+      <div class="quick" id="swaps"></div>
+      <div id="hashes"></div>
+      <div class="links">
+        <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_CENTURY_RESULTS.md" data-en="Room results">百日结果</a>
+        <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_TOWN_PROTOCOL.md" data-en="Town protocol">小镇协议</a>
+        <a href="https://github.com/yespsam/engram-exo/blob/main/docs/SAM_TOWN_RESULTS.md" data-en="Town results">小镇结果</a>
+        <a href="log/receipt.json" data-en="Receipts">投送回执</a>
+      </div>
+    </details>
+  </div>
+  <footer><span data-en="Synthetic events · Software simulation · Awaiting user confirmation">合成事件 · 软件模拟 · 待用户确认</span>
+    <p data-en="sam follows fixed rules. This does not measure real emotions, human memory, identity or physical chip retention.">sam 遵循预设规则。这里没有测量真实情绪、人的记忆、身份延续或实体芯片的断电保存。</p>
+  </footer>
+</main>
+</body>
+</html>

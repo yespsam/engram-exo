@@ -103,3 +103,5 @@ nav{height:59px}
 }
 #relay{color:var(--aqua)}
 @media(max-width:420px){.navlinks{gap:11px;font-size:13px}#lang{padding:5px 9px}}
+#town{color:var(--aqua)}
+@media(max-width:440px){#robot{display:none}}

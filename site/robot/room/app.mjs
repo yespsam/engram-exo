@@ -14,7 +14,7 @@ if(en){
   document.documentElement.lang='en';document.title='sam · Virtual room · RE:ME';
   document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset.en);
   document.querySelectorAll('[data-en-label]').forEach(el=>el.setAttribute('aria-label',el.dataset.enLabel));
-  $('relay').href='relay/?lang=en';$('home').href='../../en.html';$('robot').href='../?lang=en';$('lang').textContent='中文';
+  $('town').href='../town/?lang=en';$('relay').href='relay/?lang=en';$('home').href='../../en.html';$('robot').href='../?lang=en';$('lang').textContent='中文';
 }
 const scene=createScene($('room'));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');

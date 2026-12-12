@@ -47,6 +47,7 @@ if (en) {
   for (const el of document.querySelectorAll('[data-en]')) el.textContent = el.dataset.en;
   for (const el of document.querySelectorAll('[data-en-label]')) el.ariaLabel = el.dataset.enLabel;
   $('language').textContent = '中文';
+  $('townLink').href = 'town/?lang=en';
   $('roomLink').href = 'room/?lang=en';
   $('brand').href = $('home').href = '../en.html';
 }

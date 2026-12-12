@@ -4,6 +4,10 @@
 
 项目总览（GitHub Pages）：https://yespsam.github.io/engram-exo/
 
+[进入 sam 的潮汐镇](https://yespsam.github.io/engram-exo/robot/town/) · [直接看第 28 天结局](https://yespsam.github.io/engram-exo/robot/town/?batch=a&day=28&end=1)
+
+两份百日房间档案各接续四周的合成生活。可切换日期和档案，查看 sam 自己选择的第一站、昨天的当面委托和回家记录。[百日房间](docs/SAM_CENTURY_RESULTS.md) · [小镇结果](docs/SAM_TOWN_RESULTS.md) · `make sam-century sam-town`
+
 [让 sam 跨日接力寻物](https://yespsam.github.io/engram-exo/robot/room/relay/)，试试换档后路线怎么变，缺一条亲见记录时能否停下。[第三阶段软件结果](docs/SAM_HANDOFF_RESULTS.md) · `make sam-handoff`
 
 [进入 sam 的虚拟房间](https://yespsam.github.io/engram-exo/robot/room/)，按天查看物品换位，切到重启寻物或缺失对照。[软件核对结果](docs/SAM_ROOM_RESULTS.md) · `make sam-room`
