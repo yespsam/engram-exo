@@ -1,5 +1,6 @@
-.brand-mark { flex:none; display:block; width:2.85rem; height:2.4rem }
-.hero-mark { display:block; width:clamp(3.5rem,5.8vw,5.5rem); height:auto; margin:.35rem 0 .85rem }
+.brand-mark { flex:none; display:block; width:3rem; height:auto }
+#project { display:flex; align-items:center; gap:.24em; letter-spacing:-.055em }
+.hero-mark { display:block; width:1.35em; height:auto }
 .language-switch { border-bottom:1px solid #6b9f90; color:var(--mint); font:600 .88rem var(--mono); padding:.35rem 0 }
 .chamber-jumps, .community-links { display:flex; align-items:center; gap:.55rem 1rem; flex-wrap:wrap }
 .community-head { display:flex; align-items:end; justify-content:space-between; gap:1rem 2rem }
@@ -26,7 +27,7 @@
 .community-register button { margin-top:.75rem }#run-details { overflow-wrap:anywhere }.chamber-jumps {justify-content:end}
 @media(min-width:851px) and (max-width:1200px){.mast-inner{gap:1.2rem}.mast nav{gap:1rem}}
 @media(max-width:1000px){.mast-inner{flex-wrap:wrap;gap:.5rem 1.2rem;padding-block:.6rem}.mast nav{width:100%;order:3;flex-wrap:wrap;justify-content:flex-start;gap:.25rem 1rem}.mast .repo{margin-left:0}.brand{margin-right:auto}}
-@media(max-width:760px){.community-grid{grid-template-columns:1fr}.community-grid form{border-right:0;border-bottom:1px solid var(--line)}.community-head{align-items:start;flex-direction:column}.hero-mark{width:3.2rem}.chamber-jumps{display:grid;text-align:right}.brand-mark{width:2.3rem}.community-head a{font-size:.9rem}}
+@media(max-width:760px){.community-grid{grid-template-columns:1fr}.community-grid form{border-right:0;border-bottom:1px solid var(--line)}.community-head{align-items:start;flex-direction:column}.chamber-jumps{display:grid;text-align:right}.brand-mark{width:2.3rem}.community-head a{font-size:.9rem}}
 .community-pair {margin:1.4rem 0;padding:clamp(1rem,2.5vw,2rem);border:1px solid var(--line);border-radius:.4rem}
 .community-pair h4 {margin:0;font-size:1rem;font-weight:550}
 .community-pair p {color:var(--muted);max-width:76ch;margin:.45rem 0 .8rem}

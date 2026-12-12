@@ -1,6 +1,6 @@
-ENGRAM//EXO · 项目总览|ENGRAM//EXO · 开放实验室|ENGRAM//EXO · Open Laboratory
-ENGRAM//EXO 长期研究项目总览。查看软件归档链路、实验判定、可核对的证据与长期路线。|在 ENGRAM//EXO 观察虚拟果蝇，自己做对照实验，查看公开记录和项目进展。|Watch a virtual fly, run a paired experiment and explore public records from ENGRAM//EXO.
-ENGRAM//EXO 首页||ENGRAM//EXO home
+RE:ME · 项目总览|RE:ME · 开放实验室|RE:ME · Open Laboratory
+RE:ME 长期研究项目总览。查看软件归档链路、实验判定、可核对的证据与长期路线。|在 RE:ME 观察虚拟果蝇，自己做对照实验，查看公开记录和项目进展。|Watch a virtual fly, run a paired experiment and explore public records from RE:ME.
+RE:ME 首页||RE:ME home
 跳到正文||Skip to content
 项目导航||Project navigation
 一起做实验||Participate

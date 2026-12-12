@@ -12,8 +12,7 @@ header{border-bottom:1px solid var(--line);background:#0b1113af}
 .bar,.intro,.hud,.list-title,.audit-title,footer{justify-content:space-between}
 .bar{height:68px}
 .brand{font:700 20px var(--mono);letter-spacing:-.8px}
-.brand span{color:var(--mint)}
-.brand img{margin-right:12px}
+.brand img{margin-right:10px;height:auto}
 .links{gap:22px;font-size:14px;color:var(--muted)}
 #language,.faults button{border:1px solid #385050;border-radius:7px;padding:7px 12px}
 .intro{margin:36px 0 26px;gap:14px}
@@ -108,7 +107,7 @@ footer a{color:var(--mint);white-space:nowrap}
 .console{grid-template-columns:minmax(0,1fr) 276px;gap:12px}.flow li{gap:7px}.flow li:after{display:none}.flow ol{gap:7px}.flow small{font-size:11px}.flow li span{width:28px;height:28px}.controls{padding:12px;gap:7px}.controls #play{min-width:115px}.controls button{font-size:13px}.list{padding-inline:12px}.list small{font-size:11px}.list-title h2{font-size:16px}.intro{margin:25px 0}.source{flex-shrink:0}
 }
 @media(max-width:745px){
-.wrap{width:min(94%,600px)}.bar{height:54px}.brand{font-size:16px}.brand img{width:29px;margin-right:7px}.links{gap:12px;font-size:12px}#language{padding:5px 8px}
+.wrap{width:min(94%,600px)}.bar{height:54px}.brand{font-size:16px}.brand img{width:36px;margin-right:7px}.links{gap:12px;font-size:12px}#language{padding:5px 8px}
 .intro{display:block;margin:22px 0 14px}.intro p{font-size:14px}.source{margin-top:10px;align-items:center;flex-direction:row;font-size:12px}.source strong{font-size:12px;padding:3px 7px}
 .flow ol{display:grid;grid-template-columns:repeat(6,1fr);row-gap:10px;padding:12px 0}.flow li{grid-column:span 2}.flow li:nth-child(4),.flow li:nth-child(5){grid-column:span 3}.flow li span{display:none}.flow li.current b{color:var(--mint)}.flow b{font-size:13px}.flow small{font-size:11px}.flow{margin-bottom:12px}
 .console{display:block}.stage{min-height:clamp(314px,79vw,385px)}.hud{font-size:10px;left:14px;right:14px;top:13px}.readout{padding-top:33px}#decision{font-size:16px}.caption{bottom:4%;font-size:12px}#walker{width:32%;max-width:160px}.dock{width:27%}.dock span{font-size:16px}.base{width:28%}

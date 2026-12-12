@@ -1,4 +1,6 @@
-# ENGRAM//EXO
+# RE:ME
+
+**重启之后，我还是我吗？**
 
 项目总览（GitHub Pages）：https://yespsam.github.io/engram-exo/
 
